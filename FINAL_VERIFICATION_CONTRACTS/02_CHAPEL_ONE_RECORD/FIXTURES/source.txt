@@ -1,0 +1,2 @@
+Illustrative fixture only.
+For real x, x + 0 = x.

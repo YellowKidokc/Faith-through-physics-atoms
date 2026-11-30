@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.177.BC_FALSIFICATION",
+  "node_id": "FALS18.3",
+  "legacy_id": "tp:claim-evidence/9577c69301e1b13c45c0",
+  "title": "BC Falsification",
+  "node_kind": "prediction",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A falsification criterion for the framework's uniqueness claim: if some religion R distinct from Christianity satisfies all eight boundary conditions BC1–BC8, the claim that Christianity uniquely satisfies chi-field compatibility is falsified. The node supplies Boolean satisfaction functions, full-satisfaction conjunction, categorical and information-theoretic restatements, and a comparative survey the author treats as evidence that no other religion satisfies all eight. Nothing in the node defines an empirical test procedure, measurement protocol, or operational criterion for BC_i(R)=True beyond theological reading.",
+  "story_rendering": "If another religion satisfies all 8 BCs, uniqueness fails.",
+  "formal_statement": "Conditional falsification of a universal uniqueness claim: if a religion R ≠ Christianity satisfies every BC_i, the framework's uniqueness claim fails.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "The node correctly states what would falsify the uniqueness claim (one non-Christian religion satisfying all eight BCs); it does not show that any such test is executable, that any BC_i has an operational satisfaction criterion, or that the χ-field equations instantiate any physical state space — so the falsifiability on display is formal, not empirical.",
+  "kill_condition": "This IS the defeat condition. Find another religion satisfying all 8 BCs.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node exhibits physically styled equations (Hilbert-bracket, potential barrier, de Sitter-like attractor) but supplies no state space, no operators, no units, no observable, no scale, and no test protocol. The 'Physical Requirement' lines are natural-language restatements, not operational criteria. The node itself concedes the test route is `Z3_CONDITIONAL_ONLY` and 'does not certify unstated physical or theological bridges.' Therefore none of these can be called native physics.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "high",
+      "why": "The Boolean conjunction, falsification predicate, category formulation, and Shannon formula are each individually valid mathematics; the Z3 route can check consistency of the conditional. However the mathematical machinery is applied to predicates (BC_i) whose extension is not defined operationally, so the mathematics models a stipulated table rather than anything measured. This is a formal analogue, not a model with an external referent established.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node performs a consistent re-labeling from theological into physics-flavored vocabulary, with an explicit invariant (each BC must retain the intent of its theological content) and an explicit constraint ('Bridges … must stay labeled'). Term-by-term mapping is real and stable. But it functions as a controlled vocabulary rather than a generative grammar; the 'operations' are translation rules, and the status is best captured as a labeled structural correspondence of vocabulary.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node invokes observer language via BC4/BC5 titles, but supplies no model of consciousness, no phenomenology, no first-person operation, and no measurement apparatus. Any consciousness mapping would require the additional philosophical premise that 'observer' in the chi-field formalism denotes a conscious subject rather than a positive operator-valued measure. That premise is not stated here. This is interpretive_bridge at best.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node is a Boolean falsifiability structure over doctrinal predicates. No emotion construct (affect, valence, arousal, motivation) appears; no scalar is asserted to be an emotional quantity. Rule 9 forbids treating a scalar for score/bit-count as emotional reduction.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "Logical implication and the counterexample rule are native formal logic and are correctly deployed (modus tollens via universal elimination). The Z3 route checks consistency only, as the node honestly notes. This lens can therefore be rated native_operation for the logical mechanics, while noting that no logical operation establishes the truth of the premises (Rule 10).",
+      "operations_count": 3
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "b6195a1625c03e9107ed415a1f05a714a9856c93c1bd82ca2ffaf6c986006249",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-134-bc-falsification.pill.yaml",
+    "source_pill_sha256": "sha256:ed3d1921a1443026eaaf95047c4cdcf76c30d5726ddfb62d4c03fa86dfde7d51",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.343776+00:00"
+  }
+}

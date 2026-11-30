@@ -1,0 +1,122 @@
+record_schema_version: chapel-one-record/proposal-1
+record_state: UNDER_FINAL_REVIEW
+identity:
+  existing_paper_id: null
+  paper_version: null
+  owner: null
+runner_metadata:
+  run_id: null
+  input_manifest: []
+  prompt_sha256: null
+  schema_sha256: null
+  provider: null
+  model: null
+  finish_reason: null
+  usage: null
+  cost: null
+  validation_receipt_ref: null
+model_draft:
+  schema_version: chapel-one-record-draft/proposal-1
+  document_ref: null
+  scope: null
+  claim_bundle:
+    schema_version: claims-master-output/proposal-1
+    station_code: CLS
+    authority: EXTRACTION_AND_PROPOSAL_ONLY
+    coverage:
+      source_ids: []
+      inspected_ranges: []
+      omitted_ranges: []
+      status: not_assessed
+      counts_computed_by: RUNNER
+    claims: []
+    nonclaim_candidates: []
+    unresolved: []
+  stations:
+    EVD:
+      plain_line: Not assessed yet.
+      state: not_assessed
+      records: []
+      missing_information:
+      - No paper-specific assessment.
+    HYP:
+      plain_line: Not assessed yet.
+      state: not_assessed
+      records: []
+      missing_information:
+      - No paper-specific assessment.
+    FAL:
+      plain_line: Not assessed yet.
+      state: not_assessed
+      records: []
+      missing_information:
+      - No paper-specific assessment.
+    A-L4:
+      plain_line: Not assessed yet.
+      state: not_assessed
+      records: []
+      missing_information:
+      - No paper-specific assessment.
+    A-Z3:
+      plain_line: Not assessed yet.
+      state: not_assessed
+      records: []
+      missing_information:
+      - No paper-specific assessment.
+    A-PY:
+      plain_line: Not assessed yet.
+      state: not_assessed
+      records: []
+      missing_information:
+      - No paper-specific assessment.
+    PRF:
+      plain_line: Not assessed yet.
+      state: not_assessed
+      records: []
+      missing_information:
+      - No paper-specific assessment.
+    DEF:
+      plain_line: Not assessed yet.
+      state: not_assessed
+      records: []
+      missing_information:
+      - No paper-specific assessment.
+    ORB:
+      plain_line: Not assessed yet.
+      state: not_assessed
+      records: []
+      missing_information:
+      - No paper-specific assessment.
+    LNK:
+      plain_line: Not assessed yet.
+      state: not_assessed
+      records: []
+      missing_information:
+      - No paper-specific assessment.
+    ISO:
+      plain_line: Not assessed yet.
+      state: not_assessed
+      records: []
+      missing_information:
+      - No paper-specific assessment.
+    RIV:
+      plain_line: Not assessed yet.
+      state: not_assessed
+      records: []
+      missing_information:
+      - No paper-specific assessment.
+    VER:
+      plain_line: Not assessed yet.
+      state: not_assessed
+      records: []
+      missing_information:
+      - No paper-specific assessment.
+  unresolved: []
+runner_receipts: []
+resolutions: []
+human_ruling: null
+publication:
+  audience: private_review
+  authorized_public_payload_refs: []
+  public_release_ref: null
+history: []

@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/066f0b964c2b025ac4bb",
+  "node_id": "tp:axioms/01/AX-110",
+  "claim_id": "tp:AXIOMS/EV15.1",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Biblical 'stretched heavens' passages describe cosmic expansion ~2,700 years before Hubble.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show 'stretched heavens' language refers to tent-making, not cosmic expansion. Demonstrate the passages have no cosmological content.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Biblical 'stretched heavens' passages describe cosmic expansion ~2,700 years before Hubble.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-110",
+    "claim_id": "tp:AXIOMS/EV15.1",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-110-biblical-prophecy-validation.pill.yaml",
+    "source_pill_sha256": "sha256:5b0332644f8173e790e9148828609608d570b7b73649f7e5434cf5360803620c",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-110-biblical-prophecy-validation.jsonld",
+      "sha256": "sha256:60957e386a78855f755dec1bed8dc374f40e73e99b916c826595700f79bf2921"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-110-biblical-prophecy-validation.pill.yaml",
+      "sha256": "sha256:5b0332644f8173e790e9148828609608d570b7b73649f7e5434cf5360803620c"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-110-biblical-prophecy-validation.jsonld",
+      "sha256": "sha256:60957e386a78855f755dec1bed8dc374f40e73e99b916c826595700f79bf2921"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "empirical_anchor",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

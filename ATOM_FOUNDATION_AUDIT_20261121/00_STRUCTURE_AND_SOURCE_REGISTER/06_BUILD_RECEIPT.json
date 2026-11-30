@@ -1,0 +1,36 @@
+{
+  "created_utc": "2026-11-21T13:46:25.454832+00:00",
+  "created_by": "Codex",
+  "request": "Assemble the complete supporting audit structure before carving atoms",
+  "inventory_files": 10782,
+  "preserved_source_references": 677,
+  "unique_snapshot_hashes": 621,
+  "lane_count": 12,
+  "claim_records_indexed": 245,
+  "pilot_intakes": 3,
+  "duplicate_claim_id_groups": 3,
+  "original_atom_hash_states": {
+    "MATCH": 243,
+    "DIFFERENT": 2
+  },
+  "existing_stack_manifest_states": {
+    "MATCH": 15
+  },
+  "all_preserved_sources_unchanged": true,
+  "all_snapshot_hashes_match": true,
+  "exclusions": {
+    ".git": 1,
+    ".pytest_cache": 3,
+    "__pycache__": 43,
+    "private-name files": 5
+  },
+  "inventory_errors": [],
+  "semantic_review_scope": "Selected governing documents, templates, gate contracts and Lean example inspected; support assignments are proposed from names/headings; existing claim contents remain unassessed.",
+  "source_writes": 0,
+  "source_moves": 0,
+  "renames": 0,
+  "paid_calls": 0,
+  "formal_checks_executed": 0,
+  "canonical_promotions": 0,
+  "code_executed": "This packet-builder and its integrity checker only; no recovered program, pipeline, model, Lean, solver or API was executed."
+}

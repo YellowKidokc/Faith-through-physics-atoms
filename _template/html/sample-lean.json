@@ -1,0 +1,111 @@
+{
+  "protocol_version": "ATLAS-ATOM-1.2",
+  "atom": {
+    "type": "lean",
+    "status": "leanProven",
+    "id": "ProductionKernel.listProd_eq_zero_iff",
+    "role": "Lean Theorem",
+    "title": "listProd_eq_zero_iff",
+    "claim": "List.prod xs = 0 ↔ ∃ x ∈ xs, x = 0 — collapse of a product is exactly a collapsed factor.",
+    "commitment": "Canonical"
+  },
+  "identity": {
+    "uuid": "9c31a5e3-d7f6-6a4c-beaf-3456789012cd",
+    "semantic_code": "ATOM.ME.LEAN.PK01",
+    "human_label": "Product Collapse Theorem",
+    "publication_state": "canon",
+    "version": "1.0",
+    "source_hash": "sha256:lean...",
+    "last_computed": "2026-10-15T21:10:00Z"
+  },
+  "nabla": {
+    "address": "LEAN/PRODUCTION_KERNEL/T/LIST/R1",
+    "vector": { "G":3, "M":3, "E":0, "S":0, "T":0, "K":3, "R":0, "Q":0, "F":0, "C":3 },
+    "hash": "[G·M·K·C]",
+    "confidence": 1.0
+  },
+  "epistemic": {
+    "class": "theorem",
+    "class_label": "Machine-checked theorem",
+    "scope_class": { "level":"G1", "label":"kernel-verified", "basis":"compiled by Lean 4 with zero sorry" },
+    "derivation_status": "formally-derived",
+    "external_independence": "high"
+  },
+  "markers": {
+    "home": "MAT",
+    "native": ["MAT","LEAN"],
+    "bridged": []
+  },
+  "lens": {
+    "m05": "AX-ME-01 · The Master Equation",
+    "m06": "ProductionKernel.lean · theorem listProd_eq_zero_iff",
+    "m07": "List.nil · List.cons · Nat.mul_zero",
+    "m08": "CI 2026-10-08 · lake build green"
+  },
+  "source": {
+    "document_id": "theophysics-lean-verified",
+    "spans": [{"span_id":"LEAN-003", "text":"theorem listProd_eq_zero_iff...", "lines":"42-58"}]
+  },
+  "evidence_graph": {
+    "nodes": [
+      { "id":"ProductionKernel.listProd_eq_zero_iff", "role":"lean", "title":"listProd_eq_zero_iff" },
+      { "id":"AX-ME-01", "role":"claim", "title":"The Master Equation", "edge":"formalizes" },
+      { "id":"ProductionKernel.lean", "role":"premise", "title":"Module: ProductionKernel", "edge":"lives_in" },
+      { "id":"CI-2026-10-08", "role":"receipt", "title":"lake build · CI green", "edge":"verifies" }
+    ]
+  },
+  "warrant": {
+    "claim": "A product of natural numbers is zero if and only if at least one factor is zero.",
+    "evidence": [],
+    "proof": "ProductionKernel.listProd_eq_zero_iff",
+    "counterevidence": [],
+    "kill_conditions": ["Exhibit a list of nonzero naturals whose product is zero"],
+    "native_grade": "A",
+    "normalized_grade": "A",
+    "coverage": 1.0,
+    "strength": 1.0
+  },
+  "dynamics": {
+    "coherence": "Theorem compiles and is axiom-free",
+    "degradation": "sorry introduced or axiom added",
+    "measurement": "#print axioms listProd_eq_zero_iff",
+    "threshold": "zero sorry · zero axioms beyond foundation",
+    "asymmetric": "Yes — one sorry breaks floor status",
+    "restoration": { "self":"Remove sorry","external":"Add explicit axiom and downgrade" },
+    "counterexample": "None known"
+  },
+  "ascent_translation_descent": {
+    "meeting_state": "CONVERGED",
+    "ascent": ["Peano arithmetic","List induction"],
+    "translation": {
+      "preserved": ["Zero-product property","List structure"],
+      "lost": ["Concrete numeric examples"],
+      "introduced": ["Lean 4 formal syntax"],
+      "forbidden": ["Hand-waved induction"]
+    },
+    "descent": ["Master Equation factor collapse"]
+  },
+  "bridges": [],
+  "reality_mirror": {
+    "class": "M",
+    "status": "anchored",
+    "anchor_object": "Peano arithmetic",
+    "independence": "High — standard arithmetic",
+    "closed_loop_warning": false
+  },
+  "receipts": {
+    "human": { "status":"COMPLETE", "result":"Admitted", "timestamp":"2026-10-08" },
+    "python": { "status":"COMPLETE", "result":"Verified", "timestamp":"2026-10-08" },
+    "api": { "status":"COMPLETE", "result":"Admitted", "timestamp":"2026-10-08" },
+    "method_convergence": "3/3 EXACT"
+  },
+  "alerts": [],
+  "computed": {
+    "blast_radius": 3,
+    "articulation_point": true,
+    "dependency_depth": 2,
+    "reachability_up": 2,
+    "reachability_down": 5,
+    "runs": 99
+  }
+}

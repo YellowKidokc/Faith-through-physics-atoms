@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.188.SELF_CONTROL_MEASUREMENT_DOMAIN",
+  "node_id": "F9",
+  "legacy_id": "tp:claim-evidence/3b5c8c31b4117abb1faf",
+  "title": "Self-Control Measurement Domain",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "F9 defines self-control (enkrateia) as a coherence-based measurement domain, presenting control-theoretic, information-theoretic, category-theoretic, thermodynamic, neural, quantum-decision, game-theoretic, and temporal-discounting formalisms as candidate structured support. The node is explicitly labeled 'CANDIDATE DRAFT — NOT ADMITTED', governed by a LEAN_SPECIFICATION test route, with no canon admission and no admitted bridges. Its core claim is 'Self-Control (enkrateia) = coherence-based measurement domain' backed by F_SelfControl = resistance(impulse_gradient).",
+  "story_rendering": "Self-control = capacity to resist impulse gradients for higher-order coherence.",
+  "formal_statement": "Definitional assertion of self-control (enkrateia) as a coherence-based measurement domain, supported by multiple unsettled candidate formalisms (control, information, category, topology, discounting, thermodynamics, quantum).",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "F9 defines a candidate coherence-domain reading of enkrateia and offers many formalisms as structural scaffolding, but no formalism is established as physically native, no bridge to theology is admitted, and Lean-specification can only certify internal consistency under stated premises.",
+  "kill_condition": "Show self-control without coherence benefit. Demonstrate high coherence without self-control.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The linear feedback and Lyapunov forms are standard physics/engineering operations, but the node provides no state space, no observable, no scale, and no test. Thermodynamic cost bound is explicitly analogical ('Maxwell's Demon Analogy'). Therefore formal_analogue, not native.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Many of the mathematics are legitimate formal constructions (Shannon capacity, rate-distortion, monad, topological retraction, discounting), but the node itself says the math is 'ADVANCED_ANALYTIC_MODEL' requiring 'typed domains, regularity assumptions, and a distinction between model definition and physical truth.' The math modeling is valid but physically un-instantiated; hence formal_analogue.",
+      "operations_count": 7
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node uses dense symbolic notation and a governing question ('What question does this atom answer?') and its source sentence 'Self-Control (enkrateia) = coherence-based measurement domain' is a definitional gloss, not language processing. No operation in linguistics or philosophy of language is defined. This is interpretive because any 'language operation' would require philosophy-of-language premises the node does not state.",
+      "operations_count": 0
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node invokes 'cognitive implementation', 'executive processing', 'top-down coherence maintenance', and 'attentional engagement', and mentions 'prefrontal theta' and 'posterior alpha desynchronization' as correlates. These are cognitive-psychophysiology references, not a theory of consciousness. No operation in consciousness science (e.g., global workspace, integrated information, predictive processing) is formally instantiated. Any mapping would require a premise identifying coherence with conscious access.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node borrows appetite-and-control vocabulary ('impulse', 'impulse_gradient', 'discounting parameter', 'k', 'beta') and treats self-control as resisting impulse. No emotion construct (affect, valence, arousal, appraisal) is defined, no operation on emotions is specified, and no scalar reduction of emotion is justified. The only permitted reading is via a philosophical premise identifying 'impulse' with appetitive affect.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "Deductive derivation and definitional implication are genuine logical operations. The proof-shape is a conditional and the definitional sentence is an assertion of type-identity between 'self-control' and 'coherence-based measurement domain'. Lean specification certifies only syntactic consistency under stated premises.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "4d542974c4235c7094e1a6974a1000112314a07e8504429515500ad96f23b3c8",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-160-self-control.pill.yaml",
+    "source_pill_sha256": "sha256:b9e1594b69864a5356c95c142d7388cdae7252ee800aa63b6569e2248543b5ba",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.355145+00:00"
+  }
+}

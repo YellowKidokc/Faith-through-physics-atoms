@@ -1,0 +1,14 @@
+schema_version: canon-catalog/1.0
+id: tp:lean/AxiomBundle
+type: formal_source
+status: SOURCE_INSPECTED_BUILD_UNVERIFIED
+source:
+  path: lean/Theophysics/AxiomBundle.lean
+  sha256: sha256:8f36c08838a39b06c2506997a3ec10006f581ac17ef28fed0c000c6ffd2a80df
+declarations:
+- destructive_unrestored_not_good
+assumption_structures:
+- World
+- AxiomBundle
+scope: Lean declarations are conditional on their typed premises and structures; this record is not a build receipt or empirical proof.
+paper_refs: []

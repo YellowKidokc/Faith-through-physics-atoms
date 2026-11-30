@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": [
+    "oversize input rejected without truncation",
+    "request built with pinned input and contract hashes",
+    "existing request not overwritten",
+    "source fixture unchanged"
+  ],
+  "provider_calls": 0
+}

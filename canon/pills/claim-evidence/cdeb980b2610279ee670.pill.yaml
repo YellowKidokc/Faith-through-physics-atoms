@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/cdeb980b2610279ee670
+node_id: tp:axioms/01/AX-087
+claim_id: tp:AXIOMS/E10.1
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: (□ + m_S²)Ψ_S = 0 — Klein-Gordon equation for the soul field.
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Show the soul field doesn't obey Klein-Gordon. Detect m_S and show it's inconsistent. Demonstrate soul field has wrong spin for scalar (should be spinor?).
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: (□ + m_S²)Ψ_S = 0 — Klein-Gordon equation for the soul field.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-087
+  claim_id: tp:AXIOMS/E10.1
+  source_pill: mothership/pills/axioms/01_canonical/AX-087-soul-field-equation.pill.yaml
+  source_pill_sha256: sha256:5871f27b2a4ff6b408c2328dccf61b9bcd418ecf07a7dff9d29cd7d3ec6ca7aa
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-087-soul-field-equation.jsonld
+    sha256: sha256:3001590e702343a6b9a8d2f93cd3ada288aca12a7e077aec03162076fb6810b4
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-087-soul-field-equation.pill.yaml
+  sha256: sha256:5871f27b2a4ff6b408c2328dccf61b9bcd418ecf07a7dff9d29cd7d3ec6ca7aa
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-087-soul-field-equation.jsonld
+  sha256: sha256:3001590e702343a6b9a8d2f93cd3ada288aca12a7e077aec03162076fb6810b4
+paper_ids: []
+source_claim_class: mathematical
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

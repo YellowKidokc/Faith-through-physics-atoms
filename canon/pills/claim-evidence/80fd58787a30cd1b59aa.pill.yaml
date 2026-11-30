@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/80fd58787a30cd1b59aa
+node_id: tp:axioms/01/AX-051
+claim_id: tp:AXIOMS/E6.2
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: iℏ d|ψ⟩/dt = (Ĥ - iγΦ)|ψ⟩ — Collapse rate depends on observer integration Φ.
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Show collapse rate is independent of Φ. Measure collapse rates for systems with known Φ and show no correlation. Demonstrate low-Φ and high-Φ observers produce identical collapse.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: iℏ d|ψ⟩/dt = (Ĥ - iγΦ)|ψ⟩ — Collapse rate depends on observer integration Φ.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-051
+  claim_id: tp:AXIOMS/E6.2
+  source_pill: mothership/pills/axioms/01_canonical/AX-051-phi-dependent-collapse.pill.yaml
+  source_pill_sha256: sha256:73046b43ecd28a8c4a92edb2e08c2b14a3310368c75a04f4cc8a18a4e84c2dff
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-051-phi-dependent-collapse.jsonld
+    sha256: sha256:88b8028a6d1f55d7ae7f85a00c05dc764aabbef451dfc704b99306d910c07238
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-051-phi-dependent-collapse.pill.yaml
+  sha256: sha256:73046b43ecd28a8c4a92edb2e08c2b14a3310368c75a04f4cc8a18a4e84c2dff
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-051-phi-dependent-collapse.jsonld
+  sha256: sha256:88b8028a6d1f55d7ae7f85a00c05dc764aabbef451dfc704b99306d910c07238
+paper_ids: []
+source_claim_class: mathematical
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

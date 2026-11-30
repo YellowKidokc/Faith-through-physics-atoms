@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.183.PATIENCE_MEASUREMENT_DOMAIN",
+  "node_id": "F4",
+  "legacy_id": "tp:claim-evidence/df56ecffdfc365f55150",
+  "title": "Patience Measurement Domain",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "F4 defines 'Patience' (hypomonē) as a coherence-based measurement domain: the discounted temporal integral of an agent's expected or realized coherence, plus auxiliary operators, field equations, and a composite score. The discounted integral and its boundedness/monotonicity/convergence properties are legitimate formal mathematics. The quantum operator, diffusion-reaction field equation, Phi-equation, category-theory functor, and composite score are unaudited formal analogies or bridge claims. No native physics, psychological, or theological operation is established.",
+  "story_rendering": "Patience = temporal horizon of coherent planning; delayed gratification capacity.",
+  "formal_statement": "Define patience as the exponentially discounted time integral of an agent's coherence, and state the boundedness, monotonicity, and convergence properties of that functional",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "F4 warrants a definition of patience as a discounted-coherence integral and conditional consistency of its properties; it does not warrant a physics of patience, a consciousness claim linking patience to Phi, an empirical measurement instrument, or the theological identification of hypomonē with that integral, all of which require premises this note declares unadmitted.",
+  "kill_condition": "Show patience without coherence. Demonstrate impulsive behavior with high coherence.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "Both expressions are dimensionally and physically underdetermined: no state space of a physical system, no observable whose value could be measured, no units, no test. The note itself calls the physical instantiations 'Physical Analogies' and lists neural/behavioral correlates separately, which confirms analogy rather than native operation.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The discounted integral, its boundedness, monotonicity, and convergence properties, and the optimal-control restatement are standard and internally coherent mathematics of a specified functional. The category-theory paragraph is asserted rather than proved, and the composite score mixes units without normalization, so the lens is mathematical-formal but not fully audited.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node performs a naming and definition act and carries the term across registers, from Greek virtue term to integral to measurement protocol. The bridge depends on an unstated premise: that the biblical virtue of hypomonē is adequately modeled by discounted coherence maximization. That premise is theological and philosophical, not linguistic.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The Phi-equation uses Φ as a time-varying scalar for an agent, which IIT does not straightforwardly supply, and the prediction that patient agents show sustained high Phi is not operationalized. The neural list is correlational, not an operation with a state space and transformation. The bridge from a scalar score to a person's patience requires a psychological and philosophical premise.",
+      "operations_count": 2
+    },
+    "emotion": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "There is a term-by-term mapping: impatience corresponds to high δ, frustration to the low-C high-δ region of the phase plane, frustrated patience to the low-δ low-C region, and the named invariant is monotonicity of F in δ. This is a structural correspondence within a behavioral model, but it is not native emotion science, since it has no affect theory, appraisal model, or valence model, and it depends on the added premise that delay discounting is the essence of the patience emotion.",
+      "operations_count": 2
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "Logic is the one lens with a genuinely native operation: the node states a definition, states properties, and offers deductions, with an audited Lean specification of consistency. This is real deductive work, but it establishes only conditional implication, not the truth of premises, not physical instantiation, and not the theological bridge, which the note itself concedes.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "3b448125d129c4c0717abd47133a1454d57ce451d98286418a6fdd66315e161d",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-155-patience.pill.yaml",
+    "source_pill_sha256": "sha256:59fba53a75f6ff9d08e56d6cc1d8ea1723688ac1be619743a6340221441cdcc0",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.348745+00:00"
+  }
+}

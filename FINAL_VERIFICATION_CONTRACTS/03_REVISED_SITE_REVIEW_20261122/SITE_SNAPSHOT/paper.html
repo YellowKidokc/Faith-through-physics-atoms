@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHAPEL · The paper — naming, structure, map</title><style>
+:root{--ink:#e6e4dc;--mute:#9c9a92;--line:#2c2c2a;--bg:#0f0f0e;--card:#181817;--acc:#afa9ec;--acc2:#5dcaa5;--door:#f0997b;--orb:#85b7eb;--kern:#fac775}
+*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:960px;margin:0 auto;padding:36px 24px 80px}a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:30px;font-weight:600;margin:0 0 4px}h2{font-size:21px;font-weight:600;margin:40px 0 12px;padding-top:12px;border-top:1px solid var(--line)}
+p{margin:0 0 12px}.meta{color:var(--mute);font-size:14px;margin-bottom:24px}.small{font-size:14px;color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--mute);font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;background:#232322;padding:1px 5px;border-radius:4px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px}
+.t-station{background:#26215c;color:#cecbf6}.t-stand{background:#04342c;color:#9fe1cb}.t-door{background:#4a1b0c;color:#f5c4b3}.t-kernel{background:#412402;color:#fac775}
+.letters{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:16px 0}
+.letter{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 10px;text-align:center;color:var(--ink)}
+.letter:hover{border-color:var(--acc);text-decoration:none}.letter b{display:block;font-size:40px;color:var(--acc);line-height:1}.letter span{display:block;font-size:13px;color:var(--mute);margin-top:6px}
+.qrow{display:grid;grid-template-columns:48px 1fr 1fr 150px;gap:10px;align-items:start;padding:12px 10px;border-bottom:1px solid var(--line)}
+.qrow:hover{background:var(--card)}.qrow .n{color:var(--mute);font-size:14px}.qrow .q{font-weight:600}.qrow .a{color:var(--mute);font-size:14px}
+.rule{border-left:3px solid var(--acc2);padding:10px 14px;background:var(--card);margin:12px 0;border-radius:0 8px 8px 0}.door{border-left-color:var(--door)}.orb{border-left-color:var(--orb)}.kern{border-left-color:var(--kern)}
+.paper{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;margin:16px 0;overflow:hidden}
+.paper .ghost{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:96px;font-weight:700;letter-spacing:.3em;color:rgba(175,169,236,.12);pointer-events:none}
+.paper .ghost span{margin-left:.3em}
+.flow{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.flow .box{flex:1 1 110px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center;font-size:13px}.flow .box b{display:block;font-size:14px}.flow .arrow{align-self:center;color:var(--mute)}
+.strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:12px 0}.strip div{background:var(--card);border:1px solid var(--orb);border-radius:8px;padding:8px;font-size:12px;text-align:center}.strip b{display:block;color:var(--orb);font-size:14px}
+details{margin:10px 0}summary{cursor:pointer;padding:8px 0}pre{background:#0b0b0a;border:1px solid var(--line);border-radius:8px;padding:14px;font-size:13px;line-height:1.5;overflow-x:auto;white-space:pre-wrap}.prof{border-left:2px solid var(--line);padding-left:10px;margin:4px 0}.prof.daily{border-left-color:var(--acc)}.t-daily{background:#26215c;color:#cecbf6}.t-ext{background:#2c2c2a;color:#d3d1c7}
+.show{display:inline-block;margin:6px 0 2px;padding:7px 12px;border:1px solid var(--acc);border-radius:8px;font-size:14px}.show:hover{background:#1c1a2e;text-decoration:none}
+.codebtn{font:600 12px ui-monospace,Menlo,Consolas,monospace;padding:3px 8px;margin:0 3px 3px 0;border-radius:999px;border:1px solid var(--line);background:#232322;color:var(--ink);cursor:pointer}.codebtn:hover{border-color:var(--acc)}
+.yaml[hidden]{display:none}.qwrap{border-bottom:1px solid var(--line)}.qwrap .qrow{border-bottom:0}
+:target{outline:2px solid var(--acc);outline-offset:6px;border-radius:10px;animation:pulse 1.6s ease-out 1}@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(175,169,236,.6)}100%{box-shadow:0 0 0 18px rgba(175,169,236,0)}}
+.namer{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 14px}.namer .id{font:600 16px ui-monospace,Menlo,Consolas,monospace;color:var(--acc)}.namer .maplink{padding:6px 10px;border:1px solid var(--orb);border-radius:8px;font-size:13px;color:var(--orb)}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.pill{font-size:13px;padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;color:var(--ink)}.pill.on{border-color:var(--acc);background:#26215c}.pill b{color:var(--mute);font-weight:600;margin-right:4px}
+.panel{display:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:8px 0 16px}.panel.on{display:block}
+.xp{position:relative}.xp .xbtn{position:absolute;top:6px;right:6px;font-size:12px;padding:2px 8px;border-radius:6px;border:1px solid var(--line);background:#232322;color:var(--mute);cursor:pointer}.xp .xbtn:hover{color:var(--ink);border-color:var(--acc)}
+#overlay{position:fixed;inset:0;background:rgba(0,0,0,.86);display:none;z-index:50;padding:4vh 4vw}#overlay.on{display:block}#overlay .inner{background:var(--bg);border:1px solid var(--acc);border-radius:14px;height:92vh;overflow:auto;padding:28px;max-width:1400px;margin:0 auto;font-size:16px}#overlay .inner pre{font-size:15px}#overlay .close{position:fixed;top:5vh;right:5vw;z-index:51}
+nav.crumbs{font-size:14px;color:var(--mute);margin-bottom:16px}nav.pn{display:flex;justify-content:space-between;margin-top:40px;padding-top:12px;border-top:1px solid var(--line);font-size:14px}
+@media (max-width:720px){.letters{grid-template-columns:repeat(3,1fr)}.qrow{grid-template-columns:36px 1fr}.qrow .a,.qrow .s{display:none}.strip{grid-template-columns:repeat(3,1fr)}}
+</style></head>
+<body><main id="paper">
+
+<nav class="crumbs" id="crumbs"><a href="index.html">CHAPEL</a> › the paper</nav>
+<header id="sec-header"><h1 id="h-title">The paper</h1>
+<p class="meta" id="h-meta">How we address a paper, what one paper is, and where it sits on the map · page id <code>CHAPEL.00.PAPER</code></p></header>
+<section id="sec-why"><h2 id="h-why">1. What a paper is here</h2>
+<p id="p-why1">A paper is one knowledge object: a central claim and the argument for it, written for a reader who starts at the first line. It keeps its identity as long as its central claim is preserved; when the central claim materially changes, it becomes a new paper with a new address and the old one is kept, not overwritten. Tangents that support a paper get a letter after its number. Editions mark order, not finish.</p></section>
+
+<section id="sec-naming"><h2 id="h-n">2. Naming — one address, everywhere</h2>
+<p id="p-n1">Every knowledge object has one permanent human-readable address: <code>SERIES.POSITION.SLUG</code> — <code>MIM.00.MEPHISTO</code>, <code>MEQU.01.GRACE</code>. The series code at the front is the categorization, set once, never renamed. Position: <code>00</code> index or precursor, <code>01–79</code> principal papers, <code>80–89</code> companions, <code>90–99</code> appendices and governance; a letter marks a tangent supporting a numbered paper (<code>01a</code>). Editions: <code>-e01</code>, <code>-e02</code> mark order only. Random UUIDs stay inside the database; they never appear in a filename or on a page.</p>
+<table id="table-naming"><thead><tr><th>Thing</th><th>Form</th><th>Example</th></tr></thead><tbody>
+<tr id="nm-doc"><td>A paper</td><td><code>SERIES.POSITION.SLUG</code></td><td><code>MIM.00.MEPHISTO</code></td></tr>
+<tr id="nm-derived"><td>Something made from a paper</td><td><code>DOCID::kind.version</code></td><td><code>MIM.00.MEPHISTO::html.blue</code></td></tr>
+<tr id="nm-run"><td>A CHAPEL run</td><td><code>DOCID::YY CHAPEL MMDD.STATION-NNN</code></td><td><code>MIM.00.MEPHISTO::26CHAPEL1122.CLS-001</code> (<code>::</code> → <code>~~</code> on disk)</td></tr>
+<tr id="nm-station"><td>A CHAPEL station</td><td>2–4 letter code = page slug = folder = run-id field</td><td><code>CLS ORB PRF EVD LNK A-PY A-Z3 A-L4 FAL DEF ISO RIV VER</code></td></tr>
+<tr id="nm-page"><td>A station page</td><td><code>CHAPEL.NN.CODE</code></td><td><code>CHAPEL.01.CLS</code> … <code>CHAPEL.14.KERNEL</code></td></tr>
+<tr id="nm-role"><td>A workspace role (series kit)</td><td>3-letter role code, folder-level</td><td><code>INB REV STR CAN SYN CAS HIS MTH THE TRM RES WRT RDR STQ ORB MED RCP PAU PUB GAP SUP</code></td></tr>
+<tr id="nm-yt"><td>YouTube and other back-end branches</td><td>genre code + count, after the zero block</td><td><code>YT 1 of 437</code></td></tr>
+</tbody></table>
+<div class="rule" id="rule-two-systems"><strong>Two code systems, kept apart.</strong> <em>Role codes</em> name folders in a series workspace (the reusable kit). <em>Station codes</em> name API calls that write records into those folders. The ten questions on this page are what the kit calls <strong>RIGOR-10</strong> — same list, one name on the page: the ten questions. Crosswalk where a station fills a role: CLS + EVD + FAL → <code>CAS</code> · PRF + A → <code>MTH</code> · ORB → <code>ORB</code> · A pass 2 → <code>RCP</code> · DEF → <code>TRM</code> · VER → <code>PAU</code> (private audit) · canon ruling → <code>CAN</code>. A station never confers a role's status by writing into it; a folder name never confers canon. <strong>Identity note:</strong> the position ranges and edition rules above are this page's proposal, not a ruling; a display code or alias on a page does not settle a paper's permanent identity, and a run id is allocated by the runner at execution, never typed by hand. Schema, content and receipts are versioned separately.</div></section>
+
+<section id="sec-paper"><h2 id="h-p">3. Paper structure — what one paper is</h2>
+<p id="p-p1">A paper folder holds three things: the main paper, its navigation, and a please-read-me. Everything else — research, bridges, MTL, notes, audits, inbox, archive, API output — lives once in the series folder (<code>00_MIM_SERIES</code>), keyed by the paper's address. After the long name comes the reserved zero block for derivations and research, then the back-end branches (APIs, YouTube). Relation counts (<code>DER7 · ANS7 · ISO1</code>) are tallied from the registry, never written into a filename, so a new attachment never forces a rename.</p>
+<p id="p-p2">On the page: the paper id top-left in the namer, and beside it the <strong>map</strong> — one click opens the whole series: every paper, every link, the FAQs, the stations, everything on this site. Under the header, <strong>ten pills</strong>, one per section of the block; click a pill and the full record for that section expands in place (click Claims, see the claim cards with their YAML; public mode shows the plain lines, private review mode shows the full record). Then the series list (expandable, current highlighted, reading order separate from identity), relation and branch pills, the ORBITS strip, the body, and Previous / Series home / Next at the foot. The CHAPEL block is the paper's record; it is carried on the page, not stored as a second copy of the paper.</p>
+<p id="p-p3"><strong>First paper to carry it: God as Root</strong> (<code>GOD.01.ROOT</code>). It already has a CLS run (CLS-002), and the 066 page shell drafted by the crew has the right bones — verification panel, claims mode with per-claim drawers (formal statement, derivation chain, kill condition, proof box), Math Translation Layer mode, the right/wrong/overstated audit grid at the foot. Those map one-to-one onto CHAPEL sections; the prototype wires them to real station output instead of hand-filled text. We keep referencing back to this one paper and fill it in as we go.</p></section>
+
+<section id="sec-map"><h2 id="h-m">4. The map — the whole series, clickable</h2>
+<p id="p-m1">The MIM workspace map (GPT, Nov 22) shows all 21 papers including Paper 00, CHAPEL with Falsification and Alignment visible, 21 support roles, 202 templates and 75 registered shared instruments. Select an item to open its source or folder; search, zoom and outline navigation work. It is built from one series register by <code>D:\17_KNOWLEDGE_GRAPHS\generators\build_mim_workspace_map.py</code> and refreshed with <code>REFRESH_MIM_WORKSPACE_MAP.bat</code>.</p>
+<p id="p-m2"><a id="lnk-map" href="file:///D:/17_KNOWLEDGE_GRAPHS/OUTPUT/MIM_WORKSPACE_MAP_20261122/index.html">Open the MIM mind map</a> <span class="small">(local file; opens from the folder copy of this site, not from the hosted artifact)</span>. Still to add under its CHAPEL node: ORB, A-PY / A-Z3 / A-L4, DEF / ISO / RIV / VER, and the kernel.</p></section>
+
+<nav class="pn" id="pn"><span></span><a href="index.html">hub</a><span><a href="cls.html">CLS Claims</a> →</span></nav>
+
+</main>
+<div id="overlay"><button class="codebtn close" id="ov-close">close ✕</button><div class="inner" id="ov-inner"></div></div>
+<script id="js">
+(function(){
+ // code buttons toggle a hidden yaml block
+ document.querySelectorAll('[data-t]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();var t=document.getElementById(b.dataset.t);if(t){t.hidden=!t.hidden;}});});
+ // pills toggle panels
+ document.querySelectorAll('.pill[data-p]').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById(b.dataset.p);var on=t.classList.contains('on');document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('on')});document.querySelectorAll('.pill').forEach(function(x){x.classList.remove('on')});if(!on){t.classList.add('on');b.classList.add('on');}});});
+ // every pre / details / rule box gets an expand button -> big overlay
+ var ov=document.getElementById('overlay'),inner=document.getElementById('ov-inner');
+ document.querySelectorAll('pre, details, .rule, .panel, .paper').forEach(function(el){
+   if(el.closest('#overlay'))return; el.classList.add('xp');
+   var b=document.createElement('button');b.className='xbtn';b.type='button';b.textContent='⤢ expand';b.title='open large';
+   b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var c=el.cloneNode(true);c.querySelectorAll('.xbtn').forEach(function(x){x.remove()});c.querySelectorAll('details').forEach(function(d){d.open=true});if(c.tagName==='DETAILS')c.open=true;c.classList.remove('panel');c.style.display='block';inner.innerHTML='';inner.appendChild(c);ov.classList.add('on');});
+   el.appendChild(b);
+ });
+ document.getElementById('ov-close').addEventListener('click',function(){ov.classList.remove('on')});
+ ov.addEventListener('click',function(e){if(e.target===ov)ov.classList.remove('on')});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')ov.classList.remove('on')});
+ // open the targeted panel if the URL hash names one
+ if(location.hash){var h=document.querySelector(location.hash);if(h&&h.classList.contains('panel')){h.classList.add('on');var pb=document.querySelector('.pill[data-p="'+h.id+'"]');if(pb)pb.classList.add('on');}}
+})();
+</script>
+</body></html>

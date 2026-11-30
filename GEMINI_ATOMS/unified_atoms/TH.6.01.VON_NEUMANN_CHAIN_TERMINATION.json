@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "TH.6.01.VON_NEUMANN_CHAIN_TERMINATION",
+  "node_id": "T6.1",
+  "legacy_id": "tp:claim-evidence/e2cf13e29dc15d6dc439",
+  "title": "Von Neumann Chain Termination",
+  "node_kind": "theorem",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Framework-mandated assertion that the Von Neumann measurement chain must terminate at some observer N because infinite regress is 'unphysical'. The node supplies no actual state space, Hamiltonian, decoherence mechanism, or observer theory; its formal content is the bare existential ∃N: chain terminates at observer N, screened as NO_EXPLICIT_MATH with test route NONE. Its real function is to license the downstream node LN6.1 (Terminal Observer Necessity).",
+  "story_rendering": "Measurement chain requires termination; infinite regress impossible.",
+  "formal_statement": "Assert finite termination of a measurement/observer chain via the existential ∃N: chain terminates at observer N, justified by the meta-theoretical verdict 'infinite regress is unphysical'.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "T6.1 licenses a downstream terminal-observer claim only by positing that infinite regress is inadmissible; it provides no physics state space, no observer definition, no proof, and no test, so it functions as a framework axiom in 'theorem' clothing rather than a derived result.",
+  "kill_condition": "Show a measurement chain that functions without termination. Demonstrate infinite regress is coherent in QM (MWI claims this). Show the chain terminates at decoherence, not consciousness.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The claim names a real physics debate (von Neumann chain, Wigner's friend, decoherence, Heisenberg cut), but the node supplies none of the required physics primitives: no state space, no allowed transformation, no measurable output, no scale, no test. 'Unphysical' is asserted, not demonstrated. The transfer from physics intuition to a termination axiom is carried by an extra premise (that a finite observer must exist), which is not itself physical evidence.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The displayed formula is a valid schema for a well-foundedness / no-infinite-descent condition, but the node explicitly records NO_EXPLICIT_MATH and test route NONE. It is a formal analogue of a well-foundedness claim, not a developed mathematical object with domain, relation, or proof.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The node's core move is linguistic-philosophical: it invokes the grammar of regress-termination ('must terminate') to close a descriptive sequence. The bridge is carried by an unstated premise that descriptions, like state chains, must be well-founded.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node never defines what an 'observer' is, gives no model of consciousness, and does not distinguish a conscious observer from a physical apparatus. Any consciousness mapping would be manufactured, not found in the note.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affective, motivational, or experiential term appears; the node is purely structural and ontological. The rhetorical 'must' is normative-logical, not emotional.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "As logic, the inference from 'no infinite regress admissible' to 'finite terminus exists' is valid only if the underlying order is well-founded; the node does not establish well-foundedness, it posits it. The implication is consistent but the premise (P2) carries no proof in the node.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "5c26f828829a69bda4e43d384c4ae8eb980a6f94cf11fc599703351131c927cb",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-054-von-neumann-chain-termination.pill.yaml",
+    "source_pill_sha256": "sha256:030ced357eef204e7e7b75cdc83dfe2930f5a0907f7b094d53ff66ee9fe19a5d",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.263989+00:00"
+  }
+}

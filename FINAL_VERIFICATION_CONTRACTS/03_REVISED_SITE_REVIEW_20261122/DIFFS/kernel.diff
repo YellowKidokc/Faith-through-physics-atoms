@@ -1,0 +1,8 @@
+--- previous/kernel.html
++++ revised/kernel.html
+@@ -25,4 +25,4 @@
+ flags: TYPE_VALID · DERIVATION_VALID · MODEL_BRIDGE_OPEN · EVIDENCE_OPEN · ROUTE_MISMATCH · EQUIVOCATION_RISK · COUNTERMODEL_SURVIVES · CANON_UNDECIDED 
+ Flags it can raise 
+ all 
+-Output file <DOCID>~~<YY>CHAPEL<MMDD>.KERNEL-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← VER Verdict hub 
++Output file <DOCID>~~<YY>CHAPEL<MMDD>.KERNEL-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← VER Verdict hub close ✕ 

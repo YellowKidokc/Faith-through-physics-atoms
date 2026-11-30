@@ -1,0 +1,42 @@
+[
+  {
+    "path": "ATOM_FOUNDATION_AUDIT_20261121/00_STRUCTURE_AND_SOURCE_REGISTER/SOURCE_SNAPSHOTS/069d544cb15a85a6ffd490bfdc61d6747fac488f2feab61e394d489ef35dd022.json",
+    "phase": "structured_parse",
+    "error": "Expecting ',' delimiter: line 30 column 1 (char 3329)"
+  },
+  {
+    "path": "ATOM_FOUNDATION_AUDIT_20261121/00_STRUCTURE_AND_SOURCE_REGISTER/SOURCE_SNAPSHOTS/585db2f8ac221800b0ea67721a816df400388da801750c51437ec028e3ea0561.jsonld",
+    "phase": "structured_parse",
+    "error": "Extra data: line 40 column 1 (char 1670)"
+  },
+  {
+    "path": "claim-atom-standard-1.0/tp-standard/claims/A042/L9/C2.jsonld",
+    "phase": "structured_parse",
+    "error": "Extra data: line 40 column 1 (char 1670)"
+  },
+  {
+    "path": "_BEST_ATOMS/jsonld/C2.jsonld",
+    "phase": "structured_parse",
+    "error": "Extra data: line 40 column 1 (char 1670)"
+  },
+  {
+    "path": "_INBOX_HARVEST_TRUTH_CARDS/habermas-ch100-extraction.yaml",
+    "phase": "structured_parse",
+    "error": "expected a single document in the stream\n  in \"<unicode string>\", line 3, column 1:\n    atom_id: DEF-HABERMAS-MINIMAL-FA ... \n    ^\nbut found another document\n  in \"<unicode string>\", line 20, column 1:\n    ---\n    ^"
+  },
+  {
+    "path": "_INBOX_HARVEST_TRUTH_CARDS/channels/Gary Habermas/_layer-factcheck-template.yaml",
+    "phase": "structured_parse",
+    "error": "while scanning a block scalar\n  in \"<unicode string>\", line 1, column 1:\n    > Template for the fact-check re ... \n    ^\nexpected a comment or a line break, but found 'T'\n  in \"<unicode string>\", line 1, column 3:\n    > Template for the fac"
+  },
+  {
+    "path": "_information_object_standard/04_MACHINE_SCHEMAS/_schema/definition_atom.schema.json",
+    "phase": "structured_parse",
+    "error": "Expecting ',' delimiter: line 30 column 1 (char 3329)"
+  },
+  {
+    "path": "_schema/definition_atom.schema.json",
+    "phase": "structured_parse",
+    "error": "Expecting ',' delimiter: line 30 column 1 (char 3329)"
+  }
+]

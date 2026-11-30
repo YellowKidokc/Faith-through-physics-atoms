@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.5.02.INTEGRATED_INFORMATION_PHI",
+  "node_id": "D5.2",
+  "legacy_id": "tp:claim-evidence/b932474b864aa6f6ac66",
+  "title": "Integrated Information Phi",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A scaffold definition that names Integrated Information Phi (Φ) per IIT as a measure of consciousness degree. The node contains no actual IIT equation, no state space, no transition law, and no test route (`NO_EXPLICIT_MATH`, route `NONE`). Its only formal content is the schematic `Φ = integrated information (IIT measure)`. All substantive mappings are interpretive or structural at best; native physics and native mathematics statuses are not warranted.",
+  "story_rendering": "Integrated Information Φ = observer capacity measure (Tononi).",
+  "formal_statement": "definitional_alias_anchor",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "NONE",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D5.2 only anchors the symbol Φ to the label 'integrated information (IIT measure)'; it does not define Φ operationally, does not provide a state space, and does not itself establish that Φ measures consciousness, has physical instantiations, or is theologically admissible.",
+  "kill_condition": "Show Φ doesn't correlate with consciousness. Find a high-Φ system that's clearly unconscious. Demonstrate IIT is unfalsifiable (Koch's own concern).",
+  "lenses": {
+    "physics": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "The node cites 'Physical, Mathematics, Theology, Information Theory' as native domains in Bridges (Section 7), but provides no state space, no transition law, no observable, no scale, and no possible test. `NO_EXPLICIT_MATH` and test route `NONE` mean Φ is not operationalized here. A measure label without an operational definition is not a physics operation.",
+      "operations_count": 0
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The equation is a placeholder/alias, not a computation. IIT's actual Φ requires effective information, minimum information partition, and a cause-effect structure — none appear. `NO_EXPLICIT_MATH` and route `NONE` confirm this is an alias, not a mathematical operation. It is a formal analogue only in the sense that it gestures at a formal object that exists elsewhere (IIT literature).",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is an explicit term-to-symbol mapping (English name → Φ → '(IIT measure)'), with a stated disambiguation rule ('defined per IIT'). The invariant is referent-fixation: every later use of Φ in the record is expected to inherit the IIT gloss. This is a genuine linguistic operation, not a merely similar-sounding one.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node repeats the sentence 'Φ... measures consciousness degree' — importing an IIT claim into the corpus without stating IIT's assumptions (intrinsic causal power, Causal Structure, non-reductionism). Bridging from 'Φ' to 'consciousness degree' requires the IIT premise that Φ IS consciousness, which is contested and not argued here. Per Rule 9, mapping consciousness to a scalar is not authorized by the note itself.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no affect, valence, arousal, or appraisal content. The word 'consciousness' does not entail 'emotion'. There is no basis to construct an emotion operation; doing so would violate Rule 9 and Rule 10 by manufacturing a lens-filler.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node's logical contribution is definitional: it fixes the meaning of Φ downstream. It does not prove anything about Φ. The dependency spine (A5.1 → D5.2 → downstream) is an implication ordering that can be audited, but the node itself is not a theorem.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "c3192979b15477de5d17c755e4258aa4baf2114fb238e6b01309b9f117170cdd",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-038-integrated-information-phi.pill.yaml",
+    "source_pill_sha256": "sha256:ff211d3b521571b5e255e2e2c99626e2d7a513464ac473aa2548f52484823fda",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.218930+00:00"
+  }
+}

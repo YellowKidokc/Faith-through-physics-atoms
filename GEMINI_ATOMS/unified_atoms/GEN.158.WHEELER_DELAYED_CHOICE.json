@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.158.WHEELER_DELAYED_CHOICE",
+  "node_id": "EXP5.1",
+  "legacy_id": "tp:claim-evidence/6aaebb397e4d4650ad54",
+  "title": "Wheeler Delayed Choice",
+  "node_kind": "evidence",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A scaffold companion for the experimental claim 'Wheeler delayed-choice experiment confirms observer effect on past events.' The node supplies a one-line verbal formula, an explicit NO_EXPLICIT_MATH/route NONE audit, a dependency on A5.1, and a downstream pointer to EXP5.2 (Quantum Eraser). The note advertises Physics, Mathematics, Theology, and Information Theory as native domains, but delivers no state space, no Hamiltonian or measurement operator, no observable, and no test procedure — so only a thin formal analogue in physics and a logic-level conditional survive audit. The phrase 'observer effect on past events' is the node's single load-bearing claim and also its largest overclaim: actual delayed-choice experiments show that the choice of which-path vs interference measurement determines which complementary description applies, not that a conscious observer retrocausally edits history.",
+  "story_rendering": "Wheeler Delayed Choice experiment — observer choice retroactively affects photon path.",
+  "formal_statement": "Assert a delayed-choice experimental result as a verbal definition, leaving physics, mathematics, and evidence receipts unspecified.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node may be read as a scaffolded statement that measurement-basis choice at a late stage selects complementary which-path or interference statistics; it may not be read as warrant for conscious retrocausation, for a quantum-mechanical derivation, or for any theological identification.",
+  "kill_condition": "Show delayed choice results have a non-observer-dependent explanation. Demonstrate retrocausality is not the correct interpretation. MWI explains it without observers.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The note names the correct experiment family but supplies no state space, no unitary operator, no observable and no test route; the 'retroactively' clause moves from a standard complementarity result into an interpretation, so this is an interpretive bridge, not a native operation.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "A conditional-probability pattern of this shape is standard mathematics, but the node's own audit records `NO_EXPLICIT_MATH` and route `NONE`, so no derivation, operator or equation is actually supplied — the mathematics is inferred by the reader, not given by the node.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "Language is the one lens where the node genuinely does work: it performs a definition-by-assertion, and that definition is what later nodes inherit. The operation is real and native to the note even where the physics is not.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node does not mention consciousness; the bridge exists only if one imports a consciousness-causes-collapse premise. That imported premise is the entire bridge, and the note never states it.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The note makes no affective claim and offers no person-level, appraisal, valence, or arousal structure. Filling this lens would be manufacturing an operation.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Logic can check the conditional's internal consistency but cannot establish that its antecedent is physically realized; the audit route is `NONE`, so consistency was not even run.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "9089650422f9ca51285f1e58a07f7621d16a664e167c2f7097df7a16c9f0123f",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-042-wheeler-delayed-choice.pill.yaml",
+    "source_pill_sha256": "sha256:999966164099c8d2b4f753f26a72b9613e44c27b25101d31e62e621503dfcdd6",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.328008+00:00"
+  }
+}

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "theophysics-pilot"
+version = "0.1.0"
+description = "Categorization + corpus/canon graph pilot for the Theophysics canonization stack."
+requires-python = ">=3.10"
+dependencies = [
+    "cocoindex>=1.0.24",
+    "linkml>=1.11",
+    "linkml-runtime>=1.11",
+    "psycopg[binary]>=3.1",
+    "pydantic>=2.0",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+    "rich>=13.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.0", "pytest-asyncio>=0.21"]
+
+[project.scripts]
+tp-pill-validate = "validators.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHAPEL · ORB — Orbits</title><style>
+:root{--ink:#e6e4dc;--mute:#9c9a92;--line:#2c2c2a;--bg:#0f0f0e;--card:#181817;--acc:#afa9ec;--acc2:#5dcaa5;--door:#f0997b;--orb:#85b7eb;--kern:#fac775}
+*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:960px;margin:0 auto;padding:36px 24px 80px}a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:30px;font-weight:600;margin:0 0 4px}h2{font-size:21px;font-weight:600;margin:40px 0 12px;padding-top:12px;border-top:1px solid var(--line)}
+p{margin:0 0 12px}.meta{color:var(--mute);font-size:14px;margin-bottom:24px}.small{font-size:14px;color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--mute);font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;background:#232322;padding:1px 5px;border-radius:4px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px}
+.t-station{background:#26215c;color:#cecbf6}.t-stand{background:#04342c;color:#9fe1cb}.t-door{background:#4a1b0c;color:#f5c4b3}.t-kernel{background:#412402;color:#fac775}
+.letters{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:16px 0}
+.letter{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 10px;text-align:center;color:var(--ink)}
+.letter:hover{border-color:var(--acc);text-decoration:none}.letter b{display:block;font-size:40px;color:var(--acc);line-height:1}.letter span{display:block;font-size:13px;color:var(--mute);margin-top:6px}
+.qrow{display:grid;grid-template-columns:48px 1fr 1fr 150px;gap:10px;align-items:start;padding:12px 10px;border-bottom:1px solid var(--line)}
+.qrow:hover{background:var(--card)}.qrow .n{color:var(--mute);font-size:14px}.qrow .q{font-weight:600}.qrow .a{color:var(--mute);font-size:14px}
+.rule{border-left:3px solid var(--acc2);padding:10px 14px;background:var(--card);margin:12px 0;border-radius:0 8px 8px 0}.door{border-left-color:var(--door)}.orb{border-left-color:var(--orb)}.kern{border-left-color:var(--kern)}
+.paper{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;margin:16px 0;overflow:hidden}
+.paper .ghost{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:96px;font-weight:700;letter-spacing:.3em;color:rgba(175,169,236,.12);pointer-events:none}
+.paper .ghost span{margin-left:.3em}
+.flow{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.flow .box{flex:1 1 110px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center;font-size:13px}.flow .box b{display:block;font-size:14px}.flow .arrow{align-self:center;color:var(--mute)}
+.strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:12px 0}.strip div{background:var(--card);border:1px solid var(--orb);border-radius:8px;padding:8px;font-size:12px;text-align:center}.strip b{display:block;color:var(--orb);font-size:14px}
+details{margin:10px 0}summary{cursor:pointer;padding:8px 0}pre{background:#0b0b0a;border:1px solid var(--line);border-radius:8px;padding:14px;font-size:13px;line-height:1.5;overflow-x:auto;white-space:pre-wrap}.prof{border-left:2px solid var(--line);padding-left:10px;margin:4px 0}.prof.daily{border-left-color:var(--acc)}.t-daily{background:#26215c;color:#cecbf6}.t-ext{background:#2c2c2a;color:#d3d1c7}
+.show{display:inline-block;margin:6px 0 2px;padding:7px 12px;border:1px solid var(--acc);border-radius:8px;font-size:14px}.show:hover{background:#1c1a2e;text-decoration:none}
+.codebtn{font:600 12px ui-monospace,Menlo,Consolas,monospace;padding:3px 8px;margin:0 3px 3px 0;border-radius:999px;border:1px solid var(--line);background:#232322;color:var(--ink);cursor:pointer}.codebtn:hover{border-color:var(--acc)}
+.yaml[hidden]{display:none}.qwrap{border-bottom:1px solid var(--line)}.qwrap .qrow{border-bottom:0}
+:target{outline:2px solid var(--acc);outline-offset:6px;border-radius:10px;animation:pulse 1.6s ease-out 1}@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(175,169,236,.6)}100%{box-shadow:0 0 0 18px rgba(175,169,236,0)}}
+.namer{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 14px}.namer .id{font:600 16px ui-monospace,Menlo,Consolas,monospace;color:var(--acc)}.namer .maplink{padding:6px 10px;border:1px solid var(--orb);border-radius:8px;font-size:13px;color:var(--orb)}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.pill{font-size:13px;padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;color:var(--ink)}.pill.on{border-color:var(--acc);background:#26215c}.pill b{color:var(--mute);font-weight:600;margin-right:4px}
+.panel{display:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:8px 0 16px}.panel.on{display:block}
+.xp{position:relative}.xp .xbtn{position:absolute;top:6px;right:6px;font-size:12px;padding:2px 8px;border-radius:6px;border:1px solid var(--line);background:#232322;color:var(--mute);cursor:pointer}.xp .xbtn:hover{color:var(--ink);border-color:var(--acc)}
+#overlay{position:fixed;inset:0;background:rgba(0,0,0,.86);display:none;z-index:50;padding:4vh 4vw}#overlay.on{display:block}#overlay .inner{background:var(--bg);border:1px solid var(--acc);border-radius:14px;height:92vh;overflow:auto;padding:28px;max-width:1400px;margin:0 auto;font-size:16px}#overlay .inner pre{font-size:15px}#overlay .close{position:fixed;top:5vh;right:5vw;z-index:51}
+nav.crumbs{font-size:14px;color:var(--mute);margin-bottom:16px}nav.pn{display:flex;justify-content:space-between;margin-top:40px;padding-top:12px;border-top:1px solid var(--line);font-size:14px}
+@media (max-width:720px){.letters{grid-template-columns:repeat(3,1fr)}.qrow{grid-template-columns:36px 1fr}.qrow .a,.qrow .s{display:none}.strip{grid-template-columns:repeat(3,1fr)}}
+</style></head>
+<body><main id="station-ORB">
+
+<nav class="crumbs" id="crumbs"><a href="index.html">CHAPEL</a> › ORB</nav>
+<header id="sec-header"><h1 id="h-title"><span class="tag t-station">ORB</span>Orbits</h1>
+<p class="meta" id="h-meta">CHAPEL · record · feeds strip of the block · page id <code>CHAPEL.ORB</code></p></header>
+
+<section id="sec-question"><h2 id="h-question">The question</h2>
+<p id="p-question" style="font-size:22px;font-weight:600">What is doing what, to what, under what rules — and what is not allowed to change?</p>
+<p id="p-plain"><strong>A plain answer looks like:</strong> <em>"Two operators (grace, judgment), three states (damaged, offered, restored), one hard boundary (closed to self-repair), one invariant (the person stays the same person)."</em></p></section>
+
+<section id="sec-io"><h2 id="h-io">What it reads, what it writes</h2>
+<table id="table-io"><tbody>
+<tr id="io-reads"><th>Reads</th><td>The paper + CLS output.</td></tr>
+<tr id="io-writes"><th>Writes</th><td>Codex's ORBITS template §1–§5: the six slots — Operator · Readout · Boundary · Invariant · Transition · State — the twelve model conditions, the ten spiritual/moral fields (logged as primitive / disclosure / operation / relation / derived predicate), each in the shared envelope, plus bridge premises. Default run: six slots + envelope + bridge premises; the rest switch on per series.</td></tr>
+<tr id="io-ceiling"><th>Highest grade it can award</th><td><code>DRAFT</code></td></tr>
+<tr id="io-cannot"><th>What it cannot do</th><td>Grade a bridge. It lays out both sides so ISO can.</td></tr>
+</tbody></table></section>
+
+<section id="sec-format"><h2 id="h-format">Our format</h2>
+<p id="p-format">One row per item. Every row carries the shared field envelope, then the station's own fields.</p>
+<table id="table-format"><tbody>
+<tr id="fmt-envelope"><th>Shared envelope (every station)</th><td><ul id="list-envelope"><li id="env-ORB-0">value</li><li id="env-ORB-1">applicability (applicable / not-applicable / unknown)</li><li id="env-ORB-2">reason (if not applicable)</li><li id="env-ORB-3">epistemic status (author-stated / reviewer-inferred / premise / derived / open-question)</li><li id="env-ORB-4">source refs (id, hash, locator, quote only if verified)</li><li id="env-ORB-5">missing information</li></ul></td></tr>
+<tr id="fmt-own"><th>ORB fields</th><td><ul id="list-fields"><li id="fmt-ORB-0">O Operator — what produces change</li><li id="fmt-ORB-1">R Readout — what is observed and can enter evidence</li><li id="fmt-ORB-2">B Boundary — where it holds and stops</li><li id="fmt-ORB-3">I Invariant — what must stay true through the event</li><li id="fmt-ORB-4">T Transition — the typed before/after map</li><li id="fmt-ORB-5">S State — pre / post / relational configuration</li><li id="fmt-ORB-6">+ twelve conditions · ten spiritual fields · directional metadata (optional layers)</li></ul></td></tr>
+<tr id="fmt-flags"><th>Flags it can raise</th><td><ul id="list-flags"><li id="flag-ORB-0"><code>EQUIVOCATION_RISK (a term changes type across sections)</code></li><li id="flag-ORB-1"><code>UNDEFINED_OPERATOR</code></li></ul></td></tr>
+<tr id="fmt-output"><th>Output file</th><td><code>&lt;DOCID&gt;~~&lt;YY&gt;CHAPEL&lt;MMDD&gt;.ORB-&lt;NNN&gt;.md</code> — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, <code>## Receipt</code> appended by code where applicable.</td></tr>
+</tbody></table>
+<div class="rule" id="rule-two"><strong>Two registers.</strong> The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so.</div></section>
+
+<nav class="pn" id="pn"><span>← <a href="cls.html">CLS Claims</a></span><a href="index.html">hub</a><span><a href="prf.html">PRF Proof</a> →</span></nav>
+
+</main>
+<div id="overlay"><button class="codebtn close" id="ov-close">close ✕</button><div class="inner" id="ov-inner"></div></div>
+<script id="js">
+(function(){
+ // code buttons toggle a hidden yaml block
+ document.querySelectorAll('[data-t]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();var t=document.getElementById(b.dataset.t);if(t){t.hidden=!t.hidden;}});});
+ // pills toggle panels
+ document.querySelectorAll('.pill[data-p]').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById(b.dataset.p);var on=t.classList.contains('on');document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('on')});document.querySelectorAll('.pill').forEach(function(x){x.classList.remove('on')});if(!on){t.classList.add('on');b.classList.add('on');}});});
+ // every pre / details / rule box gets an expand button -> big overlay
+ var ov=document.getElementById('overlay'),inner=document.getElementById('ov-inner');
+ document.querySelectorAll('pre, details, .rule, .panel, .paper').forEach(function(el){
+   if(el.closest('#overlay'))return; el.classList.add('xp');
+   var b=document.createElement('button');b.className='xbtn';b.type='button';b.textContent='⤢ expand';b.title='open large';
+   b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var c=el.cloneNode(true);c.querySelectorAll('.xbtn').forEach(function(x){x.remove()});c.querySelectorAll('details').forEach(function(d){d.open=true});if(c.tagName==='DETAILS')c.open=true;c.classList.remove('panel');c.style.display='block';inner.innerHTML='';inner.appendChild(c);ov.classList.add('on');});
+   el.appendChild(b);
+ });
+ document.getElementById('ov-close').addEventListener('click',function(){ov.classList.remove('on')});
+ ov.addEventListener('click',function(e){if(e.target===ov)ov.classList.remove('on')});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')ov.classList.remove('on')});
+ // open the targeted panel if the URL hash names one
+ if(location.hash){var h=document.querySelector(location.hash);if(h&&h.classList.contains('panel')){h.classList.add('on');var pb=document.querySelector('.pill[data-p="'+h.id+'"]');if(pb)pb.classList.add('on');}}
+})();
+</script>
+</body></html>

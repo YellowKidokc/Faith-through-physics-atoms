@@ -1,0 +1,176 @@
+{
+  "prepared_utc": "2026-11-22T18:32:44.655577+00:00",
+  "status": "VISUAL_CANDIDATES_NOT_ADOPTED",
+  "source_commit": "e00b2b26350fe4dfb6f5273aa366f94974430903",
+  "license_url": "https://raw.githubusercontent.com/lucide-icons/lucide/e00b2b26350fe4dfb6f5273aa366f94974430903/LICENSE",
+  "license_sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+  "downloaded": [
+    {
+      "dimension": "Truth",
+      "icon": "sun",
+      "file": "DOWNLOADED_SVG/01_TRUTH__sun.svg",
+      "source_url": "https://raw.githubusercontent.com/lucide-icons/lucide/e00b2b26350fe4dfb6f5273aa366f94974430903/icons/sun.svg",
+      "source_page": "https://lucide.dev/icons/sun",
+      "source_commit": "e00b2b26350fe4dfb6f5273aa366f94974430903",
+      "sha256": "a3955c8b0425fcc5c9ba12d2bdd77fe53b2cd5dd05e7742a56f342e996fb2ef8",
+      "meaning": "Light revealing something",
+      "note": "Starting reference; light is a visual symbol, not a definition of truth."
+    },
+    {
+      "dimension": "Love",
+      "icon": "heart",
+      "file": "DOWNLOADED_SVG/02_LOVE__heart.svg",
+      "source_url": "https://raw.githubusercontent.com/lucide-icons/lucide/e00b2b26350fe4dfb6f5273aa366f94974430903/icons/heart.svg",
+      "source_page": "https://lucide.dev/icons/heart",
+      "source_commit": "e00b2b26350fe4dfb6f5273aa366f94974430903",
+      "sha256": "70af5f30be9fcb500b852556b38dcdf8c04a4ba81fd262534fb0336bd39b3b52",
+      "meaning": "Concern for the other",
+      "note": "Reference icon; compare the red-light sketches below."
+    },
+    {
+      "dimension": "Grace",
+      "icon": "gift",
+      "file": "DOWNLOADED_SVG/03_GRACE__gift.svg",
+      "source_url": "https://raw.githubusercontent.com/lucide-icons/lucide/e00b2b26350fe4dfb6f5273aa366f94974430903/icons/gift.svg",
+      "source_page": "https://lucide.dev/icons/gift",
+      "source_commit": "e00b2b26350fe4dfb6f5273aa366f94974430903",
+      "sha256": "bc0651476bc7fdefa8d033f7b7572f9c8712aaca3b9196488442e6b4e76ed2a4",
+      "meaning": "Gift freely offered",
+      "note": "Does not reduce grace to repair after damage."
+    },
+    {
+      "dimension": "Justice",
+      "icon": "scale",
+      "file": "DOWNLOADED_SVG/04_JUSTICE__scale.svg",
+      "source_url": "https://raw.githubusercontent.com/lucide-icons/lucide/e00b2b26350fe4dfb6f5273aa366f94974430903/icons/scale.svg",
+      "source_page": "https://lucide.dev/icons/scale",
+      "source_commit": "e00b2b26350fe4dfb6f5273aa366f94974430903",
+      "sha256": "a7faa238b153311b18aaffb14ade8989128eaac35a92482edb7a7ee04c7333de",
+      "meaning": "Action and consequence",
+      "note": "A familiar symbol; the record must still define the relevant justice claim."
+    },
+    {
+      "dimension": "Mercy",
+      "icon": "hand-heart",
+      "file": "DOWNLOADED_SVG/05_MERCY__hand-heart.svg",
+      "source_url": "https://raw.githubusercontent.com/lucide-icons/lucide/e00b2b26350fe4dfb6f5273aa366f94974430903/icons/hand-heart.svg",
+      "source_page": "https://lucide.dev/icons/hand-heart",
+      "source_commit": "e00b2b26350fe4dfb6f5273aa366f94974430903",
+      "sha256": "3b771b097487bf83f5f6d5a07845eb7e4fd3bad8e5dc0bfbfee08c6cd045868a",
+      "meaning": "Care for someone in need",
+      "note": "Distinct from pretending that harm did not occur."
+    },
+    {
+      "dimension": "Free Will",
+      "icon": "signpost",
+      "file": "DOWNLOADED_SVG/06_FREE_WILL__signpost.svg",
+      "source_url": "https://raw.githubusercontent.com/lucide-icons/lucide/e00b2b26350fe4dfb6f5273aa366f94974430903/icons/signpost.svg",
+      "source_page": "https://lucide.dev/icons/signpost",
+      "source_commit": "e00b2b26350fe4dfb6f5273aa366f94974430903",
+      "sha256": "9d611730cd28566263eff7df6d31e41df27fe6d6253c0cdb6da9ba7a912dd339",
+      "meaning": "Available alternatives",
+      "note": "A visual reference, not a proof of metaphysical freedom."
+    },
+    {
+      "dimension": "Personal Agency",
+      "icon": "footprints",
+      "file": "DOWNLOADED_SVG/07_PERSONAL_AGENCY__footprints.svg",
+      "source_url": "https://raw.githubusercontent.com/lucide-icons/lucide/e00b2b26350fe4dfb6f5273aa366f94974430903/icons/footprints.svg",
+      "source_page": "https://lucide.dev/icons/footprints",
+      "source_commit": "e00b2b26350fe4dfb6f5273aa366f94974430903",
+      "sha256": "09ddd9fd4ac7cebfdc91e1096f7b75db019a42fffc493c4adb128a49e1dba04f",
+      "meaning": "An actor takes a step",
+      "note": "Distinguish choosing from carrying out an action."
+    },
+    {
+      "dimension": "Accountability",
+      "icon": "clipboard-list",
+      "file": "DOWNLOADED_SVG/08_ACCOUNTABILITY__clipboard-list.svg",
+      "source_url": "https://raw.githubusercontent.com/lucide-icons/lucide/e00b2b26350fe4dfb6f5273aa366f94974430903/icons/clipboard-list.svg",
+      "source_page": "https://lucide.dev/icons/clipboard-list",
+      "source_commit": "e00b2b26350fe4dfb6f5273aa366f94974430903",
+      "sha256": "2b91abc2e8ee8ba4c2e0f77d506a47a7a9774b0d4de3fa4b27e822a6376ab892",
+      "meaning": "A record of what was done",
+      "note": "This is a topic icon, not a verification badge."
+    },
+    {
+      "dimension": "Relationship and Restoration",
+      "icon": "heart-handshake",
+      "file": "DOWNLOADED_SVG/09_RELATIONSHIP_AND_RESTORATION__heart-handshake.svg",
+      "source_url": "https://raw.githubusercontent.com/lucide-icons/lucide/e00b2b26350fe4dfb6f5273aa366f94974430903/icons/heart-handshake.svg",
+      "source_page": "https://lucide.dev/icons/heart-handshake",
+      "source_commit": "e00b2b26350fe4dfb6f5273aa366f94974430903",
+      "sha256": "4b891b9c7f394643f540f9ff96fb8054bc6891a6aee427b0227743ec3098a82e",
+      "meaning": "Connection and repair",
+      "note": "Restoration needs its own before/after account."
+    },
+    {
+      "dimension": "External Help and Cost Bearing",
+      "icon": "hand-helping",
+      "file": "DOWNLOADED_SVG/10_EXTERNAL_HELP_AND_COST_BEARING__hand-helping.svg",
+      "source_url": "https://raw.githubusercontent.com/lucide-icons/lucide/e00b2b26350fe4dfb6f5273aa366f94974430903/icons/hand-helping.svg",
+      "source_page": "https://lucide.dev/icons/hand-helping",
+      "source_commit": "e00b2b26350fe4dfb6f5273aa366f94974430903",
+      "sha256": "3f088f13547d73aca62bbf00f9b314645e3674b2f89dfe4ea86a22918643bde0",
+      "meaning": "Help from another",
+      "note": "Keep source, recipient and burden explicit."
+    }
+  ],
+  "original_sketches": [
+    {
+      "file": "LIGHT_SKETCHES/01_TRUTH_DIRECTED.svg",
+      "title": "Truth · directed light",
+      "caption": "A white/gold source illuminates one object. The arrow shows direction; brightness is not a truth score.",
+      "authorship": "Original Codex vector sketch from David's visual direction; not a finalized theological symbol.",
+      "sha256": "bd6a717f363857234051a139a902e498fafe9306967231cc08a5904437542f6d"
+    },
+    {
+      "file": "LIGHT_SKETCHES/02_LOVE_DIRECTED.svg",
+      "title": "Love · directed red light",
+      "caption": "The same visual grammar in red, directed toward a person. No return arrow is assumed.",
+      "authorship": "Original Codex vector sketch from David's visual direction; not a finalized theological symbol.",
+      "sha256": "d125b8735da76ef9c0eaaa9ef0d62755c491af061df8b8840bfef66958d09187"
+    },
+    {
+      "file": "LIGHT_SKETCHES/03_LOVE_ENCLOSING.svg",
+      "title": "Love · surrounding care",
+      "caption": "An open, dashed surround explores your encapsulating idea. It must not imply possession or coercion.",
+      "authorship": "Original Codex vector sketch from David's visual direction; not a finalized theological symbol.",
+      "sha256": "9c994c39145a8381a3531f3b06a3686c0ea7012f9b3c7cf8bd5a9ed01b886a5a"
+    },
+    {
+      "file": "LIGHT_SKETCHES/04_GRACE_OUTWARD.svg",
+      "title": "Grace · offered in every direction",
+      "caption": "Your circle with outward directions. Offered in every direction is the drawing; actual reception remains a separate event.",
+      "authorship": "Original Codex vector sketch from David's visual direction; not a finalized theological symbol.",
+      "sha256": "5301982f6dcab24b8cbc8a4ced2c045a7090a722b17dbd9c647d3804e9376ab9"
+    },
+    {
+      "file": "LIGHT_SKETCHES/05_GRACE_SURROUND.svg",
+      "title": "Grace · surrounding provision",
+      "caption": "A person within an open circle of provision. The circle is a visual relationship, not a container limiting God or grace.",
+      "authorship": "Original Codex vector sketch from David's visual direction; not a finalized theological symbol.",
+      "sha256": "052e47b109d1b9281a8868536a11e81632830993f0f05f249c5ca775a983f606"
+    },
+    {
+      "file": "LIGHT_SKETCHES/06_GRACE_TRUTH_LOVE_COLORS.svg",
+      "title": "Grace · two colors offered",
+      "caption": "Uses Truth and Love colors in one offered gift. This sketch does not assert the equation Grace = Truth + Love.",
+      "authorship": "Original Codex vector sketch from David's visual direction; not a finalized theological symbol.",
+      "sha256": "58efe77b2dfd0d1dbb14bc9cf64db421e4e80c15451b43ad1621afe8c7964cc2"
+    },
+    {
+      "file": "LIGHT_SKETCHES/07_EXTERNAL_HELP_BOUNDARY.svg",
+      "title": "External help · crossing a boundary",
+      "caption": "Source and receiver are distinct. A boundary-crossing gift is not evidence that every kind of boundary can be crossed.",
+      "authorship": "Original Codex vector sketch from David's visual direction; not a finalized theological symbol.",
+      "sha256": "3feb88483af19fdfc81155b88da6123b558a7fedfb331acd883e694460177374"
+    }
+  ],
+  "web_reference_pages": [
+    "https://lucide.dev/icons",
+    "https://lucide.dev/license",
+    "https://bibleproject.com/explore/video/character-of-god-grace/"
+  ],
+  "website_edits": 0
+}

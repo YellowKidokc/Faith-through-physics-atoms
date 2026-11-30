@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/a4dd48363d4c0ee7b78f
+node_id: tp:axioms/01/AX-116
+claim_id: tp:AXIOMS/T16.3
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: Judaism fails BC-completion — partial solution, necessary but not sufficient.
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Show Judaism satisfies all 8 BCs. Demonstrate progressive revelation completes the BC system within Judaism.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: Judaism fails BC-completion — partial solution, necessary but not sufficient.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-116
+  claim_id: tp:AXIOMS/T16.3
+  source_pill: mothership/pills/axioms/01_canonical/AX-116-judaism-fails-bc-completion.pill.yaml
+  source_pill_sha256: sha256:7867e51fe3bea30040026009fd092d063664104e4b441916d68c6439e4ca3fef
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-116-judaism-fails-bc-completion.jsonld
+    sha256: sha256:fba09f3673b85615096f8280a7ebeb1ef02ab62c5adef97ca1ffc726145bf7e6
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-116-judaism-fails-bc-completion.pill.yaml
+  sha256: sha256:7867e51fe3bea30040026009fd092d063664104e4b441916d68c6439e4ca3fef
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-116-judaism-fails-bc-completion.jsonld
+  sha256: sha256:fba09f3673b85615096f8280a7ebeb1ef02ab62c5adef97ca1ffc726145bf7e6
+paper_ids: []
+source_claim_class: theorem
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

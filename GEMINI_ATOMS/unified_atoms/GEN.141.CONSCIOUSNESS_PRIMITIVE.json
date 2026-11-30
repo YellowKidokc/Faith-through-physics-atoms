@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.141.CONSCIOUSNESS_PRIMITIVE",
+  "node_id": "O3",
+  "legacy_id": "tp:claim-evidence/01753c3e0af3e9fa97d7",
+  "title": "Consciousness Primitive",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Declares consciousness an irreducible ontological primitive (Consciousness ∈ Primitives; ¬Emergent(Consciousness)) and layers formal analogues from quantum measurement, IIT Phi, category theory (Obs, Logos as terminal object), modal S4 experience logic, Husserlian intentionality, and Orch-OR. The companion itself flags all scientific and theological bridges as unadmitted candidates; only the primitiveness-negation claim is asserted natively.",
+  "story_rendering": "Consciousness is ontologically primitive — irreducible capacity for experience.",
+  "formal_statement": "Stipulate consciousness as an irreducible ontological primitive and derive consequences within a modal/logical fragment.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "O3 admirably delimits the primitiveness of consciousness as a stipulated framework move and offers rich formal analogues, but every physics, scientific, and theological bridge remains an unadmitted candidate — the only native operation is the logical stipulation ¬Emergent(Consciousness) plus the modal-logical machinery that re-expresses it.",
+  "kill_condition": "Show consciousness is emergent from non-conscious matter. Solve the Hard Problem reductively.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node cites real physics (QM, Orch-OR, IIT, Friston free-energy) but no state space, Hamiltonian, coupling, or testable prediction is supplied for consciousness-as-primitive. Every physical equation is borrowed from a contested interpretation or a contested theory; none is derived from the O3 claim itself.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The mathematics is well-formed and identifiable (category theory, topos theory, S4 modal logic, IIT Φ, fixed-point semantics). But every structure is presented as an illustration of a primitive that is stipulated, not derived. Mathematics here models the concept; it does not establish physical or psychological instantiation.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is a term-by-term correspondence: 'intentionality' ↔ mapping 𝒪: 𝒞→ℰ; 'noesis/noema' ↔ domain/codomain; 'meta-representation' ↔ natural transformation. The named invariant is the intentional-aboutness relation. But the linguistic domain (syntax, semantics, speech acts) is invoked only as a metaphor for intentionality, not analyzed linguistically; mapping_status is structural_correspondence rather than native_operation.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The claim 'consciousness is primitive' is a live position in philosophy of mind (Chalmers, panpsychism, IIT-panprotopsychism). The node maps it correctly onto the philosophical landscape, but it does not prove it or distinguish it from competing primitivist accounts (e.g., Russellian monism). The bridge from the thesis to any specific empirical or theological conclusion requires extra premises the node itself marks as unadmitted.",
+      "operations_count": 3
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "The node is about consciousness as such, not about affect, valence, or emotion. Terms like 'experience', 'value', and 'Love' (in the collapse-of-framework list) appear, but no operation transforms an emotional state, no valence measure is defined, and no affect theory is engaged. Manufacturing an emotional operation would violate Rule 3 and Rule 9.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "Logical operations are actually present and executable in a formal engine (Z3 fragment): a biconditional, a modal system with axioms, and a proof chain with explicit premise dependencies. These are genuine logic-side operations. The critic should note that validity ≠ soundness; the premises carrying the weight (P1, P4, and the identification 'Observer = consciousness') are not theorems of physics.",
+      "operations_count": 3
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "0af1e773a7d6850503fdacfc3884c74f004a7d54d100f90fe5593df789e41512",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-169-consciousness-primitive.pill.yaml",
+    "source_pill_sha256": "sha256:5bcfdf509ee6ad8382bed1cf8dab80124ea6e69d05558df43a94d591ab91b760",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.313284+00:00"
+  }
+}

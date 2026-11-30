@@ -1,0 +1,24 @@
+{
+  "snapshot_purpose": "Self-contained offline demonstrations; originals remain authoritative.",
+  "copied_at": "2026-11-28",
+  "sources": [
+    {
+      "original_path": "\\\\192.168.2.50\\h_hp\\Desktop\\C_P_E_L_F_H\\CLAIM\\W7.6-how-claims-live-and-die.canonical.md",
+      "snapshot_name": "W7.6-how-claims-live-and-die.canonical.md",
+      "bytes": 13576,
+      "sha256": "17b57e864be07b171520235e866596d4ef275b998103ff820a86bbe118b3b53e"
+    },
+    {
+      "original_path": "\\\\192.168.2.50\\h_hp\\Desktop\\C_P_E_L_F_H\\CLAIM\\CLAIM_BOUNDARIES.md",
+      "snapshot_name": "CLAIM_BOUNDARIES.md",
+      "bytes": 1626,
+      "sha256": "51384c7eae85b7ca6d2d2fbfcebf1d5fcd9ce3df6d43d511abd62c6d8fe01910"
+    },
+    {
+      "original_path": "\\\\192.168.2.50\\h_hp\\Desktop\\C_P_E_L_F_H\\LEAN\\lean4-lane4-plan.md",
+      "snapshot_name": "lean4-lane4-plan.md",
+      "bytes": 2784,
+      "sha256": "cc544aa040c61897d407f71a8fa43d93acfb130f546ec3acd4f43f2411593997"
+    }
+  ]
+}

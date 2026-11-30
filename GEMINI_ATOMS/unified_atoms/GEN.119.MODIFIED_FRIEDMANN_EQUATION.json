@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.119.MODIFIED_FRIEDMANN_EQUATION",
+  "node_id": "E14.1",
+  "legacy_id": "tp:claim-evidence/3a02998665b8d1a6798e",
+  "title": "Modified Friedmann Equation",
+  "node_kind": "other",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Framework-extended companion record claiming a 'Modified Friedmann Equation with Grace Function', (ȧ/a)² = (8πG/3)ρ − k/a² + G(t)/3, where G(t) is an undefined 'Grace Function'. The note is metadata-heavy: it labels itself FW_EXTENDED, equation, domain 'Cosmology', screened as NO_EXPLICIT_MATH with test route NONE, admits no bridges, and explicitly disclaims canon admission. The displayed expression is a modified Friedmann-type kinematics claim whose extra term has no stated definition, units, derivation, sign convention, or empirical route in the note, so it cannot be rated as native physics or native mathematics here.",
+  "story_rendering": "(ȧ/a)² = (8πG/3)ρ - k/a² + G(t)/3 — Modified Friedmann with Grace Function.",
+  "formal_statement": "Labeled formal modification of a Friedmann-type equation by an undefined 'Grace Function' term",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "The node states a symbol string resembling a Friedmann equation with an added G(t)/3 term, but supplies no definition, units, derivation, physical state space, or test route for that term, so it cannot be read as native physics or mathematics and its theological reading ('Grace Function') is an unadmitted bridge.",
+  "kill_condition": "Show modified Friedmann violates known cosmological observations. Demonstrate G(t) gives wrong CMB power spectrum or BAO scale.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "It has the grammatical form of a Friedmann equation but the note supplies no state space, no definition or units for G(t), no constraints, no observables, and no test (route NONE). Per rules 1 and 8, native physics cannot be claimed; at best it is a formal analogue pending definitions.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The note itself records screening lane NO_EXPLICIT_MATH and an audited test route NONE, so no explicit mathematical derivation, dimensional check, or proof is present. The expression is a formal conditional, not an established mathematical operation; rule 7 forbids treating a symbol or equation as evidence.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The note performs a cross-register naming move that requires an additional theological premise (that 'grace' has a formal cosmological role) to be read as anything more than a label. The note explicitly flags this: 'Theological connections remain explicit bridge candidates.'",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node is a cosmological expression with no state space, no subject, no phenomenal report, and no operational definition that touches consciousness. The note's 'human door' phrase is generic and does not constitute a consciousness operation.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "Nothing in the node specifies affect, valence, arousal, appraisal, or any emotional variable. Using a scalar-valued term in the equation does not authorize scalarizing emotion (rule 9).",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The note makes dependency claims that are formal rather than demonstrated. Per rule 10, such a conditional can be consistent without making the premises or the equation true; the note itself lists 'rigorous countermodels' as a kill condition and 'Route: NONE' as its test.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "890508b20fd866360fe26f67775e93a3fda11e64bd426c3f94ccf9a5a19505a1",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-108-modified-friedmann-equation.pill.yaml",
+    "source_pill_sha256": "sha256:8066648a87e7408dcb3c567f4a9dbcbf10c083524363b011a85bc23da4214957",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.295959+00:00"
+  }
+}

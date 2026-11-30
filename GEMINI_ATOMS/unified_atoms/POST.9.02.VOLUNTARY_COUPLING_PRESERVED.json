@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.9.02.VOLUNTARY_COUPLING_PRESERVED",
+  "node_id": "P9.2",
+  "legacy_id": "tp:claim-evidence/ffdef82d7d45752a5b19",
+  "title": "Voluntary Coupling Preserved",
+  "node_kind": "theorem",
+  "truth_predicate": "FORMAL",
+  "summary": "A framework node asserting that the grace operator G is non-unitary (G†G ≠ I) yet preserves the coupling functional V[ψ]=⟨ψ|V̂|ψ⟩ so that voluntary consent is not overridden. Mathematical content is a 2×2 non-unitary matrix analysis plus quantum-channel/Kraus, Stinespring dilation, functor, tensor-product, and Lindblad formulations. Physics instantiation, consciousness mapping, and emotion mapping are not established by the note; the theological reading is an explicit interpretive bridge.",
+  "story_rendering": "Ĝ†Ĝ ≠ I — grace is genuinely non-unitary (not just a rotation).",
+  "formal_statement": "Prove non-unitarity of a moral-state operator without overriding the coupling functional",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "P9.2 establishes that within this framework God is the admitted root and the displayed 2×2 matrix and quantum-channel equations preserve the coupling functional form while breaking unitarity; it does not prove that any physical, neurological, or empirical process implements grace, nor that the theological reading of G is canonically admitted.",
+  "kill_condition": "Show Ĝ†Ĝ = I (would make grace unitary). Demonstrate error in matrix computation.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The mathematics is standard quantum-information machinery and internally valid as a model, but the note supplies no physical state space, Hamiltonian, observable, energy scale, or measurable signature that would let the 'grace operator' be a physical operation. The named 'experimental signatures' (memory continuity, personality persistence, consent) are psychological observations, not quantum measurements, and no equation connects them to G or 𝒢.",
+      "operations_count": 4
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "All displayed computations (adjoint, eigenvalues, polar decomposition, Kraus TP check) are legitimate finite-dimensional linear algebra and quantum-channel operations that can be checked directly. Lean/Z3 compilation would only confirm consistency of the written conditionals; it is not evidence of the physical or theological claim, which the note itself concedes.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is an explicit term-by-term mapping between quantum channels and moral-language vocabulary, but the 'invariant' (that consent structure is preserved) is asserted, not independently derived in language terms. It is a structural correspondence, not a semantic science.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The Φ claim is stated as an equation but no computation, system, or specification of causal structure is given. IIT itself is contested empirically; using its symbol does not create a measure. The bridge from Φ to moral orientation depends on the theological premise that grace transforms the soul, which is not a consciousness-science premise.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node touches affect-like phenomena (coercion vs. consent, 'I once was lost') but provides no affect model, no scalar reduction, and no psychological instrument. The scalar V(Ψ) is explicitly a decision-coupling fraction, not an emotion variable, so it is not a functional map of emotion. Labeling it a bridge (not a mapping) honors the note's own refusal to identify the two.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The proof and consistency route are genuine formal-logic operations. However, the 'either unitary or destructive' dilemma is a rhetorical enclosure that omits other non-preserving options (e.g. a CPTP map that weakens but does not destroy consent). It's a logic operation to classify, not a theorem of possibility space.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "bb88f780cbcaae498bb2fb26bf0f6777a05b02952677c5d77a58e8a32d829aa1",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-077-non-unitarity-confirmed.pill.yaml",
+    "source_pill_sha256": "sha256:adcf89e533f81804e0155ad4d8d8b910b57cd87dd80bfbf037c3367d8667d48d",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.279794+00:00"
+  }
+}

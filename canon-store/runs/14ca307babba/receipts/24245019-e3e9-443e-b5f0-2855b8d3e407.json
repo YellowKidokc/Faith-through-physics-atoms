@@ -1,0 +1,13 @@
+{
+  "request_id": "24245019-e3e9-443e-b5f0-2855b8d3e407",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "prompt_hash": "sha256:137b0c57236f0011eb497eb65b3e1b4dc9797ecdf04f2915c70d4f81bca7f3f6",
+  "response_hash": "sha256:d8dc3a01e0e16ed42e0e5ae4fc0ef88e9c0b4bbed34d6269ca9bcaca4260c6b5",
+  "input_tokens": 2507,
+  "output_tokens": 7942,
+  "cost_usd": 0.0025747400000000003,
+  "latency_seconds": 37.11008143424988,
+  "timestamp_utc": "2026-11-13T12:09:02.374725+00:00",
+  "status": "ok"
+}

@@ -1,0 +1,29 @@
+schema_version: canon-catalog/1.0
+id: tp:paper/crown/part-13-resolution
+paper_id: tp:paper/crown/part-13-resolution
+type: paper_component
+status: SOURCE_PENDING
+title: Part 13 Resolution
+sources:
+- role: claim_extraction
+  path: master-equation/07_paper/crown/part-13-resolution/claims.md
+  sha256: sha256:d41f05f9f065032b905953fd8251a73613af89b37e69a290945c1c0b3dda2c36
+- role: evidence_review
+  path: master-equation/07_paper/crown/part-13-resolution/evidence.md
+  sha256: sha256:bcb8f66bd2d91ae1cac846f105250bccd1d57ce0374ca5e4d9e602e9abddd295
+- role: objections
+  path: master-equation/07_paper/crown/part-13-resolution/breaks.md
+  sha256: sha256:38f6c1b43cd8a6e04b4707d822283d6809b456212716437f46d451b6d2c59a28
+claim_ids: []
+evidence_ids: []
+formal_source_ids: []
+definition_ids: []
+argument_ids: []
+operator_ids: []
+truth_node_ids: []
+proof_obligation_ids: []
+link_rule: A usedByPaper edge requires an exact source span and a reviewed classification; catalog availability alone is not use.
+catalog_ref: canon/pills/index.v1.yaml
+graph_ref: canon/pills/graph.v1.yaml
+available_classifications: canon/pills/classification.v1.yaml
+classification_note: Crown source chapter was absent when these extraction scaffolds were made. No substantive claim or evidence link is inferred from a placeholder.

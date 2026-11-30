@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/a3bf440dd3962be9a212
+node_id: tp:ten-laws/01/law-01-gravity
+claim_id: tp:TL/L01/C1
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: 'Newtonian gravitation F = -GMm/r^2 with angular momentum L gives the effective potential V_eff(r) = -GM/r + L^2/(2r^2). For L != 0 a stationary point exists: bounded orbits are possible - the system remains in structured relationship with the source. For L = 0 there is no stationary point: monotone infall, collapse into the source without distinction. The mapping identifies L with relational engagement (response / worship): grace is always attractive, and orbit - closeness with preserved distinction - requires what the creature brings. Angular momentum is conserved: what you bring to the relationship is preserved.'
+framework_lane:
+  value: ten_laws
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: If L maps to worship/engagement but the orbit structure does not require angular momentum to prevent collapse, the mapping fails.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: 'Gravity always pulls and never pushes, but whether you orbit or crash depends on what you bring. Bring angular momentum and you hold a stable orbit - close enough to be warmed, far enough to remain yourself. Bring nothing and you fall straight in. The proposed reading: grace always draws, and relationship needs your response to keep it from collapsing into sameness. The physics is established; the grace mapping is proposed, not proven - it remains an open structural analogy, not a demonstrated identity.'
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:ten-laws/01/law-01-gravity
+  claim_id: tp:TL/L01/C1
+  source_pill: mothership/pills/ten-laws/01_canonical/TL-01-001-law-01-gravity-newton-grace.pill.yaml
+  source_pill_sha256: sha256:e6337926a365064f3207940a14018aa496d2366fea3a8f5c2cd32aa923fe8bcc
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: ten-laws/01_canonical/TL-01-001-law-01-gravity-newton-grace.jsonld
+    sha256: sha256:cc26ecd330c91726ad1e5686d569d3ac4483e8d0d2a7538100e971353a0207d0
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/ten-laws/01_canonical/TL-01-001-law-01-gravity-newton-grace.pill.yaml
+  sha256: sha256:e6337926a365064f3207940a14018aa496d2366fea3a8f5c2cd32aa923fe8bcc
+- kind: original_atom_hash
+  path: ten-laws/01_canonical/TL-01-001-law-01-gravity-newton-grace.jsonld
+  sha256: sha256:cc26ecd330c91726ad1e5686d569d3ac4483e8d0d2a7538100e971353a0207d0
+paper_ids: []
+source_claim_class: isomorphism
+source_verification_status: informal
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/92105068a9317b38e46d
+node_id: tp:master-equation/01/ME-EQ-010
+claim_id: tp:ME/ME-EQ-010
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: Φ⃗ = {Love, Joy, Peace, Patience, Kindness, Goodness, Faithfulness, Gentleness, Self-Control}
+framework_lane:
+  value: master_equation
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Show the equation is ill-typed, contradicts its dependency atoms, or fails the verification/empirical burden declared by its source layer.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: The fruits form a nine-dimensional observable output vector.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:master-equation/01/ME-EQ-010
+  claim_id: tp:ME/ME-EQ-010
+  source_pill: mothership/pills/master-equation/01_canonical/ME-EQ-010-fruit-vector.pill.yaml
+  source_pill_sha256: sha256:94c5f109f7b6f38e7897a40f2852b4626eb9ecf823caaa2a4b948682c314eb15
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: master-equation/01_canonical/ME-EQ-010-fruit-vector.jsonld
+    sha256: sha256:bc67a506bcc88e93f17b5b8aae73cbbd55c1301d240e283dc2378edea2494f3c
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/master-equation/01_canonical/ME-EQ-010-fruit-vector.pill.yaml
+  sha256: sha256:94c5f109f7b6f38e7897a40f2852b4626eb9ecf823caaa2a4b948682c314eb15
+- kind: original_atom_hash
+  path: master-equation/01_canonical/ME-EQ-010-fruit-vector.jsonld
+  sha256: sha256:bc67a506bcc88e93f17b5b8aae73cbbd55c1301d240e283dc2378edea2494f3c
+paper_ids: []
+source_claim_class: mathematical
+source_verification_status: equation-registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

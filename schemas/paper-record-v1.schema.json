@@ -44,7 +44,8 @@
         "lean4": { "type": "object" },
         "master_equation": { "type": "object" },
         "paper_grader": { "type": "object" },
-        "stories": { "type": "object" }
+        "stories": { "type": "object" },
+        "bridge": { "type": "array" }
       }
     },
     "classification": {

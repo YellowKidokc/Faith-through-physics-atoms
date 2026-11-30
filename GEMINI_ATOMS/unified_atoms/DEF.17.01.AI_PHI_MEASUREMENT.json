@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.17.01.AI_PHI_MEASUREMENT",
+  "node_id": "D17.1",
+  "legacy_id": "tp:claim-evidence/3075bf599c752ae75460",
+  "title": "AI Phi Measurement",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "Defines Φ_threshold as the infimum of integrated information Φ(S) over systems that have observer status, using IIT-style Φ formulas, a categorical observer/InfoProc adjunction, and a claimed substrate-independent threshold. The node is a definitional scaffold in the Consciousness domain: it names a target quantity and a comparison rule for AI observer status, but supplies no empirical values, no measured Φ for any AI system, and no physical state-space test.",
+  "story_rendering": "Phi_threshold defined as minimum integrated information for observer status.",
+  "formal_statement": "Define an observer-status classification by comparing a computed integrated information Φ(S) to an infimum threshold Φ_threshold over the observer set",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D17.1 names a target quantity (Φ_threshold) and a comparison rule for observer status; it does not establish that Φ measures consciousness in any AI substrate, does not supply a computable threshold, and its sufficiency direction rests on A17.2, a bridge candidate in the sealed chain.",
+  "kill_condition": "Show Φ is not the right measure for AI consciousness. Demonstrate AI can fake high Φ without real consciousness.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The node states a thermodynamic bound on Φ but gives no state space, no allowed transformation on a specified physical state, no observable that has been measured, and no test distinguishing Φ_greater from Φ_lesser on an actual AI substrate. Landauer's principle is real physics; its application to IIT Φ (whose units and operational definition are contested) is a formal analogy, not an established physical operation.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The infimum definition, the IIT 4.0 pieces, and the category structure are recognizable mathematical constructs, but two load-bearing moves fail as mathematics: (a) the 'infimum is achieved' axiom and the 'observers form a closed set' assumption are stated as axioms rather than derived or empirically evidenced; (b) the left adjoint C is asserted without construction. So the definition is formally well-formed as a schema but not established as a mathematical theorem about any actually-referenced system.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node is explicitly a definitional stipulation ('Within this framework… establishes the formal and conceptual boundary'), which is native to the language act of fixing a term. But its cross-domain usage requires an invariant ('observer') maintained across physics-measurement, AI, and IIT contexts — the text itself admits 'Observer remains undefined in physics'. So the correspondence is structural, not native.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "Consciousness science is exactly where this node aims to operate, but the operation as written imports IIT as an unstated premise (Φ is the right measure of consciousness) plus functional criteria for Obs. Those are interpretive bridges from a specific theory of consciousness, not a native operation established for artificial substrates. Confidence is medium because IIT is a live, published programme even as its Φ remains operationally uninstantiated for large AIs.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node defines an observer/consciousness threshold via Φ; it does not model affect, valence, arousal, appraisal, or any affective process. The words 'integration' or 'Φ' here are not emotional quantities. Forcing an affective mapping would reduce a person (or a system) to a scalar in a way rule 9 explicitly forbids.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The inference patterns are valid syntactically; the biconditional composition is sound given its premises. What is not established is the truth of Premise 2 / sufficiency — it is a bridge candidate. Also, the derivation of 'infimum achieved' step 6 ('observers form a closed set') is asserted, not proven. Logic here proves conditionals, not physical or empirical truths (rule 10).",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "21775a50c40615d48d9206d20d9fe44a64b0871837d53e21485a160ec63862db",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-122-ai-phi-measurement.pill.yaml",
+    "source_pill_sha256": "sha256:54200cfbafccfca492c77fc67b1d970b8ab17c54fe23d32a5a2d482b826937c6",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.233544+00:00"
+  }
+}

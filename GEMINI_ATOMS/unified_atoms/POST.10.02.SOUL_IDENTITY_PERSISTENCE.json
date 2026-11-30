@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.10.02.SOUL_IDENTITY_PERSISTENCE",
+  "node_id": "P10.2",
+  "legacy_id": "tp:claim-evidence/fe5a0688e8b720c9196e",
+  "title": "Soul Identity Persistence",
+  "node_kind": "other",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "P10.2 is a framework-extended 'property' claim (FW_EXTENDED, domain: Consciousness) asserting that personal soul identity Ψ_S persists across all transformations including sign flip, and additionally proposes a soul-intensity coupling I_S = k_S·Φ(ψ_S), where Φ is borrowed from Integrated Information Theory (IIT) and Ψ_S is a posited 'soul-field'. The node is a scaffold component that explicitly disclaims canon admission, deductive proof of theological realities, and physical instantiation of its formalism. Read through the six required lenses, only the mathematics lens supports a substantive (but internally inconsistent and partly malformed) formal analogue; physics is at best a proposed-but-unready formal analogue; language, consciousness, emotion and logic map only as structural correspondence, interpretive bridge, or no_mapping.",
+  "story_rendering": "Soul intensity ∝ Φ — higher integration yields stronger soul coupling.",
+  "formal_statement": "Positing a monotone scalar coupling I_S = k_S·Φ(ψ_S) between a posited soul-field and an integration measure Φ, with an asserted invariance of identity (Ψ_S) under named transformations.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "P10.2 establishes a formal-analogue coupling (I_S = k_S·Φ) and a claimed invariance of soul identity under named transformations, but its Φ is ambiguous, its constants are uncalibrated, its transformations are undefined, and the node's own audit concedes no physical instantiation or theological identification — so it must not be cited as empirical evidence of a soul-field, as a measurement of soul intensity, or as a proved persistence of personal identity.",
+  "kill_condition": "Show soul persistence independent of Φ. Demonstrate identity persists when Φ → 0 (deep anesthesia).",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Several equations are well-formed-looking physics gestures (Klein-Gordon, exponential decay, free-energy inequality), but the node supplies no state space with units, no observable, no constraints, no empirical calibration, and no possible test for the soul-field itself; it explicitly says the formalism 'does not, by itself, prove physical instantiation'. The IIT/PCI tables describe brain-Φ proxies, not soul-field-Φ measurement. Hence a bridge animated by a philosophical/IIT-to-theology premise, not a native operation.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The mathematics is mostly well-typed at the level of expressions, so a formal model is meaningful, but it is internally inconsistent, contains trivial theorems, has no derivable constants, and mixes at least three distinct definitions of Φ (KL-divergence over partitions, Hilbert-space expectation difference, and quantum-mutual-information) without reconciliation. That makes it a formal analogue at best — not a mathematically closed theory, and certainly not physical instantiation.",
+      "operations_count": 8
+    },
+    "language": {
+      "mapping_status": "no_mapping",
+      "confidence": "medium",
+      "why": "The node does not propose or use an operation on language (no syntax, semantics, reference, translation, or transformation of a linguistic object). Any mapping from 'identity persists under transformation' to a language-change notion would be an interpretive invention not supported by the note. No mapping is the stronger answer.",
+      "operations_count": 0
+    },
+    "consciousness": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The node does borrow IIT's Φ machinery and the D_KL min-partition definition, and it does give a term-by-term mapping (ψ_S → probability distribution, Φ → integration, I_S → consciousness measure). But the mapping is not an admitted operation over an independently characterized conscious system: ψ_S is only posited, no measurement protocol for Φ on ψ_S is given, and the node's own audit flags the predicates as needing to be made explicit. That is a named-invariant structural correspondence (integrated-information invariance across two posited domains), not a native operation over consciousness.",
+      "operations_count": 3
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "medium",
+      "why": "Nothing in the node transforms an emotion, affect state, valence, or emotional appraisal. Sign flip σ = ±1 is described as 'moral sign', not an affect variable; collapsing it into emotion would be a manufactured mapping. The node does not define or operate on an emotional state. No mapping is the honest result.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node is audited under a logical/modal lane and contains a clean definition→corollary chain, so there is a real logical structure. But one of the two named implications is a definitional tautology; the universal over H_S has an under-characterized domain; and 'persistence across all transformations including sign flip' is a modal/existential claim whose modal scope is flagged by the node as not made explicit. That is a structural correspondence between logical machinery and the claim, not a native logical operation on a settled object language.",
+      "operations_count": 3
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "ae8c0cf453360ae4087bd8587c250315bf63e66bfcc79651368f65035fdb3bce",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-086-soul-identity-persistence.pill.yaml",
+    "source_pill_sha256": "sha256:85a4bc2de686ae7aa2ef38ae4b493574faba35dc1010c8aabd249619ccb11eea",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.285416+00:00"
+  }
+}

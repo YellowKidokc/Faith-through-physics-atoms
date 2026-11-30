@@ -1,0 +1,643 @@
+{
+  "@id": "urn:theophysics:codex:rigor-template:formal",
+  "nodeID": "CODEX-TEMPLATE-RIGOR-FORMAL",
+  "nodeType": "audit_template",
+  "name": "Formal verification and Lean receipts",
+  "status": "draft",
+  "version": "0.1.0",
+  "stage": "review_template",
+  "provenance": {
+    "sourcePath": "D:\\GitHub\\Faith-through-physics-atoms\\CODEX_RIGOR_AND_FOLDER_HEALTH\\01_RIGOR_CARDS\\5_FORMAL.md",
+    "sha256": "9cd19b8a94a650e8e9467a6a9921339e6013cb86326f717c64f51bf94898cddc"
+  },
+  "edges": [],
+  "registry_status": "PACKAGE_LOCAL_TEMPLATE_NOT_CANON_ASSIGNED",
+  "canonical_admission": false,
+  "payload": {
+    "category": "FORMAL",
+    "guiding_question": "What exact declaration was kernel checked under which assumptions?",
+    "fields": [
+      {
+        "field_id": "RIGOR.FORMAL.001",
+        "group": "Artifact identity",
+        "label": "Formal object ID",
+        "question": "Formal object ID — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.002",
+        "group": "Artifact identity",
+        "label": "Parent claim and paper IDs",
+        "question": "Parent claim and paper IDs — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.003",
+        "group": "Artifact identity",
+        "label": "Lean source snapshot hash",
+        "question": "Lean source snapshot hash — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.004",
+        "group": "Artifact identity",
+        "label": "Full project source manifest",
+        "question": "Full project source manifest — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.005",
+        "group": "Artifact identity",
+        "label": "Lean toolchain version",
+        "question": "Lean toolchain version — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.006",
+        "group": "Artifact identity",
+        "label": "Mathlib and dependency lock",
+        "question": "Mathlib and dependency lock — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.007",
+        "group": "Artifact identity",
+        "label": "Build command and working directory",
+        "question": "Build command and working directory — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.008",
+        "group": "Artifact identity",
+        "label": "Compiler binary or release identity",
+        "question": "Compiler binary or release identity — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.009",
+        "group": "Artifact identity",
+        "label": "Environment and platform",
+        "question": "Environment and platform — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.010",
+        "group": "Artifact identity",
+        "label": "Run receipt ID and origin",
+        "question": "Run receipt ID and origin — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.011",
+        "group": "Statement and assumptions",
+        "label": "Exact theorem declaration",
+        "question": "Exact theorem declaration — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.012",
+        "group": "Statement and assumptions",
+        "label": "Human translation of formal statement",
+        "question": "Human translation of formal statement — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.013",
+        "group": "Statement and assumptions",
+        "label": "Predicate interpretation",
+        "question": "Predicate interpretation — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.014",
+        "group": "Statement and assumptions",
+        "label": "Definitions expanded where needed",
+        "question": "Definitions expanded where needed — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.015",
+        "group": "Statement and assumptions",
+        "label": "Parameters and hypotheses",
+        "question": "Parameters and hypotheses — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.016",
+        "group": "Statement and assumptions",
+        "label": "Quantifier and type signatures",
+        "question": "Quantifier and type signatures — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.017",
+        "group": "Statement and assumptions",
+        "label": "Print axioms output",
+        "question": "Print axioms output — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.018",
+        "group": "Statement and assumptions",
+        "label": "Imported assumption inventory",
+        "question": "Imported assumption inventory — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.019",
+        "group": "Statement and assumptions",
+        "label": "Unused theological roots",
+        "question": "Unused theological roots — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.020",
+        "group": "Statement and assumptions",
+        "label": "Statement-to-source-span alignment",
+        "question": "Statement-to-source-span alignment — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.021",
+        "group": "Execution evidence",
+        "label": "Start and finish time",
+        "question": "Start and finish time — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.022",
+        "group": "Execution evidence",
+        "label": "Exit code",
+        "question": "Exit code — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.023",
+        "group": "Execution evidence",
+        "label": "Full stdout and stderr hashes",
+        "question": "Full stdout and stderr hashes — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.024",
+        "group": "Execution evidence",
+        "label": "Actual produced artifacts",
+        "question": "Actual produced artifacts — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.025",
+        "group": "Execution evidence",
+        "label": "Kernel-check boundary",
+        "question": "Kernel-check boundary — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.026",
+        "group": "Execution evidence",
+        "label": "Sorry and admit scan",
+        "question": "Sorry and admit scan — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.027",
+        "group": "Execution evidence",
+        "label": "Unsafe or native execution review",
+        "question": "Unsafe or native execution review — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.028",
+        "group": "Execution evidence",
+        "label": "Local axiom and opaque assumption review",
+        "question": "Local axiom and opaque assumption review — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.029",
+        "group": "Execution evidence",
+        "label": "Cached result versus fresh build",
+        "question": "Cached result versus fresh build — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.030",
+        "group": "Execution evidence",
+        "label": "Exact-byte freshness against paper",
+        "question": "Exact-byte freshness against paper — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.031",
+        "group": "Stress and conclusion",
+        "label": "Premise ablation witnesses",
+        "question": "Premise ablation witnesses — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.032",
+        "group": "Stress and conclusion",
+        "label": "Negative controls that must fail",
+        "question": "Negative controls that must fail — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.033",
+        "group": "Stress and conclusion",
+        "label": "Countermodels for omitted bridges",
+        "question": "Countermodels for omitted bridges — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.034",
+        "group": "Stress and conclusion",
+        "label": "Nontriviality and satisfiable assumptions",
+        "question": "Nontriviality and satisfiable assumptions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.035",
+        "group": "Stress and conclusion",
+        "label": "Vacuous truth and inconsistent premise tests",
+        "question": "Vacuous truth and inconsistent premise tests — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.036",
+        "group": "Stress and conclusion",
+        "label": "Alternative formulations",
+        "question": "Alternative formulations — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.037",
+        "group": "Stress and conclusion",
+        "label": "Independent replay",
+        "question": "Independent replay — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.038",
+        "group": "Stress and conclusion",
+        "label": "Counterexample outcomes",
+        "question": "Counterexample outcomes — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.039",
+        "group": "Stress and conclusion",
+        "label": "Conditional theorem versus empirical claim",
+        "question": "Conditional theorem versus empirical claim — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FORMAL.040",
+        "group": "Stress and conclusion",
+        "label": "What the formal result does not establish",
+        "question": "What the formal result does not establish — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      }
+    ],
+    "completion_policy": "No blanket completion. Applicability and evidence assessed per field. No universal truth score.",
+    "extensions": [],
+    "assessment_method": [
+      "Pin source bytes, toolchain, dependency lock and build command before running.",
+      "State the formal theorem and its English interpretation separately; identify their correspondence.",
+      "Compile the preserved project and retain logs, exit status and relevant artifacts.",
+      "Collect axioms for each target declaration; inspect local axioms, imported assumptions and execution shortcuts.",
+      "Supply satisfiability/nonvacuity witnesses and premise-ablation countermodels where the claim requires necessity.",
+      "Issue a scoped formal receipt only for the exact checked statement and source version; changed prose requires renewed alignment review."
+    ],
+    "adversarial_checks": [
+      "Deliberately replace a load-bearing premise with its absence and test the expected failure or countermodel.",
+      "Check that a theorem of True is not being presented as substantive verification.",
+      "Confirm that a successful build includes the intended target file.",
+      "A receipt naming a theorem is not evidence until its exact build/source linkage is checked."
+    ],
+    "scoped_metrics": [
+      "Target declarations freshly checked / declarations required",
+      "Declarations with axiom reports / checked declarations",
+      "Premise ablations completed / declared ablations"
+    ]
+  }
+}

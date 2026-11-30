@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/278ffa3ad4bf6ca0eef0
+node_id: tp:master-equation/01/ME-01-022
+claim_id: tp:ME/ME-01-022
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: Signal propagation fidelity, structurally matching channel capacity.
+framework_lane:
+  value: master_equation
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: null
+  status: MISSING
+story_rendering:
+  text: Truth transmission depends on whether signal survives noise.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:master-equation/01/ME-01-022
+  claim_id: tp:ME/ME-01-022
+  source_pill: mothership/pills/master-equation/01_canonical/ME-01-022-e-signal-propagation-fidelity.pill.yaml
+  source_pill_sha256: sha256:d75795e32c3ec469f0fed4654f429ba0cad4b7accad74c9f4d7d78426afe4c9c
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: master-equation/01_canonical/ME-01-022-e-signal-propagation-fidelity.jsonld
+    sha256: sha256:c1d0ba39808cad9e67cdd4ee6faf619efede4f7ca347277b1211210b89031008
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/master-equation/01_canonical/ME-01-022-e-signal-propagation-fidelity.pill.yaml
+  sha256: sha256:d75795e32c3ec469f0fed4654f429ba0cad4b7accad74c9f4d7d78426afe4c9c
+- kind: original_atom_hash
+  path: master-equation/01_canonical/ME-01-022-e-signal-propagation-fidelity.jsonld
+  sha256: sha256:c1d0ba39808cad9e67cdd4ee6faf619efede4f7ca347277b1211210b89031008
+paper_ids: []
+source_claim_class: definition
+source_verification_status: formal-layer-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

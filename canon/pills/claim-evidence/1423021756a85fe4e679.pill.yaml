@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/1423021756a85fe4e679
+node_id: tp:axioms/01/AX-102
+claim_id: tp:AXIOMS/D13.1
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: Coupling constant κ between geometry and Logos Field defined.
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Measure κ and show it's zero (no coupling). Show κ leads to observable contradictions.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: Coupling constant κ between geometry and Logos Field defined.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-102
+  claim_id: tp:AXIOMS/D13.1
+  source_pill: mothership/pills/axioms/01_canonical/AX-102-unified-field-lagrangian.pill.yaml
+  source_pill_sha256: sha256:2d9cda4e440a91163908c40e3bce6b8da796f08e0c3be2b61be936a6230b950d
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-102-unified-field-lagrangian.jsonld
+    sha256: sha256:b421b7b7e9b6d0754d566937efe7d69d3b9e8faccfe55362be1476ff0cda75ae
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-102-unified-field-lagrangian.pill.yaml
+  sha256: sha256:2d9cda4e440a91163908c40e3bce6b8da796f08e0c3be2b61be936a6230b950d
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-102-unified-field-lagrangian.jsonld
+  sha256: sha256:b421b7b7e9b6d0754d566937efe7d69d3b9e8faccfe55362be1476ff0cda75ae
+paper_ids: []
+source_claim_class: definition
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

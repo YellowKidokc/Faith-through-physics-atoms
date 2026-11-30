@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/eead065d4e880b4647f9
+node_id: tp:axioms/01/AX-023
+claim_id: tp:AXIOMS/P3.1
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: C[χ] ≥ 0 (coherence is non-negative).
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Find a physical system where C[χ] < 0. Show S can exceed S_max (would violate 2nd Law). Demonstrate negative coherence is meaningful.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: C[χ] ≥ 0 (coherence is non-negative).
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-023
+  claim_id: tp:AXIOMS/P3.1
+  source_pill: mothership/pills/axioms/01_canonical/AX-023-coherence-non-negativity.pill.yaml
+  source_pill_sha256: sha256:b703251224bf60f7232eb33cdd3155663d0d1c9d6cc230ee5237c7cd8310bfeb
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-023-coherence-non-negativity.jsonld
+    sha256: sha256:e8b6555088a83713a4e846ea4e743ced5db73d8e3f7d6496274603c14a8b3ac6
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-023-coherence-non-negativity.pill.yaml
+  sha256: sha256:b703251224bf60f7232eb33cdd3155663d0d1c9d6cc230ee5237c7cd8310bfeb
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-023-coherence-non-negativity.jsonld
+  sha256: sha256:e8b6555088a83713a4e846ea4e743ced5db73d8e3f7d6496274603c14a8b3ac6
+paper_ids: []
+source_claim_class: theorem
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

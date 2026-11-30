@@ -1,0 +1,14 @@
+{
+  "request_id": "c2ab49f8-bd44-4515-9518-7ace7c13686f",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "prompt_hash": "sha256:621c7ece0970b36dd93afa1c90dfd80f1f66414e0c5dff5f022b56357064d6df",
+  "response_hash": "sha256:68dc309a843d1ff7bf4bcee13ba004766ff1ce699e6797d54be3071c6f79c78e",
+  "input_tokens": 3527,
+  "output_tokens": 16384,
+  "cost_usd": 0.0050813,
+  "latency_seconds": 54.24622321128845,
+  "timestamp_utc": "2026-11-13T12:09:24.307926+00:00",
+  "status": "json_parse_error",
+  "parse_error": "Unterminated string starting at: line 1738 column 9 (char 65898)"
+}

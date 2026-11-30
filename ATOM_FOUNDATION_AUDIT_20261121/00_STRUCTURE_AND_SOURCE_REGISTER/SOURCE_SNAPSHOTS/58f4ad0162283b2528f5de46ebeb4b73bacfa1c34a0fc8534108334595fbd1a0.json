@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/915dabc46b6c4c97fb01",
+  "node_id": "tp:axioms/01/AX-082",
+  "claim_id": "tp:AXIOMS/A10.1",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Individual consciousness requires localized field structure.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show consciousness without localized structure. Demonstrate non-local consciousness that has no field substrate. Show distributed consciousness contradicts localization.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Individual consciousness requires localized field structure.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-082",
+    "claim_id": "tp:AXIOMS/A10.1",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-082-consciousness-substrate.pill.yaml",
+    "source_pill_sha256": "sha256:418177a93404fd7400fcc428a2925bee101ce53502ad3c5fec085c56bf568078",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-082-consciousness-substrate.jsonld",
+      "sha256": "sha256:bb0f1cf6f31569c1eb9e7b9665ebcec4f570bf0ee1203bfeac5182609e112a0a"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-082-consciousness-substrate.pill.yaml",
+      "sha256": "sha256:418177a93404fd7400fcc428a2925bee101ce53502ad3c5fec085c56bf568078"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-082-consciousness-substrate.jsonld",
+      "sha256": "sha256:bb0f1cf6f31569c1eb9e7b9665ebcec4f570bf0ee1203bfeac5182609e112a0a"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "floor_axiom",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

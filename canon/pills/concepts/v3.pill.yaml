@@ -1,0 +1,12 @@
+schema_version: canon-concept/1.0
+id: tp:eq/master-equation/v3
+type: equation
+status: CANDIDATE_CLASSIFICATION_NOT_ADMITTED
+label: Master Equation v3
+description: The recorded equation and its stated rules; mathematical and empirical warrant must be assessed separately.
+source:
+  path: canon/atoms/equations/master-equation.v3.json
+  sha256: sha256:a838e2b7bf7102d158de363f37400b16255b8b5bf67187e9d4269c09e12d4164
+  span: canonicalForm, dynamicForm, rules
+related_id: null
+review_required: true

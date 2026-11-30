@@ -1,0 +1,63 @@
+schema_version: math-translation-system-pill/1.0
+id: tp:system/math-translation-layer
+type: math_translation_system
+status: CANDIDATE_DESIGN_REVIEW_REQUIRED
+purpose: Translate a paper's exact math while preserving source, operator structure,
+  context, limits, and review state.
+source:
+  path: D:\Math Translation Layer\MATH_TRANSLATION_LAYER_FULL_BREAKDOWN_2026-09-23.md
+  sha256: sha256:54bf30d813f4b8493c4d2fd334734db2d53b2bf46d12e32552cf7646ca364497
+  kind: user_supplied_breakdown
+layers:
+- name: provenance
+  question: Where did this expression come from, which version is it, and are symbols
+    ambiguous?
+- name: symbolic
+  question: What exact expression does the source state, with a normalized display
+    form kept separate?
+- name: word_for_word
+  question: What does each symbol and operator say in the same grouping and order?
+- name: spoken
+  question: How can this be read accurately in plain speech or TTS?
+- name: analogy
+  question: What everyday picture helps, and exactly where does it break?
+review_fields:
+- paper_id
+- paper_sha256
+- source_span
+- equation_id
+- notation_ids
+- claim_ids
+- domain
+- units
+- assumptions
+- derivation_status
+- physical_interpretation
+- theological_interpretation
+- bridge_boundary
+- kill_condition
+- human_review
+reader_levels:
+- easy
+- standard
+- academic
+- proof
+rules:
+- A word reading or analogy does not prove the equation or its physical interpretation.
+- A review claim about an API or deployment is not a runtime receipt.
+- Reuse an approved symbol meaning only when its scope and version match this paper.
+- Keep the source expression and paper hash unchanged; translations are versioned
+  projections.
+known_local_components:
+- path: _scripts/math_translation.py
+  role: draft claim equation translator
+- path: mothership/tools/render_reviewed_paper.py
+  role: paper notation discovery and candidate pill output
+- path: D:\Math Translation Layer\math-translation-layer\mtl-overlay.js
+  role: copied browser overlay kit
+- path: D:\Math Translation Layer\theophysics_normalizer.py
+  role: copied speech normalizer
+unverified_components:
+- Cloudflare Worker source and live endpoint
+- full batch completion
+- translation CSV contents

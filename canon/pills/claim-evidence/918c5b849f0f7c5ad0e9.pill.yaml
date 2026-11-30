@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/918c5b849f0f7c5ad0e9
+node_id: tp:axioms/01/AX-065
+claim_id: tp:AXIOMS/BC8
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: Coupling must be voluntary — free will preserved. V(Ψ) ∈ [0,1].
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Show consciousness has no causal power over choices (epiphenomenalism). Demonstrate all decisions are deterministic. Show coupling can be forced (grace irresistible) without contradiction.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: Coupling must be voluntary — free will preserved. V(Ψ) ∈ [0,1].
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-065
+  claim_id: tp:AXIOMS/BC8
+  source_pill: mothership/pills/axioms/01_canonical/AX-065-voluntary-coupling.pill.yaml
+  source_pill_sha256: sha256:de255ef732154772a84b1775dae9e16a77e9cf4455f3b05db6a8ca563bafbe6c
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-065-voluntary-coupling.jsonld
+    sha256: sha256:d591314e1b50aadebd9e3b8579f43e8636c887b234d641bb9055c5c6ac0e0623
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-065-voluntary-coupling.pill.yaml
+  sha256: sha256:de255ef732154772a84b1775dae9e16a77e9cf4455f3b05db6a8ca563bafbe6c
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-065-voluntary-coupling.jsonld
+  sha256: sha256:d591314e1b50aadebd9e3b8579f43e8636c887b234d641bb9055c5c6ac0e0623
+paper_ids: []
+source_claim_class: boundary
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

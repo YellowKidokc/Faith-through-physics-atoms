@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.6.02.COLLAPSE",
+  "node_id": "A6.2",
+  "legacy_id": "tp:claim-evidence/be11ba3da031fca66b2c",
+  "title": "Collapse",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "Framework-commitment axiom declaring that observation causes a quantum superposition to collapse to a definite state, with a projection/Born-rule core, a non-unitarity proof, a modified Schrödinger equation containing an observer-dependent collapse term γ(χ)P̂, and a Von Neumann chain terminating in a Terminal Observer. Physics content is real textbook quantum mechanics on the standard side, but the constitutive-observer and Terminal-Observer layer is an interpretive/theological bridge, not established physics.",
+  "story_rendering": "Observation induces transition from superposition to definite eigenstate.",
+  "formal_statement": "Interpreting the measurement problem's projection step as an actual non-unitary physical event driven by a constitutive observer, grounded in a Terminal Observer",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "The projection postulate, Born rule, non-unitarity proof, and modal schema are native standard content; the constitutive-observer and Terminal-Observer layers are interpretive bridges that would need a defined γ(χ), a defined Φ threshold, and a discriminator experiment to become physics.",
+  "kill_condition": "Show collapse doesn't occur (MWI — all branches real). Demonstrate decoherence fully explains apparent collapse without actual state reduction. Show objective collapse occurs without observers.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The projection postulate, Born rule, purity argument, and non-unitarity proof are legitimate textbook quantum-mechanical operations (native on the standard side). However, the framework's constitutive claim—observer Φ/γ(χ) causes physical collapse, and a Terminal Observer grounds all collapse—lacks a specified state space, calibrated rate, observable signature, and possible test in this node. Per rule 8, the constitutive-operational bridge is formal_analogue, not native.",
+      "operations_count": 4
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "These are native mathematical operations: projection algebra, a standard linear-algebra non-unitarity argument, a modal accessibility transition, and a cited theorem. The Z3/Lean route tests consistency of the displayed conditionals, not physical instantiation.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node does perform a semantic operation—fixing 'collapse' as the term whose disputed meaning it adjudicates—but the mapping across registers is interpretive, not a linguistic theory.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The von Neumann chain and consciousness-causes-collapse stance is a recognized philosophical position (Wigner), but this node does not supply an operation with defined input, threshold, or test. It is a bridge that requires a premise: that conscious observation is causally distinct from decoherence.",
+      "operations_count": 2
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no affective state, valence, or emotional process. 'Value of events' in the MWI critique is metaphysical, not an emotion mapping. Rule 9 forbids reducing persons to scalars off the Φ term.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The non-unitarity argument is a clean reductio; the modal transition is a formal schema. Both are logic-native. Neither establishes physical or theological truth (rule 10).",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "a2b1da44d4d14c0ac5b2f5151782bbf99a4d724b3d31d592417caa575aaacbe7",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-046-collapse.pill.yaml",
+    "source_pill_sha256": "sha256:0ada7510b519dea9376fdd062b495216aec1800f25f7d2436101bf254ad5e56b",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.258532+00:00"
+  }
+}

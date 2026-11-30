@@ -1,0 +1,733 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "atom-universal/1.0",
+  "title": "Universal Atom API Contract",
+  "description": "Expansive JSON schema for Consilience Atlas atoms. Every block is optional; each atom type only fills the blocks it needs.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "atom"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "atom-universal/1.0"
+    },
+    "atom": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "status",
+        "title",
+        "claim"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "uuid": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "claim",
+            "evidence",
+            "proof",
+            "lean",
+            "bridge",
+            "definition",
+            "registry",
+            "paper_component"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "leanProven",
+            "structurallyMapped",
+            "leanDefined",
+            "empiricallyTestable",
+            "theologicallyIdentified",
+            "open",
+            "teachingLayer"
+          ]
+        },
+        "role": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "claim": {
+          "type": "string"
+        },
+        "commitment": {
+          "type": "string",
+          "enum": [
+            "Canon",
+            "Working",
+            "Deprecated"
+          ]
+        },
+        "register": {
+          "type": "string",
+          "enum": [
+            "canon",
+            "declaration"
+          ]
+        },
+        "claim_block": {
+          "type": "object",
+          "properties": {
+            "proposition_plain": {
+              "type": "string"
+            },
+            "quantifier": {
+              "type": "string",
+              "enum": [
+                "all",
+                "some",
+                "one",
+                "usually",
+                "probably"
+              ]
+            },
+            "modality": {
+              "type": "string",
+              "enum": [
+                "actual",
+                "possible",
+                "necessary",
+                "impossible",
+                "obligatory",
+                "permitted",
+                "forbidden"
+              ]
+            },
+            "claim_species": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "claim_level": {
+              "type": "string",
+              "enum": [
+                "formal",
+                "bridge",
+                "philosophical",
+                "physics",
+                "meta",
+                "editorial",
+                "theological"
+              ]
+            },
+            "defense_class": {
+              "type": "string",
+              "enum": [
+                "ROOT",
+                "AXIOM",
+                "CLOSURE",
+                "DERIVATION",
+                "ADMISSION",
+                "RHETORIC",
+                "UNCLASSIFIED"
+              ]
+            },
+            "framework_lane": {
+              "type": "string",
+              "enum": [
+                "physics",
+                "master_equation",
+                "ten_laws",
+                "trinity",
+                "axioms",
+                "consciousness",
+                "morality",
+                "crown",
+                "story",
+                "meta",
+                "other"
+              ]
+            },
+            "physics_claim_type": {
+              "type": "string",
+              "enum": [
+                "established_physics",
+                "physics_model",
+                "mathematical_formalism",
+                "simulation_runtime",
+                "empirical_prediction",
+                "bridge_mapping",
+                "theological_interpretation",
+                "story_rendering",
+                "not_physics"
+              ]
+            },
+            "falsification_condition": {
+              "type": "string"
+            },
+            "verification_status": {
+              "type": "string"
+            },
+            "dependencies": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "negative_guards": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "evidence_block": {
+          "type": "object",
+          "properties": {
+            "source_type": {
+              "type": "string",
+              "enum": [
+                "academic",
+                "LLM",
+                "wiki",
+                "dataset",
+                "competing_framework"
+              ]
+            },
+            "source_ref": {
+              "type": "string"
+            },
+            "coverage_relation": {
+              "type": "string",
+              "enum": [
+                "establishes",
+                "supports",
+                "partially_supports",
+                "consistent_with",
+                "contextualizes",
+                "qualifies",
+                "contradicts",
+                "partially_contradicts",
+                "is_silent"
+              ]
+            },
+            "covered_components": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "supporting_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "contrary_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "key_sources": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "citation_status": {
+              "type": "string",
+              "enum": [
+                "verified",
+                "unverified",
+                "retracted"
+              ]
+            },
+            "independence_group": {
+              "type": "string"
+            },
+            "replicates": {
+              "type": "boolean"
+            }
+          }
+        },
+        "proof_block": {
+          "type": "object",
+          "properties": {
+            "method": {
+              "type": "string"
+            },
+            "target_claim_id": {
+              "type": "string"
+            },
+            "assumptions": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "receipt": {
+              "type": "string"
+            },
+            "solver": {
+              "type": "string"
+            },
+            "result": {
+              "type": "string"
+            }
+          }
+        },
+        "lean_block": {
+          "type": "object",
+          "properties": {
+            "theorem_name": {
+              "type": "string"
+            },
+            "file_path": {
+              "type": "string"
+            },
+            "line_range": {
+              "type": "string"
+            },
+            "commit_hash": {
+              "type": "string"
+            },
+            "zero_sorry": {
+              "type": "boolean"
+            },
+            "compile_status": {
+              "type": "string",
+              "enum": [
+                "success",
+                "failure",
+                "pending"
+              ]
+            },
+            "axioms_used": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "build_receipt": {
+              "type": "string"
+            }
+          }
+        },
+        "bridge_block": {
+          "type": "object",
+          "properties": {
+            "source_domain": {
+              "type": "string"
+            },
+            "target_domain": {
+              "type": "string"
+            },
+            "bridge_grade": {
+              "type": "string",
+              "enum": [
+                "structural_identity",
+                "structural_isomorphism",
+                "structural_analogy",
+                "metaphorical"
+              ]
+            },
+            "mapping_proof": {
+              "type": "string"
+            },
+            "bidirectional_test": {
+              "type": "string"
+            },
+            "propagates_falsification": {
+              "type": "boolean"
+            }
+          }
+        },
+        "definition_block": {
+          "type": "object",
+          "properties": {
+            "term": {
+              "type": "string"
+            },
+            "distinguishes_from": {
+              "type": "string"
+            },
+            "used_by": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "invariants": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "truth_status": {
+          "type": "object",
+          "properties": {
+            "ontic": {
+              "type": "string",
+              "enum": [
+                "true",
+                "false",
+                "unknown"
+              ]
+            },
+            "epistemic": {
+              "type": "string",
+              "enum": [
+                "unsupported",
+                "some_support",
+                "supported",
+                "strongly_supported",
+                "demonstrated_or_established",
+                "evidence_against",
+                "refuted",
+                "formally_derived",
+                "experimentally_established",
+                "measurement_reported",
+                "observationally_supported",
+                "model_dependent",
+                "contested",
+                "insufficient",
+                "no_evidence"
+              ]
+            }
+          }
+        },
+        "inference": {
+          "type": "object",
+          "properties": {
+            "inference_type": {
+              "type": "string",
+              "enum": [
+                "deductive",
+                "inductive",
+                "abductive",
+                "analogical",
+                "statistical",
+                "causal",
+                "transcendental",
+                "interpretive",
+                "theological"
+              ]
+            },
+            "strength": {
+              "type": "string",
+              "enum": [
+                "demonstrative",
+                "very_strong",
+                "strong",
+                "moderate",
+                "weak",
+                "speculative"
+              ]
+            },
+            "description": {
+              "type": "string"
+            },
+            "known_gaps": {
+              "type": "string"
+            }
+          }
+        },
+        "evidence_contract": {
+          "type": "object",
+          "properties": {
+            "contract": {
+              "type": "string"
+            },
+            "observations": {
+              "type": "string"
+            },
+            "support_assessment": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "identity": {
+      "type": "object",
+      "properties": {
+        "semantic_code": {
+          "type": "string"
+        },
+        "human_label": {
+          "type": "string"
+        },
+        "publication_state": {
+          "type": "string",
+          "enum": [
+            "canon",
+            "draft",
+            "review"
+          ]
+        },
+        "version": {
+          "type": "string"
+        },
+        "source_hash": {
+          "type": "string"
+        },
+        "last_computed": {
+          "type": "string"
+        }
+      }
+    },
+    "nabla": {
+      "type": "object",
+      "properties": {
+        "address": {
+          "type": "string"
+        },
+        "vector": {
+          "type": "object"
+        },
+        "hash": {
+          "type": "string"
+        },
+        "confidence": {
+          "type": "number"
+        }
+      }
+    },
+    "epistemic": {
+      "type": "object",
+      "properties": {
+        "class": {
+          "type": "string",
+          "enum": [
+            "theorem",
+            "definition",
+            "observation",
+            "interpretation",
+            "hypothesis"
+          ]
+        },
+        "class_label": {
+          "type": "string"
+        },
+        "scope_class": {
+          "type": "object",
+          "properties": {
+            "level": {
+              "type": "string",
+              "enum": [
+                "G1",
+                "G2",
+                "G3",
+                "G4"
+              ]
+            },
+            "label": {
+              "type": "string"
+            },
+            "basis": {
+              "type": "string"
+            }
+          }
+        },
+        "derivation_status": {
+          "type": "string"
+        },
+        "external_independence": {
+          "type": "string",
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ]
+        }
+      }
+    },
+    "markers": {
+      "type": "object",
+      "properties": {
+        "home": {
+          "type": "string"
+        },
+        "native": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "bridged": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "lens": {
+      "type": "object",
+      "properties": {
+        "m05": {
+          "type": "string"
+        },
+        "m06": {
+          "type": "string"
+        },
+        "m07": {
+          "type": "string"
+        },
+        "m08": {
+          "type": "string"
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "document_id": {
+          "type": "string"
+        },
+        "spans": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "span_id": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              },
+              "lines": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "dependency_spine": {
+      "type": "object",
+      "properties": {
+        "upstream": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "center": {
+          "type": "object"
+        },
+        "downstream": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "evidence_graph": {
+      "type": "object",
+      "properties": {
+        "nodes": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "kill_conditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "predictions": {
+      "type": "array"
+    },
+    "contradictions": {
+      "type": "array"
+    },
+    "prior_art": {
+      "type": "array"
+    },
+    "receipts": {
+      "type": "object",
+      "properties": {
+        "human": {
+          "type": "object"
+        },
+        "python": {
+          "type": "object"
+        },
+        "api": {
+          "type": "object"
+        },
+        "method_convergence": {
+          "type": "string"
+        }
+      }
+    },
+    "alerts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "level": {
+            "type": "string",
+            "enum": [
+              "warn",
+              "info",
+              "error"
+            ]
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "computed": {
+      "type": "object",
+      "properties": {
+        "standing": {
+          "type": "string"
+        },
+        "grade": {
+          "type": "string"
+        },
+        "dispute": {
+          "type": "string"
+        },
+        "runs": {
+          "type": "number"
+        },
+        "degree": {
+          "type": "string"
+        },
+        "blast_radius": {
+          "type": "number"
+        },
+        "articulation_point": {
+          "type": "boolean"
+        },
+        "dependency_depth": {
+          "type": "number"
+        },
+        "reachability_up": {
+          "type": "number"
+        },
+        "reachability_down": {
+          "type": "number"
+        }
+      }
+    }
+  }
+}

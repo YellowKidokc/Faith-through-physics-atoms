@@ -1,0 +1,12 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "issues": [
+    {
+      "paper_id": "MIM.06.ACTS",
+      "field": "admissible_inputs",
+      "returned": "INFERRED",
+      "status": "SCHEMA_DEVIATION_NEEDS_REVIEW"
+    }
+  ],
+  "qualification": "Successful JSON parsing and expected keys do not establish semantically valid or source-supported assessments."
+}

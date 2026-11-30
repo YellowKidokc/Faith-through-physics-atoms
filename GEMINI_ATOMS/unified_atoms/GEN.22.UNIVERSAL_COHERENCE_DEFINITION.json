@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.22.UNIVERSAL_COHERENCE_DEFINITION",
+  "node_id": "E3.2",
+  "legacy_id": "tp:claim-evidence/99e1c22573181a1e88ed",
+  "title": "Universal Coherence Definition",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Defines 'universal coherence' as a weighted sum C_universal = Σ_i w_i · C_i across scales. It is an AX_SCAFFOLD/equation with stated upstream dependencies A2.2 and D3.1, screened as NO_EXPLICIT_MATH with test route NONE, and explicitly denies independent deductive proof of theological realities; bridges to physics, mathematics, and theology are labeled candidates only and none are admitted.",
+  "story_rendering": "Universal Coherence Definition — formal specification of total cosmic coherence.",
+  "formal_statement": "Scalar aggregation: weighted summation of per-scale coherence quantities into a single C_universal",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "NONE",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "E3.2 defines universal coherence only as an unparameterized weighted sum over undefined scales, functioning as a labeled scaffold and boundary marker, not as evidence of physical instantiation, mental integration, or theological identification.",
+  "kill_condition": "Show total cosmic coherence is not well-defined. Demonstrate coherence is not additive or measurable at cosmic scale.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node gives a bare weighted-sum expression with no state space, no units or dimensions for C_i or w_i, no scale set, no observable, no permissible transformation, and no proposed test. Per the warrant panel the route is NONE and the screening lane is NO_EXPLICIT_MATH, so calling this a native physics operation would violate rule 8.",
+      "operations_count": 0
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The displayed expression is a well-formed finite/provisional weighted-sum schema, so it is valid as a mathematical model of aggregation. The note itself audited it as NO_EXPLICIT_MATH with test route NONE, so no nontrivial mathematical content (convergence, properties, invariance) is established, and no physical instantiation is claimed.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The note uses 'coherence' in a human/intelligibility register ('order, intelligibility, and consistency are maintained in thought and observation') but never defines the term operationally. Equating this register with the formal C_i is done by the note's own framing, not by any linguistic operation; the bridge premise is that 'coherence' in discourse names the same structure as the summed quantity, which the note does not establish.",
+      "operations_count": 0
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no account of experience, attention, access, integration, or any subject. The rhetorical layer mentions 'thought and observation' but supplies no operation, no state space of mental states, and no observable. Mapping it to consciousness would require an external premise and would also risk reducing persons to a scalar (rule 9).",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affective state, valence, arousal, appraisal, or regulation operation appears anywhere in the note. The available scalar is a formal aggregate, and treating it as an affective quantity would be a category error and a rule-9 reduction.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The note makes an explicit dependency and blast-radius claim ('Breaks downstream: 023_P3.1_Coherence-Non-Negativity') that is a logical implication claim and can in principle be checked. It gives no argument or derivation, and the recorded test route is NONE, so the implication is asserted rather than established. Also note that the node's own downstream panel points to D4.1 while the blast-radius line names P3.1, which is an internal inconsistency to audit.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "e4443c0b9d6bac2ed951122a085bd152324bf0169387d05722ac66bb423a9557",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-022-universal-coherence-definition.pill.yaml",
+    "source_pill_sha256": "sha256:345434576dfb17c7a567f98ee45470c73b6438a66ae15295e613157b33d341e0",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.215550+00:00"
+  }
+}

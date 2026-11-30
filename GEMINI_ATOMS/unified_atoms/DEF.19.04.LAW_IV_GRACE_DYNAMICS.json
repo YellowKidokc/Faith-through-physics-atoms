@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.19.04.LAW_IV_GRACE_DYNAMICS",
+  "node_id": "D19.4",
+  "legacy_id": "tp:claim-evidence/b0afe3b4ec3bacc7268f",
+  "title": "Law IV: Grace Dynamics",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "A definition node that posits a scalar 'grace' variable G obeying a linear first-order ODE dG/dt = G_ext - γ_G G + β F C, with a step-gated external source G_ext, positive decay γ_G, and a faith-consciousness feedback term βFC. The node supplies standard ODE existence/uniqueness, asymptotic, Lyapunov stability, and threshold theorems, plus category-theoretic and information-theoretic framings. The mathematical content is valid as a linear ODE model; the identification of G with 'grace', G_ext with 'divine input', F with 'faith', and C with 'consciousness' is a theological/interpretive bridge not established by the node.",
+  "story_rendering": "Law IV: The Grace Dynamics.",
+  "formal_statement": "Stipulation of a linear first-order ODE as the formal definition of 'grace dynamics' — a mathematical modeling choice, not an empirical law.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node defines a mathematical model for how 'grace' might evolve; it does not show that grace is a real dynamical quantity, that G_ext corresponds to divine action, or that F and C are measurable — every step from the equation to theology or psychology is an admitted bridge the node itself says is not admitted.",
+  "kill_condition": "Show grace dynamics are inconsistent. Demonstrate entropy reversal without external operator.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The ODE is a legitimate first-order linear dynamical system and the node itself labels its physical readings as 'Physical Analogies' and 'Like a capacitor...'. No state space with dimension, units, coupling to a physical field, or measurement protocol is given. There is no empirical test proposed, so per rules 8 and 2 this is a formal analogue at best, not a native physics operation.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "Theorems 1–5 are correct statements about a linear scalar ODE with bounded forcing. These are genuine mathematical operations with explicit transformations and invariants. The category-theoretic section is under-specified but the ODE core is sound.",
+      "operations_count": 6
+    },
+    "language": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node does not analyze language, semantics, translation, or syntax. The word 'receptivity' and 'encounter' are ordinary-language descriptors for source functions, not linguistic operations. No operation warranted.",
+      "operations_count": 0
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Treating 'consciousness' as a scalar input to an ODE is itself a bridge claim that requires a philosophical premise (that consciousness admits a scalar 'level' that also functions as an amplifier of grace). Rule 9 forbids reducing persons to a scalar merely because the node uses a scalar. The node offers no theory of what C measures.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "Emotion is not a variable or target in the node. 'Receptivity' is a sigmoid of an unspecified input, not an affective state. No mapping warranted.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The deductions (Theorems 1–5, threshold) are logically valid *given* the premises. The node repeatedly and correctly flags that premises are assumptions, not derived truths. Logic checks implication, not truth of premises — consistent with rule 10. The 'definition' status (AX_SCAFFOLD) means the logical content is a stipulated conditional, not a derived theorem about reality.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "670319158091ba2fd583b7b24c4931a349e1eed9714921e9616d97d64b466793",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-139-law-iv-grace-dynamics.pill.yaml",
+    "source_pill_sha256": "sha256:5c92b58cf5469e706e3ebfebb3a53c75f237986d18a2c14a75a7196e49711c11",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.236127+00:00"
+  }
+}

@@ -1,0 +1,643 @@
+{
+  "@id": "urn:theophysics:codex:rigor-template:sources",
+  "nodeID": "CODEX-TEMPLATE-RIGOR-SOURCES",
+  "nodeType": "audit_template",
+  "name": "Sources evidence and coverage",
+  "status": "draft",
+  "version": "0.1.0",
+  "stage": "review_template",
+  "provenance": {
+    "sourcePath": "D:\\GitHub\\Faith-through-physics-atoms\\CODEX_RIGOR_AND_FOLDER_HEALTH\\01_RIGOR_CARDS\\4_SOURCES.md",
+    "sha256": "7bd3443658ac55582aa71b85300b21fd4a1005d593fa67da23772a7875651864"
+  },
+  "edges": [],
+  "registry_status": "PACKAGE_LOCAL_TEMPLATE_NOT_CANON_ASSIGNED",
+  "canonical_admission": false,
+  "payload": {
+    "category": "SOURCES",
+    "guiding_question": "Which exact source bears on which exact component, and how?",
+    "fields": [
+      {
+        "field_id": "RIGOR.SOURCES.001",
+        "group": "Bibliography and capture",
+        "label": "Central source ID",
+        "question": "Central source ID — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.002",
+        "group": "Bibliography and capture",
+        "label": "Work DOI PMID arXiv or equivalent",
+        "question": "Work DOI PMID arXiv or equivalent — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.003",
+        "group": "Bibliography and capture",
+        "label": "Exact version edition and translation",
+        "question": "Exact version edition and translation — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.004",
+        "group": "Bibliography and capture",
+        "label": "Authors and responsible organization",
+        "question": "Authors and responsible organization — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.005",
+        "group": "Bibliography and capture",
+        "label": "Publication and access dates",
+        "question": "Publication and access dates — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.006",
+        "group": "Bibliography and capture",
+        "label": "Primary research review preprint or commentary",
+        "question": "Primary research review preprint or commentary — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.007",
+        "group": "Bibliography and capture",
+        "label": "Live persistent link",
+        "question": "Live persistent link — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.008",
+        "group": "Bibliography and capture",
+        "label": "Successful archive capture and timestamp",
+        "question": "Successful archive capture and timestamp — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.009",
+        "group": "Bibliography and capture",
+        "label": "Local snapshot and exact-byte hash",
+        "question": "Local snapshot and exact-byte hash — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.010",
+        "group": "Bibliography and capture",
+        "label": "Rights and public-export permission",
+        "question": "Rights and public-export permission — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.011",
+        "group": "Passage and interpretation",
+        "label": "Exact short passage",
+        "question": "Exact short passage — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.012",
+        "group": "Passage and interpretation",
+        "label": "Page section figure table or verse locator",
+        "question": "Page section figure table or verse locator — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.013",
+        "group": "Passage and interpretation",
+        "label": "Original language and translator",
+        "question": "Original language and translator — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.014",
+        "group": "Passage and interpretation",
+        "label": "Context before and after passage",
+        "question": "Context before and after passage — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.015",
+        "group": "Passage and interpretation",
+        "label": "Quote verified against source",
+        "question": "Quote verified against source — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.016",
+        "group": "Passage and interpretation",
+        "label": "OCR checked against scan",
+        "question": "OCR checked against scan — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.017",
+        "group": "Passage and interpretation",
+        "label": "Claim component covered",
+        "question": "Claim component covered — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.018",
+        "group": "Passage and interpretation",
+        "label": "Relation from existing evidence-coverage vocabulary",
+        "question": "Relation from existing evidence-coverage vocabulary — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.019",
+        "group": "Passage and interpretation",
+        "label": "Coverage rubric and denominator",
+        "question": "Coverage rubric and denominator — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.020",
+        "group": "Passage and interpretation",
+        "label": "Unaddressed components",
+        "question": "Unaddressed components — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.021",
+        "group": "Empirical study quality",
+        "label": "Research design",
+        "question": "Research design — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.022",
+        "group": "Empirical study quality",
+        "label": "Population and sampling frame",
+        "question": "Population and sampling frame — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.023",
+        "group": "Empirical study quality",
+        "label": "Sample size and exclusions",
+        "question": "Sample size and exclusions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.024",
+        "group": "Empirical study quality",
+        "label": "Outcome operationalization",
+        "question": "Outcome operationalization — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.025",
+        "group": "Empirical study quality",
+        "label": "Control and comparator",
+        "question": "Control and comparator — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.026",
+        "group": "Empirical study quality",
+        "label": "Effect size and uncertainty",
+        "question": "Effect size and uncertainty — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.027",
+        "group": "Empirical study quality",
+        "label": "Confounding and causal identification",
+        "question": "Confounding and causal identification — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.028",
+        "group": "Empirical study quality",
+        "label": "Measurement validity and reliability",
+        "question": "Measurement validity and reliability — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.029",
+        "group": "Empirical study quality",
+        "label": "Missing data and attrition",
+        "question": "Missing data and attrition — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.030",
+        "group": "Empirical study quality",
+        "label": "Multiplicity and selective reporting",
+        "question": "Multiplicity and selective reporting — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.031",
+        "group": "Evidence synthesis",
+        "label": "Preregistration and amendments",
+        "question": "Preregistration and amendments — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.032",
+        "group": "Evidence synthesis",
+        "label": "Data and code availability",
+        "question": "Data and code availability — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.033",
+        "group": "Evidence synthesis",
+        "label": "Replication and independence",
+        "question": "Replication and independence — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.034",
+        "group": "Evidence synthesis",
+        "label": "Null and opposing results",
+        "question": "Null and opposing results — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.035",
+        "group": "Evidence synthesis",
+        "label": "Systematic search and selection log",
+        "question": "Systematic search and selection log — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.036",
+        "group": "Evidence synthesis",
+        "label": "Publication and survivorship bias",
+        "question": "Publication and survivorship bias — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.037",
+        "group": "Evidence synthesis",
+        "label": "Correction retraction and check date",
+        "question": "Correction retraction and check date — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.038",
+        "group": "Evidence synthesis",
+        "label": "Conflicts of interest and funding",
+        "question": "Conflicts of interest and funding — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.039",
+        "group": "Evidence synthesis",
+        "label": "Heterogeneity and generalizability",
+        "question": "Heterogeneity and generalizability — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.SOURCES.040",
+        "group": "Evidence synthesis",
+        "label": "Smallest claim actually supported",
+        "question": "Smallest claim actually supported — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      }
+    ],
+    "completion_policy": "No blanket completion. Applicability and evidence assessed per field. No universal truth score.",
+    "extensions": [],
+    "assessment_method": [
+      "Declare the claim components before searching, so coverage is measured against a stated target.",
+      "Record search queries, dates, databases and exclusions; include counterevidence rather than collecting only agreements.",
+      "Retrieve the exact version and verify each quoted passage and locator against it.",
+      "Use the existing evidence-coverage relation vocabulary; distinguish consistent-with from establishes.",
+      "For empirical studies, record design, measurement, effect size, uncertainty, bias and independence; cite the actual study rather than its metadata page.",
+      "Synthesize only genuinely comparable evidence and preserve heterogeneity, null results and retraction-check dates."
+    ],
+    "adversarial_checks": [
+      "A source discussing a topic may be silent on the particular claim.",
+      "Citation count is not evidential strength.",
+      "A review and its underlying studies are not independent replications.",
+      "A correction or no-hit retraction lookup requires a dated, scoped interpretation."
+    ],
+    "scoped_metrics": [
+      "Claim components covered / applicable components declared",
+      "Exact quotes verified / quotations used",
+      "Independent replications identified / replication claims reviewed"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "BC.04.THREE_OBSERVERS_REQUIRED",
+  "node_id": "BC4",
+  "legacy_id": "tp:claim-evidence/d43c965f85408ffa6ff3",
+  "title": "Three Observers Required",
+  "node_kind": "boundary",
+  "truth_predicate": "THEOLOGICAL",
+  "summary": "Boundary claim that complete measurement closure requires exactly three observer-operators (N_observers = 3). Supported by a proof sketch (1 fails, 2 leaves residual uncertainty, 3 triangulates, N>3 redundant), plus group-theoretic (SU(2)/SO(3)), complex-number, category-theoretic, Gleason/Kochen-Specker, and modal-logic rationales; explicitly framed as a closure-model inference that may be theologically interpreted, not a standalone proof.",
+  "story_rendering": "Minimal self-referential observation closure requires exactly three distinct observer-states. [PROOF SKETCH REQUIRED: N=2 under-determines the system (no closure); N≥4 reduces to N=3 basis via graph theory. Full proof deferred to Appendix B. This is a structural derivation from self-observation requirements, not arbitrary enumeration.]",
+  "formal_statement": "Boundary stipulation: 'Complete measurement closure requires exactly three observer-operators' - asserted as a closure-model inference (Divine domain), retrospectively illustrated with physics, math, category theory, and modal logic.",
+  "rigor_vector": {
+    "predicate_weight": "AXIOMATIC_THEOLOGICAL",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "BC4 is a labeled boundary claim whose 'exactly three' conclusion depends on equating three formula-terms / three rotation-parameters / a three-person Trinity with three observer-operators; Z3/Lean only checks internal consistency, and the bridge from formal triadicity to physical or theological necessity is not established.",
+  "kill_condition": "Show zero-uncertainty achievable with 1 or 2 observers. Demonstrate N=3 is arbitrary rather than minimum. Show a self-measuring system that doesn't need observer plurality.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "Born rule and Gleason/Kochen-Specker results are real quantum formalism, but the leap from 'three parameters / three terms in P(a)' to 'three physical observer-operators required for closure' is not a physics theorem; it is a proposed model. No state space for the 'observers' themselves, no Hamiltonian dynamics, no observable outputs defining closure are specified.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Gleason and the complex-amplitude identity are genuine mathematics. The 'three operations in a complex number' and 'three components of a category' framing is loose; Gleason's dimension constraint concerns Hilbert-space dimension, not the number of observers.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The wording invites the reader to hear 'three terms' as 'three persons/observers'; no lexical invariant is named and no mapping discipline beyond 'labeled bridge'. This is the bridge premise (theological triadicity supplies the analogy), not a linguistic operation.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Uses Wigner's-friend framing but the actual closure resource is a theological premise (self-resolving Trinity), not a psychological or consciousness theory. No operational definition of 'observer', no evidence about observers being conscious.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node's language of 'relation', 'actualization', 'triangulation' does not describe affect, valenced state, or any psychological process. No emotional operation is defined.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Some modal-logical form is present and Z3/Lean is claimed as a test route, but the note itself says the check only 'tests consistency of the displayed formal conditional under specified premises' and 'does not certify unstated physical or theological bridges'. The case-analysis argument reasons by elimination without a formal definition of closure.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "9371fe87da4f9bccdf66b00ef1847f4f2784e5ed007d8887bc8a911a1a95e71c",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-061-three-observers-required.pill.yaml",
+    "source_pill_sha256": "sha256:12cefda25783ba263fe61f2ebbd679f1f79d1fcc1a678398d28ac1e9597386f8",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.204489+00:00"
+  }
+}

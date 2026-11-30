@@ -43,7 +43,8 @@ def create_paper(source_path: str, source_sha256: str, title: str = "", author: 
         "latest_run": None,
         "extracted": {
             "ckg": {}, "atoms": [], "axiom_nodes": [], "coherence_score": {},
-            "fruits": {}, "lean4": {}, "master_equation": {}, "paper_grader": {}, "stories": {}
+            "fruits": {}, "lean4": {}, "master_equation": {}, "paper_grader": {}, "stories": {},
+            "bridge": []
         },
         "classification": {"type": [], "domain": [], "register": []},
         "canon_status": "candidate",

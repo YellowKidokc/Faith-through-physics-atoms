@@ -1,0 +1,49 @@
+local_id: C001
+existing_claim_ref: null
+plain_line: Not extracted yet.
+statement_technical: null
+raw_statement: null
+source_spans: []
+logical_form:
+  quantifier: null
+  modality: null
+  scope: null
+  time_context: null
+  conditional_premises: []
+  exact_negation: null
+  negation_status: not_assessed
+discovery:
+  referent: null
+  distinctions: []
+  relations: []
+  operations: []
+  constraints: []
+  invariants: []
+  consequences: []
+  open_questions: []
+classification:
+  primary_profile: other_open
+  additional_profiles: []
+  species: []
+  framework_lanes: []
+  domains: []
+  source_labels: []
+  classification_basis: null
+  status: PROPOSED
+terms: []
+profile_details: {}
+burden:
+  truth_conditions: null
+  defeat_conditions: null
+  defeat_kind: not_assessed
+  needed_support: []
+  source_reported_support: []
+  support_gaps: []
+  added_premises: []
+links: []
+review:
+  state: PENDING
+  source_reported_statuses: []
+  what_not_established: []
+  conflicts: []
+extensions: {}

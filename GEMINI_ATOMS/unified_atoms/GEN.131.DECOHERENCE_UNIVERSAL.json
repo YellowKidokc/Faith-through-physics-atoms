@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.131.DECOHERENCE_UNIVERSAL",
+  "node_id": "U2",
+  "legacy_id": "tp:claim-evidence/5027b4e29994e756e293",
+  "title": "Decoherence Universal",
+  "node_kind": "axiom",
+  "truth_predicate": "EMPIRICAL",
+  "summary": "U2 asserts that decoherence is the universal process of coherence loss and is the 'physical basis of the Fall.' The note bundles a genuine, well-developed quantum-decoherence formalism (reduced density matrices, einselection, Lindblad dynamics, decoherence times) with a theological identification asserted verbally ('Decoherence = universal entropy = physical Fall') rather than derived. Mathematics and physics support the decoherence formalism natively; the Fall mapping is an interpretive/theological bridge, not a physical result.",
+  "story_rendering": "Decoherence is the universal process of coherence loss — physical basis of the Fall.",
+  "formal_statement": "Reduced-density-matrix decoherence (partial trace plus off-diagonal decay) with an unproven identification of decoherence with the Fall.",
+  "rigor_vector": {
+    "predicate_weight": "OBSERVED_EMPIRICAL",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "NONE",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "The physics of decoherence is native and testable; the claim that it is the 'physical basis of the Fall' is an interpretive theological bridge, not a physical result, and the '=' signs assert identity without a defined mapping.",
+  "kill_condition": "Show decoherence doesn't correspond to theological Fall. Demonstrate disorder without moral dimension.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "These are textbook open-quantum-systems operations (partial trace, Lindblad/Fermi rates, einselection) with state space, allowed transformations, observables, constraints, and testable scalings explicitly given. This is native physics for the decoherence formalism itself.",
+      "operations_count": 5
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "high",
+      "why": "The math is valid and internally coherent as a formal model (CPTP semigroups, consistent histories). But the note's 'Theorem: Decoherence is Universal' as stated (dimension of environment > system implies diagonalization as t to infinity) is not a rigorous theorem in general: it requires ergodicity/bath assumptions and positivity of decay rates. It is a formal model, not established physics in all cases. Hence formal_analogue, not native_operation.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The '=' signs function as an identification claim, not a term-by-term mapping with a named invariant. The Fall table (Eden/coupling/decoherence/mixed state/error correction) is a structured analogy, not a semantics-preserving translation. So a structural correspondence in the sense of textual alignment, but no linguistic operation is defined.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "No consciousness mechanism (no neural, cognitive, or phenomenal mapping). The note itself labels this a 'metaphysical/theological door,' an interpretive bridge requiring a prior theological premise.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no emotion operation, no affect dynamics, no subject model. The words 'temptation' and 'serpent' appear only in an analogy table about the Fall. Per rules, no operation is manufactured.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "high",
+      "why": "The logical structure is a conditional implication with a proof sketch; it is consistent if premises hold, but the note's own screening says 'A theorem prover cannot establish the empirical premise from prose.' Logic here checks consistency, does not establish truth.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "4d580a914e6118c87cfe2fcdd2f69c6e1db8da8ca888c02a1922ff0d460414ba",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-149-decoherence-universal.pill.yaml",
+    "source_pill_sha256": "sha256:6a971deea919a034a71c29c3cdc5725575cc0554532e037a14ea597df667f3c3",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.306410+00:00"
+  }
+}

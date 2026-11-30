@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.144.QUANTUM_SCALE_COHERENCE",
+  "node_id": "SC-QUANTUM",
+  "legacy_id": "tp:claim-evidence/c3423fdfb52ca7ce1849",
+  "title": "Quantum Scale Coherence",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "A scale-definition node asserting that at quantum scale, coherence equals superposition, entanglement, and interference. It bundles standard quantum-information formalism (density matrices, von Neumann entropy, l1-coherence, concurrence, Lindblad decoherence, C*-algebras, topos approaches) with a proposed chi-field notation (chi_Q) whose physical status is unestablished. The node explicitly admits no bridges and defers empirical warrant to DATA_REQUIRED under EMPIRICAL_OR_PROTOCOL.",
+  "story_rendering": "At quantum scale (10⁻³⁵ to 10⁻¹⁰ m), coherence = superposition, entanglement, interference.",
+  "formal_statement": "Define quantum-scale coherence as a family of information-theoretic measures (density matrix coherences, entanglement, interference visibility) and propose a chi-field notation for cross-scale propagation",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "The node grounds quantum coherence in standard QM formalism with high confidence, but the chi_Q/chi_P field and its cross-scale coarse-graining are unproven formal analogues; no bridge to consciousness, emotion, or theology is admitted here.",
+  "kill_condition": "Show quantum coherence doesn't map to χ-field. Demonstrate phase relationships independent of informational substrate.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "high",
+      "why": "The quantum-information equations (density matrix, Lindblad, visibility, entropy, concurrence) are recognized physics and pass as operations. The chi-field equations chi_Q = |psi|^2 e^{i phi} and its decoherence ODE are not derived from or identified with any measured quantity; they are proposed formal analogues dressed in standard notation. No state space, observable mapping, or test is provided for chi_Q itself, so the node's own chi-claim stays formal_analogue, not native.",
+      "operations_count": 4
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "Each equation listed is a recognized mathematical object in quantum information theory, categorical quantum mechanics, or algebraic QFT; the operations are valid transformations with stated invariants. The chi-field notation chi_Q(x,t) = |psi|^2 e^{i phi} is dimensionally and structurally ambiguous (mixing a modulus-squared probability density with a phase) and should be flagged as an informal composite rather than sanctioned mathematics.",
+      "operations_count": 6
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node's key sentence is a lexical equating of four terms that designate related but formally distinct quantities. This is a semantic/definitional act, not a linguistic operation. Calling it a bridge only because a sentence connects the words would inflate it; the only real content is terminological stipulation.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node lists 'consciousness' only as a downstream item whose bridge 'breaks' if SC-QUANTUM fails. There is no operation, state space, or transformation on conscious states. Per rule 9, we must not reduce consciousness to a scalar or to a chi field. Requires an additional premise (a theory identifying physical coherence with phenomenal unity) before any bridge could exist.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "Nothing in the node defines, measures, or transforms emotional states. The phrase about human experience ('order, intelligibility, and consistency are maintained in thought and observation') is a rhetorical register, not a psychological operation.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The 'Theorem: without coherence QM reduces to classical probability' is a valid and standard implication (dephasing a state yields a classical ensemble); treated here as a logical operation. The Kochen-Specker / topoi notes and the failure of distributivity in the quantum internal language are cited but not worked out; those remain interpretive. Logic establishing the implication does not establish the physical or theological truth of the premises (rule 10).",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "85fe2f4f5a5272796794a56c14df86efa1687ac083c9afbf3b835c6c6bc82f8b",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-175-quantum-scale-coherence.pill.yaml",
+    "source_pill_sha256": "sha256:1583493951c5424aa097783de86917db685811348261c6a98d13f2168ef951e6",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.316093+00:00"
+  }
+}

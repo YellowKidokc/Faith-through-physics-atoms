@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/276dd255c84c578d7e76
+node_id: tp:master-equation/01/ME-EQ-005
+claim_id: tp:ME/ME-EQ-005
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: L = χ(q,t)(1/2·qdot^T·K·qdot) - S·χ(q,t)
+framework_lane:
+  value: master_equation
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Show the equation is ill-typed, contradicts its dependency atoms, or fails the verification/empirical burden declared by its source layer.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: The Lagrangian treats coherence as weighting kinetic structure while entropy supplies the penalty term.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:master-equation/01/ME-EQ-005
+  claim_id: tp:ME/ME-EQ-005
+  source_pill: mothership/pills/master-equation/01_canonical/ME-EQ-005-lowe-coherence-lagrangian.pill.yaml
+  source_pill_sha256: sha256:84aca8d48344db62bd4d33ea2d1c83c8a72a991ac3c4c080424ea406e01c36c3
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: master-equation/01_canonical/ME-EQ-005-lowe-coherence-lagrangian.jsonld
+    sha256: sha256:35929d08c852265b0ea80427a116311139b0fca94053bfc616404d43ffc8a4cb
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/master-equation/01_canonical/ME-EQ-005-lowe-coherence-lagrangian.pill.yaml
+  sha256: sha256:84aca8d48344db62bd4d33ea2d1c83c8a72a991ac3c4c080424ea406e01c36c3
+- kind: original_atom_hash
+  path: master-equation/01_canonical/ME-EQ-005-lowe-coherence-lagrangian.jsonld
+  sha256: sha256:35929d08c852265b0ea80427a116311139b0fca94053bfc616404d43ffc8a4cb
+paper_ids: []
+source_claim_class: mathematical
+source_verification_status: equation-registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

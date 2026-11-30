@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.172.PHI_VIRTUE_CORRELATION_STUDY",
+  "node_id": "PROT18.5",
+  "legacy_id": "tp:claim-evidence/a6c82d0267318e6bae0a",
+  "title": "Phi-Virtue Correlation Study",
+  "node_kind": "protocol",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A pre-registration-style experimental protocol proposing to correlate a Φ proxy (PCI from TMS-EEG, plus spectral coherence) with virtue/coherence indicators, testing H0: ρ(Φ,V)=0 against H1: ρ(Φ,V)>0, with power/ sample-size targets (N≥200), partial correlation against confounds, SEM latent-variable form, Bayesian Bayes factor, cross-cultural invariance, and cross-lagged longitudinal extension. No data are reported; the node is a measurement design plus asserted theological/philosophical framing (God as admitted root).",
+  "story_rendering": "Protocol: Correlate measured Phi with virtue indicators.",
+  "formal_statement": "Correlate a neural-complexity proxy for Φ with a redefined 'virtue/coherence' score and test H1: ρ>0.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "A statistical correlation protocol between a neural-complexity proxy and a coherence-based virtue score does not establish consciousness-morality coupling, IIT identity, theological linkage, or that virtue is negentropy.",
+  "kill_condition": "Run study and show no Φ-virtue correlation. Show virtuous people don't have higher neural integration.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "PCI is a recognized measurable neural observable, so the physics-adjacent measurement operation exists; but the node's claims (Φ↔V, virtue as negentropy) are not physical laws, and no state-space dynamics, Hamiltonian, or physical law is asserted. The thermodynamic 'negentropy' sentence is a labeling heuristic, not a thermodynamic derivation.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "high",
+      "why": "The displayed statistical machinery is standard, correct, and independently verifiable. It is a valid formal model; nothing in it establishes that Φ or V exists or that they covary.",
+      "operations_count": 6
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is a term-by-term mapping (virtue := coherence; Phi := integration) with a named invariant (boundedness / coherence score), but the redefinition changes the ordinary-language sense of 'virtue' from an ethical disposition to a geometric/statistical alignment. No empirical validation of the relabeling.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "IIT is a real theory and Φ is a mathematically defined quantity, but the node does not specify the partitions, the probability distributions, or how Φ 'being high' corresponds to conscious experience. The step from PCI (a perturbational complexity proxy) to IIT-Φ to 'consciousness is intrinsically moral' requires a philosophical premise not present.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node uses no emotion operations. Virtue is treated solely as value-action coherence; affective states, valence, and appraisal dynamics are absent from the definition. Naming a scalar 'virtue' does not constitute an emotion-theoretic operation.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The logical skeleton is coherent: H0/H1 are properly exclusive; falsifiability claim is standard. The category-theoretic framing is under-specified — morphisms, identity, composition, and the commutativity claim are asserted without proof or instantiation.",
+      "operations_count": 3
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "95e4e99c6c1fa7f96c4105dbbb85e09fdd87afaa99e7d3548b73237902edef0c",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-129-phi-virtue-correlation-study.pill.yaml",
+    "source_pill_sha256": "sha256:44038944e037d240e114a613794bd8eac009c14d37854a69785b39e6ed9c8380",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.340183+00:00"
+  }
+}

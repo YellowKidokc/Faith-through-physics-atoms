@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "BC.08.VOLUNTARY_COUPLING",
+  "node_id": "BC8",
+  "legacy_id": "tp:claim-evidence/918c5b849f0f7c5ad0e9",
+  "title": "Voluntary Coupling",
+  "node_kind": "boundary",
+  "truth_predicate": "THEOLOGICAL",
+  "summary": "BC8 is a boundary node asserting that the coupling between an observer and grace must be voluntary (V(Ψ) not determined by prior state), so that forced coupling would violate observer integrity. It presents this as an axiom-level constraint on a Divine-domain framework, with supporting gestures toward agent causation, an idempotent-looking 'voluntary coupling operator' with eigenvalues in [0,1], prisoners'-dilemma game theory, modal logic, category theory, the Conway–Kochen free will theorem, quantum measurement, and retrocausality. None of these are substantiated as native physics; the node is a formal-notation bridge with an explicit admission boundary that it does not establish God from neutral ground.",
+  "story_rendering": "Coupling must be voluntary — free will preserved. V(Ψ) ∈ [0,1].",
+  "formal_statement": "Stipulate a non-determined, agent-supplied coupling coefficient V ∈ [0,1] between grace offer G_offer and observer state Ψ, with V not derivable from prior state.",
+  "rigor_vector": {
+    "predicate_weight": "AXIOMATIC_THEOLOGICAL",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "BC8 sets a framework boundary that grace-observer coupling is voluntary and not forced, using formal notation only as an uninstantiated bridge; it does not establish a physical equation, a quantum-mechanical mechanism, or the existence of the God it admits as root.",
+  "kill_condition": "Show consciousness has no causal power over choices (epiphenomenalism). Demonstrate all decisions are deterministic. Show coupling can be forced (grace irresistible) without contradiction.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node borrows physics vocabulary (Hamiltonian, eigenspace, χ-field, collapse) but supplies no state space, no observable, no units, no measurement protocol, and no scale. The equations are 'notation' by the node's own screening note, and V(Ψ) is stipulated as non-deterministic and agent-caused, which removes them from any standard physical dynamical law. That makes them an interpretive bridge, not a native physics operation.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The eigenvalue and modal-logic pieces are syntactically valid mathematics but are not tied to a defined space, accessibility relation, or category; the functor claim is a programmatic sketch. Treating V̂ as an operator on an unspecified Hilbert space is a formal analogue, not a demonstrated mathematical result, and no theorem about it is proved in the node.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The node's primary content is a stipulative, partly normative definition ('must be voluntary') expressed in ordinary language, with heavy load-bearing on undefined terms (observer integrity, grace, voluntary). Its force is a linguistic/conceptual stipulation inside a framework, so this is an interpretive bridge, not a formal-language result.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node invokes consciousness (Φ > 0, will, consent, ambivalence) but provides no operational definition, no measure, and no experiment. 'Φ' is borrowed IIT vocabulary, unconnected here to a computed value. The consciousness content is a conceptual assertion used to bridge to physics, so interpretive.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Emotion appears only as the word 'ambivalence' and the phrase 'partial opening' mapped onto a scalar. This is a conceptual/interpretive bridge; it must not be read as evidence that affective states are literally scalar eigenvalues.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node states genuinely logical material (modal possibility/necessity, a failure-consequence argument, non-circularity discipline) but the formal content is a valid analogue: the modal claims are asserted, not proved under a specified frame, and the 'what breaks if false' consequences are an informal contrapositive list rather than a derivation. Lean/Z3 are described as checking consistency, which does not establish truth.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "57f0024b2dc77b4714aa10743da33e54ab9df3aebc3143cd92dcc51e11ee1895",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-065-voluntary-coupling.pill.yaml",
+    "source_pill_sha256": "sha256:de255ef732154772a84b1775dae9e16a77e9cf4455f3b05db6a8ca563bafbe6c",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.208821+00:00"
+  }
+}

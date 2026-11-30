@@ -3,6 +3,13 @@
 __pycache__/
 .pytest_cache/
 *.py[cod]
+
+# Local/downloaded development artifacts (not project source)
+linkml-main/
+linkml-main.zip
+mothership/cocoindex.db/
+mothership/cocoindex_feed/
+mothership/cocoindex_inbox/
 _runtime/_private*/
 _runtime/.private*/
 _docs/.fisnote

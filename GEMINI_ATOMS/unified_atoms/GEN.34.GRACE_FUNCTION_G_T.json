@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.34.GRACE_FUNCTION_G_T",
+  "node_id": "E9.1",
+  "legacy_id": "tp:claim-evidence/c31ccf05d1d10a07ed92",
+  "title": "Grace Function G(t)",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Scaffold equation node defining a time-dependent 'grace function' G(t) = G₀·e^(∫r(t')dt')·(1−R(t)), and separately a 2×2 non-unitary idempotent 'grace operator' Ĝ = [[1,1],[0,0]] that maps both basis states |+1⟩ and |−1⟩ onto |+1⟩. The mathematics shown (matrix algebra, SVD, eigenvalues, Kraus/Lindblad form) is internally checkable as linear algebra and channel theory, but physical, psychological, and theological instantiation are all bridges, not results.",
+  "story_rendering": "Ĝ = [[1,0],[1,0]] in {|+1⟩, |-1⟩} basis — the explicit grace operator matrix.",
+  "formal_statement": "Project a two-state moral/soul space onto its |+1⟩ component via an idempotent, non-unitary channel (Ĝ = [[1,1],[0,0]]), with a time-dependent coupling profile G(t).",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "Linear-algebraic and channel-theoretic structure is checkable, but the node does not derive a physical field, a psychological mechanism, or a theological identification; every such reading is a labeled bridge awaiting independent warrant.",
+  "kill_condition": "Show the matrix form leads to contradictions. Demonstrate the Planck analog doesn't fit coherence distribution data. Show an alternative operator satisfies BCs better.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The optical-pumping paragraph and Lindblad/Kraus formalism are legitimate mathematical machinery, and 'non-unitary channel' is a real physics concept — but no state space with physical degrees of freedom, no Hamiltonian, no energy, and no measurable observable is defined. The 'soul' state labels are theological, not physical. This is a model form awaiting instantiation, not a physics claim.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "All displayed computations are ordinary finite-dimensional linear algebra and quantum-channel theory, valid as mathematics regardless of interpretation. What is NOT established mathematically here: no derivation is given for why the time-dependent G(t) equation and the matrix operator Ĝ are the same object; the node asserts both without an explicit identification proof.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node uses theological vocabulary ('grace', 'salvation', 'judgment', 'souls', 'conversion') mapped onto formal symbols, but no linguistic operation (no syntax, semantics, reference, or translation rule) is defined or performed. Calling G(t) a 'function' is ordinary mathematical naming, not a linguistic operation.",
+      "operations_count": 0
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "No phenomenal, access, or functional account of consciousness is specified. The node's own text says A10.1 'Consciousness Substrate' loses 'the grace input' — implying consciousness is downstream and defined elsewhere. Here the state space is two abstract signs |+1⟩/|−1⟩, not a model of a person's experience. Reducing a person to a 2-level qubit is explicitly forbidden by rule 9.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "Nothing in this node operationalizes affect, valence, arousal, or emotion. The only remotely affective language is 'voluntary coupling' V(t) and 'conversion', but neither is given an emotional definition, and no scalar is offered as an emotion measure. Per rule 9, no emotion operation is warranted.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node performs correct conditional reasoning within linear algebra: if X is a 2×2 matrix and satisfies these two conditions, then X is unique. That is a valid implication. The node does NOT establish the truth of its premises (that Ĝ represents grace, that the two basis states correspond to moral states) — logic checks validity, not the soundness of the identification. The Z3/Lean route cited confirms consistency of the formal conditional; it does not certify the theological bridge (the node itself says so).",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "4588331ee61d84cb845b80d5d95ebffe0a78d67fa96eaed4f6d0314660d3082f",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-081-grace-function-g-t.pill.yaml",
+    "source_pill_sha256": "sha256:1cb84cc42e7e1258d87931b575c73e35fdb0d85bbbf3e460e08a4cfede6d5724",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.225281+00:00"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.5.02.PARTICIPATORY_UNIVERSE",
+  "node_id": "A5.2",
+  "legacy_id": "tp:claim-evidence/08b5d5420bac85349ba5",
+  "title": "Participatory Universe",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Framework commitment claiming observers co-create reality through observation, formally encoded as Reality = f(χ, Observer) with no explicit mathematics (NO_EXPLICIT_MATH, test route NONE). Native domain is Ontological; physics, information-theoretic, and theological links are bridge candidates only, none admitted by the companion page.",
+  "story_rendering": "Observers participate in actualizing reality, not merely measuring it.",
+  "formal_statement": "Ontological claim: the universe's state depends on observer participation (Reality = f(χ, Observer)).",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "LEAN4_VERIFIED",
+    "lean_reference": "ParticipationVsAuthority.lean",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "A5.2 asserts a structural dependence of 'Reality' on an unspecified function of χ and an unspecified observer, and does not supply a physical state space, measurable prediction, or admitted bridge from ontology to physics or theology.",
+  "kill_condition": "Show observers have zero causal effect on quantum outcomes. Replicate PEAR with null results. Show GCP correlations are statistical artifacts.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node gestures at quantum measurement (Wheeler, Quantum Eraser, Strong Free Will Theorem) but supplies no state space, Hamiltonian, observable, scale, or test. Physics is invoked rhetorically, not operationally; physical instantiation requires a bridging premise the node does not supply.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The expression is a schematic function signature with undefined domain, codomain, and f. It can serve as a modelling scaffold but is not a math result; Lean/Z3 could check consistency of a formal conditional, not physical or theological truth.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The mapping is a deliberate metaphor (Clockwork → Conversation) with an explicit term substitution and stated invariant (agency preserved), but no linguistic formalism. It is structural at the level of metaphor substitution, not a language operation in a technical sense.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Consciousness is assigned a functional role, but the node reduces the mapping to a philosophical premise ('Axiom of Responsibility') plus a borrowed theorem (Conway–Kochen). No operationalized Φ, no experimental protocol, and personhood is invoked, not modeled.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node does not operationally define emotion, affect, or valence. Emotional language ('dignity', 'responsibility', 'moral significance') appears as normative framing, not as an emotion operation.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node presents a coherent dependency argument with an explicit kill condition and stated necessity relation. This is a valid logical structure to audit, but consistency of the conditional does not establish truth of premises. The node itself flags that no bridge is admitted.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "437ab74a4a0ff673b1ca26e046bc609e60d3e142e78ff4a17f3e818d1f8013fe",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-036-participatory-universe.pill.yaml",
+    "source_pill_sha256": "sha256:54cf41fb94c2132bd26da90119c8b4ee6a8e4ef2b4fef0a05a58b0d48e806960",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.252814+00:00"
+  }
+}

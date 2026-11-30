@@ -1,0 +1,328 @@
+{
+  "status": "PASS_WITH_RECORDED_FINDINGS",
+  "checks_passed": 62,
+  "checks": [
+    "al4.html: heading rendered",
+    "al4.html: zoom opens and Escape closes",
+    "al4.html: mobile page fits",
+    "apy.html: heading rendered",
+    "apy.html: zoom opens and Escape closes",
+    "apy.html: mobile page fits",
+    "az3.html: heading rendered",
+    "az3.html: zoom opens and Escape closes",
+    "az3.html: mobile page fits",
+    "cls.html: heading rendered",
+    "cls.html: zoom opens and Escape closes",
+    "cls.html: mobile page fits",
+    "def.html: heading rendered",
+    "def.html: zoom opens and Escape closes",
+    "def.html: mobile page fits",
+    "evd.html: heading rendered",
+    "evd.html: zoom opens and Escape closes",
+    "evd.html: mobile page fits",
+    "fal.html: heading rendered",
+    "fal.html: zoom opens and Escape closes",
+    "fal.html: mobile page fits",
+    "godroot.html: heading rendered",
+    "godroot.html: zoom opens and Escape closes",
+    "godroot.html: mobile page fits",
+    "index.html: heading rendered",
+    "index.html: code/record toggle works",
+    "index.html: zoom opens and Escape closes",
+    "index.html: mobile page fits",
+    "iso.html: heading rendered",
+    "iso.html: zoom opens and Escape closes",
+    "iso.html: mobile page fits",
+    "kernel.html: heading rendered",
+    "kernel.html: zoom opens and Escape closes",
+    "kernel.html: mobile page fits",
+    "lnk.html: heading rendered",
+    "lnk.html: zoom opens and Escape closes",
+    "lnk.html: mobile page fits",
+    "orb.html: heading rendered",
+    "orb.html: zoom opens and Escape closes",
+    "orb.html: mobile page fits",
+    "paper.html: heading rendered",
+    "paper.html: zoom opens and Escape closes",
+    "prf.html: heading rendered",
+    "prf.html: zoom opens and Escape closes",
+    "prf.html: mobile page fits",
+    "riv.html: heading rendered",
+    "riv.html: zoom opens and Escape closes",
+    "riv.html: mobile page fits",
+    "ver.html: heading rendered",
+    "ver.html: zoom opens and Escape closes",
+    "ver.html: mobile page fits",
+    "godroot: pill panel-01 opens exactly its panel",
+    "godroot: pill panel-02 opens exactly its panel",
+    "godroot: pill panel-03 opens exactly its panel",
+    "godroot: pill panel-04 opens exactly its panel",
+    "godroot: pill panel-05 opens exactly its panel",
+    "godroot: pill panel-06 opens exactly its panel",
+    "godroot: pill panel-07 opens exactly its panel",
+    "godroot: pill panel-08 opens exactly its panel",
+    "godroot: pill panel-09 opens exactly its panel",
+    "godroot: pill panel-10 opens exactly its panel",
+    "godroot: initial-load section hash opens panel"
+  ],
+  "issues": [
+    {
+      "page": "al4.html",
+      "finding": "Zoom clone duplicates IDs while open",
+      "ids": [
+        "rule-two"
+      ]
+    },
+    {
+      "page": "apy.html",
+      "finding": "Zoom clone duplicates IDs while open",
+      "ids": [
+        "rule-two"
+      ]
+    },
+    {
+      "page": "az3.html",
+      "finding": "Zoom clone duplicates IDs while open",
+      "ids": [
+        "rule-two"
+      ]
+    },
+    {
+      "page": "cls.html",
+      "finding": "Zoom clone duplicates IDs while open",
+      "ids": [
+        "rule-two"
+      ]
+    },
+    {
+      "page": "def.html",
+      "finding": "Zoom clone duplicates IDs while open",
+      "ids": [
+        "rule-two"
+      ]
+    },
+    {
+      "page": "evd.html",
+      "finding": "Zoom clone duplicates IDs while open",
+      "ids": [
+        "rule-two"
+      ]
+    },
+    {
+      "page": "fal.html",
+      "finding": "Zoom clone duplicates IDs while open",
+      "ids": [
+        "rule-two"
+      ]
+    },
+    {
+      "page": "godroot.html",
+      "finding": "Zoom clone duplicates IDs while open",
+      "ids": [
+        "body-placeholder"
+      ]
+    },
+    {
+      "page": "index.html",
+      "finding": "Zoom clone duplicates IDs while open",
+      "ids": [
+        "y-01-CLS"
+      ]
+    },
+    {
+      "page": "iso.html",
+      "finding": "Zoom clone duplicates IDs while open",
+      "ids": [
+        "rule-two"
+      ]
+    },
+    {
+      "page": "kernel.html",
+      "finding": "Zoom clone duplicates IDs while open",
+      "ids": [
+        "rule-two"
+      ]
+    },
+    {
+      "page": "lnk.html",
+      "finding": "Zoom clone duplicates IDs while open",
+      "ids": [
+        "rule-two"
+      ]
+    },
+    {
+      "page": "orb.html",
+      "finding": "Zoom clone duplicates IDs while open",
+      "ids": [
+        "rule-two"
+      ]
+    },
+    {
+      "page": "paper.html",
+      "finding": "Zoom clone duplicates IDs while open",
+      "ids": [
+        "rule-two-systems"
+      ]
+    },
+    {
+      "page": "paper.html",
+      "finding": "500px horizontal overflow",
+      "dimensions": {
+        "width": 500,
+        "scroll": 587
+      }
+    },
+    {
+      "page": "prf.html",
+      "finding": "Zoom clone duplicates IDs while open",
+      "ids": [
+        "rule-two"
+      ]
+    },
+    {
+      "page": "riv.html",
+      "finding": "Zoom clone duplicates IDs while open",
+      "ids": [
+        "rule-two"
+      ]
+    },
+    {
+      "page": "ver.html",
+      "finding": "Zoom clone duplicates IDs while open",
+      "ids": [
+        "rule-two"
+      ]
+    },
+    {
+      "page": "godroot.html",
+      "finding": "Same-page hash navigation does not activate target panel",
+      "target": "panel-05"
+    }
+  ],
+  "page_errors": [],
+  "pages": [
+    {
+      "page": "al4.html",
+      "mobile": {
+        "width": 500,
+        "scroll": 500
+      }
+    },
+    {
+      "page": "apy.html",
+      "mobile": {
+        "width": 500,
+        "scroll": 500
+      }
+    },
+    {
+      "page": "az3.html",
+      "mobile": {
+        "width": 500,
+        "scroll": 500
+      }
+    },
+    {
+      "page": "cls.html",
+      "mobile": {
+        "width": 500,
+        "scroll": 500
+      }
+    },
+    {
+      "page": "def.html",
+      "mobile": {
+        "width": 500,
+        "scroll": 500
+      }
+    },
+    {
+      "page": "evd.html",
+      "mobile": {
+        "width": 500,
+        "scroll": 500
+      }
+    },
+    {
+      "page": "fal.html",
+      "mobile": {
+        "width": 500,
+        "scroll": 500
+      }
+    },
+    {
+      "page": "godroot.html",
+      "mobile": {
+        "width": 500,
+        "scroll": 500
+      }
+    },
+    {
+      "page": "index.html",
+      "mobile": {
+        "width": 500,
+        "scroll": 500
+      }
+    },
+    {
+      "page": "iso.html",
+      "mobile": {
+        "width": 500,
+        "scroll": 500
+      }
+    },
+    {
+      "page": "kernel.html",
+      "mobile": {
+        "width": 500,
+        "scroll": 500
+      }
+    },
+    {
+      "page": "lnk.html",
+      "mobile": {
+        "width": 500,
+        "scroll": 500
+      }
+    },
+    {
+      "page": "orb.html",
+      "mobile": {
+        "width": 500,
+        "scroll": 500
+      }
+    },
+    {
+      "page": "paper.html",
+      "mobile": {
+        "width": 500,
+        "scroll": 587
+      }
+    },
+    {
+      "page": "prf.html",
+      "mobile": {
+        "width": 500,
+        "scroll": 500
+      }
+    },
+    {
+      "page": "riv.html",
+      "mobile": {
+        "width": 500,
+        "scroll": 500
+      }
+    },
+    {
+      "page": "ver.html",
+      "mobile": {
+        "width": 500,
+        "scroll": 500
+      }
+    }
+  ],
+  "browser_version": "158.0.4370.33",
+  "source_snapshots_byte_verified": 17,
+  "provider_calls": 0,
+  "scope": "Offline browser behavior and layout; not research validation or hosted-site publication."
+}

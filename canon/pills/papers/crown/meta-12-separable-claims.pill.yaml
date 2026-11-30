@@ -1,0 +1,29 @@
+schema_version: canon-catalog/1.0
+id: tp:paper/crown/meta-12-separable-claims
+paper_id: tp:paper/crown/meta-12-separable-claims
+type: paper_component
+status: SOURCE_PENDING
+title: Meta 12 Separable Claims
+sources:
+- role: claim_extraction
+  path: master-equation/07_paper/crown/meta-12-separable-claims/claims.md
+  sha256: sha256:72055cba6113ecb5d82f4897877a06115808c9aa2222c21dc180a0b65212ac05
+- role: evidence_review
+  path: master-equation/07_paper/crown/meta-12-separable-claims/evidence.md
+  sha256: sha256:2e17c94cc4993721253ecbc9c0f4b054de13ffc981c681afe262920497b37621
+- role: objections
+  path: master-equation/07_paper/crown/meta-12-separable-claims/breaks.md
+  sha256: sha256:afc46e50e96787fa89b369aec38cd3d4fa95c2d878cf95d52e050697de7890a7
+claim_ids: []
+evidence_ids: []
+formal_source_ids: []
+definition_ids: []
+argument_ids: []
+operator_ids: []
+truth_node_ids: []
+proof_obligation_ids: []
+link_rule: A usedByPaper edge requires an exact source span and a reviewed classification; catalog availability alone is not use.
+catalog_ref: canon/pills/index.v1.yaml
+graph_ref: canon/pills/graph.v1.yaml
+available_classifications: canon/pills/classification.v1.yaml
+classification_note: Crown source chapter was absent when these extraction scaffolds were made. No substantive claim or evidence link is inferred from a placeholder.

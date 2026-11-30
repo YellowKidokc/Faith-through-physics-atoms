@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "BC.02.GRACE_EXTERNAL_TO_SYSTEM",
+  "node_id": "BC2",
+  "legacy_id": "tp:claim-evidence/6746b0ba98dec6921389",
+  "title": "Grace External To System",
+  "node_kind": "boundary",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Boundary claim that a closed moral system's coherence cannot increase without external coupling; grace is defined as that external source. Formal devices (Lindblad, entropy, channel capacity, category endomorphisms) are proposed analogues, not established physics or psychology.",
+  "story_rendering": "The system receives external informational input that reduces MORAL entropy specifically (enabling σ̂ sign-flip from -1 to +1). This input, termed \"grace,\" is ontologically distinct from ordinary thermodynamic negentropy — it acts on the moral sign operator rather than merely feeding energy. [Ordinary sunlight feeds thermodynamic negentropy; grace enables moral transformation.]",
+  "formal_statement": "Assert an external-source requirement on coherence recovery",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "Establishes a formal closure boundary for grace within the framework; does not derive God, prove physical instantiation, or measure grace.",
+  "kill_condition": "Show a closed system increasing its own coherence. Demonstrate self-rescue from σ=-1 state. Prove grace is not necessary (works suffice).",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "Equation has state, drive, and decay but no observable, units, or enforceable physical state space; Lindblad analogy is borrowed, not derived.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Derivation rests on an unstated ergodicity premise and an assumed link between C and entropy; only the conditional schema is formalizable.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Notation looks set-theoretic but 'System' and 'External' are never given domains; meaning carried by natural-language theology.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "Node addresses system-level coherence, not phenomenal or access consciousness; no agent or experience operation is defined.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Basin language maps onto affective/relational states only via a theological premise; sigma is a label, not a measured affect variable.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Valid implication schema only if closure and coherence-conservation premises hold; Lean/Z3 check consistency, not truth.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "0fda12e68e19f37756e5d495019561384b0e093815b6817240bcb0136fd3b575",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-059-grace-external-to-system.pill.yaml",
+    "source_pill_sha256": "sha256:445115026f35354fa5ab0b6e4e3bfd806267d8f5bf678141474d8479845a50cc",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.207343+00:00"
+  }
+}

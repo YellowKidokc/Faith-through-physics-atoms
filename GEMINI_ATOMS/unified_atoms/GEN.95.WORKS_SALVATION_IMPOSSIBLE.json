@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.95.WORKS_SALVATION_IMPOSSIBLE",
+  "node_id": "C8.2",
+  "legacy_id": "tp:claim-evidence/b2c77099b26f818ade6a",
+  "title": "Works Salvation Impossible",
+  "node_kind": "theorem",
+  "truth_predicate": "FORMAL",
+  "summary": "A corollary in the Moral domain asserting that no accumulation of self-generated ('works') operations can flip the moral sign from sigma=-1 to sigma=+1. The node supports this via a sign-preserving operator algebra (commutant of sigmahat), closed-system sign conservation, a spectral-gap discontinuity argument, a category-theoretic 'no morphism across sectors' statement, and grace-operator extensions (Lindblad, Klein-Gordon source). Core formal claim rests on an assumed commutation [sigmahat, H_self]=0; it is not derived, and Z3/Lean only tests consistency of the displayed conditional.",
+  "story_rendering": "Works-based salvation is mathematically impossible — cannot lift oneself by one's own hair.",
+  "formal_statement": "Sign-sector closure under the self-operation algebra: [W, sigmahat] = 0 implies no self-flip",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "Within this framework, IF one grants that the moral sign sigmahat commutes with all self-generated work operators H_self, THEN no works-operation can change sign; the node does not prove that premise, does not define grace, and does not establish physical or theological truth of the formal model.",
+  "kill_condition": "Show works CAN flip sign. Demonstrate σ: -1 → +1 through self-effort alone. This would disprove the sign invariance theorem.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "A commutation relation and Lindblad equation are genuine physics tools, but here state space is a two-sector moral sign with no Hamiltonian elements, no energy/time scale, no observable protocol, and an external 'grace' source posited by fiat rather than derived. The mapping models the claim; it does not instantiate it.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "Linear-algebra facts (commutant of diag(1,-1) is diagonal matrices; diagonal operators preserve eigenspaces; eigenvalue gap is 2) are correct and standard. Categorical and topological statements lack sufficient formalization to count as proofs. The core algebraic claim is genuinely a mathematical operation.",
+      "operations_count": 6
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node uses 'sign' both as a literal algebraic eigenvalue (sigma=+/-1) and as a moral/religious category. The mapping holds only at label-substitution level; the invariant is 'no works-operation moves you across the sign boundary.' That is a real mapping of labels, not of underlying worlds.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node's verbs of 'conversion', 'encounter with something other', and 'moral state' implicitly concern a conscious agent, but the node supplies no cognitive state space, no phenomenology, and no mechanism linking a Hilbert-space vector to experience. The additional premise performing the bridge is that conscious agents are faithfully represented by sigma-moral states.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No emotion term appears in the node: no affect, valence, arousal, or motivational quantity. The scalar sigma is a two-valued sign label, not a felt state, and reducing emotional life to sigma=+/-1 would violate the constraint against reducing persons to a scalar.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The conditional chain is a valid modus ponens/subset argument, and the Lean/Z3 target supports only the conditional, not its premises. The step 'w in W implies w is self-operation' is definitional and explicit; the step 'salvation requires sign-flip' is an axiom, not derived.",
+      "operations_count": 3
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "e64b48db6ea0d1c53917c360e2d22c4554987fc547c4b910d44d9cfc584035ff",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-072-works-salvation-impossible.pill.yaml",
+    "source_pill_sha256": "sha256:b0cf573fab644ecb57675cbe3b500e5dd30d969a8fc34f80e7f5fb10a4578968",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.276754+00:00"
+  }
+}

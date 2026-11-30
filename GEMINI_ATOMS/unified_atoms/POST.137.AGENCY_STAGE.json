@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.137.AGENCY_STAGE",
+  "node_id": "P4",
+  "legacy_id": "tp:claim-evidence/820b717e701512a15324",
+  "title": "Agency Stage",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Asserts that coherence implies collapse of potential into actual, which requires agency; frames agency as a selection operator on state spaces, illustrated by quantum projection, choice functions, branching-time modal operators, and game-theoretic equilibrium. The note is an extended-framework stage node, not a derived theorem, and its quantum physics content is presented as illustrative formal analogue rather than demonstrated physical mechanism.",
+  "story_rendering": "Coherence implies collapse of potential → actual, requiring agency.",
+  "formal_statement": "Assert the existence of at least one genuinely free choice function c (i.e., ∃c: c is free) as the ontological ground for coherence-into-actuality.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "P4 establishes only that within this framework's definitions, actuality is modeled as non-unitary selection from potential, and 'agency' names that selection; it does not demonstrate that any physical process, person, or God exercises agency, nor that the formal apparatus (projectors, choice functions, fixed points) instantiates in nature.",
+  "kill_condition": "Show actualization without agency. Demonstrate non-agentive collapse.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The node cites genuine QM formalism (projectors, POVM, Born rule, CHSH, Heisenberg) and correctly notes non-unitarity of collapse, but supplies no state space at physical scale, no apparatus, no observable protocol, and no possible empirical test that distinguishes agential selection from decoherence or spontaneous-collapse models. The 'proof' of Selection Necessity is an inference from non-unitarity to agency—valid only if 'agency' is defined as 'whatever non-unitary selection occurred,' which makes it tautological rather than physical.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The note deploys several *real* mathematical formalisms (projector lattices, choice functions, Scott fixed points, CDT) but never marshals a proof that the mathematical structures force agency. The proofs are local: projection retrieves |k⟩; Scott yields some fixed point. The step to 'agency' is a semantic overlay. The Z3/Lean route tests internal consistency of the displayed conditionals, not their semantic adequacy.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The note has an explicit multi-register architecture (six-layer lens, 'Door' metaphor per layer). This is a genuine structural feature of the text's rhetoric—one claim, six presentations—but it is not a linguistic mechanism like coreference, quantifier scope, or presupposition. 'Structural correspondence' is granted because the six-register partition is explicitly named and invariant (one claim, one warrant). Formal linguist operations (syntax, semantics, pragmatics) are not deployed.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The note explicitly frames the fixed-point self as an interpretive construct ('Self-aware agency exists as fixed point'), and the neuroscience claims are hedged with 'may be.' No reduction is offered; the bridge premise is that formal self-reference = awareness, which is a philosophical commitment, not a demonstration.",
+      "operations_count": 2
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The note mentions 'love becomes mechanical reaction, not free gift' only as a downstream consequence of P4 failing, not as an operation P4 performs. No emotion construct—valence, arousal, appraisal, affect—is defined or transformed. Any mapping would require manufacturing content.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "This node does contain load-bearing logical operations: the Selection Necessity argument is a genuine proof skeleton (modus tollens from non-unitarity). As a logical inference, the step 'non-unitary → selection' is valid only if 'selection' is defined broadly (projection, collapse, decoherence), which the note in fact does at step 6. The 'selection = agency' step is definitional and exposes the load-bearing philosophical premise.",
+      "operations_count": 3
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "1bbe4cc91be46540e44a1b741bc5e2db30056281ec6594ebf3582a9a2073c8f1",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-165-agency-stage.pill.yaml",
+    "source_pill_sha256": "sha256:e37df7ee20ece955a51aa52e2d53f94f10f3fa2f8de78184c246de393d32d3ed",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.310701+00:00"
+  }
+}

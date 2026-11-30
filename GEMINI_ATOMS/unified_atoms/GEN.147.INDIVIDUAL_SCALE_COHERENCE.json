@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.147.INDIVIDUAL_SCALE_COHERENCE",
+  "node_id": "SC-INDIVIDUAL",
+  "legacy_id": "tp:claim-evidence/a761eba4402a1311ac44",
+  "title": "Individual Scale Coherence",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A scale-definition node asserting that at the individual scale, coherence equals personal identity and psychological integration, expressed as chi(individual)=Psi_S=soul=personal identity, and elaborated through information-integration, category-theoretic, dynamical-systems, and thermodynamic analogies. It is labeled FW_EXTENDED/scale_definition, screened as EMPIRICAL_OR_PROTOCOL with test route DATA_REQUIRED, and admits no bridges. The equations are proposed structural encodings, not established physics or psychology.",
+  "story_rendering": "At individual scale, coherence = personal identity, psychological integration, the self.",
+  "formal_statement": "Splits 'individual scale coherence' into a scalar Phi_ind and asserts its equivalence with soul/personal identity under a threshold criterion.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "SC-INDIVIDUAL is a scale-definition that stipulates soul = personal identity = a scalar coherence Phi_ind above an undefined threshold, and provides suggestive mathematical and physical-analogue structure, but proves neither the theological equivalence nor any physical or empirical instantiation.",
+  "kill_condition": "Show personal identity without coherent pattern. Demonstrate the self as illusion (Buddhist position).",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The node supplies equations shaped like physics (autocorrelation, attractor dynamics, free energy) but no state space, no measurable observable, no units, and no proposed test beyond DATA_REQUIRED. Per rule 8 these cannot be native physics.",
+      "operations_count": 4
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Valid-looking mathematical constructions (convolution, cosine, cycle counting, categorical limit, mutual information) are present and mostly well-posed as formal models, but their application to 'soul','personal identity', or 'narrative' is asserted, not derived, and the proofs offered (e.g., the identity-iff-coherence theorem) are informal sketch arguments, not verified derivations.",
+      "operations_count": 6
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node uses language categories (soul, identity, narrative, story) and asserts term-by-term equivalence without a named linguistic invariant; the chained equation is a lexicon stipulation, not a semantic operation.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The claim that identity equals psychological integration over a scalar coherence threshold requires an additional premise equating a measurable coherence with personhood/consciousness. That premise is philosophical, not derived; the node itself admits FW_EXTENDED/scale_definition.",
+      "operations_count": 2
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Affective language ('rigid','chaotic','healthy identity', 'homeostatic self-consistency') is used, but no emotion-specific construct or measure is defined. The mapping is a philosophical reading of thermodynamic and control-theoretic analogies as emotional regulation.",
+      "operations_count": 2
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The logic is checkable as an implication structure, but the 'theorem' in the note is not a proof — it restates its own premises through notation, and the social emergence 'iff' as written is dimensionally inconsistent (chi_social is defined as a weighted average plus interaction terms, so comparison to the unweighted sum requires additional assumptions). Logic can validate the form, not the premises' truth.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "d538c2ab4ec31eb6d7629adfb7857d2ee8206ae6734c2ffadb82e25bc375f8c0",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-178-individual-scale-coherence.pill.yaml",
+    "source_pill_sha256": "sha256:91770bbceb2c955b16bce39d836f085afe47ea602b0200af0c5ec6f4fb8cdccb",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.318201+00:00"
+  }
+}

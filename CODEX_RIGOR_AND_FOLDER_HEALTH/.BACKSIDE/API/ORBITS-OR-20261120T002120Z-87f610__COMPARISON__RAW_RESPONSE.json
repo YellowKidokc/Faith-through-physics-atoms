@@ -1,0 +1,10 @@
+{
+  "id": "gen-1795134630-7ZqMFcvNTRQqqmmouCUO",
+  "error": {
+    "message": "JSON error injected into SSE stream",
+    "code": 502,
+    "metadata": {
+      "error_type": "provider_unavailable"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.170.GRACE_NEGENTROPY_DETECTION",
+  "node_id": "PROT18.3",
+  "legacy_id": "tp:claim-evidence/eb2bb9c4c7a6313c311a",
+  "title": "Grace Negentropy Detection",
+  "node_kind": "protocol",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A detection protocol: measure the shape of a coherence distribution C and decide between a single Gaussian (H0, no grace) and a Gaussian mixture with K>=2 components (H1, grace present), using dip test, BIC, Ashman's D and bimodality coefficient, plus a longitudinal change-point/random-effects variant using a grace indicator G. The statistics are standard; the identification of Gaussian-vs-bimodal with 'no grace / grace present' is an unestablished interpretive bridge.",
+  "story_rendering": "Protocol: Measure coherence distribution shape (bimodal vs. Gaussian).",
+  "formal_statement": "Detect a bimodal vs unimodal coherence distribution and treat bimodality as a grace signature",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node operationalizes a statistical test for distribution shape; it does not measure grace, only a coherence statistic, and treating bimodality as grace requires an unstated theological premise.",
+  "kill_condition": "Measure coherence distribution and show it's unimodal/Gaussian. Show no bimodal signature.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The coherence and spectral estimators are genuine physics/engineering observables, and entropy-deficit is a legitimate thermodynamic quantity. But 'G' is a free additive term with no state space, field, coupling constant, or instrument; the protocol does not specify what physical system carries it. Hence formal analogue, not native physics.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "These are textbook statistical operations (dip test, BIC model selection, mixture EM, mixed models) with standard inputs, outputs, and constraints; the mathematics is valid independent of any theological interpretation.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The term-by-term mapping (Gaussian↔natural variation, bimodal↔grace-receiving population) is explicit and has a named invariant (mode count / population structure), but the mapping is a verbal stipulation; 'grace' gains operational meaning only through the stipulated indicator G.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node is about a statistical distribution of a coherence measure, not about consciousness. Any consciousness claim requires an added premise equating 'coherence' with a state of awareness; the note itself does not state such a premise.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no affective model, no valence/arousal variables, no emotional state space, and no claim about feeling. 'Grace' is treated as a distributional/negentropic input, not an emotion.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "high",
+      "why": "The node's logical content is a consistent hypothesis-testing schema; the 'Proof of Detection Sensitivity' is a power consistency argument, not a proof that grace exists. Lean/Z3 can check the conditional form only.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "47b1e2f5d9dbca47b8b4f3f01fc41c5113b631bac8490b652017bceaa3a69eae",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-127-grace-negentropy-detection.pill.yaml",
+    "source_pill_sha256": "sha256:df3170ce3a72c41024a8ee096e931f0b1e1992d5edb0c7593eb6154f9aaf94d2",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.338870+00:00"
+  }
+}

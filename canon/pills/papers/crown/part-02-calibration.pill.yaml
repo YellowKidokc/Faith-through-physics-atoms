@@ -1,0 +1,29 @@
+schema_version: canon-catalog/1.0
+id: tp:paper/crown/part-02-calibration
+paper_id: tp:paper/crown/part-02-calibration
+type: paper_component
+status: SOURCE_PENDING
+title: Part 02 Calibration
+sources:
+- role: claim_extraction
+  path: master-equation/07_paper/crown/part-02-calibration/claims.md
+  sha256: sha256:d16bb6788406f98abce5914774d2fc485dc6cd9fca49655dafe8e19d61eb7527
+- role: evidence_review
+  path: master-equation/07_paper/crown/part-02-calibration/evidence.md
+  sha256: sha256:fb9d70201f923634c752231582f2576047710d0a70bf659987724fbf220651a0
+- role: objections
+  path: master-equation/07_paper/crown/part-02-calibration/breaks.md
+  sha256: sha256:30ca53f0a2b6194c6d6bf8fadb0440be3d0a8fde4228d3b7fe274a43c33586eb
+claim_ids: []
+evidence_ids: []
+formal_source_ids: []
+definition_ids: []
+argument_ids: []
+operator_ids: []
+truth_node_ids: []
+proof_obligation_ids: []
+link_rule: A usedByPaper edge requires an exact source span and a reviewed classification; catalog availability alone is not use.
+catalog_ref: canon/pills/index.v1.yaml
+graph_ref: canon/pills/graph.v1.yaml
+available_classifications: canon/pills/classification.v1.yaml
+classification_note: Crown source chapter was absent when these extraction scaffolds were made. No substantive claim or evidence link is inferred from a placeholder.

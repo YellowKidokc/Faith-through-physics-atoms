@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/a6d180ddfc05f0760bef",
+  "node_id": "tp:axioms/01/AX-030",
+  "claim_id": "tp:AXIOMS/D4.2",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Compression Ratio Λ[ψ] ≡ K(ψ)/|ψ| (complexity per unit content).",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show compression ratio is meaningless for physical systems. Demonstrate Λ doesn't distinguish structured from random systems.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Compression Ratio Λ[ψ] ≡ K(ψ)/|ψ| (complexity per unit content).",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-030",
+    "claim_id": "tp:AXIOMS/D4.2",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-030-compression-ratio.pill.yaml",
+    "source_pill_sha256": "sha256:e0818a87796cbef1ba134ff5b0cb07cfa3447ca41ced3bc9420a2cdd170bc3f7",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-030-compression-ratio.jsonld",
+      "sha256": "sha256:e663ab2ad702b48bcf99a09f4202ec23148f961b1e5b506ebd0595c5d26788e5"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-030-compression-ratio.pill.yaml",
+      "sha256": "sha256:e0818a87796cbef1ba134ff5b0cb07cfa3447ca41ced3bc9420a2cdd170bc3f7"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-030-compression-ratio.jsonld",
+      "sha256": "sha256:e663ab2ad702b48bcf99a09f4202ec23148f961b1e5b506ebd0595c5d26788e5"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "definition",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

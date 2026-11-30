@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/cacf11a294fe9e8c6d1a
+node_id: tp:axioms/01/AX-001
+claim_id: tp:AXIOMS/A1.1
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: Something exists rather than nothing.
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: 'Show absolute nothingness is coherent and stable. Show that ''nothing'' can be consistently conceived without implicit ''something.'' Note: every attempt to describe nothing presupposes a describer.'
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: Something exists rather than nothing.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-001
+  claim_id: tp:AXIOMS/A1.1
+  source_pill: mothership/pills/axioms/01_canonical/AX-001-existence.pill.yaml
+  source_pill_sha256: sha256:3cb68724f8bd16e1afd530a9c67678f3b1086b77013cecbd61c0dee457e55669
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-001-existence.jsonld
+    sha256: sha256:ea56286767d503163df10174ec7550c178d22f6be24f72d9865112eae1d8fe8a
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-001-existence.pill.yaml
+  sha256: sha256:3cb68724f8bd16e1afd530a9c67678f3b1086b77013cecbd61c0dee457e55669
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-001-existence.jsonld
+  sha256: sha256:ea56286767d503163df10174ec7550c178d22f6be24f72d9865112eae1d8fe8a
+paper_ids: []
+source_claim_class: floor_axiom
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

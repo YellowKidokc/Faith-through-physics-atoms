@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.40.DESTINY_EQUATION",
+  "node_id": "E12.1",
+  "legacy_id": "tp:claim-evidence/7d375b22a11bf85a7731",
+  "title": "Destiny Equation",
+  "node_kind": "other",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A first-order autonomous logistic ODE with sign parameter sigma that drives a coherence variable to Phi_max (sigma=+1) or 0 (sigma=-1); the note supplies genuine dynamical-systems theorems but labels itself AX_SCAFFOLD, so physics/theology bridges remain unadmitted.",
+  "story_rendering": "dΦ/dt = σ·γ·(Φ_max - Φ)·Φ — the Destiny Equation governing individual trajectory.",
+  "formal_statement": "Sign-parameterized logistic flow selecting one of two attractors",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "The mathematics of a sign-switched logistic attractor is sound and testable; the claim that this dynamics governs souls, heaven, and hell is an unadmitted interpretive bridge resting on God as a stipulated root.",
+  "kill_condition": "Show the equation gives wrong asymptotic behavior. Demonstrate real moral trajectories don't follow logistic dynamics. Show γ or σ are not the correct control parameters.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "A Lyapunov/potential formulation is valid mathematics and resembles relaxational dynamics, but no physical system, units, or measurable observable is identified; 'coherence' is not tied to a physical field.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The logistic ODE, fixed-point classification, Lyapunov proofs, exact solutions, and transcritical bifurcation are standard, checkable results in dynamical-systems theory.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The term 'coherence' is reused from integrated information (A3.2, D5.2) and then silently relabeled as a moral-eschatological quantity; the transfer is a stipulated metaphor, not a semantic derivation.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Phi is borrowed from Integrated Information Theory, but IIT's Phi is a measure of a system's causal structure; here it is a scalar moral state, and no subject, report, or access is modeled.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affect, valence, arousal, appraisal, or emotional state variable appears; sigma is a binary moral sign, not a feeling, and the note never models persons as experiencing.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The note states its own logic boundary precisely: formal verification establishes internal consistency and implication, not physical or theological truth of the premises.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "e81cc60ae7f75fe628c370e066bd17ef2ad80b79983f0de9e7498c64dec3cae3",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-097-destiny-equation.pill.yaml",
+    "source_pill_sha256": "sha256:af10f093cf8d28fb83524d0b6f3e5e2db931b31fdc5f0daf4a978d9db81754c8",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.230737+00:00"
+  }
+}

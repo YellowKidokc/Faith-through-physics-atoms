@@ -41,9 +41,9 @@ class CanonEngine:
             return identity.sha256 == expected
 
         def no_divergences(identity: Identity, body_text: str, occurrences: list[Occurrence]) -> bool:
-            # The engine assumes the caller only passes identities that are not
-            # currently divergent; this rule acts as a guard.
-            return True
+            # An identity is divergent when the same term has mapped to a different
+            # body. The store records those challenges on the identity itself.
+            return len(identity.divergences) == 0
 
         def source_cited(identity: Identity, body_text: str, occurrences: list[Occurrence]) -> bool:
             return len(occurrences) > 0 and all(

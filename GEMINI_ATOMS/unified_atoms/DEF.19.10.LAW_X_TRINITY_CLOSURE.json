@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.19.10.LAW_X_TRINITY_CLOSURE",
+  "node_id": "D19.10",
+  "legacy_id": "tp:claim-evidence/de80449139e967ef0a5e",
+  "title": "Law X: Trinity Closure",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "A definition/scaffold node asserting that complete measurement closure requires exactly three perichoretic observer-operators, packing several borrowed mathematical structures (SU(2)/quaternion/Lie algebra, 2-simplex homology, conditional-entropy arguments, category-of-observers claims) into a single theological-formal package. The mathematics is partly valid as an internal algebraic/finite model but is used as if it grounded physics (Born Rule, SU(3) color), information theory, and Trinitarian theology simultaneously. Screening lane ALGEBRAIC_OR_FINITE_MODEL; status AX_SCAFFOLD / definition; native science not established.",
+  "story_rendering": "Law X: Complete measurement closure requires exactly three observer-operators in perichoretic relation.",
+  "formal_statement": "Assert a formal closure identity for a triple of labeled operators and map it — via unspecified bridges — onto the Trinity, Born Rule structure, SU(2), SU(3), quaternions, and measurement theory.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node asserts an abstract three-operator closure and labels it 'Trinity', 'Born Rule', 'SU(2)/SU(3)', and 'perichoresis'; none of those identifications is were derived, and no state space, observer definition, or residual-uncertainty formulation is supplied, so the node is a definitional scaffold plus interpretive bridge, not native physics, mathematics, information theory, or theology.",
+  "kill_condition": "Show N≠3 suffices for closure. Demonstrate measurement completion with fewer observers. Show perichoresis is not required for mutual measurement.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The equations are algebraically well-formed in an abstract setting but no state space, Hamiltonian, density operator, observable, decoherence model, or experimental protocol is supplied. Physics operations require state space, transformation, observable, constraint, scale, and a test; none of these are present, so 'native' is not permitted.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The displayed structures — su(2), quaternions, simplicial homology, non-negativity of conditional entropy — are legitimate mathematical objects whose internal consistency is real and Z3/Lean checkable. But the identification of these structures with 'F,S,H observer-operators' is an arbitrary relabeling; the 'minimality of 3' and 'necessity' claims are asserted, not proved in a way that would survive scrutiny (the category-theoretic and Gödel appeals are figurative, not formal).",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The text repeatedly reuses technical vocabulary (observer, measurement, perichoresis, essence, closure) with meanings that shift between domains. The bridge is philosophical/theological, not semantic identity. An explicit premise (that 'observer-operator' may be identified with 'divine person') does the work; language alone does not carry it.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node implicitly models 'observers' that can measure themselves and each other, but never addresses consciousness as distinct from measurement. The mapping is a philosophical/theological bridge (persons → operators), not a native psychological or consciousness-science operation.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no operations involving affective states, valence, arousal, emotion regulation, or appraisal. Any emotional reading would require inventing content absent from the note.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "There is a genuine term-by-term correspondence between the informal necessity argument's steps (1→2→3→closure) and a finite-chain termination argument, but the identified invariant ('residual uncertainty = 0 iff closed loop of 3') is asserted, not proved. Z3/Lean verifying the displayed formulas only checks satisfiability of the written premises, not that those premises are necessary or the only ones compatible with 'measurement'.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "fa5fafd854d9dfddfc482d9d9fade600edf1e470be8a3b6a0674b52b0ec7edeb",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-145-law-x-trinity-closure.pill.yaml",
+    "source_pill_sha256": "sha256:b9e1d91e179b4892ed2d2a232abf312d228398ac607e6a08e8e0aa5557b1fe4d",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.240798+00:00"
+  }
+}

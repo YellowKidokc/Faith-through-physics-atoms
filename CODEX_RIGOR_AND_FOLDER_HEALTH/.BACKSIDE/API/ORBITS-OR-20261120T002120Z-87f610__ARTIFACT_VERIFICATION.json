@@ -1,0 +1,19 @@
+{
+  "status": "RECORDED_BYTES_MATCH",
+  "completed_calls": 4,
+  "source_checks": [
+    {
+      "paper_id": "MIM.06.ACTS",
+      "live_source_still_matches": true,
+      "snapshot_matches": true
+    },
+    {
+      "paper_id": "MIM.17.REVISE",
+      "live_source_still_matches": true,
+      "snapshot_matches": true
+    }
+  ],
+  "schema_deviation": "D:\\GitHub\\Faith-through-physics-atoms\\CODEX_RIGOR_AND_FOLDER_HEALTH\\.BACKSIDE\\API\\ORBITS-OR-20261120T002120Z-87f610__STRUCTURE_VALIDATION.json",
+  "quote_validation": "54 of 62 quote records need matching review;not source-certified",
+  "no_new_empirical_or_Lean_test": true
+}

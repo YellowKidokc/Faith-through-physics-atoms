@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "TH.12.01.HEAVEN_AS_HIGH_PHI_ATTRACTOR",
+  "node_id": "T12.1",
+  "legacy_id": "tp:claim-evidence/e5d950e1fe5a8dc488fa",
+  "title": "Heaven As High-Phi Attractor",
+  "node_kind": "theorem",
+  "truth_predicate": "DERIVED",
+  "summary": "Defines Heaven as the high-Φ attractor (Φ→Φ_max) under the logistic destiny equation dΦ/dt = σ·γ·(Φ_max − Φ)·Φ, with σ = +1. Claims Φ_max is globally asymptotically stable (Lyapunov V = −log Φ + Φ/Φ_max), the ω-limit of every saved trajectory, a terminal object in a category of soul trajectories, and a constrained entropy maximum. Warrant is a Z3 fragment/countermodel route over a logical/modal claim; no empirical physics instantiation is established.",
+  "story_rendering": "+1 states asymptote to maximal coherence (heaven).",
+  "formal_statement": "stipulate a formal identity Heaven = high-Φ attractor and derive convergence to Φ_max under σ = +1",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "T12.1 is a formal stipulation of an eschatological identification (Heaven = high-Φ attractor) whose mathematics is valid but whose physical and soteriological instantiation is not established; it does not, without the framework premise 'God is admitted root', denote Heaven in any secular sense.",
+  "kill_condition": "Show σ=+1 trajectory doesn't converge. Demonstrate maximal Φ is not achievable. Show heaven concept doesn't map to Φ maximization.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The equation is a valid logistic-type ODE (formally correct given the stated hypotheses), but the note supplies no physical state space, units, measurement procedure, or experiment that would make Φ a physical degree of freedom. Attractor and Lyapunov language is genuine dynamical-systems mathematics applied to a non-physical scalar. Also note the 'thermodynamic analogy' explicitly reverses ordinary thermodynamic directionality (maximum coherence, minimum entropy) and relies on BC6 'infinite energy source', which is not a physical model.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The logistic ODE, its fixed points, convergence, Lyapunov stability certificate, and ω-limit set are standard dynamical-systems operations and are correctly applied formally. However, several mathematical claims are overspecified: the 'terminal object' and 'functorial' claims are asserted without constructing a category (objects/morphisms/functor), and the 'entropy maximum subject to coherence constraints' is asserted without specifying the constraint set or a well-posed optimization problem. Note also the page's own warning: Z3 compilation is consistency, not truth.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The note explicitly says theological connections remain 'explicit bridge candidates' and that the framework 'does not discover God from a neutral secular domain'. The '=' is a stipulated definition within a theological framework, not a linguistic or semantic result. The phrase 'maximal coherence, integration, and communion' is being used to slide between mathematical (coherence), cognitive (integration), and relational (communion) senses — a classic term-usage collapse that belongs to language lens, and must be flagged as an interpretive bridge.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "'Φ' is capitalized like IIT's Φ (integrated information), but the note nowhere invokes IIT's formal definition, conscious-level, or a measure of qualia. 'Beatific vision as continuous observation' borrows consciousness vocabulary from Quantum Zeno rhetoric. This requires the additional theological premise that beatific vision is a real mode of observation by the Logos. Do not treat Φ here as consciousness measure.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No emotional state, valence, affect, or measurement procedure appears in the note. Terms like 'love of God' and 'communion' are theological/relational, not psychological, and are not quantified. Per rule 9, do not reduce persons or affect to a scalar because a scalar appears.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "Logical implication structure is present (conditional derivation, monotone convergence, Lyapunov condition), and the note names Z3_FRAGMENT_OR_COUNTERMODEL as a test route. But the note itself warns that this requires predicates and modal scope made explicit, and says explicitly that automated verification tests consistency only, not truth of premises. The mapping is direct implication-consistency, not proof of the physical or theological bridge. Note rule 10: logic validates implication, not truth of premises.",
+      "operations_count": 3
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "f0fefe5f3746a98a983d74c1779728fff9f784e2fbbeb7fbbd31c87d326a378b",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-098-heaven-as-high-phi-attractor.pill.yaml",
+    "source_pill_sha256": "sha256:88099e5dd2e74b28da53b3bd9e38f963dd614959f5b6511ff0748cf401c94294",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.290469+00:00"
+  }
+}

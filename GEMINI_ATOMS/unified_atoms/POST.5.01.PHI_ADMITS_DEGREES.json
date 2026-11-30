@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.5.01.PHI_ADMITS_DEGREES",
+  "node_id": "P5.1",
+  "legacy_id": "tp:claim-evidence/de93d99af716b69110bf",
+  "title": "Phi Admits Degrees",
+  "node_kind": "other",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Framework-extended property claim in the ontological domain asserting that integrated information Phi takes values in the positive reals, so consciousness is graded rather than binary. The note supplies only the codomain constraint, is screened NO_EXPLICIT_MATH with test route NONE, admits no bridges, and explicitly defers physical instantiation and theological identification.",
+  "story_rendering": "Φ admits degrees: electron≈0, bacterium≈0.1, mouse≈1, human≈10, God→∞.",
+  "formal_statement": "Type Phi as a positive-real graded quantity rather than a binary predicate.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "P5.1 asserts only that Phi's codomain is the positive reals and that consciousness is not treated as binary; it supplies no state space, measure, test, or admitted bridge, so it does not establish that consciousness, physics, or God are graded.",
+  "kill_condition": "Show Φ is binary (conscious or not) rather than continuous. Demonstrate the numerical assignments are arbitrary. Show consciousness doesn't admit degrees.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node is physics-adjacent but supplies no state space, allowed transformation, observable, scale, or test, and route is NONE. Per the physics rule it cannot be native; it is a bridge resting on the further premise that IIT's Phi is physically instantiated, which the note does not establish.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The notation is well-formed as a codomain assertion and continuity serves as a legitimate formal model of gradation, but the ledger classifies the node NO_EXPLICIT_MATH with test route NONE and no definition of Phi, measure space, or proof is supplied, so it is a typing claim rather than a worked operation.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is an explicit term-by-term correspondence between the codomain ℝ⁺ and the move from binary to gradable predication, with a named invariant of monotone ordering, but it is a paraphrase relation rather than a linguistic operation the node performs.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The bridge is IIT's identity claim that Phi measures consciousness. The note lists Physics, Mathematics, Theology and Information Theory as native domains and admits no bridges, so the consciousness claim rides an unstated premise. Per the scalar-reduction rule, graded Phi is treated as a correlate candidate only, never as the person.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node never mentions affect, valence, arousal, or emotion, and treats no psychological state besides consciousness as integration. Populating this lens would manufacture a mapping, which the rules forbid.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Codomain relaxation of a predicate is a legitimate formal move, but the node supplies no bridging axiom linking binary conscious to Phi exceeding a threshold, so the logical status is a schema rather than a completed inference.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "68206068d9a99ec4f386b0a43366df61b09139ac1222a24e2bd662f50dcc9af5",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-040-phi-admits-degrees.pill.yaml",
+    "source_pill_sha256": "sha256:4a9dbc906ad3f1bdb5d848124fe4a584069ccfa377438a148654fe8002311c09",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.253506+00:00"
+  }
+}

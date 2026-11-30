@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/e7418b503fc19525fc0c",
+  "node_id": "tp:master-equation/01/ME-01-050",
+  "claim_id": "tp:ME/ME-01-050",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Chi (total coherence) is a bounded, non-negative, continuous scalar functional on [0,1]^9 with the following properties: (1) multiplicative product structure — not additive, (2) veto property — any single zero factor collapses the product to zero (Lean-verified), (3) C_W wrapper — coherence operator wraps the product, is not a tenth factor, currently treated as identity pending ruling, (4) dimensionless — each register enters as a fraction of its own full capacity, (5) Level 1 is a snapshot (measurement instrument), Level 2 postulates first-order open gradient dynamics over that landscape, (6) the product form is a chosen model (structurally motivated, not uniquely forced), (7) Shannon base layer carries units (bits/s) at Level 0 only — Level 1 ratios are dimensionless, (8) gradient ascent — nabla-chi points toward higher coherence under Euclidean metric on [0,1]^9 (declared), (9) the equation is a measurement instrument — it does not sanctify, and chi is not the salvation variable.",
+  "framework_lane": {
+    "value": "master_equation",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show that any listed property contradicts the canonical document or the Lean-verified results. Show that the product form is uniquely forced rather than chosen. Show that chi functions as a dynamics rather than a measurement at Level 1.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Chi measures how aligned a system is with what is actually true. It multiplies nine necessary channels — if any one is zero, the whole thing collapses. It is a thermometer, not a thermostat: it records where you stand, it does not move you.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:master-equation/01/ME-01-050",
+    "claim_id": "tp:ME/ME-01-050",
+    "source_pill": "mothership/pills/master-equation/01_canonical/ME-01-050-chi-properties.pill.yaml",
+    "source_pill_sha256": "sha256:2175856fbb3f8fe565ad053910540434767183d9f02bc00ce3d67e2d5d07e08c",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "master-equation/01_canonical/ME-01-050-chi-properties.jsonld",
+      "sha256": "sha256:9d232e27f0435d43bb9dd28d07751b63cf6703d3c03f5dfaf07553c859fdd28c"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/master-equation/01_canonical/ME-01-050-chi-properties.pill.yaml",
+      "sha256": "sha256:2175856fbb3f8fe565ad053910540434767183d9f02bc00ce3d67e2d5d07e08c"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "master-equation/01_canonical/ME-01-050-chi-properties.jsonld",
+      "sha256": "sha256:9d232e27f0435d43bb9dd28d07751b63cf6703d3c03f5dfaf07553c859fdd28c"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "mathematical",
+  "source_verification_status": "canon-extracted",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

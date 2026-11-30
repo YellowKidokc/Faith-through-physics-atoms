@@ -1,0 +1,32 @@
+CHAPEL · ORB — Orbits CHAPEL › ORB 
+ORB Orbits 
+CHAPEL · record · feeds strip of the block · page id CHAPEL.ORB 
+The question 
+What is doing what, to what, under what rules — and what is not allowed to change? 
+A plain answer looks like: "Two operators (grace, judgment), three states (damaged, offered, restored), one hard boundary (closed to self-repair), one invariant (the person stays the same person)." 
+What it reads, what it writes 
+Reads The paper + CLS output. 
+Writes Codex's ORBITS template §1–§5: the six slots — Operator · Readout · Boundary · Invariant · Transition · State — the twelve model conditions, the ten spiritual/moral fields (logged as primitive / disclosure / operation / relation / derived predicate), each in the shared envelope, plus bridge premises. Default run: six slots + envelope + bridge premises; the rest switch on per series. 
+Highest grade it can award DRAFT 
+What it cannot do Grade a bridge. It lays out both sides so ISO can. 
+Our format 
+One row per item. Every row carries the shared field envelope, then the station's own fields. 
+Shared envelope (every station) 
+value 
+applicability (applicable / not-applicable / unknown) 
+reason (if not applicable) 
+epistemic status (author-stated / reviewer-inferred / premise / derived / open-question) 
+source refs (id, hash, locator, quote only if verified) 
+missing information 
+ORB fields 
+O Operator — what produces change 
+R Readout — what is observed and can enter evidence 
+B Boundary — where it holds and stops 
+I Invariant — what must stay true through the event 
+T Transition — the typed before/after map 
+S State — pre / post / relational configuration 
++ twelve conditions · ten spiritual fields · directional metadata (optional layers) 
+Flags it can raise 
+EQUIVOCATION_RISK (a term changes type across sections) 
+UNDEFINED_OPERATOR 
+Output file <DOCID>~~<YY>CHAPEL<MMDD>.ORB-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← CLS Claims hub PRF Proof → close ✕ 

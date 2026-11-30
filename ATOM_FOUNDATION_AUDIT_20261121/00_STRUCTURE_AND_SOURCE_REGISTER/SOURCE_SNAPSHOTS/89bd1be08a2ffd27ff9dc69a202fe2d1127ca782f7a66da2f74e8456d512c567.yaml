@@ -1,0 +1,111 @@
+schema_version: atom-universal/1.0
+atom:
+  id: ATOM.DIST.PRF.NEG
+  uuid: 7a19e3c1-b5d4-4e2a-9c8f-1234567890ab
+  type: proof
+  status: leanProven
+  role: Proof (self-defeat)
+  title: Negation test (self-defeat)
+  claim: Uttering “no distinctions exist” distinguishes that proposition from its denial.
+  commitment: Working
+  register: declaration
+  proof_block:
+    method: Z3 SMT-LIB · self-defeat formalization
+    target_claim_id: AX-DIST
+    assumptions:
+    - Assertion requires contrast
+    - Negation is a contrast operator
+    receipt: Z3 2026-10-11 · 18/18 checks
+    solver: Z3
+    result: UNSAT for negation of claim
+  truth_status:
+    ontic: 'true'
+    epistemic: formally_derived
+  inference:
+    inference_type: deductive
+    strength: demonstrative
+    description: The denial of the claim instantiates the very structure it denies.
+    known_gaps: Does not address languages without negation.
+identity:
+  semantic_code: ATOM.DIST.PRF.NEG
+  human_label: Distinction Negation Test
+  publication_state: canon
+  version: '1.0'
+  source_hash: sha256:proof...
+  last_computed: '2026-10-15T21:00:00Z'
+nabla:
+  address: EPI/DISTINCTION/P/LOGIC/R1
+  vector:
+    G: 3
+    M: 2
+    E: 0
+    S: 3
+    T: 0
+    K: 3
+    R: 3
+    Q: 0
+    F: 0
+    C: 2
+  hash: '[G·S][K·R]'
+  confidence: 0.95
+epistemic:
+  class: theorem
+  class_label: Logical theorem
+  scope_class:
+    level: G1
+    label: domain-internal invariant
+    basis: holds in any language with negation
+  derivation_status: formally-derived
+  external_independence: high
+markers:
+  home: EPI
+  native:
+  - EPI
+  - LOG
+  bridged: []
+lens:
+  m05: AX-DIST · distinction precedes description
+  m06: Z3 SMT-LIB · self-defeat formalization
+  m07: performative contradiction not applicable
+  m08: Z3 2026-10-11 · 18/18 checks
+evidence_graph:
+  nodes:
+  - id: PRF-DIST-NEG
+    role: proof
+    title: Negation test (self-defeat)
+  - id: P-DIST
+    role: premise
+    title: Assertion requires contrast
+    edge: grounds
+  - id: AX-DIST
+    role: claim
+    title: Distinction precedes description
+    edge: supports
+  - id: Z3-2026-10-11
+    role: receipt
+    title: Z3 receipt · 18/18 checks
+    edge: verifies
+kill_conditions:
+- Exhibit a coherent language without negation or contrast
+receipts:
+  human:
+    status: COMPLETE
+    result: Admitted
+    timestamp: '2026-10-11'
+  python:
+    status: COMPLETE
+    result: Verified
+    timestamp: '2026-10-11'
+  api:
+    status: COMPLETE
+    result: Verified
+    timestamp: '2026-10-11'
+  method_convergence: 3/3 EXACT
+alerts: []
+computed:
+  blast_radius: 4
+  articulation_point: false
+  dependency_depth: 2
+  reachability_up: 2
+  reachability_down: 6
+  runs: 18

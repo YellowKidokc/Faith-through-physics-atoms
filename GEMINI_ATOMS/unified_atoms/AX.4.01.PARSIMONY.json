@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.4.01.PARSIMONY",
+  "node_id": "A4.1",
+  "legacy_id": "tp:claim-evidence/fad0367a5ededa5d5315",
+  "title": "Parsimony",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Framework commitment that nature prefers simpler descriptions (Occam's razor formalized), supported in the note by Solomonoff prior P(theory) ∝ 2^(-K(theory)), Kolmogorov complexity K(x), MDL, algorithmic probability, Chaitin's Omega, least action, gauge redundancy, and free-energy minimization. The note explicitly labels it FW_EXTENDED / framework_commitment and admits no bridges to canon; the physical and theological readings are proposed interpretive bridges, not established identifications.",
+  "story_rendering": "Nature prefers minimal description.",
+  "formal_statement": "Assert algorithmic/information parsimony (Solomonoff prior plus MDL) as a framework commitment, with interpretive extensions into least-action, gauge, thermodynamic, and chi-field domains",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "Within this framework A4.1 commits to parsimony as a structural principle and may use Kolmogorov complexity, Solomonoff prior, and MDL as native mathematics; it does not establish that nature is ontologically parsimonious, that a Logos/chi-field physically compresses reality, or any theological identification—those remain interpretive bridges awaiting stated premises and tests.",
+  "kill_condition": "Show nature systematically preferring complex over simple descriptions. Demonstrate the action principle fails (paths are NOT extremal).",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The note does contain genuine physics (least action, gauge redundancy, free-energy minimization) as established formalisms, but it uses them to support a metaphysical claim that 'Nature prefers simpler descriptions' including an explicit chi-field compression equation dK/dt = −αχ(t) that has no state space, observable, or test given. Native physics requires state space, allowed transformation, observable, constraints, scale, and a possible test; the chi-field equation supplies none of these, so the lens is an interpretive bridge, not a native operation.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "These are standard, well-defined mathematical objects (Kolmogorov complexity, Solomonoff prior, MDL, universal properties), quoted accurately enough in the note; they are native mathematics. The note's own warning is that Lean/Z3 checks only consistency of the displayed conditional, not physical or theological bridges.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node uses language about 'simplicity' and 'compression' but provides no linguistic operation (no syntax/semantics transformation, no grammar, no parse, no referent-formation rule). Parsimony as stated is an information-theoretic and ontological claim, not a linguistic one.",
+      "operations_count": 0
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node describes simplicity of theories and laws, not a subject of experience; no state space of an agent, no transformation of phenomenal states, no observable. 'Mind' appears theologically (Logos), not as an operation on consciousness.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No emotion term, no affective state, no valence/arousal operator, no scalar that the node reduces persons to or from. The 'efficiency of nature as a lucky break' phrasing is rhetorical, not emotional modelling.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Logic can only enforce implication and consistency; the note itself restricts the test to that scope. Treating the conditional's consistency as evidence for the claim would be overreach, so the mapping is a formal analogue to be audited, not a native logical result about the world.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "8fc85d1c6bcd8d735ad3a6e29dd674ecc7c45b12fa4e4fd6139da8fc912d966d",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-027-parsimony.pill.yaml",
+    "source_pill_sha256": "sha256:eff66bafca4bbc36946c1d2a5167cad7c24932a69d9ed3326efde4c23ea42b10",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.249293+00:00"
+  }
+}

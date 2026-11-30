@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/a9e482f08f6429a975f8",
+  "node_id": "tp:axioms/01/AX-025",
+  "claim_id": "tp:AXIOMS/T3.1",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Macro-coherence (thermodynamic negentropy) C_macro cannot self-increase. Systems require external coherence input to evolve toward higher organization. [Macro-coherence is the coarse-grained measure of order; micro-coherence is conserved but redistributes.]",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show a closed system spontaneously increasing coherence. Demonstrate dC/dt > 0 without external input. This would be equivalent to violating the 2nd Law.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Macro-coherence (thermodynamic negentropy) C_macro cannot self-increase. Systems require external coherence input to evolve toward higher organization. [Macro-coherence is the coarse-grained measure of order; micro-coherence is conserved but redistributes.]",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-025",
+    "claim_id": "tp:AXIOMS/T3.1",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-025-coherence-cannot-self-increase.pill.yaml",
+    "source_pill_sha256": "sha256:1438e6e8898048e946eb02bd0381e5bdce90d313139dc03e1b758d0745db8975",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-025-coherence-cannot-self-increase.jsonld",
+      "sha256": "sha256:4a638d1b2f04cb2f67dae687635320c38eb713304a4cee5223fc4afe0657081d"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-025-coherence-cannot-self-increase.pill.yaml",
+      "sha256": "sha256:1438e6e8898048e946eb02bd0381e5bdce90d313139dc03e1b758d0745db8975"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-025-coherence-cannot-self-increase.jsonld",
+      "sha256": "sha256:4a638d1b2f04cb2f67dae687635320c38eb713304a4cee5223fc4afe0657081d"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "theorem",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.12.02.BIMODAL_OUTCOME",
+  "node_id": "A12.2",
+  "legacy_id": "tp:claim-evidence/7c20f063beccd356d9b1",
+  "title": "Bimodal Outcome",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "A framework-commitment axiom asserting exactly two attractors (integration/heaven at Φ_max and fragmentation/hell at Φ=0), determined by a conserved binary sign σ ∈ {+1,−1}, with the destiny equation Φ̇ = σγΦ(Φ_max−Φ) having exactly two fixed points and, for each σ, exactly one stable one. Formal bimodality follows from the logistic root structure; the physical, psychological, and theological identifications are interpretive bridges, not derived.",
+  "story_rendering": "Sign determines asymptotic fate — no neutral terminus.",
+  "formal_statement": "Bifurcate a scalar coherence state into exactly two sing-selectable stable attractors via a conserved binary sign.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "The ODE's two fixed points are proven; that souls, heaven, hell, grace, and integrated information are these objects is an added interpretive framework commitment, not a derived result.",
+  "kill_condition": "Show a neutral terminus exists (neither heaven nor hell). Demonstrate moral trajectories that reach stable intermediate state. Show trimodal or continuous outcome distribution.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The dynamical-systems mathematics is valid for the displayed ODE, but no state space, units, observable, or measurement protocol for Φ or σ is given; the note itself never demonstrates a physical instantiation.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The fixed-point, stability, and limit statements are legitimate, checkable results for the written ODE; this is real algebra, not analogy.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The note's idiom ('Iron Chain', 'Harvest', 'soul rolls downhill') performs rhetorical bridging; no term-by-term lexical mapping with an invariant is given.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The note explicitly invokes 'maximal consciousness (heaven) vs minimal consciousness (hell)', but the Φ in the equation is a generic coherence scalar; equating it with an integrated-information measure is an added premise.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The note performs no operation on affect, valence, arousal, or appraisal; it is a dynamical/esotericological claim. Emotion words (love, refusal) appear only as theological framing, not as modeled quantities.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "Implication and consistency are legitimate operations here, but the note slips from 'bimodal for this ODE' to 'bimodality is a theorem of dynamical systems' — a modal overreach the logic lens should flag.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "ea453310446af15eac9c4390d422a4faef74fed08641a74682d796a176d493bc",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-094-bimodal-outcome.pill.yaml",
+    "source_pill_sha256": "sha256:0518c838c950c4b9de53ad183ea305ebf0b0a1e88f7cebdd0c673a95134bd8ff",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.289450+00:00"
+  }
+}

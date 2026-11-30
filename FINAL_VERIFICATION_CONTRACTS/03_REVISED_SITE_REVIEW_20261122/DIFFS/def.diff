@@ -1,0 +1,17 @@
+--- previous/def.html
++++ revised/def.html
+@@ -6,7 +6,7 @@
+ A plain answer looks like: "All 14 terms typed; 'coherence' is used two ways in §3 and §5 — flagged." 
+ What it reads, what it writes 
+ Reads ORB term list + the master lexicon + the Math Translation Layer + the kernel's eight types (E P R S D V N K). 
+-Writes One definition per term with its kernel type and lexicon id; conflicts where the paper's use differs from canon; equivocations across sections. 
++Writes One definition per term — the actual definition and the sense in use, not just its type — with kernel type and lexicon id; conflicts where the paper's use differs from canon; equivocations across sections. Definitions are resolved before anything is formalized. 
+ Highest grade it can award DRAFT 
+ What it cannot do Decide which meaning is right. It makes the meanings visible. 
+ Our format 
+@@ -29,4 +29,4 @@
+ TYPE_VALID 
+ EQUIVOCATION_RISK 
+ DOMAIN_CONFLATION (one symbol, several domains, no bridge map) 
+-Output file <DOCID>~~<YY>CHAPEL<MMDD>.DEF-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← FAL Falsification — the door hub ISO Bridge grading → 
++Output file <DOCID>~~<YY>CHAPEL<MMDD>.DEF-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← FAL Falsification — the door hub ISO Bridge grading → close ✕ 

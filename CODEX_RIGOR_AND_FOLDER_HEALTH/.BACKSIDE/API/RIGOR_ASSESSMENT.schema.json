@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Rigor assessment extension \u2014 candidate, not admitted",
+  "type": "object",
+  "required": [
+    "object_id",
+    "source_sha256",
+    "category",
+    "answers",
+    "canonical_admission"
+  ],
+  "properties": {
+    "object_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "category": {
+      "enum": [
+        "CLAIMS",
+        "FOUNDATIONS",
+        "DERIVATIONS",
+        "SOURCES",
+        "FORMAL",
+        "COMPUTATION",
+        "ALTERNATIVES",
+        "BOUNDARIES",
+        "DEPENDENCIES",
+        "CONTRIBUTION"
+      ]
+    },
+    "canonical_admission": {
+      "const": false
+    },
+    "answers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "field_id",
+          "status",
+          "value",
+          "evidence_refs",
+          "applicability",
+          "reviewer",
+          "checked_at"
+        ],
+        "properties": {
+          "field_id": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "NOT_ASSESSED",
+              "SUPPORTED",
+              "CHALLENGED",
+              "INCONCLUSIVE",
+              "BLOCKED",
+              "NOT_APPLICABLE"
+            ]
+          },
+          "value": {},
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "applicability": {
+            "type": "object"
+          },
+          "reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reviewer": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "checked_at": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "TH.16.06.ATHEISM_FAILS_ALL_BCS",
+  "node_id": "T16.6",
+  "legacy_id": "tp:claim-evidence/63b5184547eaa1a7839a",
+  "title": "Atheism Fails All BCs",
+  "node_kind": "theorem",
+  "truth_predicate": "DERIVED",
+  "summary": "A framework-internal theorem claiming that metaphysical atheism (taken to entail naturalism and causal closure) satisfies 0/8 boundary conditions (BC1–BC8). The argument is conditional: it defines atheism as absence of God, defines BCs as requiring transcendent presence, and concludes incompatibility. Physical and quantum-thermodynamic vocabulary (Phi, entropy, collapse, heat death) is used as illustration and schematic formalization, not as established empirical physics. The only audited route is Z3_CONDITIONAL_ONLY under a declared constraint table.",
+  "story_rendering": "Atheism fails BC1-BC8 — most comprehensive BC failure.",
+  "formal_statement": "Conditional inconsistency derivation: define atheism as absence of God, define BCs as requiring transcendent presence, derive 0/8, and seal it as a Z3_CONDITIONAL_ONLY theorem under a declared constraint table.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_CORRESPONDENCE",
+    "bridge_homomorphism_ratio": 0.85,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "T16.6 establishes a framework-internal conditional boundary — that an atheism defined as absence of a transcendent ground scores 0/8 on a BC table built to require presence — and does not establish that any physical, psychological, or theological premise so used is true.",
+  "kill_condition": "Show atheism satisfies any BC. Demonstrate naturalistic explanations for BC requirements. Show BCs are unnecessary.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The note cites genuine physics vocabulary (state vectors, entropy, heat death) but supplies no state space, no dynamical law, no measurable observable, no numerical scale, and no proposed discriminating test for any of them. The quantities (Phi = infinity, I_soul, coherence C) are not physics observables. What is present is a term-level correspondence between named physics concepts and BC requirements, so this is a structural correspondence at best, and a weak one because the invariant is asserted by fiat (e.g., 'coherence C ~ -S'). It is NOT native physics.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The mathematics here is internally valid as a conditional derivation: given the encoded premises, the contradiction and the empty intersection follow. But every load-bearing step is an asserted premise (physical -> finite Phi, coherence C ~ -S, no self from non-integrated matter). The category-theoretic section is not verified as a category. So this is a formal analogue: mathematics validly models the argument's structure, with no physical or psychological instantiation established.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The node's work in the language lens is terminological: it stipulates 'atheism', 'naturalism', 'soul', 'self', 'coherence', and then reads conclusions off those stipulations. Meaning-change is the engine of the argument (absence vs presence), so this is a genuine operation in language — but it is an interpretive bridge because it moves from stipulation to a claim about real positions, and the stipulation does not match the actual diversity of atheist positions.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The note borrows a consciousness theory (integrated information) but puts Phi=infinity outside the theory's domain, and treats 'self = f(brain)' as a definition rather than a claim about conscious subjects. That is a formal analogue, not a native operation of consciousness science. It also does not reduce a person to a scalar in the ordinary cases; the scalar appears only in the idealized bc table — but the reduction risk is real in 'I_person = 0'.",
+      "operations_count": 2
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node argues over BC satisfaction scores, information and logical incompatibility. There is no affective state, no valence/arousal, no appraisal, no emotional operation performed or required. The one place feelings could appear — the sting of 'death is annihilation' — is not analyzed; it is asserted. Adding an emotional operation would be manufacturing.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "Logic is the one lens in which the node natively operates: it poses conditional proofs, derives contradictions, uses modal quantifiers, and is slated for a Z3 consistency check. The operations are genuinely logical. But per rule 10, this establishes implication and consistency only — it does not establish that the premises are physically or theologically true.",
+      "operations_count": 4
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "157cce42c90d2d250ed698b15a03f4cfd7741bebb6bf33d561244800f1949c28",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-119-atheism-fails-all-bcs.pill.yaml",
+    "source_pill_sha256": "sha256:f67128c61c59e0bec1e3435b3969912276f55e0d0ac770234969ed72ccaeca3e",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.300564+00:00"
+  }
+}

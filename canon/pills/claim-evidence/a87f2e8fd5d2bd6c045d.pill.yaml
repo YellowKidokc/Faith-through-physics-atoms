@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/a87f2e8fd5d2bd6c045d
+node_id: tp:master-equation/01/002
+claim_id: tp:ME/L7/C2
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: 'A constraint C restricts a possibility space, yielding a permitted set P. Where |P| > 1, C is exhausted and no further constraint collapses P to a single member without either (a) reducing |P| to 1, in which case no selection occurred and the outcome was determined, or (b) introducing a non-constraint term. Selection — the map P → p_i for |P| > 1 — is therefore not a constraint operation. Candidate selectors reduce to law (fails by (a)), chance (a measure over P is itself a constraint and does not draw), or agent (the residual: a term capable of resolving P without being compelled by C). The operation appears at three scales sharing four invariants: multi-valued permitted set, single actual outcome, agent-requiring resolution, irreversibility with cost. Cosmological actualization, quantum measurement (Law 7), and moral regime selection (W in Laws 1-8) are structurally isomorphic under this description.'
+framework_lane:
+  value: master_equation
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: 'PRIMARY: exhibit selection of one actual from many permitted with no agent and no irreversible cost. SECONDARY: (1) a constraint that collapses a multi-member permitted set without an additional term; (2) a fourth candidate selector that is neither law, chance, nor agent; (3) demonstration that the three scales do not share the four invariants; (4) STRONGEST — demonstration that the permitted set is always single-membered, i.e. full determinism, in which case nothing is ever selected and the argument is vacuous.'
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: 'Rules say what is allowed. They never pick. Building code has never built a house — it only says what a legal house must satisfy. If two outcomes are both allowed, the rules have said everything they can say and both are still standing. Something has to pick one. That picking is not a rule, and adding more rules will never produce it. The same picking shows up three times: one universe out of the many the laws permit, one measurement outcome out of many, one choice out of two open to a person. Each time: many possible, one actual, no going back without paying. The framework already calls that W.'
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:master-equation/01/002
+  claim_id: tp:ME/L7/C2
+  source_pill: mothership/pills/master-equation/01_canonical/ME-01-002-selection-argument.pill.yaml
+  source_pill_sha256: sha256:7b93cdf188551cd4ffc41e7b66ee13626e613febc47ea173652e65511f637d93
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: master-equation/01_canonical/ME-01-002-selection-argument.jsonld
+    sha256: sha256:cfe19c02ed7e07ce1d2f5b7432efb4c94f9f67be1a379485fa4498b0df0f0151
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/master-equation/01_canonical/ME-01-002-selection-argument.pill.yaml
+  sha256: sha256:7b93cdf188551cd4ffc41e7b66ee13626e613febc47ea173652e65511f637d93
+- kind: original_atom_hash
+  path: master-equation/01_canonical/ME-01-002-selection-argument.jsonld
+  sha256: sha256:cfe19c02ed7e07ce1d2f5b7432efb4c94f9f67be1a379485fa4498b0df0f0151
+paper_ids: []
+source_claim_class: theorem
+source_verification_status: informal
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

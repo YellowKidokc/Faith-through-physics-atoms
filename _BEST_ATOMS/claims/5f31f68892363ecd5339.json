@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/5f31f68892363ecd5339",
+  "node_id": "tp:axioms/01/AX-137",
+  "claim_id": "tp:AXIOMS/D19.2",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Law II: The Ten Variables.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show fewer or more variables are needed. Demonstrate one variable is redundant or one is missing.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Law II: The Ten Variables.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-137",
+    "claim_id": "tp:AXIOMS/D19.2",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-137-law-ii-ten-variables.pill.yaml",
+    "source_pill_sha256": "sha256:4b236929a5d03c17c715cd1a2d4597fe1b0ae7a46283142502d24a616c99ee13",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-137-law-ii-ten-variables.jsonld",
+      "sha256": "sha256:8b52895c86571b109a30ee9c575e96351d239c04b507090f2bffb725b5642563"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-137-law-ii-ten-variables.pill.yaml",
+      "sha256": "sha256:4b236929a5d03c17c715cd1a2d4597fe1b0ae7a46283142502d24a616c99ee13"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-137-law-ii-ten-variables.jsonld",
+      "sha256": "sha256:8b52895c86571b109a30ee9c575e96351d239c04b507090f2bffb725b5642563"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "definition",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

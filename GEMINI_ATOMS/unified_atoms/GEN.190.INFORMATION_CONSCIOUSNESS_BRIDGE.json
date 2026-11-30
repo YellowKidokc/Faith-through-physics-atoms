@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.190.INFORMATION_CONSCIOUSNESS_BRIDGE",
+  "node_id": "BRIDGE-INFO-MIND",
+  "legacy_id": "tp:claim-evidence/5885fb227797d7c0f88c",
+  "title": "Information-Consciousness Bridge",
+  "node_kind": "boundary",
+  "truth_predicate": "THEOLOGICAL",
+  "summary": "A bridge node claiming information and consciousness are dual aspects of one chi-field substance, linking A5.1 (information primacy) and D2.1. It surrounds the claim with valid but unlinked formalisms (category duality, Fisher geometry, IIT, Kolmogorov complexity) that are formal analogues or structural correspondences, not established physics or psychology. The node self-labels HY_EVIDENCE/bridge with test route DATA_REQUIRED and no canon admission; its own proof routes through an unargued step 5 ('emergence from X is ultimately X').",
+  "story_rendering": "The Information-Consciousness Bridge: Information and consciousness are not separate substances but two aspects of the same underlying reality. Information is the objective structure; consciousness is the subjective experience of that structure.",
+  "formal_statement": "Assert a dual-aspect identity between information and consciousness via an invalid emergence-elimination step, while surrounding the assertion with valid but unlinked formalisms.",
+  "rigor_vector": {
+    "predicate_weight": "AXIOMATIC_THEOLOGICAL",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node licenses a labeled bridge claim about information-consciousness dual-aspect monism; it does not establish a physical field, a measurable consciousness metric, or canon admission, and its own proof routes through an unargued premise.",
+  "kill_condition": "### DC-1: Functionalist Reduction Success If consciousness can be fully explained as information processing. ### DC-2: Dualist Demonstration If consciousness exists independently of information structures. ### DC-3: Epiphenomenal Information If information exists without any experiential aspect. ### DC-4: Incommensurable Descriptions.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Decoherence is genuine physics, but the leap from 'branch' to 'experiential perspective' is supplied by an unstated panpsychist/chi-field premise. No state space, observable, or test distinguishes experiential from non-experiential branches.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The category-theoretic, Fisher-geometric, IIT, and Kolmogorov constructions are each valid mathematics, but the node juxtaposes rather than links them by a proved derivation to chi or to experience.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The language layer is documentarian—it names and glosses, it does not perform a linguistic operation (no semantics, grammar, or reference-fixing). The bridge metaphor does work the mathematical gloss does not support.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "IIT is invoked but not tested; dual-aspect identity is asserted via a proof whose step 5 is invalid as stated. The conclusion is a philosophical premise held in the framework, not an output of an operation.",
+      "operations_count": 2
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "The node does not define any affect, valence, or emotional operation. 'Experience' and 'feeling' appear only as unnamed properties of the chi-field, not as operations. Manufacturing an emotion operation would be overreading.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "Disjunction elimination is genuine logic; its validity turns on step 5, a substantive metaphysical premise smuggled in as self-evident. The information algebra is valid on its premises, but those premises are the conclusion.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "1b9197fc591ae2f72cd7557aeb83a909746d397e2f88fd5f84ea413c532fa135",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-173-bridge-info-mind-information-consciousness-bridge.pill.yaml",
+    "source_pill_sha256": "sha256:e34ed3dd785cf0b77fa9b425944f371fc906207c33cabdabb1012b473730a281",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.358104+00:00"
+  }
+}

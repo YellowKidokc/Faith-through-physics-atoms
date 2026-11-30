@@ -1,0 +1,29 @@
+schema_version: canon-catalog/1.0
+id: tp:paper/crown/part-07-counterfeits
+paper_id: tp:paper/crown/part-07-counterfeits
+type: paper_component
+status: SOURCE_PENDING
+title: Part 07 Counterfeits
+sources:
+- role: claim_extraction
+  path: master-equation/07_paper/crown/part-07-counterfeits/claims.md
+  sha256: sha256:2b45319a65506956bdf0657d6bc460489a138fa9fad1957b4b91ae4de64eb2e7
+- role: evidence_review
+  path: master-equation/07_paper/crown/part-07-counterfeits/evidence.md
+  sha256: sha256:2f0ccb7ed7a8e5423fc8f945b66838fd74da9c687260be07a30593b755ad8c83
+- role: objections
+  path: master-equation/07_paper/crown/part-07-counterfeits/breaks.md
+  sha256: sha256:adfa7c9a94289b836c1d58a798ab16c6b719807baaa93ee0d6c7992f74de340c
+claim_ids: []
+evidence_ids: []
+formal_source_ids: []
+definition_ids: []
+argument_ids: []
+operator_ids: []
+truth_node_ids: []
+proof_obligation_ids: []
+link_rule: A usedByPaper edge requires an exact source span and a reviewed classification; catalog availability alone is not use.
+catalog_ref: canon/pills/index.v1.yaml
+graph_ref: canon/pills/graph.v1.yaml
+available_classifications: canon/pills/classification.v1.yaml
+classification_note: Crown source chapter was absent when these extraction scaffolds were made. No substantive claim or evidence link is inferred from a placeholder.

@@ -1,0 +1,29 @@
+schema_version: canon-catalog/1.0
+id: tp:paper/crown/part-04-capture-stack
+paper_id: tp:paper/crown/part-04-capture-stack
+type: paper_component
+status: SOURCE_PENDING
+title: Part 04 Capture Stack
+sources:
+- role: claim_extraction
+  path: master-equation/07_paper/crown/part-04-capture-stack/claims.md
+  sha256: sha256:4d2e12ef48ce800f5cb844200c6bf1fc328fb7bebc8061074cb90dff3e965485
+- role: evidence_review
+  path: master-equation/07_paper/crown/part-04-capture-stack/evidence.md
+  sha256: sha256:94bbc4d3f1c86233ad9d28749437953cf4689ec6ac136a77575297b1ddbea582
+- role: objections
+  path: master-equation/07_paper/crown/part-04-capture-stack/breaks.md
+  sha256: sha256:ecdfcaf78221eb57776f99332efa765ba6d727dbf16c3f6efa5fcf96871ba41d
+claim_ids: []
+evidence_ids: []
+formal_source_ids: []
+definition_ids: []
+argument_ids: []
+operator_ids: []
+truth_node_ids: []
+proof_obligation_ids: []
+link_rule: A usedByPaper edge requires an exact source span and a reviewed classification; catalog availability alone is not use.
+catalog_ref: canon/pills/index.v1.yaml
+graph_ref: canon/pills/graph.v1.yaml
+available_classifications: canon/pills/classification.v1.yaml
+classification_note: Crown source chapter was absent when these extraction scaffolds were made. No substantive claim or evidence link is inferred from a placeholder.

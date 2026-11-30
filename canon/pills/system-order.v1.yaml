@@ -1,0 +1,57 @@
+schema_version: atom-system-order/1.0
+status: CANDIDATE_DESIGN_NOT_CANON_ADMISSION
+source_of_truth:
+  authored_atoms: JSON-LD or JSON
+  authored_relationships: canon/pills/paper-connections.v1.yaml
+  generated_views:
+    - YAML pills
+    - canon/pills/index.v1.yaml
+    - canon/pills/graph.v1.yaml
+    - canon/pills/mind-map.v1.yaml
+  rule: Edit the authored record and regenerate the view; do not treat a rendered pill as independent evidence.
+identity:
+  paper_id: Permanent anchor for a paper and its reviewed relationships.
+  node_id: Permanent semantic identity for one concept or claim.
+  record_id: Identity for one physical source record, including historical examples and duplicates.
+build_order:
+  - step: 1
+    name: source_and_identity
+    outcome: Preserve original source path, SHA-256, exact span, author or origin, and stable ID.
+  - step: 2
+    name: classify_object
+    outcome: Distinguish claim, argument, evidence, proof obligation, formal receipt, definition, operator, truth node, scientific concept, paper, and publication view.
+  - step: 3
+    name: state_claim_and_burden
+    outcome: Record proposition, domain, assumptions, dependencies, defeat condition, and current review status.
+  - step: 4
+    name: attach_support_and_attack
+    outcome: Link evidence, objections, counterexamples, predictions, results, and proofs with their own source and scope.
+  - step: 5
+    name: anchor_paper
+    outcome: Use paper_id to record which nodes the paper actually uses, with reviewed source spans.
+  - step: 6
+    name: derive_views
+    outcome: Generate YAML pills, mind map, API indexes, and HTML from authored records.
+  - step: 7
+    name: review_and_admission
+    outcome: Require a named human ruling before canon admission; a scanner, parser, renderer, or Lean build cannot make that ruling.
+science_scan:
+  registry: canon/science/registry.v1.json
+  output: canon/science/candidates.v1.json
+  lexical_match: discovery_only
+  source_label_hypothesis: source_description_only
+  scientific_standing: requires_primary_source_review
+  categories:
+    - established
+    - active_research
+    - contested
+    - speculative
+    - discredited
+    - historical
+    - unreviewed
+guardrails:
+  - Keep a standard named theory separate from a framework modification of it.
+  - A mathematical derivation proves only its stated conclusion from its assumptions.
+  - Empirical evidence, historical evidence, structural analogy, and theological interpretation retain separate statuses.
+  - Public formats are reach variants, not new knowledge types.
+  - Audience profiles are reusable configuration, not truth claims.

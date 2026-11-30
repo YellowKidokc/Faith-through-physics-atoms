@@ -1,0 +1,32 @@
+CHAPEL · PRF — Proof CHAPEL › PRF 
+PRF Proof 
+CHAPEL · record · feeds section 03 of the block · page id CHAPEL.PRF 
+The question 
+Show me your work. 
+A plain answer looks like: "Start with A. A gives B because of this rule. B gives C. Step 4 is the one that needs the extra premise." 
+What it reads, what it writes 
+Reads CLS claims marked conclusion + the paper's derivation text. 
+Writes For each derived claim: the numbered chain of steps, the rule invoked at each step, the premise ids used, and the single weakest link with what breaks downstream if it fails. 
+Highest grade it can award DRAFT 
+What it cannot do Replace Lean. PRF says what the argument is; A-L4 says whether a machine accepts it. 
+Our format 
+One row per item. Every row carries the shared field envelope, then the station's own fields. 
+Shared envelope (every station) 
+value 
+applicability (applicable / not-applicable / unknown) 
+reason (if not applicable) 
+epistemic status (author-stated / reviewer-inferred / premise / derived / open-question) 
+source refs (id, hash, locator, quote only if verified) 
+missing information 
+PRF fields 
+conclusion claim id 
+steps (numbered) 
+rule at each step 
+premises used (claim ids) 
+weakest link 
+downstream if it fails 
+route this derivation actually earns 
+Flags it can raise 
+MISSING_DERIVATION 
+FALSE_PROOF_INHERITANCE (theorem because an earlier 'theorem' was interpretive) 
+Output file <DOCID>~~<YY>CHAPEL<MMDD>.PRF-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← ORB Orbits hub EVD Evidence → close ✕ 

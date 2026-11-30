@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.10.01.SOUL_FIELD_PSI_S",
+  "node_id": "D10.1",
+  "legacy_id": "tp:claim-evidence/524c03a5eed1c2a8e148",
+  "title": "Soul Field Psi_S",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "A scaffold definition introducing a complex-valued 'soul field' Ψ_S on a manifold, given Klein-Gordon dynamics, a Noether soul-number charge, a χ-field superposition, an IIT-style Φ criterion, a moral-sector tensor factor, and a coupling Hamiltonian to a neural field. It is a formal/conceptual boundary statement, not an empirical or native physical result; every physical and psychological reading requires a bridge.",
+  "story_rendering": "Soul Field Ψ_S ≡ real scalar field carrying individual consciousness.",
+  "formal_statement": "Stipulate a complex scalar field as the formal bearer of individual consciousness and its conserved 'soul number'.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D10.1 may type a field and label a conserved charge; it does not show that any soul field exists, that Φ measures consciousness, or that souls are physical objects.",
+  "kill_condition": "Detect the soul field directly. Show no scalar field couples to consciousness. Demonstrate consciousness is fully explained by neural activity without additional field.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The equations are standard QFT forms (Klein-Gordon, Noether charge, coupling Hamiltonian), so they are valid mathematical models, but no state space is specified for Φ_neural, no value or bound for m_S or g_SB, no observable is defined, and no empirical test is proposed. Also the node is internally split between real-valued and complex-valued Ψ_S.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "These are genuine, standard mathematical constructions (field typing, tensor products, Fock-space number operator) and they type-check as mathematics; correctness of interpretation is a separate bridge claim, as the node's own screening note states.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node does real terminological work — it fixes a symbol and stipulates its referent — and it explicitly relabels metaphor as amplitude, but the term-by-term mapping to 'soul' and 'presence' is asserted, so the correspondence is to a stipulated invariant (definitional use) rather than to established usage.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node borrows the name 'Φ' and the threshold idea from IIT, but the integral is not IIT's integrated-information measure (no causal repertoire, no minimum-information partition), so the bridge requires the additional premise that a field integral of this form tracks consciousness; that premise is not supplied.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "medium",
+      "why": "The node contains no affective states, valence variables, appraisal dynamics, or emotional observables. 'Moral sign σ' is a two-dimensional label (±1) in a tensor factor, not an emotion; mapping it to affect would require an extra premise the node does not state.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Logic here does legitimate work (dependency propagation and the typecheck/truth distinction), but it establishes consistency and implication only — it never establishes that the premises or bridges are true. Also two mutually incompatible formal definitions of Ψ_S (real-valued in ℝ⁴ vs complex-valued on M) coexist, which is a live consistency issue.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "cd08c5201700a5e5d7a5b1eaa1595f806ad5d02a7ada9265ca43098fa6188995",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-084-soul-field-psi-s.pill.yaml",
+    "source_pill_sha256": "sha256:77ed48e08f4b36b14d83d5ff7833a07a643d231aa29474ff7359d327b2275cf8",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.226798+00:00"
+  }
+}

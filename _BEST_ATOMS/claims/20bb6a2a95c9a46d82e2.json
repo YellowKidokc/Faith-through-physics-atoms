@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/20bb6a2a95c9a46d82e2",
+  "node_id": "tp:axioms/01/AX-140",
+  "claim_id": "tp:AXIOMS/D19.5",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Law V: Every continuous symmetry of χ generates a conserved quantity.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show Noether's theorem fails for χ-field. Demonstrate χ symmetries don't generate conservation laws.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Law V: Every continuous symmetry of χ generates a conserved quantity.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-140",
+    "claim_id": "tp:AXIOMS/D19.5",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-140-law-v-conservation-symmetry.pill.yaml",
+    "source_pill_sha256": "sha256:1ef9aac06d2babf544bc3491dfe933e3d89d1cb9af18580941258032ebc1274e",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-140-law-v-conservation-symmetry.jsonld",
+      "sha256": "sha256:3e6b29cebd08f44344ef87a96bc319fdbd4a2e83cb3316899c49bdc15e3d3139"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-140-law-v-conservation-symmetry.pill.yaml",
+      "sha256": "sha256:1ef9aac06d2babf544bc3491dfe933e3d89d1cb9af18580941258032ebc1274e"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-140-law-v-conservation-symmetry.jsonld",
+      "sha256": "sha256:3e6b29cebd08f44344ef87a96bc319fdbd4a2e83cb3316899c49bdc15e3d3139"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "definition",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

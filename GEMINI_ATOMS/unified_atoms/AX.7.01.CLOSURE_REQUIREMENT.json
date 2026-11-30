@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.7.01.CLOSURE_REQUIREMENT",
+  "node_id": "A7.1",
+  "legacy_id": "tp:claim-evidence/1f403a63bb00b8129f03",
+  "title": "Closure Requirement",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A framework-commitment axiom asserting that a physical theory is underdetermined without boundary conditions, formalized only as the schematic conditional 'Theory + BCs → unique solution'; it explicitly disclaims independent derivation of theological conclusions and its screening lane is NO_EXPLICIT_MATH with test route NONE.",
+  "story_rendering": "Complete theory must satisfy boundary conditions.",
+  "formal_statement": "Assert that a physical theory is underdetermined without boundary conditions, schematically: Theory + BCs → unique solution",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node licenses only the conditional that uniqueness requires closure conditions; it does not establish that such conditions exist for our universe, that they are optimized for consciousness, or that they are identical to theological laws.",
+  "kill_condition": "Show a complete theory without boundary conditions. Demonstrate Hawking's no-boundary proposal eliminates the need for BCs. Show the 8 BC system is overconstrained or underconstrained.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The claim 'theory + boundary conditions yields uniqueness' is a genuine, standard statement in mathematical physics (well-posedness / initial-boundary value problems), but the node supplies no state space, no equation, no observable, and no test; it names the schema, not an instantiated physical model.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "high",
+      "why": "The arrow is a valid schematic of well-posedness but is stated at the level of a slogan: it is a legitimate mathematical shape without a specified equation, space, or proof, so it cannot be certified as a derived result.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node explicitly maps BCs onto 'Syntax Rules' and the universe onto a 'Coherent Text'; this is a term-by-term correspondence with a named invariant (every parameter bound), but it is an analogy of description, not a linguistic mechanism.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The bridge depends on an unstated premise: that constraints which make physics determinate are the same constraints required for consciousness. The node names Φ but does not compute, define, or test it.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affect, valence, arousal, appraisal, or emotional process appears in the node; 'meaning' and 'guardrail for the story of life' are narrative registers, not emotion operations, and must not be converted into a scalar or state variable.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The formal conditional is a legitimate implication schema and the node is admirably explicit that verification tests consistency only; but the antecedent (that a sufficient B exists) is asserted, not derived, so logic yields a conditional, not the claim.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "ce837f0e0d2b4e6277c20c75788b0e703eaded09a26019d25d31f0367c635524",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-056-closure-requirement.pill.yaml",
+    "source_pill_sha256": "sha256:0c4a3d5f1baf7eebef1f51826b28e9f190f7a98a1ff9f270ec67c6c4de5f86a0",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.265997+00:00"
+  }
+}

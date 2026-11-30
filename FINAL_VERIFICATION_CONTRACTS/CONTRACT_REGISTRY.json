@@ -1,0 +1,43 @@
+{
+  "schema_version": "final-verification-contract-registry/1-proposal",
+  "designated_by": "David Lowe",
+  "designation_date": "2026-11-22",
+  "purpose": "Single maintained home for finalized verification templates, prompts, schemas and methods across papers and series.",
+  "authority_boundary": "Method-contract authority; does not confer truth, proof, scientific validation or canon on paper claims.",
+  "contracts": {
+    "CLS": {
+      "folder": "01_CLAIMS",
+      "working_master": true,
+      "status": "UNDER_FINAL_REVIEW",
+      "approved_release": null,
+      "template": "01_CLAIMS/05_FULL_CLAIMS_REFERENCE_TEMPLATE.yaml",
+      "prompt": "01_CLAIMS/07_SINGLE_CLAIMS_API_PROMPT.md",
+      "output_schema": "01_CLAIMS/06_SINGLE_CALL_OUTPUT.schema.json",
+      "live_runtime_adoption": "PENDING"
+    }
+  },
+  "replacement_policy": {
+    "single_maintained_contract_per_station": true,
+    "historical_copies": "Reference history only; no parallel edits.",
+    "deletion_authorized_after": "Claims finalized and exact competing-contract targets identified; preserve research sources, papers, evidence, proofs, run receipts, credentials and dependencies.",
+    "deletions_performed": false
+  },
+  "pending_companion_packages": [
+    {
+      "folder": "02_CHAPEL_ONE_RECORD",
+      "status": "UNDER_FINAL_REVIEW",
+      "single_editor_handoff": "02_CHAPEL_ONE_RECORD/EDITOR_REVIEW_AND_HANDOFF.md",
+      "record_template": "02_CHAPEL_ONE_RECORD/ONE_RECORD_FULL_TEMPLATE.yaml",
+      "model_prompt": "02_CHAPEL_ONE_RECORD/PROMPTS/ONE_COMBINED_REVIEW_CALL.md",
+      "live_runtime_adoption": "NOT_INSTALLED",
+      "source_claims_contract": "01_CLAIMS",
+      "purpose": "Supporting station contracts and one-record projection; no duplicate Claims authority."
+    }
+  ],
+  "first_paper_pilot": {
+    "series": "God Is",
+    "chapter": "God as Root",
+    "selection_note": "02_CHAPEL_ONE_RECORD/PILOT_GOD_IS_FIRST.md",
+    "later_reuse": "Math Is Moral"
+  }
+}

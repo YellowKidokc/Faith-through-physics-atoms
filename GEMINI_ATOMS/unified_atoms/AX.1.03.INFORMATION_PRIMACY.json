@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.1.03.INFORMATION_PRIMACY",
+  "node_id": "A1.3",
+  "legacy_id": "tp:claim-evidence/2ed81d4174a6766d5815",
+  "title": "Information Primacy",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "A derived primordial-frame axiom asserting that distinguishability IS information and that information is ontologically primitive, supported by a collage of information-theoretic formalisms (Shannon, Kolmogorov, von Neumann, Fisher, Landauer, Bekenstein, holography) plus interpretive physics claims (It from Bit, quantum Darwinism, delayed choice). The note itself flags the math as FORMAL_NOTATION_OR_BRIDGE / MANUAL_NORMALIZATION and reserves all bridges as unadmitted; its central move (Distinguishability ≡ Information ≡ ontologically primitive) is a definitional-ontological claim, not an empirical result.",
+  "story_rendering": "Distinguishability IS information; information is ontologically primitive.",
+  "formal_statement": "Definitional identity: 'Distinguishability IS information; information is ontologically primitive' — a stipulated definition-ontology, not a derived result.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "A1.3 defines 'information' as primitive and then cites real information-theoretic results (Shannon, Landauer, Bekenstein, von Neumann) as support, but neither the definitional identity nor the χ-field consequence is derived; its warranted operation is the boundary (definitions and formal analogies), not the physical or theological bridges.",
+  "kill_condition": "Show a physical property NOT derivable from yes/no questions. Show matter without informational properties. Demonstrate information as emergent rather than primitive.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Landauer, Bekenstein, and Bekenstein–Hawking are genuine, testable physics with state spaces, observables, and constraints, so each individual equation is a legitimate operation. But the node's load-bearing claim—that information is ontologically primitive and that the χ-field is thereby required—is not a physical operation: no state space, Hamiltonian, or measurement protocol is given for 'information primacy,' and the χ-field is posited rather than derived. Hence formal_analogue at the node level, not native_operation.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "high",
+      "why": "The individual formulas are correct, standard, and internally consistent—so this lens has the strongest warrant. But the node never connects them into a single formal object; the headline 'I ≡ Distinguishability' is asserted without a definition of Distinguishability as a mathematical object, and the ledger equation It = ∮ Bitⁿ dΩ is undefined notation (no integration domain, no measure, no dimension). Valid mathematics in service of an unformalized identity claim = formal_analogue.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node's core is a natural-language definitional move, not a linguistic operation (no grammar, semantics, or translation formalism is supplied). Mapping it to language is only an interpretive bridge that presupposes the metaphysical reading of the copula 'IS' as identity rather than predication.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The only consciousness claim is a parenthetical 'like consciousness' attached to a category-theoretic trace, plus 'Consciousness (information processing) has a natural home in the ontology.' No cognitive model, no report, no behavioral or neural predicate is defined. The bridge premise—that self-referential information flow is consciousness—is philosophical/theological, not established by the cited mathematics.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affective, valence, arousal, appraisal, or motivational operation appears anywhere in the node. Emotion is not mentioned. Manufacturing a mapping here would violate the audit discipline. The node's use of scalars (entropy, complexity) must not be read as reducing persons or affect to a number.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node explicitly claims only consistency, not truth, and even confirms the formal-verification scope limitation. Z3/Lean consistency of the displayed statement does not establish that the premises are physically or theologically true, and the 'I ≡ Distinguishability' identity as a logical object is not formalized. Therefore formal_analogue.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "c0a1b76b7717f97ccc6659f61c35df416170cbb9d0dcdeca65aeee0d56dc00f9",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-003-information-primacy.pill.yaml",
+    "source_pill_sha256": "sha256:c01b93960f80b29a7e95672b9536dbd780a342e12f811a3a01b79f113a2a2147",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.205554+00:00"
+  }
+}

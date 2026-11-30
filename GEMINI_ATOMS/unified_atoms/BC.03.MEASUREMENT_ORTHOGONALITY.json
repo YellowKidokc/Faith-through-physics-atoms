@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "BC.03.MEASUREMENT_ORTHOGONALITY",
+  "node_id": "BC3",
+  "legacy_id": "tp:claim-evidence/b9a608d13212832d9ce7",
+  "title": "Measurement Orthogonality",
+  "node_kind": "boundary",
+  "truth_predicate": "THEOLOGICAL",
+  "summary": "BC3 asserts that valid measurements require independent (orthogonal) measurement axes, formalized as ⟨m_i|m_j⟩ = δ_ij, and proposes that an ideal observer operator Φ̂ commutes with all observables so that observation reads without disturbing. The node is classified FW_EXTENDED / boundary with NO_EXPLICIT_MATH screening lane and test route NONE; the quantum-mechanical, category-theoretic, and theological statements are bridge candidates, not established instantiations.",
+  "story_rendering": "The observer measurement operator [Ô, Φ̂] = 0 commutes with the agent's moral state operator in the fundamental basis. [NOTE: Commuting operators share eigenstates, implying knowledge along one measurement axis. God knows the agent's moral orientation perfectly, but respects freedom in observables incompatible with σ̂. True omniscience requires additional axioms specifying basis-independence.]",
+  "formal_statement": "Assert measurement axes as orthonormal (⟨m_i|m_j⟩ = δ_ij) and hypothesize a commuting observer operator Φ̂ that reads eigenvalues without rotating state out of its eigenspace.",
+  "rigor_vector": {
+    "predicate_weight": "AXIOMATIC_THEOLOGICAL",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "BC3 is a boundary claim in the Divine domain: it asserts that non-disturbing measurement is possible and formalizes it via orthogonal measurement axes and a commuting observer, but it supplies no space, no concrete Φ̂, no experimental route (test: NONE), and therefore establishes a structural boundary for downstream reasoning rather than a physical, mathematical derivation, or empirical discovery.",
+  "kill_condition": "Show the Terminal Observer necessarily disturbs the system it observes. Demonstrate [Ô, Φ̂] ≠ 0 for any physical observer. Show observer-independence is impossible.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The commutation and QND conditions are genuine, standard quantum-mechanical structures, so the mathematics is a valid model. But the node never supplies a state space with an explicit Φ̂, an apparatus model, a scale, or a test protocol; its own ledger records NO_EXPLICIT_MATH and test route NONE. The universal-observer and 'Φ_terminal = ∞' extensions are not physics.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node contains real, correct linear-algebra and operator-algebra facts (orthonormality, commutants, simultaneous diagonalization, eigenspace invariance). But it presents them as a bundle of scaffolding for a theological claim, never states the ambient space or the hypotheses of the spectral theorem, and its own audit lane is NO_EXPLICIT_MATH. Valid as model; not a derivation of the node's content.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "There is an explicit mapping available at the level of terms (one word, 'orthogonal', spanning three technical usages) with a named invariant candidate ('independence, no disturbance'), but the node does not supply the term-by-term equivalences that would make it more than a shared label. It is therefore a weak structural correspondence at best, at the level of vocabulary, not of proved structure.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The bridge from 'observer operator' to consciousness needs an unstated premise: that a commuting operator models a conscious knower. That is a philosophical/theological identification ('theological door' and 'Terminal Observer'), not a result of the operator algebra. The node itself marks this as an interpretive door rather than a finding.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "The node contains no affect, valence, arousal, appraisal, or motivational operation. The word 'grace' appears ('Grace as orthogonal') but as an operator Ĝ acting on a soul's state, which is a theological/structural claim with no emotional dynamics specified. Manufacturing an emotion lens here would violate the no-fabrication rule.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node does contain valid implication reasoning (commutation ⇒ eigenvalue preservation) and an explicitly labelled kill condition. However, the 'what breaks if false' list is motivational rather than deductive, and the central normative sentence ('Measurements must be orthogonal') appears as a premise rather than a conclusion. So the logic lens sees real conditional structure but not a derivation of the node's headline claim.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "1acb4ef9c55030688d63af49b9a153dff0fd2c410cc97ba6d205b458837d14c3",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-060-measurement-orthogonality.pill.yaml",
+    "source_pill_sha256": "sha256:f48a2bad7d44f08879499e13f2f0b7f5f21d2dfe7fc9ecdf9b3a02adda609971",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.268640+00:00"
+  }
+}

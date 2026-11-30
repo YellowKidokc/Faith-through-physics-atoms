@@ -1,0 +1,141 @@
+{
+  "schema_version": "atom-universal/1.0",
+  "atom": {
+    "id": "ATOM.ME.EVD.SRC01",
+    "uuid": "8b20f4d2-c6e5-5f3b-ad9f-2345678901bc",
+    "type": "evidence",
+    "status": "empiricallyTestable",
+    "role": "Evidence",
+    "title": "Source span · master doc (Aug 1)",
+    "claim": "Immutable provenance for the Master Equation atom.",
+    "commitment": "Canonical",
+    "register": "canon",
+    "evidence_block": {
+      "source_type": "dataset",
+      "source_ref": "master-equation-canonical-with-free-will · lines 142-158",
+      "coverage_relation": "establishes",
+      "covered_components": [
+        "exact character range",
+        "immutable hash"
+      ],
+      "supporting_evidence": [
+        "SHA-256 of original matches archive",
+        "Span captured at intake"
+      ],
+      "contrary_evidence": [],
+      "key_sources": [
+        "master-equation-canonical-with-free-will"
+      ],
+      "citation_status": "verified",
+      "independence_group": "internal",
+      "replicates": false
+    },
+    "truth_status": {
+      "ontic": "true",
+      "epistemic": "observationally_supported"
+    }
+  },
+  "identity": {
+    "semantic_code": "ATOM.ME.EVD.SRC01",
+    "human_label": "Master Equation Source Span",
+    "publication_state": "canon",
+    "version": "1.0",
+    "source_hash": "sha256:span...",
+    "last_computed": "2026-10-15T21:05:00Z"
+  },
+  "nabla": {
+    "address": "PROV/MASTER_EQUATION/E/SOURCE/R1",
+    "vector": {
+      "G": 2,
+      "M": 0,
+      "E": 0,
+      "S": 2,
+      "T": 0,
+      "K": 2,
+      "R": 1,
+      "Q": 0,
+      "F": 0,
+      "C": 1
+    },
+    "hash": "[S·K][G·R]",
+    "confidence": 0.99
+  },
+  "epistemic": {
+    "class": "observation",
+    "class_label": "Source observation",
+    "scope_class": {
+      "level": "G1",
+      "label": "paper-internal anchor",
+      "basis": "character-exact span captured at intake"
+    },
+    "derivation_status": "documentary",
+    "external_independence": "low"
+  },
+  "markers": {
+    "home": "PROV",
+    "native": [
+      "PROV"
+    ],
+    "bridged": []
+  },
+  "lens": {
+    "m05": "AX-ME-01 · The Master Equation",
+    "m06": "master-equation-canonical-with-free-will · lines 142-158",
+    "m07": "not applicable · span captured once",
+    "m08": "immutable hash match · verified"
+  },
+  "evidence_graph": {
+    "nodes": [
+      {
+        "id": "SRC-ME-AUG1",
+        "role": "evidence",
+        "title": "Source span · master doc (Aug 1)"
+      },
+      {
+        "id": "AX-ME-01",
+        "role": "claim",
+        "title": "The Master Equation",
+        "edge": "sources"
+      },
+      {
+        "id": "DOC-ME-FREEWILL",
+        "role": "premise",
+        "title": "master-equation-canonical-with-free-will",
+        "edge": "drawn_from"
+      },
+      {
+        "id": "REV-SPAN",
+        "role": "receipt",
+        "title": "Span capture on file",
+        "edge": "verifies"
+      }
+    ]
+  },
+  "receipts": {
+    "human": {
+      "status": "COMPLETE",
+      "result": "Admitted",
+      "timestamp": "2026-08-05"
+    },
+    "python": {
+      "status": "COMPLETE",
+      "result": "Verified",
+      "timestamp": "2026-08-05"
+    },
+    "api": {
+      "status": "COMPLETE",
+      "result": "Admitted",
+      "timestamp": "2026-08-05"
+    },
+    "method_convergence": "3/3 EXACT"
+  },
+  "alerts": [],
+  "computed": {
+    "blast_radius": 1,
+    "articulation_point": false,
+    "dependency_depth": 1,
+    "reachability_up": 1,
+    "reachability_down": 1,
+    "runs": 12
+  }
+}

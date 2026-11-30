@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "cards": 12,
+  "desktop": [
+    1440,
+    1080
+  ],
+  "mobile": [
+    390,
+    844
+  ],
+  "mobile_page_overflow": false,
+  "javascript_errors": []
+}

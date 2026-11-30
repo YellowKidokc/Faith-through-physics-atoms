@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/5224569f2ca8a3594c24
+node_id: tp:axioms/01/AX-143
+claim_id: tp:AXIOMS/D19.8
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: 'Law VIII: Moral orientation is binary, preserved under self-transformation, flippable by external non-unitary operations.'
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: 'Disprove any of: binary sign, self-conservation, or external flip requirement.'
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: 'Law VIII: Moral orientation is binary, preserved under self-transformation, flippable by external non-unitary operations.'
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-143
+  claim_id: tp:AXIOMS/D19.8
+  source_pill: mothership/pills/axioms/01_canonical/AX-143-law-viii-sign-algebra.pill.yaml
+  source_pill_sha256: sha256:9bcb24c496f7576f1cc34b911b30a9a93d4db1c92688fe8a0f67fa166d36db2d
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-143-law-viii-sign-algebra.jsonld
+    sha256: sha256:d96a9ce0150eb5f4ec6195fd2cf5317bda81fa21c5575090a0dd3bd652a5c2d3
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-143-law-viii-sign-algebra.pill.yaml
+  sha256: sha256:9bcb24c496f7576f1cc34b911b30a9a93d4db1c92688fe8a0f67fa166d36db2d
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-143-law-viii-sign-algebra.jsonld
+  sha256: sha256:d96a9ce0150eb5f4ec6195fd2cf5317bda81fa21c5575090a0dd3bd652a5c2d3
+paper_ids: []
+source_claim_class: definition
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

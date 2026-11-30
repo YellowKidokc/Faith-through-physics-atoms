@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.19.07.LAW_VII_ACTUALIZATION_REQUIREMENT",
+  "node_id": "D19.7",
+  "legacy_id": "tp:claim-evidence/148bd064d2dd197289df",
+  "title": "Law VII: Actualization Requirement",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "A scaffold definition asserting 'Potentiality cannot self-actualize', formalised as ∀x: Actual(x) → ∃y: Actualizes(y,x) ∧ y ≠ x, backed by a linear-algebra argument that no unitary/self-operation can project a superposition to an eigenstate without violating unitarity. The physical measurement narrative, thermodynamics-of-information narrative, modal argument for a necessary being, and grace-operator corollary are attached bridges, not established physics or theology.",
+  "story_rendering": "Law VII: Potentiality cannot self-actualize; every actualization requires prior actualizer.",
+  "formal_statement": "State a boundary condition that self-actualization is impossible for unitary state-only operations, and use this to license an external-actualizer (and, via grace operator, external-grace) claim.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "Law VII is a scaffold definition: its unitarity argument is a correct, narrow mathematical lemma, but the actualization-requires-external-agent claim, the necessary-being modal 'proof', and the measurement/grace physics are attached bridges resting on unproved premises; Z3/Lean success certifies the displayed conditional, not physical instantiation or theological truth.",
+  "kill_condition": "Show potentiality self-actualizes. Demonstrate spontaneous symmetry breaking without prior actualizer. Show vacuum fluctuations are self-actualizing.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The measurement/projection formalism is native QM. But the load-bearing physical claim — that actualization requires an external agent, that decoherence is ignorance, that the Von Neumann chain terminates in an observer with Φ=∞ — is not established physics and directly contradicts the mainstream decoherence programme (which denies a collapse step is needed). The 'actualizer' in Ô is here supplied by a theological premise, so the physical mapping is a bridge, not native.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The unitarity argument is genuine and valid as a finite-dimensional linear-algebra result. The modal 'proof' of a necessary being is a standard Leibnizian contingency argument — logically well-formed but not a mathematical theorem; it trades on an unproved no-infinite-regress premise. The category-theoretic and information-conservation claims are asserted without proof. Overall: formal analogue with some native components.",
+      "operations_count": 2
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "There is a term-by-term paraphrase (potentiality → ¬SelfActualizes; actual → Actualizes-to-external). The invariant is weak: the modal 'cannot' loses its modal force when rendered as ∀x Actual(x)→…; the note elsewhere reintroduces modality (◇, □) but does not reconcile the two. Structural correspondence at best, with a named but not preserved invariant.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Consciousness is invoked only by importing a premise from another node (BC1's Φ=∞ observer). D19.7 does not define Φ, perception, or consciousness. The 'observer' is a placeholder whose properties are external. That is an interpretive bridge resting on the additional premise 'the terminal terminator of measurement is a conscious entity with infinite Φ'.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no emotion-domain content. 'Emotion' appears only in the requested lens menu, not in the material. The moral-sign corollary uses algebraic sign (|±⟩) but explicitly maps to 'moral state', not to affect; per rule 9, scalar/vector structure is not emotion.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "Logic is the one domain where the operations are genuinely native: a valid contradiction argument and a valid (if premise-loaded) modal regress argument. Consistency is claimed under Z3/Lean. But logic establishes only implication and internal consistency (rule 10); it does not establish the truth of the regress premise or of the actualizer's existence, and the note's own warrant panel concedes the kill condition is 'countermodels disproof'.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "df09b50483765c67939309ff575e1cce959319ce3374657a16b624816d8814f8",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-142-law-vii-actualization-requirement.pill.yaml",
+    "source_pill_sha256": "sha256:e2f2c99feec6613e30de632e0aa93cf18e1e7335188fe7b997447a08ea0a38c7",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.238434+00:00"
+  }
+}

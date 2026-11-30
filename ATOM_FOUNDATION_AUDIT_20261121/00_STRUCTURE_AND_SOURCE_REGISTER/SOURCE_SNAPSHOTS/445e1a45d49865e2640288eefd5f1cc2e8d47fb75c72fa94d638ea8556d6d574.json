@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/db4e54d701152cef2034",
+  "node_id": "tp:axioms/01/AX-091",
+  "claim_id": "tp:AXIOMS/T11.1",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Virtue correlates with high integrated information Φ — sin → coherence decrease.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Measure Φ in virtuous vs non-virtuous individuals and show no correlation. Show sin doesn't decrease coherence. Demonstrate moral behavior independent of integration level.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Virtue correlates with high integrated information Φ — sin → coherence decrease.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-091",
+    "claim_id": "tp:AXIOMS/T11.1",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-091-virtue-as-high-phi.pill.yaml",
+    "source_pill_sha256": "sha256:28ed990ec3d3f144a54a1236063283e250c89b5d53847cf546da0e2664f338f9",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-091-virtue-as-high-phi.jsonld",
+      "sha256": "sha256:f5a6ed0b9a23c2a31971e2f1e54cd045f7fdad042650a9a1e55fe369649a87c0"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-091-virtue-as-high-phi.pill.yaml",
+      "sha256": "sha256:28ed990ec3d3f144a54a1236063283e250c89b5d53847cf546da0e2664f338f9"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-091-virtue-as-high-phi.jsonld",
+      "sha256": "sha256:f5a6ed0b9a23c2a31971e2f1e54cd045f7fdad042650a9a1e55fe369649a87c0"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "theorem",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

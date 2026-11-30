@@ -1,0 +1,2714 @@
+{
+  "schema_version": "claim-evidence-index/1.0",
+  "framework": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8",
+  "count": 246,
+  "records": [
+    {
+      "id": "tp:claim-evidence/86973c62f49d3b9fe7a7",
+      "node_id": "https://faiththruphysics.com/claims/A042/L9/C1",
+      "claim_id": "tp:A042/L9/C1",
+      "json": "canon/claim-evidence/claims/86973c62f49d3b9fe7a7.json",
+      "yaml_pill": "canon/pills/claim-evidence/86973c62f49d3b9fe7a7.pill.yaml",
+      "framework_lane": {
+        "value": "other",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/1ce8cb7c25cb20b0957c",
+      "node_id": "https://faiththruphysics.com/claims/A042/L9/C2",
+      "claim_id": "tp:A042/L9/C2",
+      "json": "canon/claim-evidence/claims/1ce8cb7c25cb20b0957c.json",
+      "yaml_pill": "canon/pills/claim-evidence/1ce8cb7c25cb20b0957c.pill.yaml",
+      "framework_lane": {
+        "value": "other",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/ed99874ed5049bcdcb2a",
+      "node_id": "https://faiththruphysics.com/claims/A042/L9/C3",
+      "claim_id": "tp:A042/L9/C3",
+      "json": "canon/claim-evidence/claims/ed99874ed5049bcdcb2a.json",
+      "yaml_pill": "canon/pills/claim-evidence/ed99874ed5049bcdcb2a.pill.yaml",
+      "framework_lane": {
+        "value": "other",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/6052abd41e68c1cf7fb0",
+      "node_id": "tp:demo-v12/01/001",
+      "claim_id": "tp:DEMO/L0/C1",
+      "json": "canon/claim-evidence/claims/6052abd41e68c1cf7fb0.json",
+      "yaml_pill": "canon/pills/claim-evidence/6052abd41e68c1cf7fb0.pill.yaml",
+      "framework_lane": {
+        "value": "other",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/cacf11a294fe9e8c6d1a",
+      "node_id": "tp:axioms/01/AX-001",
+      "claim_id": "tp:AXIOMS/A1.1",
+      "json": "canon/claim-evidence/claims/cacf11a294fe9e8c6d1a.json",
+      "yaml_pill": "canon/pills/claim-evidence/cacf11a294fe9e8c6d1a.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/f5146cd83500cdae4edb",
+      "node_id": "tp:axioms/01/AX-002",
+      "claim_id": "tp:AXIOMS/A1.2",
+      "json": "canon/claim-evidence/claims/f5146cd83500cdae4edb.json",
+      "yaml_pill": "canon/pills/claim-evidence/f5146cd83500cdae4edb.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/2ed81d4174a6766d5815",
+      "node_id": "tp:axioms/01/AX-003",
+      "claim_id": "tp:AXIOMS/A1.3",
+      "json": "canon/claim-evidence/claims/2ed81d4174a6766d5815.json",
+      "yaml_pill": "canon/pills/claim-evidence/2ed81d4174a6766d5815.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/611901da09db439ed766",
+      "node_id": "tp:axioms/01/AX-004",
+      "claim_id": "tp:AXIOMS/D1.1",
+      "json": "canon/claim-evidence/claims/611901da09db439ed766.json",
+      "yaml_pill": "canon/pills/claim-evidence/611901da09db439ed766.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/ed9a2fb2bac792522ef6",
+      "node_id": "tp:axioms/01/AX-005",
+      "claim_id": "tp:AXIOMS/D1.2",
+      "json": "canon/claim-evidence/claims/ed9a2fb2bac792522ef6.json",
+      "yaml_pill": "canon/pills/claim-evidence/ed9a2fb2bac792522ef6.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/b0a4223aede4528a026e",
+      "node_id": "tp:axioms/01/AX-006",
+      "claim_id": "tp:AXIOMS/LN1.1",
+      "json": "canon/claim-evidence/claims/b0a4223aede4528a026e.json",
+      "yaml_pill": "canon/pills/claim-evidence/b0a4223aede4528a026e.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/c2027e67577371ba99f6",
+      "node_id": "tp:axioms/01/AX-007",
+      "claim_id": "tp:AXIOMS/LN1.2",
+      "json": "canon/claim-evidence/claims/c2027e67577371ba99f6.json",
+      "yaml_pill": "canon/pills/claim-evidence/c2027e67577371ba99f6.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/2813dc92d56f95ad213f",
+      "node_id": "tp:axioms/01/AX-008",
+      "claim_id": "tp:AXIOMS/A2.1",
+      "json": "canon/claim-evidence/claims/2813dc92d56f95ad213f.json",
+      "yaml_pill": "canon/pills/claim-evidence/2813dc92d56f95ad213f.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/df1d054ccf8377fb86e1",
+      "node_id": "tp:axioms/01/AX-009",
+      "claim_id": "tp:AXIOMS/A2.2",
+      "json": "canon/claim-evidence/claims/df1d054ccf8377fb86e1.json",
+      "yaml_pill": "canon/pills/claim-evidence/df1d054ccf8377fb86e1.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/5be8a4495e5071135b25",
+      "node_id": "tp:axioms/01/AX-010",
+      "claim_id": "tp:AXIOMS/D2.1",
+      "json": "canon/claim-evidence/claims/5be8a4495e5071135b25.json",
+      "yaml_pill": "canon/pills/claim-evidence/5be8a4495e5071135b25.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/0981c3788ad943ab6720",
+      "node_id": "tp:axioms/01/AX-011",
+      "claim_id": "tp:AXIOMS/D2.2",
+      "json": "canon/claim-evidence/claims/0981c3788ad943ab6720.json",
+      "yaml_pill": "canon/pills/claim-evidence/0981c3788ad943ab6720.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/c356874d7d598bc71403",
+      "node_id": "tp:axioms/01/AX-012",
+      "claim_id": "tp:AXIOMS/E2.1",
+      "json": "canon/claim-evidence/claims/c356874d7d598bc71403.json",
+      "yaml_pill": "canon/pills/claim-evidence/c356874d7d598bc71403.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/5f52c469bf43751c6865",
+      "node_id": "tp:axioms/01/AX-013",
+      "claim_id": "tp:AXIOMS/P2.1",
+      "json": "canon/claim-evidence/claims/5f52c469bf43751c6865.json",
+      "yaml_pill": "canon/pills/claim-evidence/5f52c469bf43751c6865.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/fe01f02cd141f51931e8",
+      "node_id": "tp:axioms/01/AX-014",
+      "claim_id": "tp:AXIOMS/P2.2",
+      "json": "canon/claim-evidence/claims/fe01f02cd141f51931e8.json",
+      "yaml_pill": "canon/pills/claim-evidence/fe01f02cd141f51931e8.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/7abed50346ef36c94566",
+      "node_id": "tp:axioms/01/AX-015",
+      "claim_id": "tp:AXIOMS/LN2.1",
+      "json": "canon/claim-evidence/claims/7abed50346ef36c94566.json",
+      "yaml_pill": "canon/pills/claim-evidence/7abed50346ef36c94566.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/5b8bfc00f5ae075680d2",
+      "node_id": "tp:axioms/01/AX-016",
+      "claim_id": "tp:AXIOMS/A3.1",
+      "json": "canon/claim-evidence/claims/5b8bfc00f5ae075680d2.json",
+      "yaml_pill": "canon/pills/claim-evidence/5b8bfc00f5ae075680d2.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/8e5f0080b8666effa3ae",
+      "node_id": "tp:axioms/01/AX-017",
+      "claim_id": "tp:AXIOMS/A3.2",
+      "json": "canon/claim-evidence/claims/8e5f0080b8666effa3ae.json",
+      "yaml_pill": "canon/pills/claim-evidence/8e5f0080b8666effa3ae.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/c0c7e0a0004a8f7cb2d7",
+      "node_id": "tp:axioms/01/AX-018",
+      "claim_id": "tp:AXIOMS/D3.1",
+      "json": "canon/claim-evidence/claims/c0c7e0a0004a8f7cb2d7.json",
+      "yaml_pill": "canon/pills/claim-evidence/c0c7e0a0004a8f7cb2d7.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/3fd5c32c2c48361d3685",
+      "node_id": "tp:axioms/01/AX-019",
+      "claim_id": "tp:AXIOMS/D3.2",
+      "json": "canon/claim-evidence/claims/3fd5c32c2c48361d3685.json",
+      "yaml_pill": "canon/pills/claim-evidence/3fd5c32c2c48361d3685.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/e68fbbac136f54a78a69",
+      "node_id": "tp:axioms/01/AX-020",
+      "claim_id": "tp:AXIOMS/D3.3",
+      "json": "canon/claim-evidence/claims/e68fbbac136f54a78a69.json",
+      "yaml_pill": "canon/pills/claim-evidence/e68fbbac136f54a78a69.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/91184e2cec527ca8c3d6",
+      "node_id": "tp:axioms/01/AX-021",
+      "claim_id": "tp:AXIOMS/E3.1",
+      "json": "canon/claim-evidence/claims/91184e2cec527ca8c3d6.json",
+      "yaml_pill": "canon/pills/claim-evidence/91184e2cec527ca8c3d6.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/99e1c22573181a1e88ed",
+      "node_id": "tp:axioms/01/AX-022",
+      "claim_id": "tp:AXIOMS/E3.2",
+      "json": "canon/claim-evidence/claims/99e1c22573181a1e88ed.json",
+      "yaml_pill": "canon/pills/claim-evidence/99e1c22573181a1e88ed.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/eead065d4e880b4647f9",
+      "node_id": "tp:axioms/01/AX-023",
+      "claim_id": "tp:AXIOMS/P3.1",
+      "json": "canon/claim-evidence/claims/eead065d4e880b4647f9.json",
+      "yaml_pill": "canon/pills/claim-evidence/eead065d4e880b4647f9.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/f22e62d77c3a7f86ed05",
+      "node_id": "tp:axioms/01/AX-024",
+      "claim_id": "tp:AXIOMS/P3.2",
+      "json": "canon/claim-evidence/claims/f22e62d77c3a7f86ed05.json",
+      "yaml_pill": "canon/pills/claim-evidence/f22e62d77c3a7f86ed05.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/a9e482f08f6429a975f8",
+      "node_id": "tp:axioms/01/AX-025",
+      "claim_id": "tp:AXIOMS/T3.1",
+      "json": "canon/claim-evidence/claims/a9e482f08f6429a975f8.json",
+      "yaml_pill": "canon/pills/claim-evidence/a9e482f08f6429a975f8.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/61903e3f03d79ccc17fb",
+      "node_id": "tp:axioms/01/AX-026",
+      "claim_id": "tp:AXIOMS/LN3.1",
+      "json": "canon/claim-evidence/claims/61903e3f03d79ccc17fb.json",
+      "yaml_pill": "canon/pills/claim-evidence/61903e3f03d79ccc17fb.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/fad0367a5ededa5d5315",
+      "node_id": "tp:axioms/01/AX-027",
+      "claim_id": "tp:AXIOMS/A4.1",
+      "json": "canon/claim-evidence/claims/fad0367a5ededa5d5315.json",
+      "yaml_pill": "canon/pills/claim-evidence/fad0367a5ededa5d5315.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/bb148db279f99fa83512",
+      "node_id": "tp:axioms/01/AX-028",
+      "claim_id": "tp:AXIOMS/A4.2",
+      "json": "canon/claim-evidence/claims/bb148db279f99fa83512.json",
+      "yaml_pill": "canon/pills/claim-evidence/bb148db279f99fa83512.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/fcc507e6ee191a5d1d6e",
+      "node_id": "tp:axioms/01/AX-029",
+      "claim_id": "tp:AXIOMS/D4.1",
+      "json": "canon/claim-evidence/claims/fcc507e6ee191a5d1d6e.json",
+      "yaml_pill": "canon/pills/claim-evidence/fcc507e6ee191a5d1d6e.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/a6d180ddfc05f0760bef",
+      "node_id": "tp:axioms/01/AX-030",
+      "claim_id": "tp:AXIOMS/D4.2",
+      "json": "canon/claim-evidence/claims/a6d180ddfc05f0760bef.json",
+      "yaml_pill": "canon/pills/claim-evidence/a6d180ddfc05f0760bef.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/d365198e3f6336d6bb93",
+      "node_id": "tp:axioms/01/AX-031",
+      "claim_id": "tp:AXIOMS/E4.1",
+      "json": "canon/claim-evidence/claims/d365198e3f6336d6bb93.json",
+      "yaml_pill": "canon/pills/claim-evidence/d365198e3f6336d6bb93.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/055377012f2794f8348b",
+      "node_id": "tp:axioms/01/AX-032",
+      "claim_id": "tp:AXIOMS/T4.1",
+      "json": "canon/claim-evidence/claims/055377012f2794f8348b.json",
+      "yaml_pill": "canon/pills/claim-evidence/055377012f2794f8348b.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/d2fbd847b94a19203b53",
+      "node_id": "tp:axioms/01/AX-033",
+      "claim_id": "tp:AXIOMS/T4.2",
+      "json": "canon/claim-evidence/claims/d2fbd847b94a19203b53.json",
+      "yaml_pill": "canon/pills/claim-evidence/d2fbd847b94a19203b53.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/7dd73b94783997ee3c04",
+      "node_id": "tp:axioms/01/AX-034",
+      "claim_id": "tp:AXIOMS/LN4.1",
+      "json": "canon/claim-evidence/claims/7dd73b94783997ee3c04.json",
+      "yaml_pill": "canon/pills/claim-evidence/7dd73b94783997ee3c04.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/c9faa5ce0cb5862f1205",
+      "node_id": "tp:axioms/01/AX-035",
+      "claim_id": "tp:AXIOMS/A5.1",
+      "json": "canon/claim-evidence/claims/c9faa5ce0cb5862f1205.json",
+      "yaml_pill": "canon/pills/claim-evidence/c9faa5ce0cb5862f1205.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/08b5d5420bac85349ba5",
+      "node_id": "tp:axioms/01/AX-036",
+      "claim_id": "tp:AXIOMS/A5.2",
+      "json": "canon/claim-evidence/claims/08b5d5420bac85349ba5.json",
+      "yaml_pill": "canon/pills/claim-evidence/08b5d5420bac85349ba5.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/1d8ef09a17dda52b4129",
+      "node_id": "tp:axioms/01/AX-037",
+      "claim_id": "tp:AXIOMS/D5.1",
+      "json": "canon/claim-evidence/claims/1d8ef09a17dda52b4129.json",
+      "yaml_pill": "canon/pills/claim-evidence/1d8ef09a17dda52b4129.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/b932474b864aa6f6ac66",
+      "node_id": "tp:axioms/01/AX-038",
+      "claim_id": "tp:AXIOMS/D5.2",
+      "json": "canon/claim-evidence/claims/b932474b864aa6f6ac66.json",
+      "yaml_pill": "canon/pills/claim-evidence/b932474b864aa6f6ac66.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/4b040c5a63f3bb7e70b8",
+      "node_id": "tp:axioms/01/AX-039",
+      "claim_id": "tp:AXIOMS/D5.3",
+      "json": "canon/claim-evidence/claims/4b040c5a63f3bb7e70b8.json",
+      "yaml_pill": "canon/pills/claim-evidence/4b040c5a63f3bb7e70b8.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/de93d99af716b69110bf",
+      "node_id": "tp:axioms/01/AX-040",
+      "claim_id": "tp:AXIOMS/P5.1",
+      "json": "canon/claim-evidence/claims/de93d99af716b69110bf.json",
+      "yaml_pill": "canon/pills/claim-evidence/de93d99af716b69110bf.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/3108cc39928422cd62ec",
+      "node_id": "tp:axioms/01/AX-041",
+      "claim_id": "tp:AXIOMS/P5.2",
+      "json": "canon/claim-evidence/claims/3108cc39928422cd62ec.json",
+      "yaml_pill": "canon/pills/claim-evidence/3108cc39928422cd62ec.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/6aaebb397e4d4650ad54",
+      "node_id": "tp:axioms/01/AX-042",
+      "claim_id": "tp:AXIOMS/EXP5.1",
+      "json": "canon/claim-evidence/claims/6aaebb397e4d4650ad54.json",
+      "yaml_pill": "canon/pills/claim-evidence/6aaebb397e4d4650ad54.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/7ebc8a51e5b4f44d19e0",
+      "node_id": "tp:axioms/01/AX-043",
+      "claim_id": "tp:AXIOMS/EXP5.2",
+      "json": "canon/claim-evidence/claims/7ebc8a51e5b4f44d19e0.json",
+      "yaml_pill": "canon/pills/claim-evidence/7ebc8a51e5b4f44d19e0.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/59e1ce58a499f0a74735",
+      "node_id": "tp:axioms/01/AX-044",
+      "claim_id": "tp:AXIOMS/LN5.1",
+      "json": "canon/claim-evidence/claims/59e1ce58a499f0a74735.json",
+      "yaml_pill": "canon/pills/claim-evidence/59e1ce58a499f0a74735.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/e5f81264d6c061bd063a",
+      "node_id": "tp:axioms/01/AX-045",
+      "claim_id": "tp:AXIOMS/A6.1",
+      "json": "canon/claim-evidence/claims/e5f81264d6c061bd063a.json",
+      "yaml_pill": "canon/pills/claim-evidence/e5f81264d6c061bd063a.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/be11ba3da031fca66b2c",
+      "node_id": "tp:axioms/01/AX-046",
+      "claim_id": "tp:AXIOMS/A6.2",
+      "json": "canon/claim-evidence/claims/be11ba3da031fca66b2c.json",
+      "yaml_pill": "canon/pills/claim-evidence/be11ba3da031fca66b2c.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/c5f69896b382be60b031",
+      "node_id": "tp:axioms/01/AX-047",
+      "claim_id": "tp:AXIOMS/A6.3",
+      "json": "canon/claim-evidence/claims/c5f69896b382be60b031.json",
+      "yaml_pill": "canon/pills/claim-evidence/c5f69896b382be60b031.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/8c027bbc266d05e2795e",
+      "node_id": "tp:axioms/01/AX-048",
+      "claim_id": "tp:AXIOMS/D6.1",
+      "json": "canon/claim-evidence/claims/8c027bbc266d05e2795e.json",
+      "yaml_pill": "canon/pills/claim-evidence/8c027bbc266d05e2795e.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/1f94aead78ecd3eada53",
+      "node_id": "tp:axioms/01/AX-049",
+      "claim_id": "tp:AXIOMS/D6.2",
+      "json": "canon/claim-evidence/claims/1f94aead78ecd3eada53.json",
+      "yaml_pill": "canon/pills/claim-evidence/1f94aead78ecd3eada53.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/dbd28773d4d2f114b538",
+      "node_id": "tp:axioms/01/AX-050",
+      "claim_id": "tp:AXIOMS/E6.1",
+      "json": "canon/claim-evidence/claims/dbd28773d4d2f114b538.json",
+      "yaml_pill": "canon/pills/claim-evidence/dbd28773d4d2f114b538.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/80fd58787a30cd1b59aa",
+      "node_id": "tp:axioms/01/AX-051",
+      "claim_id": "tp:AXIOMS/E6.2",
+      "json": "canon/claim-evidence/claims/80fd58787a30cd1b59aa.json",
+      "yaml_pill": "canon/pills/claim-evidence/80fd58787a30cd1b59aa.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/ae076e5bf5d38a167f28",
+      "node_id": "tp:axioms/01/AX-052",
+      "claim_id": "tp:AXIOMS/P6.1",
+      "json": "canon/claim-evidence/claims/ae076e5bf5d38a167f28.json",
+      "yaml_pill": "canon/pills/claim-evidence/ae076e5bf5d38a167f28.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/c507a8df77da4b42c231",
+      "node_id": "tp:axioms/01/AX-053",
+      "claim_id": "tp:AXIOMS/P6.2",
+      "json": "canon/claim-evidence/claims/c507a8df77da4b42c231.json",
+      "yaml_pill": "canon/pills/claim-evidence/c507a8df77da4b42c231.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/e2cf13e29dc15d6dc439",
+      "node_id": "tp:axioms/01/AX-054",
+      "claim_id": "tp:AXIOMS/T6.1",
+      "json": "canon/claim-evidence/claims/e2cf13e29dc15d6dc439.json",
+      "yaml_pill": "canon/pills/claim-evidence/e2cf13e29dc15d6dc439.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/4436c5a5f370b2a443d5",
+      "node_id": "tp:axioms/01/AX-055",
+      "claim_id": "tp:AXIOMS/LN6.1",
+      "json": "canon/claim-evidence/claims/4436c5a5f370b2a443d5.json",
+      "yaml_pill": "canon/pills/claim-evidence/4436c5a5f370b2a443d5.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/1f403a63bb00b8129f03",
+      "node_id": "tp:axioms/01/AX-056",
+      "claim_id": "tp:AXIOMS/A7.1",
+      "json": "canon/claim-evidence/claims/1f403a63bb00b8129f03.json",
+      "yaml_pill": "canon/pills/claim-evidence/1f403a63bb00b8129f03.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/441b312c14f9dd5366ff",
+      "node_id": "tp:axioms/01/AX-057",
+      "claim_id": "tp:AXIOMS/A7.2",
+      "json": "canon/claim-evidence/claims/441b312c14f9dd5366ff.json",
+      "yaml_pill": "canon/pills/claim-evidence/441b312c14f9dd5366ff.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/0c55ea659aa6a4eb98ff",
+      "node_id": "tp:axioms/01/AX-058",
+      "claim_id": "tp:AXIOMS/BC1",
+      "json": "canon/claim-evidence/claims/0c55ea659aa6a4eb98ff.json",
+      "yaml_pill": "canon/pills/claim-evidence/0c55ea659aa6a4eb98ff.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/6746b0ba98dec6921389",
+      "node_id": "tp:axioms/01/AX-059",
+      "claim_id": "tp:AXIOMS/BC2",
+      "json": "canon/claim-evidence/claims/6746b0ba98dec6921389.json",
+      "yaml_pill": "canon/pills/claim-evidence/6746b0ba98dec6921389.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/b9a608d13212832d9ce7",
+      "node_id": "tp:axioms/01/AX-060",
+      "claim_id": "tp:AXIOMS/BC3",
+      "json": "canon/claim-evidence/claims/b9a608d13212832d9ce7.json",
+      "yaml_pill": "canon/pills/claim-evidence/b9a608d13212832d9ce7.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/d43c965f85408ffa6ff3",
+      "node_id": "tp:axioms/01/AX-061",
+      "claim_id": "tp:AXIOMS/BC4",
+      "json": "canon/claim-evidence/claims/d43c965f85408ffa6ff3.json",
+      "yaml_pill": "canon/pills/claim-evidence/d43c965f85408ffa6ff3.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/cf92fa857b67c0832bb2",
+      "node_id": "tp:axioms/01/AX-062",
+      "claim_id": "tp:AXIOMS/BC5",
+      "json": "canon/claim-evidence/claims/cf92fa857b67c0832bb2.json",
+      "yaml_pill": "canon/pills/claim-evidence/cf92fa857b67c0832bb2.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/c5bea67b055c8487e487",
+      "node_id": "tp:axioms/01/AX-063",
+      "claim_id": "tp:AXIOMS/BC6",
+      "json": "canon/claim-evidence/claims/c5bea67b055c8487e487.json",
+      "yaml_pill": "canon/pills/claim-evidence/c5bea67b055c8487e487.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/705a892e7bd62a0a3f49",
+      "node_id": "tp:axioms/01/AX-064",
+      "claim_id": "tp:AXIOMS/BC7",
+      "json": "canon/claim-evidence/claims/705a892e7bd62a0a3f49.json",
+      "yaml_pill": "canon/pills/claim-evidence/705a892e7bd62a0a3f49.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/918c5b849f0f7c5ad0e9",
+      "node_id": "tp:axioms/01/AX-065",
+      "claim_id": "tp:AXIOMS/BC8",
+      "json": "canon/claim-evidence/claims/918c5b849f0f7c5ad0e9.json",
+      "yaml_pill": "canon/pills/claim-evidence/918c5b849f0f7c5ad0e9.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/fc1ac57ba6b5db61741f",
+      "node_id": "tp:axioms/01/AX-066",
+      "claim_id": "tp:AXIOMS/ID7.1",
+      "json": "canon/claim-evidence/claims/fc1ac57ba6b5db61741f.json",
+      "yaml_pill": "canon/pills/claim-evidence/fc1ac57ba6b5db61741f.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/74c8911fc6a6971b8956",
+      "node_id": "tp:axioms/01/AX-066a",
+      "claim_id": "tp:AXIOMS/PERSONHOOD",
+      "json": "canon/claim-evidence/claims/74c8911fc6a6971b8956.json",
+      "yaml_pill": "canon/pills/claim-evidence/74c8911fc6a6971b8956.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/109b216f9c32fc02b795",
+      "node_id": "tp:axioms/01/AX-067",
+      "claim_id": "tp:AXIOMS/A8.1",
+      "json": "canon/claim-evidence/claims/109b216f9c32fc02b795.json",
+      "yaml_pill": "canon/pills/claim-evidence/109b216f9c32fc02b795.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/8b6887588ca17f4ff96a",
+      "node_id": "tp:axioms/01/AX-068",
+      "claim_id": "tp:AXIOMS/A8.2",
+      "json": "canon/claim-evidence/claims/8b6887588ca17f4ff96a.json",
+      "yaml_pill": "canon/pills/claim-evidence/8b6887588ca17f4ff96a.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/ce3ff5f07da13eb4e75a",
+      "node_id": "tp:axioms/01/AX-069",
+      "claim_id": "tp:AXIOMS/D8.1",
+      "json": "canon/claim-evidence/claims/ce3ff5f07da13eb4e75a.json",
+      "yaml_pill": "canon/pills/claim-evidence/ce3ff5f07da13eb4e75a.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/3348453c1b98d46ca760",
+      "node_id": "tp:axioms/01/AX-070",
+      "claim_id": "tp:AXIOMS/T8.1",
+      "json": "canon/claim-evidence/claims/3348453c1b98d46ca760.json",
+      "yaml_pill": "canon/pills/claim-evidence/3348453c1b98d46ca760.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/a929b88e6991fa2d3e2c",
+      "node_id": "tp:axioms/01/AX-071",
+      "claim_id": "tp:AXIOMS/C8.1",
+      "json": "canon/claim-evidence/claims/a929b88e6991fa2d3e2c.json",
+      "yaml_pill": "canon/pills/claim-evidence/a929b88e6991fa2d3e2c.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/b2c77099b26f818ade6a",
+      "node_id": "tp:axioms/01/AX-072",
+      "claim_id": "tp:AXIOMS/C8.2",
+      "json": "canon/claim-evidence/claims/b2c77099b26f818ade6a.json",
+      "yaml_pill": "canon/pills/claim-evidence/b2c77099b26f818ade6a.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/2d616025a6cb9378b384",
+      "node_id": "tp:axioms/01/AX-073",
+      "claim_id": "tp:AXIOMS/A9.1",
+      "json": "canon/claim-evidence/claims/2d616025a6cb9378b384.json",
+      "yaml_pill": "canon/pills/claim-evidence/2d616025a6cb9378b384.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/ac5262bdcce87c4a2506",
+      "node_id": "tp:axioms/01/AX-074",
+      "claim_id": "tp:AXIOMS/A9.2",
+      "json": "canon/claim-evidence/claims/ac5262bdcce87c4a2506.json",
+      "yaml_pill": "canon/pills/claim-evidence/ac5262bdcce87c4a2506.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/59e4ac4173b57fab0171",
+      "node_id": "tp:axioms/01/AX-075",
+      "claim_id": "tp:AXIOMS/D9.1",
+      "json": "canon/claim-evidence/claims/59e4ac4173b57fab0171.json",
+      "yaml_pill": "canon/pills/claim-evidence/59e4ac4173b57fab0171.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/20c84dc96521eb925e97",
+      "node_id": "tp:axioms/01/AX-076",
+      "claim_id": "tp:AXIOMS/P9.1",
+      "json": "canon/claim-evidence/claims/20c84dc96521eb925e97.json",
+      "yaml_pill": "canon/pills/claim-evidence/20c84dc96521eb925e97.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/ffdef82d7d45752a5b19",
+      "node_id": "tp:axioms/01/AX-077",
+      "claim_id": "tp:AXIOMS/P9.2",
+      "json": "canon/claim-evidence/claims/ffdef82d7d45752a5b19.json",
+      "yaml_pill": "canon/pills/claim-evidence/ffdef82d7d45752a5b19.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/80fd68b6b873406c9a4f",
+      "node_id": "tp:axioms/01/AX-078",
+      "claim_id": "tp:AXIOMS/P9.3",
+      "json": "canon/claim-evidence/claims/80fd68b6b873406c9a4f.json",
+      "yaml_pill": "canon/pills/claim-evidence/80fd68b6b873406c9a4f.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/f19e420d1b950cabec6a",
+      "node_id": "tp:axioms/01/AX-079",
+      "claim_id": "tp:AXIOMS/P9.4",
+      "json": "canon/claim-evidence/claims/f19e420d1b950cabec6a.json",
+      "yaml_pill": "canon/pills/claim-evidence/f19e420d1b950cabec6a.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/c805eeafb0750a096fd0",
+      "node_id": "tp:axioms/01/AX-080",
+      "claim_id": "tp:AXIOMS/P9.5",
+      "json": "canon/claim-evidence/claims/c805eeafb0750a096fd0.json",
+      "yaml_pill": "canon/pills/claim-evidence/c805eeafb0750a096fd0.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/c31ccf05d1d10a07ed92",
+      "node_id": "tp:axioms/01/AX-081",
+      "claim_id": "tp:AXIOMS/E9.1",
+      "json": "canon/claim-evidence/claims/c31ccf05d1d10a07ed92.json",
+      "yaml_pill": "canon/pills/claim-evidence/c31ccf05d1d10a07ed92.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/915dabc46b6c4c97fb01",
+      "node_id": "tp:axioms/01/AX-082",
+      "claim_id": "tp:AXIOMS/A10.1",
+      "json": "canon/claim-evidence/claims/915dabc46b6c4c97fb01.json",
+      "yaml_pill": "canon/pills/claim-evidence/915dabc46b6c4c97fb01.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/9bda528172cc52aa3def",
+      "node_id": "tp:axioms/01/AX-083",
+      "claim_id": "tp:AXIOMS/A10.2",
+      "json": "canon/claim-evidence/claims/9bda528172cc52aa3def.json",
+      "yaml_pill": "canon/pills/claim-evidence/9bda528172cc52aa3def.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/524c03a5eed1c2a8e148",
+      "node_id": "tp:axioms/01/AX-084",
+      "claim_id": "tp:AXIOMS/D10.1",
+      "json": "canon/claim-evidence/claims/524c03a5eed1c2a8e148.json",
+      "yaml_pill": "canon/pills/claim-evidence/524c03a5eed1c2a8e148.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/5b639106414b20e42ab7",
+      "node_id": "tp:axioms/01/AX-085",
+      "claim_id": "tp:AXIOMS/P10.1",
+      "json": "canon/claim-evidence/claims/5b639106414b20e42ab7.json",
+      "yaml_pill": "canon/pills/claim-evidence/5b639106414b20e42ab7.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/fe5a0688e8b720c9196e",
+      "node_id": "tp:axioms/01/AX-086",
+      "claim_id": "tp:AXIOMS/P10.2",
+      "json": "canon/claim-evidence/claims/fe5a0688e8b720c9196e.json",
+      "yaml_pill": "canon/pills/claim-evidence/fe5a0688e8b720c9196e.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/cdeb980b2610279ee670",
+      "node_id": "tp:axioms/01/AX-087",
+      "claim_id": "tp:AXIOMS/E10.1",
+      "json": "canon/claim-evidence/claims/cdeb980b2610279ee670.json",
+      "yaml_pill": "canon/pills/claim-evidence/cdeb980b2610279ee670.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/fd5297b0bbf3f71a6b31",
+      "node_id": "tp:axioms/01/AX-088",
+      "claim_id": "tp:AXIOMS/A11.1",
+      "json": "canon/claim-evidence/claims/fd5297b0bbf3f71a6b31.json",
+      "yaml_pill": "canon/pills/claim-evidence/fd5297b0bbf3f71a6b31.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/7e0327895bbcfc82304b",
+      "node_id": "tp:axioms/01/AX-089",
+      "claim_id": "tp:AXIOMS/A11.2",
+      "json": "canon/claim-evidence/claims/7e0327895bbcfc82304b.json",
+      "yaml_pill": "canon/pills/claim-evidence/7e0327895bbcfc82304b.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/8c6afcea33e98254ff4a",
+      "node_id": "tp:axioms/01/AX-090",
+      "claim_id": "tp:AXIOMS/D11.1",
+      "json": "canon/claim-evidence/claims/8c6afcea33e98254ff4a.json",
+      "yaml_pill": "canon/pills/claim-evidence/8c6afcea33e98254ff4a.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/db4e54d701152cef2034",
+      "node_id": "tp:axioms/01/AX-091",
+      "claim_id": "tp:AXIOMS/T11.1",
+      "json": "canon/claim-evidence/claims/db4e54d701152cef2034.json",
+      "yaml_pill": "canon/pills/claim-evidence/db4e54d701152cef2034.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/6f474568aa67908e502f",
+      "node_id": "tp:axioms/01/AX-092",
+      "claim_id": "tp:AXIOMS/T11.2",
+      "json": "canon/claim-evidence/claims/6f474568aa67908e502f.json",
+      "yaml_pill": "canon/pills/claim-evidence/6f474568aa67908e502f.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/39712dbac28980d694e5",
+      "node_id": "tp:axioms/01/AX-093",
+      "claim_id": "tp:AXIOMS/A12.1",
+      "json": "canon/claim-evidence/claims/39712dbac28980d694e5.json",
+      "yaml_pill": "canon/pills/claim-evidence/39712dbac28980d694e5.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/7c20f063beccd356d9b1",
+      "node_id": "tp:axioms/01/AX-094",
+      "claim_id": "tp:AXIOMS/A12.2",
+      "json": "canon/claim-evidence/claims/7c20f063beccd356d9b1.json",
+      "yaml_pill": "canon/pills/claim-evidence/7c20f063beccd356d9b1.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/e214f0e6ba290c69be4c",
+      "node_id": "tp:axioms/01/AX-095",
+      "claim_id": "tp:AXIOMS/D12.1",
+      "json": "canon/claim-evidence/claims/e214f0e6ba290c69be4c.json",
+      "yaml_pill": "canon/pills/claim-evidence/e214f0e6ba290c69be4c.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/208405f1bbe48db404f0",
+      "node_id": "tp:axioms/01/AX-096",
+      "claim_id": "tp:AXIOMS/D12.2",
+      "json": "canon/claim-evidence/claims/208405f1bbe48db404f0.json",
+      "yaml_pill": "canon/pills/claim-evidence/208405f1bbe48db404f0.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/7d375b22a11bf85a7731",
+      "node_id": "tp:axioms/01/AX-097",
+      "claim_id": "tp:AXIOMS/E12.1",
+      "json": "canon/claim-evidence/claims/7d375b22a11bf85a7731.json",
+      "yaml_pill": "canon/pills/claim-evidence/7d375b22a11bf85a7731.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/e5d950e1fe5a8dc488fa",
+      "node_id": "tp:axioms/01/AX-098",
+      "claim_id": "tp:AXIOMS/T12.1",
+      "json": "canon/claim-evidence/claims/e5d950e1fe5a8dc488fa.json",
+      "yaml_pill": "canon/pills/claim-evidence/e5d950e1fe5a8dc488fa.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/c49bb33c5d4d6300028c",
+      "node_id": "tp:axioms/01/AX-099",
+      "claim_id": "tp:AXIOMS/T12.2",
+      "json": "canon/claim-evidence/claims/c49bb33c5d4d6300028c.json",
+      "yaml_pill": "canon/pills/claim-evidence/c49bb33c5d4d6300028c.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/5fb4f7e9ac2948042b5f",
+      "node_id": "tp:axioms/01/AX-100",
+      "claim_id": "tp:AXIOMS/A13.1",
+      "json": "canon/claim-evidence/claims/5fb4f7e9ac2948042b5f.json",
+      "yaml_pill": "canon/pills/claim-evidence/5fb4f7e9ac2948042b5f.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/325cec277f88ed0700db",
+      "node_id": "tp:axioms/01/AX-101",
+      "claim_id": "tp:AXIOMS/A13.2",
+      "json": "canon/claim-evidence/claims/325cec277f88ed0700db.json",
+      "yaml_pill": "canon/pills/claim-evidence/325cec277f88ed0700db.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/1423021756a85fe4e679",
+      "node_id": "tp:axioms/01/AX-102",
+      "claim_id": "tp:AXIOMS/D13.1",
+      "json": "canon/claim-evidence/claims/1423021756a85fe4e679.json",
+      "yaml_pill": "canon/pills/claim-evidence/1423021756a85fe4e679.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/0f00315cd251639eea81",
+      "node_id": "tp:axioms/01/AX-103",
+      "claim_id": "tp:AXIOMS/E13.1",
+      "json": "canon/claim-evidence/claims/0f00315cd251639eea81.json",
+      "yaml_pill": "canon/pills/claim-evidence/0f00315cd251639eea81.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/329acdc1902af0f873cf",
+      "node_id": "tp:axioms/01/AX-104",
+      "claim_id": "tp:AXIOMS/T13.1",
+      "json": "canon/claim-evidence/claims/329acdc1902af0f873cf.json",
+      "yaml_pill": "canon/pills/claim-evidence/329acdc1902af0f873cf.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/c8c36c9f0cfb5e04fff2",
+      "node_id": "tp:axioms/01/AX-105",
+      "claim_id": "tp:AXIOMS/A14.1",
+      "json": "canon/claim-evidence/claims/c8c36c9f0cfb5e04fff2.json",
+      "yaml_pill": "canon/pills/claim-evidence/c8c36c9f0cfb5e04fff2.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/db983b74a3983d1448a9",
+      "node_id": "tp:axioms/01/AX-106",
+      "claim_id": "tp:AXIOMS/A14.2",
+      "json": "canon/claim-evidence/claims/db983b74a3983d1448a9.json",
+      "yaml_pill": "canon/pills/claim-evidence/db983b74a3983d1448a9.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/aa325e6fad9da54178e5",
+      "node_id": "tp:axioms/01/AX-107",
+      "claim_id": "tp:AXIOMS/D14.1",
+      "json": "canon/claim-evidence/claims/aa325e6fad9da54178e5.json",
+      "yaml_pill": "canon/pills/claim-evidence/aa325e6fad9da54178e5.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/3a02998665b8d1a6798e",
+      "node_id": "tp:axioms/01/AX-108",
+      "claim_id": "tp:AXIOMS/E14.1",
+      "json": "canon/claim-evidence/claims/3a02998665b8d1a6798e.json",
+      "yaml_pill": "canon/pills/claim-evidence/3a02998665b8d1a6798e.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/5d792e2a0b25dbc2262d",
+      "node_id": "tp:axioms/01/AX-109",
+      "claim_id": "tp:AXIOMS/PRED14.1",
+      "json": "canon/claim-evidence/claims/5d792e2a0b25dbc2262d.json",
+      "yaml_pill": "canon/pills/claim-evidence/5d792e2a0b25dbc2262d.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/066f0b964c2b025ac4bb",
+      "node_id": "tp:axioms/01/AX-110",
+      "claim_id": "tp:AXIOMS/EV15.1",
+      "json": "canon/claim-evidence/claims/066f0b964c2b025ac4bb.json",
+      "yaml_pill": "canon/pills/claim-evidence/066f0b964c2b025ac4bb.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/c7f2b99343179f066fba",
+      "node_id": "tp:axioms/01/AX-111",
+      "claim_id": "tp:AXIOMS/EV15.2",
+      "json": "canon/claim-evidence/claims/c7f2b99343179f066fba.json",
+      "yaml_pill": "canon/pills/claim-evidence/c7f2b99343179f066fba.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/add43ea30c1e58b70e54",
+      "node_id": "tp:axioms/01/AX-112",
+      "claim_id": "tp:AXIOMS/EV15.3",
+      "json": "canon/claim-evidence/claims/add43ea30c1e58b70e54.json",
+      "yaml_pill": "canon/pills/claim-evidence/add43ea30c1e58b70e54.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/e74a5deb1d94ccc6a215",
+      "node_id": "tp:axioms/01/AX-113",
+      "claim_id": "tp:AXIOMS/EV15.4",
+      "json": "canon/claim-evidence/claims/e74a5deb1d94ccc6a215.json",
+      "yaml_pill": "canon/pills/claim-evidence/e74a5deb1d94ccc6a215.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/ef33652abe2810f96296",
+      "node_id": "tp:axioms/01/AX-114",
+      "claim_id": "tp:AXIOMS/T16.1",
+      "json": "canon/claim-evidence/claims/ef33652abe2810f96296.json",
+      "yaml_pill": "canon/pills/claim-evidence/ef33652abe2810f96296.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/58592ab7b18c0718e5ed",
+      "node_id": "tp:axioms/01/AX-115",
+      "claim_id": "tp:AXIOMS/T16.2",
+      "json": "canon/claim-evidence/claims/58592ab7b18c0718e5ed.json",
+      "yaml_pill": "canon/pills/claim-evidence/58592ab7b18c0718e5ed.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/a4dd48363d4c0ee7b78f",
+      "node_id": "tp:axioms/01/AX-116",
+      "claim_id": "tp:AXIOMS/T16.3",
+      "json": "canon/claim-evidence/claims/a4dd48363d4c0ee7b78f.json",
+      "yaml_pill": "canon/pills/claim-evidence/a4dd48363d4c0ee7b78f.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/370d0bff322e10622848",
+      "node_id": "tp:axioms/01/AX-117",
+      "claim_id": "tp:AXIOMS/T16.4",
+      "json": "canon/claim-evidence/claims/370d0bff322e10622848.json",
+      "yaml_pill": "canon/pills/claim-evidence/370d0bff322e10622848.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/5509ddb5cfe0dc65e717",
+      "node_id": "tp:axioms/01/AX-118",
+      "claim_id": "tp:AXIOMS/T16.5",
+      "json": "canon/claim-evidence/claims/5509ddb5cfe0dc65e717.json",
+      "yaml_pill": "canon/pills/claim-evidence/5509ddb5cfe0dc65e717.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/63b5184547eaa1a7839a",
+      "node_id": "tp:axioms/01/AX-119",
+      "claim_id": "tp:AXIOMS/T16.6",
+      "json": "canon/claim-evidence/claims/63b5184547eaa1a7839a.json",
+      "yaml_pill": "canon/pills/claim-evidence/63b5184547eaa1a7839a.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/b5b936e41f6f30127b95",
+      "node_id": "tp:axioms/01/AX-120",
+      "claim_id": "tp:AXIOMS/A17.1",
+      "json": "canon/claim-evidence/claims/b5b936e41f6f30127b95.json",
+      "yaml_pill": "canon/pills/claim-evidence/b5b936e41f6f30127b95.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/45f3c484c1a6d788fe07",
+      "node_id": "tp:axioms/01/AX-121",
+      "claim_id": "tp:AXIOMS/A17.2",
+      "json": "canon/claim-evidence/claims/45f3c484c1a6d788fe07.json",
+      "yaml_pill": "canon/pills/claim-evidence/45f3c484c1a6d788fe07.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/3075bf599c752ae75460",
+      "node_id": "tp:axioms/01/AX-122",
+      "claim_id": "tp:AXIOMS/D17.1",
+      "json": "canon/claim-evidence/claims/3075bf599c752ae75460.json",
+      "yaml_pill": "canon/pills/claim-evidence/3075bf599c752ae75460.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/0db3aa1f753d1e43ae90",
+      "node_id": "tp:axioms/01/AX-123",
+      "claim_id": "tp:AXIOMS/T17.1",
+      "json": "canon/claim-evidence/claims/0db3aa1f753d1e43ae90.json",
+      "yaml_pill": "canon/pills/claim-evidence/0db3aa1f753d1e43ae90.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/a09ae8860dd713accd2b",
+      "node_id": "tp:axioms/01/AX-124",
+      "claim_id": "tp:AXIOMS/OPEN17.1",
+      "json": "canon/claim-evidence/claims/a09ae8860dd713accd2b.json",
+      "yaml_pill": "canon/pills/claim-evidence/a09ae8860dd713accd2b.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/37439c8a3d3f4615567d",
+      "node_id": "tp:axioms/01/AX-125",
+      "claim_id": "tp:AXIOMS/PROT18.1",
+      "json": "canon/claim-evidence/claims/37439c8a3d3f4615567d.json",
+      "yaml_pill": "canon/pills/claim-evidence/37439c8a3d3f4615567d.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/debfa242a99e190e8fad",
+      "node_id": "tp:axioms/01/AX-126",
+      "claim_id": "tp:AXIOMS/PROT18.2",
+      "json": "canon/claim-evidence/claims/debfa242a99e190e8fad.json",
+      "yaml_pill": "canon/pills/claim-evidence/debfa242a99e190e8fad.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/eb2bb9c4c7a6313c311a",
+      "node_id": "tp:axioms/01/AX-127",
+      "claim_id": "tp:AXIOMS/PROT18.3",
+      "json": "canon/claim-evidence/claims/eb2bb9c4c7a6313c311a.json",
+      "yaml_pill": "canon/pills/claim-evidence/eb2bb9c4c7a6313c311a.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/262e4a8175b54eca570a",
+      "node_id": "tp:axioms/01/AX-128",
+      "claim_id": "tp:AXIOMS/PROT18.4",
+      "json": "canon/claim-evidence/claims/262e4a8175b54eca570a.json",
+      "yaml_pill": "canon/pills/claim-evidence/262e4a8175b54eca570a.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/a6c82d0267318e6bae0a",
+      "node_id": "tp:axioms/01/AX-129",
+      "claim_id": "tp:AXIOMS/PROT18.5",
+      "json": "canon/claim-evidence/claims/a6c82d0267318e6bae0a.json",
+      "yaml_pill": "canon/pills/claim-evidence/a6c82d0267318e6bae0a.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/4f33a86c13ee235ffd9b",
+      "node_id": "tp:axioms/01/AX-130",
+      "claim_id": "tp:AXIOMS/PRED18.1",
+      "json": "canon/claim-evidence/claims/4f33a86c13ee235ffd9b.json",
+      "yaml_pill": "canon/pills/claim-evidence/4f33a86c13ee235ffd9b.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/96980b2602d8339c5f1d",
+      "node_id": "tp:axioms/01/AX-131",
+      "claim_id": "tp:AXIOMS/PRED18.2",
+      "json": "canon/claim-evidence/claims/96980b2602d8339c5f1d.json",
+      "yaml_pill": "canon/pills/claim-evidence/96980b2602d8339c5f1d.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/be899838120635d18464",
+      "node_id": "tp:axioms/01/AX-132",
+      "claim_id": "tp:AXIOMS/FALS18.1",
+      "json": "canon/claim-evidence/claims/be899838120635d18464.json",
+      "yaml_pill": "canon/pills/claim-evidence/be899838120635d18464.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/c3b80b0655b880f8739b",
+      "node_id": "tp:axioms/01/AX-133",
+      "claim_id": "tp:AXIOMS/FALS18.2",
+      "json": "canon/claim-evidence/claims/c3b80b0655b880f8739b.json",
+      "yaml_pill": "canon/pills/claim-evidence/c3b80b0655b880f8739b.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/9577c69301e1b13c45c0",
+      "node_id": "tp:axioms/01/AX-134",
+      "claim_id": "tp:AXIOMS/FALS18.3",
+      "json": "canon/claim-evidence/claims/9577c69301e1b13c45c0.json",
+      "yaml_pill": "canon/pills/claim-evidence/9577c69301e1b13c45c0.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/b749501a7f5385182eb4",
+      "node_id": "tp:axioms/01/AX-135",
+      "claim_id": "tp:AXIOMS/A19.1",
+      "json": "canon/claim-evidence/claims/b749501a7f5385182eb4.json",
+      "yaml_pill": "canon/pills/claim-evidence/b749501a7f5385182eb4.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/332e8e03baf116543163",
+      "node_id": "tp:axioms/01/AX-136",
+      "claim_id": "tp:AXIOMS/D19.1",
+      "json": "canon/claim-evidence/claims/332e8e03baf116543163.json",
+      "yaml_pill": "canon/pills/claim-evidence/332e8e03baf116543163.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/5f31f68892363ecd5339",
+      "node_id": "tp:axioms/01/AX-137",
+      "claim_id": "tp:AXIOMS/D19.2",
+      "json": "canon/claim-evidence/claims/5f31f68892363ecd5339.json",
+      "yaml_pill": "canon/pills/claim-evidence/5f31f68892363ecd5339.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/fb5f78e6191a6169f489",
+      "node_id": "tp:axioms/01/AX-138",
+      "claim_id": "tp:AXIOMS/D19.3",
+      "json": "canon/claim-evidence/claims/fb5f78e6191a6169f489.json",
+      "yaml_pill": "canon/pills/claim-evidence/fb5f78e6191a6169f489.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/b0afe3b4ec3bacc7268f",
+      "node_id": "tp:axioms/01/AX-139",
+      "claim_id": "tp:AXIOMS/D19.4",
+      "json": "canon/claim-evidence/claims/b0afe3b4ec3bacc7268f.json",
+      "yaml_pill": "canon/pills/claim-evidence/b0afe3b4ec3bacc7268f.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/20bb6a2a95c9a46d82e2",
+      "node_id": "tp:axioms/01/AX-140",
+      "claim_id": "tp:AXIOMS/D19.5",
+      "json": "canon/claim-evidence/claims/20bb6a2a95c9a46d82e2.json",
+      "yaml_pill": "canon/pills/claim-evidence/20bb6a2a95c9a46d82e2.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/6e15be6a93298a2766ab",
+      "node_id": "tp:axioms/01/AX-141",
+      "claim_id": "tp:AXIOMS/D19.6",
+      "json": "canon/claim-evidence/claims/6e15be6a93298a2766ab.json",
+      "yaml_pill": "canon/pills/claim-evidence/6e15be6a93298a2766ab.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/148bd064d2dd197289df",
+      "node_id": "tp:axioms/01/AX-142",
+      "claim_id": "tp:AXIOMS/D19.7",
+      "json": "canon/claim-evidence/claims/148bd064d2dd197289df.json",
+      "yaml_pill": "canon/pills/claim-evidence/148bd064d2dd197289df.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/5224569f2ca8a3594c24",
+      "node_id": "tp:axioms/01/AX-143",
+      "claim_id": "tp:AXIOMS/D19.8",
+      "json": "canon/claim-evidence/claims/5224569f2ca8a3594c24.json",
+      "yaml_pill": "canon/pills/claim-evidence/5224569f2ca8a3594c24.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/ac48dea48f4fa8d5b65c",
+      "node_id": "tp:axioms/01/AX-144",
+      "claim_id": "tp:AXIOMS/D19.9",
+      "json": "canon/claim-evidence/claims/ac48dea48f4fa8d5b65c.json",
+      "yaml_pill": "canon/pills/claim-evidence/ac48dea48f4fa8d5b65c.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/de80449139e967ef0a5e",
+      "node_id": "tp:axioms/01/AX-145",
+      "claim_id": "tp:AXIOMS/D19.10",
+      "json": "canon/claim-evidence/claims/de80449139e967ef0a5e.json",
+      "yaml_pill": "canon/pills/claim-evidence/de80449139e967ef0a5e.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/7d07477b17556a2dc71e",
+      "node_id": "tp:axioms/01/AX-146",
+      "claim_id": "tp:AXIOMS/E19.1",
+      "json": "canon/claim-evidence/claims/7d07477b17556a2dc71e.json",
+      "yaml_pill": "canon/pills/claim-evidence/7d07477b17556a2dc71e.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/71a2b51b2a1fe5446c2e",
+      "node_id": "tp:axioms/01/AX-147",
+      "claim_id": "tp:AXIOMS/T19.1",
+      "json": "canon/claim-evidence/claims/71a2b51b2a1fe5446c2e.json",
+      "yaml_pill": "canon/pills/claim-evidence/71a2b51b2a1fe5446c2e.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/a87a590ba1337416803c",
+      "node_id": "tp:axioms/01/AX-148",
+      "claim_id": "tp:AXIOMS/U1",
+      "json": "canon/claim-evidence/claims/a87a590ba1337416803c.json",
+      "yaml_pill": "canon/pills/claim-evidence/a87a590ba1337416803c.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/5027b4e29994e756e293",
+      "node_id": "tp:axioms/01/AX-149",
+      "claim_id": "tp:AXIOMS/U2",
+      "json": "canon/claim-evidence/claims/5027b4e29994e756e293.json",
+      "yaml_pill": "canon/pills/claim-evidence/5027b4e29994e756e293.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/517c1fb1dcaa3462e09d",
+      "node_id": "tp:axioms/01/AX-150",
+      "claim_id": "tp:AXIOMS/U3",
+      "json": "canon/claim-evidence/claims/517c1fb1dcaa3462e09d.json",
+      "yaml_pill": "canon/pills/claim-evidence/517c1fb1dcaa3462e09d.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/678990a9d8cde61deebd",
+      "node_id": "tp:axioms/01/AX-151",
+      "claim_id": "tp:AXIOMS/U4",
+      "json": "canon/claim-evidence/claims/678990a9d8cde61deebd.json",
+      "yaml_pill": "canon/pills/claim-evidence/678990a9d8cde61deebd.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/1a4b5abb5a928fa21618",
+      "node_id": "tp:axioms/01/AX-152",
+      "claim_id": "tp:AXIOMS/F1",
+      "json": "canon/claim-evidence/claims/1a4b5abb5a928fa21618.json",
+      "yaml_pill": "canon/pills/claim-evidence/1a4b5abb5a928fa21618.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/4f9d6d1ffb359467c5e3",
+      "node_id": "tp:axioms/01/AX-153",
+      "claim_id": "tp:AXIOMS/F2",
+      "json": "canon/claim-evidence/claims/4f9d6d1ffb359467c5e3.json",
+      "yaml_pill": "canon/pills/claim-evidence/4f9d6d1ffb359467c5e3.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/5519c14bd0d74a15ef83",
+      "node_id": "tp:axioms/01/AX-154",
+      "claim_id": "tp:AXIOMS/F3",
+      "json": "canon/claim-evidence/claims/5519c14bd0d74a15ef83.json",
+      "yaml_pill": "canon/pills/claim-evidence/5519c14bd0d74a15ef83.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/df56ecffdfc365f55150",
+      "node_id": "tp:axioms/01/AX-155",
+      "claim_id": "tp:AXIOMS/F4",
+      "json": "canon/claim-evidence/claims/df56ecffdfc365f55150.json",
+      "yaml_pill": "canon/pills/claim-evidence/df56ecffdfc365f55150.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/0583e52838f5258806d3",
+      "node_id": "tp:axioms/01/AX-156",
+      "claim_id": "tp:AXIOMS/F5",
+      "json": "canon/claim-evidence/claims/0583e52838f5258806d3.json",
+      "yaml_pill": "canon/pills/claim-evidence/0583e52838f5258806d3.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/3dee3c3564265ef15b34",
+      "node_id": "tp:axioms/01/AX-157",
+      "claim_id": "tp:AXIOMS/F6",
+      "json": "canon/claim-evidence/claims/3dee3c3564265ef15b34.json",
+      "yaml_pill": "canon/pills/claim-evidence/3dee3c3564265ef15b34.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/6d745b5ff191b59ba3a6",
+      "node_id": "tp:axioms/01/AX-158",
+      "claim_id": "tp:AXIOMS/F7",
+      "json": "canon/claim-evidence/claims/6d745b5ff191b59ba3a6.json",
+      "yaml_pill": "canon/pills/claim-evidence/6d745b5ff191b59ba3a6.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/47db442b8909972ae58c",
+      "node_id": "tp:axioms/01/AX-159",
+      "claim_id": "tp:AXIOMS/F8",
+      "json": "canon/claim-evidence/claims/47db442b8909972ae58c.json",
+      "yaml_pill": "canon/pills/claim-evidence/47db442b8909972ae58c.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/3b5c8c31b4117abb1faf",
+      "node_id": "tp:axioms/01/AX-160",
+      "claim_id": "tp:AXIOMS/F9",
+      "json": "canon/claim-evidence/claims/3b5c8c31b4117abb1faf.json",
+      "yaml_pill": "canon/pills/claim-evidence/3b5c8c31b4117abb1faf.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/74facd11cd00b64b7362",
+      "node_id": "tp:axioms/01/AX-161",
+      "claim_id": "tp:AXIOMS/P0",
+      "json": "canon/claim-evidence/claims/74facd11cd00b64b7362.json",
+      "yaml_pill": "canon/pills/claim-evidence/74facd11cd00b64b7362.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/b5c8ff2c3bca9d961375",
+      "node_id": "tp:axioms/01/AX-162",
+      "claim_id": "tp:AXIOMS/P1",
+      "json": "canon/claim-evidence/claims/b5c8ff2c3bca9d961375.json",
+      "yaml_pill": "canon/pills/claim-evidence/b5c8ff2c3bca9d961375.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/5fdaaa5df9dd9c456b52",
+      "node_id": "tp:axioms/01/AX-163",
+      "claim_id": "tp:AXIOMS/P2",
+      "json": "canon/claim-evidence/claims/5fdaaa5df9dd9c456b52.json",
+      "yaml_pill": "canon/pills/claim-evidence/5fdaaa5df9dd9c456b52.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/2d51630befa28b97f7e6",
+      "node_id": "tp:axioms/01/AX-164",
+      "claim_id": "tp:AXIOMS/P3",
+      "json": "canon/claim-evidence/claims/2d51630befa28b97f7e6.json",
+      "yaml_pill": "canon/pills/claim-evidence/2d51630befa28b97f7e6.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/820b717e701512a15324",
+      "node_id": "tp:axioms/01/AX-165",
+      "claim_id": "tp:AXIOMS/P4",
+      "json": "canon/claim-evidence/claims/820b717e701512a15324.json",
+      "yaml_pill": "canon/pills/claim-evidence/820b717e701512a15324.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/7147e3118604611a29d6",
+      "node_id": "tp:axioms/01/AX-166",
+      "claim_id": "tp:AXIOMS/P5",
+      "json": "canon/claim-evidence/claims/7147e3118604611a29d6.json",
+      "yaml_pill": "canon/pills/claim-evidence/7147e3118604611a29d6.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/846312877e6760b384ad",
+      "node_id": "tp:axioms/01/AX-167",
+      "claim_id": "tp:AXIOMS/O1",
+      "json": "canon/claim-evidence/claims/846312877e6760b384ad.json",
+      "yaml_pill": "canon/pills/claim-evidence/846312877e6760b384ad.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/964f4787a7f6d5ad765d",
+      "node_id": "tp:axioms/01/AX-168",
+      "claim_id": "tp:AXIOMS/O2",
+      "json": "canon/claim-evidence/claims/964f4787a7f6d5ad765d.json",
+      "yaml_pill": "canon/pills/claim-evidence/964f4787a7f6d5ad765d.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/01753c3e0af3e9fa97d7",
+      "node_id": "tp:axioms/01/AX-169",
+      "claim_id": "tp:AXIOMS/O3",
+      "json": "canon/claim-evidence/claims/01753c3e0af3e9fa97d7.json",
+      "yaml_pill": "canon/pills/claim-evidence/01753c3e0af3e9fa97d7.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/81bc4780d72d04b38946",
+      "node_id": "tp:axioms/01/AX-170",
+      "claim_id": "tp:AXIOMS/O4",
+      "json": "canon/claim-evidence/claims/81bc4780d72d04b38946.json",
+      "yaml_pill": "canon/pills/claim-evidence/81bc4780d72d04b38946.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/1ea970b3446d990f3cbb",
+      "node_id": "tp:axioms/01/AX-171",
+      "claim_id": "tp:AXIOMS/LAMBDA",
+      "json": "canon/claim-evidence/claims/1ea970b3446d990f3cbb.json",
+      "yaml_pill": "canon/pills/claim-evidence/1ea970b3446d990f3cbb.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/873f4293149d7ef654b0",
+      "node_id": "tp:axioms/01/AX-172",
+      "claim_id": "tp:AXIOMS/BRIDGE-PHY-THEO",
+      "json": "canon/claim-evidence/claims/873f4293149d7ef654b0.json",
+      "yaml_pill": "canon/pills/claim-evidence/873f4293149d7ef654b0.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/5885fb227797d7c0f88c",
+      "node_id": "tp:axioms/01/AX-173",
+      "claim_id": "tp:AXIOMS/BRIDGE-INFO-MIND",
+      "json": "canon/claim-evidence/claims/5885fb227797d7c0f88c.json",
+      "yaml_pill": "canon/pills/claim-evidence/5885fb227797d7c0f88c.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/723d3f353a70fe5496cd",
+      "node_id": "tp:axioms/01/AX-174",
+      "claim_id": "tp:AXIOMS/BRIDGE-PHI-CHI",
+      "json": "canon/claim-evidence/claims/723d3f353a70fe5496cd.json",
+      "yaml_pill": "canon/pills/claim-evidence/723d3f353a70fe5496cd.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/c3423fdfb52ca7ce1849",
+      "node_id": "tp:axioms/01/AX-175",
+      "claim_id": "tp:AXIOMS/SC-QUANTUM",
+      "json": "canon/claim-evidence/claims/c3423fdfb52ca7ce1849.json",
+      "yaml_pill": "canon/pills/claim-evidence/c3423fdfb52ca7ce1849.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/b0dfe33cf6b5eaf3dd19",
+      "node_id": "tp:axioms/01/AX-176",
+      "claim_id": "tp:AXIOMS/SC-PHYSICAL",
+      "json": "canon/claim-evidence/claims/b0dfe33cf6b5eaf3dd19.json",
+      "yaml_pill": "canon/pills/claim-evidence/b0dfe33cf6b5eaf3dd19.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/fbf5f60a5810048a8fd1",
+      "node_id": "tp:axioms/01/AX-177",
+      "claim_id": "tp:AXIOMS/SC-NEURAL",
+      "json": "canon/claim-evidence/claims/fbf5f60a5810048a8fd1.json",
+      "yaml_pill": "canon/pills/claim-evidence/fbf5f60a5810048a8fd1.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/a761eba4402a1311ac44",
+      "node_id": "tp:axioms/01/AX-178",
+      "claim_id": "tp:AXIOMS/SC-INDIVIDUAL",
+      "json": "canon/claim-evidence/claims/a761eba4402a1311ac44.json",
+      "yaml_pill": "canon/pills/claim-evidence/a761eba4402a1311ac44.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/0748b3057910db02eef9",
+      "node_id": "tp:axioms/01/AX-179",
+      "claim_id": "tp:AXIOMS/SC-SOCIAL",
+      "json": "canon/claim-evidence/claims/0748b3057910db02eef9.json",
+      "yaml_pill": "canon/pills/claim-evidence/0748b3057910db02eef9.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/5d503b934f436b30955b",
+      "node_id": "tp:axioms/01/AX-180",
+      "claim_id": "tp:AXIOMS/SC-COSMIC",
+      "json": "canon/claim-evidence/claims/5d503b934f436b30955b.json",
+      "yaml_pill": "canon/pills/claim-evidence/5d503b934f436b30955b.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/c562fbb715c62d942952",
+      "node_id": "tp:axioms/01/AX-181",
+      "claim_id": "tp:AXIOMS/META-1",
+      "json": "canon/claim-evidence/claims/c562fbb715c62d942952.json",
+      "yaml_pill": "canon/pills/claim-evidence/c562fbb715c62d942952.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/a9dceb1cc20b5780ca56",
+      "node_id": "tp:axioms/01/AX-182",
+      "claim_id": "tp:AXIOMS/META-2",
+      "json": "canon/claim-evidence/claims/a9dceb1cc20b5780ca56.json",
+      "yaml_pill": "canon/pills/claim-evidence/a9dceb1cc20b5780ca56.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/165d21ebb01ae8ab26ec",
+      "node_id": "tp:axioms/01/AX-183",
+      "claim_id": "tp:AXIOMS/META-3",
+      "json": "canon/claim-evidence/claims/165d21ebb01ae8ab26ec.json",
+      "yaml_pill": "canon/pills/claim-evidence/165d21ebb01ae8ab26ec.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/b24cc7a2615389196d67",
+      "node_id": "tp:axioms/01/AX-184",
+      "claim_id": "tp:AXIOMS/FINAL-1",
+      "json": "canon/claim-evidence/claims/b24cc7a2615389196d67.json",
+      "yaml_pill": "canon/pills/claim-evidence/b24cc7a2615389196d67.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/c74a77bc5ecde0e7ad7b",
+      "node_id": "tp:axioms/01/AX-185",
+      "claim_id": "tp:AXIOMS/FINAL-2",
+      "json": "canon/claim-evidence/claims/c74a77bc5ecde0e7ad7b.json",
+      "yaml_pill": "canon/pills/claim-evidence/c74a77bc5ecde0e7ad7b.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/d5c3d3d98555d4ceedf2",
+      "node_id": "tp:axioms/01/AX-186",
+      "claim_id": "tp:AXIOMS/FINAL-3",
+      "json": "canon/claim-evidence/claims/d5c3d3d98555d4ceedf2.json",
+      "yaml_pill": "canon/pills/claim-evidence/d5c3d3d98555d4ceedf2.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/c37d40454b55a24bf658",
+      "node_id": "tp:axioms/01/AX-187",
+      "claim_id": "tp:AXIOMS/CLOSURE",
+      "json": "canon/claim-evidence/claims/c37d40454b55a24bf658.json",
+      "yaml_pill": "canon/pills/claim-evidence/c37d40454b55a24bf658.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/7c3153477bdf6fdf122b",
+      "node_id": "tp:axioms/01/AX-188",
+      "claim_id": "tp:AXIOMS/OMEGA",
+      "json": "canon/claim-evidence/claims/7c3153477bdf6fdf122b.json",
+      "yaml_pill": "canon/pills/claim-evidence/7c3153477bdf6fdf122b.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/f7826d64ab63f06c9d65",
+      "node_id": "tp:axioms/01/AX-189",
+      "claim_id": "tp:AXIOMS/INV9",
+      "json": "canon/claim-evidence/claims/f7826d64ab63f06c9d65.json",
+      "yaml_pill": "canon/pills/claim-evidence/f7826d64ab63f06c9d65.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/fe795a951993edb16cb5",
+      "node_id": "tp:axioms/01/AX-190",
+      "claim_id": "tp:AXIOMS/BC9",
+      "json": "canon/claim-evidence/claims/fe795a951993edb16cb5.json",
+      "yaml_pill": "canon/pills/claim-evidence/fe795a951993edb16cb5.pill.yaml",
+      "framework_lane": {
+        "value": "axioms",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/23c6a164165a337ced49",
+      "node_id": "https://faiththruphysics.com/claims/A042/L9/C1",
+      "claim_id": "tp:A042/L9/C1",
+      "json": "canon/claim-evidence/claims/23c6a164165a337ced49.json",
+      "yaml_pill": "canon/pills/claim-evidence/23c6a164165a337ced49.pill.yaml",
+      "framework_lane": {
+        "value": "other",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/1d4b4ad121d6b37cde11",
+      "node_id": "https://faiththruphysics.com/claims/A042/L9/C2",
+      "claim_id": "tp:A042/L9/C2",
+      "json": "canon/claim-evidence/claims/1d4b4ad121d6b37cde11.json",
+      "yaml_pill": "canon/pills/claim-evidence/1d4b4ad121d6b37cde11.pill.yaml",
+      "framework_lane": {
+        "value": "other",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/27aa0009cb35993a7de1",
+      "node_id": "https://faiththruphysics.com/claims/A042/L9/C3",
+      "claim_id": "tp:A042/L9/C3",
+      "json": "canon/claim-evidence/claims/27aa0009cb35993a7de1.json",
+      "yaml_pill": "canon/pills/claim-evidence/27aa0009cb35993a7de1.pill.yaml",
+      "framework_lane": {
+        "value": "other",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/005ce687aa8abd7f8e00",
+      "node_id": "tp:demo-v12/01/001",
+      "claim_id": "tp:DEMO/L0/C1",
+      "json": "canon/claim-evidence/claims/005ce687aa8abd7f8e00.json",
+      "yaml_pill": "canon/pills/claim-evidence/005ce687aa8abd7f8e00.pill.yaml",
+      "framework_lane": {
+        "value": "other",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/9709d4e14f2844e86731",
+      "node_id": "tp:master-equation/01/001",
+      "claim_id": "tp:ME/L5/C1",
+      "json": "canon/claim-evidence/claims/9709d4e14f2844e86731.json",
+      "yaml_pill": "canon/pills/claim-evidence/9709d4e14f2844e86731.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/a87f2e8fd5d2bd6c045d",
+      "node_id": "tp:master-equation/01/002",
+      "claim_id": "tp:ME/L7/C2",
+      "json": "canon/claim-evidence/claims/a87f2e8fd5d2bd6c045d.json",
+      "yaml_pill": "canon/pills/claim-evidence/a87f2e8fd5d2bd6c045d.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/ba6abc4c5f377f7da049",
+      "node_id": "tp:master-equation/01/ME-01-010",
+      "claim_id": "tp:ME/ME-01-010",
+      "json": "canon/claim-evidence/claims/ba6abc4c5f377f7da049.json",
+      "yaml_pill": "canon/pills/claim-evidence/ba6abc4c5f377f7da049.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/4ad54457559c770e8b00",
+      "node_id": "tp:master-equation/01/ME-01-020",
+      "claim_id": "tp:ME/ME-01-020",
+      "json": "canon/claim-evidence/claims/4ad54457559c770e8b00.json",
+      "yaml_pill": "canon/pills/claim-evidence/4ad54457559c770e8b00.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/fa18c0790ec22d2087aa",
+      "node_id": "tp:master-equation/01/ME-01-021",
+      "claim_id": "tp:ME/ME-01-021",
+      "json": "canon/claim-evidence/claims/fa18c0790ec22d2087aa.json",
+      "yaml_pill": "canon/pills/claim-evidence/fa18c0790ec22d2087aa.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/278ffa3ad4bf6ca0eef0",
+      "node_id": "tp:master-equation/01/ME-01-022",
+      "claim_id": "tp:ME/ME-01-022",
+      "json": "canon/claim-evidence/claims/278ffa3ad4bf6ca0eef0.json",
+      "yaml_pill": "canon/pills/claim-evidence/278ffa3ad4bf6ca0eef0.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/404e425f8be4227c372a",
+      "node_id": "tp:master-equation/01/ME-01-023",
+      "claim_id": "tp:ME/ME-01-023",
+      "json": "canon/claim-evidence/claims/404e425f8be4227c372a.json",
+      "yaml_pill": "canon/pills/claim-evidence/404e425f8be4227c372a.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/31c8172910039aab526e",
+      "node_id": "tp:master-equation/01/ME-01-024",
+      "claim_id": "tp:ME/ME-01-024",
+      "json": "canon/claim-evidence/claims/31c8172910039aab526e.json",
+      "yaml_pill": "canon/pills/claim-evidence/31c8172910039aab526e.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/a962dd3b5835d7b31322",
+      "node_id": "tp:master-equation/01/ME-01-025",
+      "claim_id": "tp:ME/ME-01-025",
+      "json": "canon/claim-evidence/claims/a962dd3b5835d7b31322.json",
+      "yaml_pill": "canon/pills/claim-evidence/a962dd3b5835d7b31322.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/af0e9ae91d37cf20a12f",
+      "node_id": "tp:master-equation/01/ME-01-026",
+      "claim_id": "tp:ME/ME-01-026",
+      "json": "canon/claim-evidence/claims/af0e9ae91d37cf20a12f.json",
+      "yaml_pill": "canon/pills/claim-evidence/af0e9ae91d37cf20a12f.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/26b46531c11a83e04998",
+      "node_id": "tp:master-equation/01/ME-01-027",
+      "claim_id": "tp:ME/ME-01-027",
+      "json": "canon/claim-evidence/claims/26b46531c11a83e04998.json",
+      "yaml_pill": "canon/pills/claim-evidence/26b46531c11a83e04998.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/b315c20a4f4512263a11",
+      "node_id": "tp:master-equation/01/ME-01-028",
+      "claim_id": "tp:ME/ME-01-028",
+      "json": "canon/claim-evidence/claims/b315c20a4f4512263a11.json",
+      "yaml_pill": "canon/pills/claim-evidence/b315c20a4f4512263a11.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/9d88e10480e494a0037b",
+      "node_id": "tp:master-equation/01/ME-01-029",
+      "claim_id": "tp:ME/ME-01-029",
+      "json": "canon/claim-evidence/claims/9d88e10480e494a0037b.json",
+      "yaml_pill": "canon/pills/claim-evidence/9d88e10480e494a0037b.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/2a50f5214652bf57e8e7",
+      "node_id": "tp:master-equation/01/ME-01-040",
+      "claim_id": "tp:ME/ME-01-040",
+      "json": "canon/claim-evidence/claims/2a50f5214652bf57e8e7.json",
+      "yaml_pill": "canon/pills/claim-evidence/2a50f5214652bf57e8e7.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/8f27c495f4220250147a",
+      "node_id": "tp:master-equation/01/ME-01-041",
+      "claim_id": "tp:ME/ME-01-041",
+      "json": "canon/claim-evidence/claims/8f27c495f4220250147a.json",
+      "yaml_pill": "canon/pills/claim-evidence/8f27c495f4220250147a.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/3dc41178a9b05ba19a2a",
+      "node_id": "tp:master-equation/01/ME-01-042",
+      "claim_id": "tp:ME/ME-01-042",
+      "json": "canon/claim-evidence/claims/3dc41178a9b05ba19a2a.json",
+      "yaml_pill": "canon/pills/claim-evidence/3dc41178a9b05ba19a2a.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/dfdd26a7bdd58634aa9b",
+      "node_id": "tp:master-equation/01/ME-01-043",
+      "claim_id": "tp:ME/ME-01-043",
+      "json": "canon/claim-evidence/claims/dfdd26a7bdd58634aa9b.json",
+      "yaml_pill": "canon/pills/claim-evidence/dfdd26a7bdd58634aa9b.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/4008ea168d91d48c0bc6",
+      "node_id": "tp:master-equation/01/ME-01-044",
+      "claim_id": "tp:ME/ME-01-044",
+      "json": "canon/claim-evidence/claims/4008ea168d91d48c0bc6.json",
+      "yaml_pill": "canon/pills/claim-evidence/4008ea168d91d48c0bc6.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/2ba4e95f4fb8ef8f846b",
+      "node_id": "tp:master-equation/01/ME-01-045",
+      "claim_id": "tp:ME/ME-01-045",
+      "json": "canon/claim-evidence/claims/2ba4e95f4fb8ef8f846b.json",
+      "yaml_pill": "canon/pills/claim-evidence/2ba4e95f4fb8ef8f846b.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/5fbb0932f4e98514946a",
+      "node_id": "tp:master-equation/01/ME-01-046",
+      "claim_id": "tp:ME/ME-01-046",
+      "json": "canon/claim-evidence/claims/5fbb0932f4e98514946a.json",
+      "yaml_pill": "canon/pills/claim-evidence/5fbb0932f4e98514946a.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/f64fcaec1782c00634f4",
+      "node_id": "tp:master-equation/01/ME-01-047",
+      "claim_id": "tp:ME/ME-01-047",
+      "json": "canon/claim-evidence/claims/f64fcaec1782c00634f4.json",
+      "yaml_pill": "canon/pills/claim-evidence/f64fcaec1782c00634f4.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/d0a46bff4ff6d53ccbef",
+      "node_id": "tp:master-equation/01/ME-01-048",
+      "claim_id": "tp:ME/ME-01-048",
+      "json": "canon/claim-evidence/claims/d0a46bff4ff6d53ccbef.json",
+      "yaml_pill": "canon/pills/claim-evidence/d0a46bff4ff6d53ccbef.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/221c41cd2af33be03d83",
+      "node_id": "tp:master-equation/01/ME-01-049",
+      "claim_id": "tp:ME/ME-01-049",
+      "json": "canon/claim-evidence/claims/221c41cd2af33be03d83.json",
+      "yaml_pill": "canon/pills/claim-evidence/221c41cd2af33be03d83.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/e7418b503fc19525fc0c",
+      "node_id": "tp:master-equation/01/ME-01-050",
+      "claim_id": "tp:ME/ME-01-050",
+      "json": "canon/claim-evidence/claims/e7418b503fc19525fc0c.json",
+      "yaml_pill": "canon/pills/claim-evidence/e7418b503fc19525fc0c.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/a34b29b6a6dabeb4f440",
+      "node_id": "tp:master-equation/01/ME-01-060",
+      "claim_id": "tp:ME/ME-01-060",
+      "json": "canon/claim-evidence/claims/a34b29b6a6dabeb4f440.json",
+      "yaml_pill": "canon/pills/claim-evidence/a34b29b6a6dabeb4f440.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/d9bf35beeaa7af4cd61c",
+      "node_id": "tp:master-equation/01/ME-01-061",
+      "claim_id": "tp:ME/ME-01-061",
+      "json": "canon/claim-evidence/claims/d9bf35beeaa7af4cd61c.json",
+      "yaml_pill": "canon/pills/claim-evidence/d9bf35beeaa7af4cd61c.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/729c39111ea9cb1f7243",
+      "node_id": "tp:master-equation/01/ME-01-062",
+      "claim_id": "tp:ME/ME-01-062",
+      "json": "canon/claim-evidence/claims/729c39111ea9cb1f7243.json",
+      "yaml_pill": "canon/pills/claim-evidence/729c39111ea9cb1f7243.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/74c7b92d4b16ac915cc6",
+      "node_id": "tp:master-equation/01/ME-EQ-001",
+      "claim_id": "tp:ME/ME-EQ-001",
+      "json": "canon/claim-evidence/claims/74c7b92d4b16ac915cc6.json",
+      "yaml_pill": "canon/pills/claim-evidence/74c7b92d4b16ac915cc6.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/f1e36c048a9d4af46e1a",
+      "node_id": "tp:master-equation/01/ME-EQ-002",
+      "claim_id": "tp:ME/ME-EQ-002",
+      "json": "canon/claim-evidence/claims/f1e36c048a9d4af46e1a.json",
+      "yaml_pill": "canon/pills/claim-evidence/f1e36c048a9d4af46e1a.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/11d89a7b86536217d00c",
+      "node_id": "tp:master-equation/01/ME-EQ-003",
+      "claim_id": "tp:ME/ME-EQ-003",
+      "json": "canon/claim-evidence/claims/11d89a7b86536217d00c.json",
+      "yaml_pill": "canon/pills/claim-evidence/11d89a7b86536217d00c.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/c8d45c60afc206f4c452",
+      "node_id": "tp:master-equation/01/ME-EQ-004",
+      "claim_id": "tp:ME/ME-EQ-004",
+      "json": "canon/claim-evidence/claims/c8d45c60afc206f4c452.json",
+      "yaml_pill": "canon/pills/claim-evidence/c8d45c60afc206f4c452.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/276dd255c84c578d7e76",
+      "node_id": "tp:master-equation/01/ME-EQ-005",
+      "claim_id": "tp:ME/ME-EQ-005",
+      "json": "canon/claim-evidence/claims/276dd255c84c578d7e76.json",
+      "yaml_pill": "canon/pills/claim-evidence/276dd255c84c578d7e76.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/204d6b6ff1aebf1122e6",
+      "node_id": "tp:master-equation/01/ME-EQ-006",
+      "claim_id": "tp:ME/ME-EQ-006",
+      "json": "canon/claim-evidence/claims/204d6b6ff1aebf1122e6.json",
+      "yaml_pill": "canon/pills/claim-evidence/204d6b6ff1aebf1122e6.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/019d906078bbe20e52a6",
+      "node_id": "tp:master-equation/01/ME-EQ-007",
+      "claim_id": "tp:ME/ME-EQ-007",
+      "json": "canon/claim-evidence/claims/019d906078bbe20e52a6.json",
+      "yaml_pill": "canon/pills/claim-evidence/019d906078bbe20e52a6.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/d3adf8f4d79b45764f14",
+      "node_id": "tp:master-equation/01/ME-EQ-008",
+      "claim_id": "tp:ME/ME-EQ-008",
+      "json": "canon/claim-evidence/claims/d3adf8f4d79b45764f14.json",
+      "yaml_pill": "canon/pills/claim-evidence/d3adf8f4d79b45764f14.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/cbf997e73df4e11ff91b",
+      "node_id": "tp:master-equation/01/ME-EQ-009",
+      "claim_id": "tp:ME/ME-EQ-009",
+      "json": "canon/claim-evidence/claims/cbf997e73df4e11ff91b.json",
+      "yaml_pill": "canon/pills/claim-evidence/cbf997e73df4e11ff91b.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/92105068a9317b38e46d",
+      "node_id": "tp:master-equation/01/ME-EQ-010",
+      "claim_id": "tp:ME/ME-EQ-010",
+      "json": "canon/claim-evidence/claims/92105068a9317b38e46d.json",
+      "yaml_pill": "canon/pills/claim-evidence/92105068a9317b38e46d.pill.yaml",
+      "framework_lane": {
+        "value": "master_equation",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/a3bf440dd3962be9a212",
+      "node_id": "tp:ten-laws/01/law-01-gravity",
+      "claim_id": "tp:TL/L01/C1",
+      "json": "canon/claim-evidence/claims/a3bf440dd3962be9a212.json",
+      "yaml_pill": "canon/pills/claim-evidence/a3bf440dd3962be9a212.pill.yaml",
+      "framework_lane": {
+        "value": "ten_laws",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/5f30ec20285fbe2d8de6",
+      "node_id": "tp:ten-laws/01/law-02-mass-energy-momentum",
+      "claim_id": "tp:TL/L02/C1",
+      "json": "canon/claim-evidence/claims/5f30ec20285fbe2d8de6.json",
+      "yaml_pill": "canon/pills/claim-evidence/5f30ec20285fbe2d8de6.pill.yaml",
+      "framework_lane": {
+        "value": "ten_laws",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/e33edda5eff89aa412a0",
+      "node_id": "tp:ten-laws/01/law-03-electromagnetism",
+      "claim_id": "tp:TL/L03/C1",
+      "json": "canon/claim-evidence/claims/e33edda5eff89aa412a0.json",
+      "yaml_pill": "canon/pills/claim-evidence/e33edda5eff89aa412a0.pill.yaml",
+      "framework_lane": {
+        "value": "ten_laws",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/15df37976eea5e5d328b",
+      "node_id": "tp:ten-laws/01/law-04-strong-force",
+      "claim_id": "tp:TL/L04/C1",
+      "json": "canon/claim-evidence/claims/15df37976eea5e5d328b.json",
+      "yaml_pill": "canon/pills/claim-evidence/15df37976eea5e5d328b.pill.yaml",
+      "framework_lane": {
+        "value": "ten_laws",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/683ab6dbc7839c717415",
+      "node_id": "tp:ten-laws/01/law-05-thermodynamics",
+      "claim_id": "tp:TL/L05/C1",
+      "json": "canon/claim-evidence/claims/683ab6dbc7839c717415.json",
+      "yaml_pill": "canon/pills/claim-evidence/683ab6dbc7839c717415.pill.yaml",
+      "framework_lane": {
+        "value": "ten_laws",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/5f1c4085153ca4493d74",
+      "node_id": "tp:ten-laws/01/law-06-information",
+      "claim_id": "tp:TL/L06/C1",
+      "json": "canon/claim-evidence/claims/5f1c4085153ca4493d74.json",
+      "yaml_pill": "canon/pills/claim-evidence/5f1c4085153ca4493d74.pill.yaml",
+      "framework_lane": {
+        "value": "ten_laws",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/b3211601991d973e8405",
+      "node_id": "tp:ten-laws/01/law-07-quantum",
+      "claim_id": "tp:TL/L07/C1",
+      "json": "canon/claim-evidence/claims/b3211601991d973e8405.json",
+      "yaml_pill": "canon/pills/claim-evidence/b3211601991d973e8405.pill.yaml",
+      "framework_lane": {
+        "value": "ten_laws",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/8fab76cecba5592aac91",
+      "node_id": "tp:ten-laws/01/law-08-relativity",
+      "claim_id": "tp:TL/L08/C1",
+      "json": "canon/claim-evidence/claims/8fab76cecba5592aac91.json",
+      "yaml_pill": "canon/pills/claim-evidence/8fab76cecba5592aac91.pill.yaml",
+      "framework_lane": {
+        "value": "ten_laws",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/ee99e2231e37e637fdd2",
+      "node_id": "tp:ten-laws/01/law-09-weak-force",
+      "claim_id": "tp:TL/L09/C1",
+      "json": "canon/claim-evidence/claims/ee99e2231e37e637fdd2.json",
+      "yaml_pill": "canon/pills/claim-evidence/ee99e2231e37e637fdd2.pill.yaml",
+      "framework_lane": {
+        "value": "ten_laws",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    },
+    {
+      "id": "tp:claim-evidence/0efd528a3d603f146148",
+      "node_id": "tp:ten-laws/01/law-10-coherence",
+      "claim_id": "tp:TL/L10/C1",
+      "json": "canon/claim-evidence/claims/0efd528a3d603f146148.json",
+      "yaml_pill": "canon/pills/claim-evidence/0efd528a3d603f146148.pill.yaml",
+      "framework_lane": {
+        "value": "ten_laws",
+        "status": "PROPOSED_FROM_SOURCE_PATH"
+      }
+    }
+  ]
+}

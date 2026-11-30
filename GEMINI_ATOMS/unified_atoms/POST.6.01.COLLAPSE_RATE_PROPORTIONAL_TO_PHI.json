@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.6.01.COLLAPSE_RATE_PROPORTIONAL_TO_PHI",
+  "node_id": "P6.1",
+  "legacy_id": "tp:claim-evidence/ae076e5bf5d38a167f28",
+  "title": "Collapse Rate Proportional To Phi",
+  "node_kind": "other",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A framework-extended 'property' atom (legacy AX-052) asserting the proportionality Γ ∝ Φ between a collapse rate and an observer's integrated information. The note itself classifies the math screening lane as NO_EXPLICIT_MATH with test route NONE, supplies no state space, units, or measurement protocol, and explicitly disclaims canon admission. Verdict: the relation is a bare formal proportionality claim, not a physical law; it is a scaffold component whose only load-bearing content is the dependency link A5.1/D5.2/D6.1 → P6.1 → P6.2.",
+  "story_rendering": "γ ∝ Φ — collapse rate scales with observer integrated information.",
+  "formal_statement": "Assert a proportionality Γ ∝ Φ between a collapse rate and an observer's integrated information, without state space, units, constant, or test.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "P6.1 licenses only the structural-register statement that a collapse rate is taken to be proportional to integrated information inside this framework; it does not establish that any physical collapse process obeys such a law, nor that Φ measures consciousness.",
+  "kill_condition": "Measure collapse rates for observers with calibrated Φ levels. Show no correlation. This is the most direct test of Q6 claims.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "A proportionality between two symbols is a legitimate mathematical model form, but the note supplies no state space, no allowed transformation on that space, no observable protocol, and no possible discriminating test (test route NONE). Rule 8 therefore forbids calling it native physics; it is a formal analogue at best.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The displayed content is exactly one proportionality, which is valid mathematics; but the note's own ledger calls the screening lane NO_EXPLICIT_MATH and supplies no derivation, no inequality, and no defined domain for Φ. Proportion is a real mathematical operation; nothing beyond it is present.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The note offers prose glosses, and the bridge from 'observer' in a physics sentence to 'observer' in a consciousness sentence is carried entirely by ordinary-language equivocation unless an extra premise is named.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Mapping Φ to consciousness requires an extra premise, namely that integrated information is the correct measure of consciousness. The note does not argue this; it borrows it. Rule 9 also forbids collapsing a person into the scalar Φ.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "Nothing in the note concerns affect, valence, arousal, or appraisal; the only scalar present is Φ and Rule 9 forbids reducing emotional life to it.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "A chain placement is a consistency constraint, not a proof; the note itself says automated checks 'test consistency of the displayed formal conditional' and do not certify bridges. Logic here can at most check that no contradiction is introduced.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "1c0e4b5431338981525f3f57ce7e23701a01bc3264876070b8b0a1d076d0dc8a",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-052-collapse-rate-proportional-to-phi.pill.yaml",
+    "source_pill_sha256": "sha256:30f9573071ca2abb0e73c7ed6db51996f3af9528b9497f474f1d39e33cc7b321",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.262198+00:00"
+  }
+}

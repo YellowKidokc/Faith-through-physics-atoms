@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "TH.16.02.ISLAM_FAILS_BC4",
+  "node_id": "T16.2",
+  "legacy_id": "tp:claim-evidence/58592ab7b18c0718e5ed",
+  "title": "Islam Fails BC4",
+  "node_kind": "theorem",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A framework-internal theorem asserting that Islamic Tawhid (N_obs=1) is structurally incompatible with BC4's three-observer closure requirement (N_obs=3), supported by arithmetic, category-theoretic, information-theoretic, logical, and group-theoretic sketches, plus a partial BC2 failure from works-based soteriology. All quantitative machinery is conditional on unstated theological premises and has no empirical instantiation.",
+  "story_rendering": "Islam fails BC4 (Three Observers Required) — Tawhid precludes trinity.",
+  "formal_statement": "Theological boundary claim (Tawhid incompatible with BC4) expressed through staged formal analogies.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "T16.2 is a framework-internal conditional: given BC4's three-observer requirement and a formalized Tawhid premise, Islamic doctrine fails BC4; the node does not establish that BC4 is a physical law, that Tawhid is exhausted by that formalization, or that any consciousness, emotion, or laboratory measurement is involved.",
+  "kill_condition": "Show Islam satisfies BC4 through an alternative reading. Demonstrate Tawhid is compatible with internal observer plurality. Show BC4 doesn't require literal three.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node borrows the Born rule and Gleason's theorem as an analogy for a self-grounding observer structure. It does not define a physical state space, Hamiltonian, observable algebra, or experimental test for 'Allah' or 'Trinity' as observer systems, so no native physics operation exists. Thermodynamic and interferometer passages are explicitly labeled 'Physical Analogies'.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The arithmetic and first-order derivations are locally valid given their premises, and the structural sketches are recognizably mathematical. But the objects (Allah, Trinity, works, mercy) are not given formal semantics; H(A)=0, the morphism language, and the group assignments are stipulated. The Z3 route is explicitly conditional-only. So the mathematics functions as a formal analog of the theological claim, not as a proof that instantiates any physical or theological entity.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "This lens is largely a translation exercise: Arabic and Quranic vocabulary is rendered into formal predicates. That bridge requires a premise (that a specific Sunni/Ash'ari reading of Tawhid exhausts the doctrine) which the node does not defend. The node does quote Q 4:171, 5:73 and 23:102-103, but the interpretative work is asserted.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node treats the Trinity as a structure of self-grounding observation. That is a theological claim dressed in measurement language; it does not engage any empirical consciousness science, does not distinguish access from phenomenal consciousness, and does not specify a subject of experience. The bridge depends on a premise that 'observation' in QM and 'awareness' are the same kind of thing.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "The node does not treat emotion, affect, feeling, valence, or any experiential state as an object of analysis. 'Mercy' (M_Allah) appears only as a scalar coefficient in a soteriological equation; it is not modeled emotionally. Per rule 9, the scalar must not be read as reducing a person to a number, and the node does not invite that.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The internal derivations are valid in classical logic given their premises, and the modal step is well-formed if S5 is assumed. But the node itself notes that the Z3 route is 'conditional only' and does not certify the truth of the premises. Logic checks implication and consistency; the premises 'N_obs(I)=1' and 'BC4 requires N_obs=3' are theological/framework assertions, not theorems of logic.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "b6349d7ace8019e6f729728765c93fba51f498c739fc449c2dbc94606fde6e11",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-115-islam-fails-bc4.pill.yaml",
+    "source_pill_sha256": "sha256:6cac288da7c12fa47f01b873713fc125358a21a77654d6e5065ef434e74f9a3c",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.297405+00:00"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/e33edda5eff89aa412a0",
+  "node_id": "tp:ten-laws/01/law-03-electromagnetism",
+  "claim_id": "tp:TL/L03/C1",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Maxwell's equations govern electromagnetism; radiation propagates at c. The eigenmode program proposes that the self-adjoint electromagnetic operator carries eigenmodes corresponding to truth-structure (real eigenvalues = observable; truth as its own witness), with the seven I AM statements of John proposed as a basis set. Canonical status correction: the eigenmode program is a well-posed conjecture, not a resolved result.",
+  "framework_lane": {
+    "value": "ten_laws",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "If the self-adjoint operator does not produce meaningful eigenmodes corresponding to truth-structure, the mapping is poetic, not structural.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Light is the signal that loses nothing in transmission - Maxwell's equations are complete, no loose ends. The proposal: truth propagates the same way, perfect at the source, with the loss always at the receiving end. The bolder piece - that the truth operator has the seven I AM statements as its eigenmodes - is recorded in canon as a well-posed conjecture, not a result. The physics is established; the truth mapping and the eigenmode program remain open and unproven.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:ten-laws/01/law-03-electromagnetism",
+    "claim_id": "tp:TL/L03/C1",
+    "source_pill": "mothership/pills/ten-laws/01_canonical/TL-01-003-law-03-electromagnetism-maxwell-truth.pill.yaml",
+    "source_pill_sha256": "sha256:e4d7249f1585a2095ee5bd3e60342e77467b21b25a7f4fd1ee6d26aab1197b90",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "ten-laws/01_canonical/TL-01-003-law-03-electromagnetism-maxwell-truth.jsonld",
+      "sha256": "sha256:81cc1b6434483c86c1b01143102cedae42afec655daed7e38884b77fb248bea4"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/ten-laws/01_canonical/TL-01-003-law-03-electromagnetism-maxwell-truth.pill.yaml",
+      "sha256": "sha256:e4d7249f1585a2095ee5bd3e60342e77467b21b25a7f4fd1ee6d26aab1197b90"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "ten-laws/01_canonical/TL-01-003-law-03-electromagnetism-maxwell-truth.jsonld",
+      "sha256": "sha256:81cc1b6434483c86c1b01143102cedae42afec655daed7e38884b77fb248bea4"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "isomorphism",
+  "source_verification_status": "informal",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

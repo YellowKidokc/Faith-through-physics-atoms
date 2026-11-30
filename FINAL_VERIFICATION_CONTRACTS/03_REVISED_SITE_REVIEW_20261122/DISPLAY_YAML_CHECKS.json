@@ -1,0 +1,191 @@
+{
+  "scope": "Displayed pre blocks only; source HTML is not a populated or runtime-loaded assessment record.",
+  "results": [
+    {
+      "file": "cls.html",
+      "pre_index": 0,
+      "status": "ILLUSTRATIVE_PSEUDO_YAML_NOT_PARSEABLE",
+      "error": "mapping values are not allowed here\n  in \"<unicode string>\", line 9, column 23:\n      conditional_premises: []\n                          ^"
+    },
+    {
+      "file": "godroot.html",
+      "pre_index": 0,
+      "status": "ILLUSTRATIVE_PSEUDO_YAML_NOT_PARSEABLE",
+      "error": "mapping values are not allowed here\n  in \"<unicode string>\", line 9, column 23:\n      conditional_premises: []\n                          ^"
+    },
+    {
+      "file": "godroot.html",
+      "pre_index": 1,
+      "station": "DEF",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "godroot.html",
+      "pre_index": 2,
+      "station": "PRF",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "godroot.html",
+      "pre_index": 3,
+      "station": "EVD",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "godroot.html",
+      "pre_index": 4,
+      "station": "A-L4",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "godroot.html",
+      "pre_index": 5,
+      "station": "A-Z3",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "godroot.html",
+      "pre_index": 6,
+      "station": "A-PY",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "godroot.html",
+      "pre_index": 7,
+      "station": "RIV",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "godroot.html",
+      "pre_index": 8,
+      "station": "FAL",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "godroot.html",
+      "pre_index": 9,
+      "station": "VER",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "godroot.html",
+      "pre_index": 10,
+      "station": "LNK",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "godroot.html",
+      "pre_index": 11,
+      "station": "ISO",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "godroot.html",
+      "pre_index": 12,
+      "station": "VER",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "pre_index": 0,
+      "status": "ILLUSTRATIVE_PSEUDO_YAML_NOT_PARSEABLE",
+      "error": "mapping values are not allowed here\n  in \"<unicode string>\", line 9, column 23:\n      conditional_premises: []\n                          ^"
+    },
+    {
+      "file": "index.html",
+      "pre_index": 1,
+      "station": "DEF",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "pre_index": 2,
+      "station": "PRF",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "pre_index": 3,
+      "station": "EVD",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "pre_index": 4,
+      "station": "A-L4",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "pre_index": 5,
+      "station": "A-Z3",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "pre_index": 6,
+      "station": "A-PY",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "pre_index": 7,
+      "station": "RIV",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "pre_index": 8,
+      "station": "FAL",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "pre_index": 9,
+      "station": "VER",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "pre_index": 10,
+      "station": "LNK",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "pre_index": 11,
+      "station": "ISO",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "pre_index": 12,
+      "station": "VER",
+      "status": "SCHEMA_COMPATIBLE_STUB",
+      "errors": []
+    }
+  ]
+}

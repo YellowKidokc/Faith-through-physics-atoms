@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.180.LOVE_MEASUREMENT_DOMAIN",
+  "node_id": "F1",
+  "legacy_id": "tp:claim-evidence/1a4b5abb5a928fa21618",
+  "title": "Love Measurement Domain",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Defines agape-love as a coherence-based measurement domain built on mutual information minus an epsilon-weighted KL divergence between agent states, plus a Fisher-KPP field equation, a category-theoretic 'love functor' on Rel, and a Love tensor for communities. Status is HY_EVIDENCE / fruit; explicitly a candidate definition, not admitted canon, with formal validity isolated from any physical or theological instantiation.",
+  "story_rendering": "Love = degree of coherent integration between agent and others.",
+  "formal_statement": "definitional_recasting + formal_analogue",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "F1 offers a mathematically well-formed mutual-information definition and Fisher-KPP analogy of love, but supplies no state space, units, or validation, so it may function as a formal analogy and candidate definition only — never as empirical physics, consciousness measurement, or theological identification.",
+  "kill_condition": "Show love without coherence. Demonstrate coherent integration without love.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The density-matrix and Fisher-KPP expressions are mathematically well-formed and could model a physical system, but the node supplies no state space beyond metaphor, no observable protocol, no units, and no falsifiable physical prediction specific to 'love'. Physical-correlate lists (oxytocin, insula) are cited without datasets or citation keys, so instantiation is not established.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The operations are standard, named mathematical objects (mutual information, KL divergence, data-processing inequality, functor, PSD matrix, eigenvalue spectrum) with explicit inputs, transformations, outputs, and constraints. Formal content is native to mathematics even where the interpretation of 'love' is not.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The node's core linguistic act is a definitional recasting of a theological word into a technical term; that is a bridge performed by a premise (coherence = love), not a lexical fact. The labeling discipline is itself a linguistic operation.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The identification of love with 'extra integrated information' is a bridge between a contested consciousness metric (IIT Φ) and a relational value. The node does not supply computed Φ values, a state space, or a subject-experience measure; the bridge is performed by an unstated premise that coherence of integrated information is what love is.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node carries a measurement protocol with observable inputs (oxytocin, synchrony, shared time, sacrifices) that are plausibly measurable, but the reduction to a scalar L_measured performs an unstated assumption that love is a sum of these components. It is a bridge, not an established emotion-science operation; no instrument, weights, or validation data are given.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Logic correctly checks implication and consistency, and the node keeps a symbolic check. But several claimed properties (approximate symmetry, triangle inequality, subadditivity of the functor, zero-iff-product) are asserted, not proven; the zero-iff-product claim is in tension with the subtraction of a KL term in the definition. The logical operation is native only in form.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "c6b492c4bcf031258b898c8955c207dff32913911d470da0bc63a8deeb4e3009",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-152-love-measurement-domain.pill.yaml",
+    "source_pill_sha256": "sha256:f32a5018bff679ae82fea112da6161f26e7666d2644b4701e1234e858e832271",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.346292+00:00"
+  }
+}

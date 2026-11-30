@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/c356874d7d598bc71403",
+  "node_id": "tp:axioms/01/AX-012",
+  "claim_id": "tp:AXIOMS/E2.1",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "χ = ∫(G·K)dΩ — the field integrates geometry G and complexity K over configuration space Ω.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show the master equation is dimensionally inconsistent. Show G·K integration yields divergences with no renormalization. Demonstrate that geometry and complexity cannot be multiplied in a meaningful way.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "χ = ∫(G·K)dΩ — the field integrates geometry G and complexity K over configuration space Ω.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-012",
+    "claim_id": "tp:AXIOMS/E2.1",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-012-master-equation-first-form.pill.yaml",
+    "source_pill_sha256": "sha256:78b310822c28249469b4f7d95a04177344617cdf93770c73662668f413760efb",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-012-master-equation-first-form.jsonld",
+      "sha256": "sha256:8f59dfec01eb63753e14d043f362d5b20ef9ae818cbc510c21e8901903016c9a"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-012-master-equation-first-form.pill.yaml",
+      "sha256": "sha256:78b310822c28249469b4f7d95a04177344617cdf93770c73662668f413760efb"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-012-master-equation-first-form.jsonld",
+      "sha256": "sha256:8f59dfec01eb63753e14d043f362d5b20ef9ae818cbc510c21e8901903016c9a"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "mathematical",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

@@ -1,0 +1,55 @@
+standing: UNFILLED_TEMPLATE_NOT_AN_EXECUTION
+runner_receipt:
+  receipt_id: RUNNER_ASSIGNED
+  station_code: A-L4
+  origin: CURRENT_EXECUTION
+  claim_refs: []
+  source_sha256: '0000000000000000000000000000000000000000000000000000000000000000'
+  code_sha256: null
+  protocol_sha256: null
+  data_hashes: []
+  started_at: null
+  finished_at: null
+  seconds: null
+  environment_ref: null
+  command: null
+  exit_code: null
+  outcome: NOT_RUN
+  execution_log_ref: null
+  execution_log_sha256: null
+  stdout_tail: null
+  stderr_tail: null
+  checks_expected: []
+  checks_completed: []
+  alignment_status: NOT_ASSESSED
+  what_checked: []
+  what_not_proved: []
+  tool_details: {}
+  independent_checks: []
+  reviewer: null
+tool_details_required:
+  A-L4:
+  - toolchain
+  - dependency_lock_hash
+  - expected_targets
+  - 'target_results: {name, compiled, axioms_query_exit, axioms, sorry_present}'
+  - proof_completeness
+  - assumption_register
+  - ablation_results
+  A-Z3:
+  - solver_version
+  - sorts_theories
+  - domain_bounds
+  - assumptions
+  - 'query_results: {id, expected, actual, reason_unknown, model_ref}'
+  - control_results
+  - vacuity_check
+  A-PY:
+  - python_version
+  - dependency_lock_hash
+  - seed
+  - data_hashes
+  - result_artifact_hashes
+  - metrics_expected_observed
+  - tolerance
+  - control_results

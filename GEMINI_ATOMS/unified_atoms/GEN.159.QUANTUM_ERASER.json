@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.159.QUANTUM_ERASER",
+  "node_id": "EXP5.2",
+  "legacy_id": "tp:claim-evidence/7ebc8a51e5b4f44d19e0",
+  "title": "Quantum Eraser",
+  "node_kind": "evidence",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "An experimental-evidence atom asserting that erasing which-path information restores an interference pattern. The note is a scaffold companion: its 'mathematical core' is a one-line English sentence classified as NO_EXPLICIT_MATH with test route NONE, so the node supplies a qualitative claim plus an explicit admission boundary (God as admitted root, no canon promotion), not a derivation, equation, or dataset.",
+  "story_rendering": "Quantum eraser (Kim 2000, Walborn 2002) — information determines outcome.",
+  "formal_statement": "Assert a qualitative quantum-eraser conditional (WW erasure ⇒ interference restoration) as an experimental-evidence atom without supplying apparatus, observable, or test route",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node licenses only the claim that erasing which-path information restores interference in a conditional sub-ensemble; it does not license retrocausation, observer-consciousness causation, ontological identity, or any theological bridge without further premises.",
+  "kill_condition": "Show quantum eraser results are explainable without information primacy. Demonstrate physical mechanism (not information) as the cause.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The physics content is stated only as a sentence. The note itself declares screening lane NO_EXPLICIT_MATH and test route NONE, and the atom's own metadata lists no apparatus, state space, observable, or dataset. The bare claim is a real, textbook-level physics claim, but this node does not carry the physics operation with its own state space, constraints, or a possible test, so a native mapping would be manufacturing an operation the note does not supply.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "A valid formal object exists (a conditional over a binary information variable) and the note references Lean/Z3 testing, but the ledger explicitly records NO_EXPLICIT_MATH and test route NONE. Per rule 7, compilation or satisfiability of a conditional is not evidence for the physical claim, and no interference equation (e.g. I = I1 + I2 + 2√(I1I2)V cos φ) appears. So the mathematics is a formal analogue at best, and a very thin one.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is a real, checkable term-by-term mapping between the note's English clause and the standard description: subject ('quantum eraser') = the procedure; verb phrase ('erasure of which-path info') = WW-label deletion; complement ('restores interference') = visibility recovery. The named invariant is the word 'information', used in the Shannon/quantum-information sense across both. But the collapse of 'which-path information' into 'info' shows the compression risk.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The note never mentions an observer's experience, awareness, or a subject. It explicitly warns against conflation (section 7 negative controls: 'Do not conflate analogy or mathematical isomorphism with ontological identity'), and the atom's formal definition is a statement about which-path information, not about awareness. Any consciousness reading would be manufactured.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affective term, valenced state, or agent appears anywhere in the note. The section 2.1 register is described as 'human', but its content is about order and consistency in thought, not feeling; per rule 9, a scalar or binary variable here is not a person and must not be treated as one.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "A logical operation is genuinely present and the note names it correctly (consistency, not truth). But the note concedes the test route is NONE, so the operation's output is unrecorded. The dependency claim ('connects A5.1 to downstream derivalions') is an assertion of flow, not a derived implication, so logic here audits rather than establishes.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "4b691d6b2df9bdc793271962997c46d36f56c3ce8e95c23aeaa8bba8bbcd7c17",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-043-quantum-eraser.pill.yaml",
+    "source_pill_sha256": "sha256:d1ca0781439a5e6de18aa074261826553b8c34a5d663f4b148130557ab2026b4",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.329214+00:00"
+  }
+}

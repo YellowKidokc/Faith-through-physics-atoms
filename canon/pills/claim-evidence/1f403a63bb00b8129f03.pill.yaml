@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/1f403a63bb00b8129f03
+node_id: tp:axioms/01/AX-056
+claim_id: tp:AXIOMS/A7.1
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: Complete theory must satisfy boundary conditions.
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Show a complete theory without boundary conditions. Demonstrate Hawking's no-boundary proposal eliminates the need for BCs. Show the 8 BC system is overconstrained or underconstrained.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: Complete theory must satisfy boundary conditions.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-056
+  claim_id: tp:AXIOMS/A7.1
+  source_pill: mothership/pills/axioms/01_canonical/AX-056-closure-requirement.pill.yaml
+  source_pill_sha256: sha256:0c4a3d5f1baf7eebef1f51826b28e9f190f7a98a1ff9f270ec67c6c4de5f86a0
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-056-closure-requirement.jsonld
+    sha256: sha256:b634564e2c0d643fd69b91f0de113370decdea385a74b221ac4fecba18dc7c43
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-056-closure-requirement.pill.yaml
+  sha256: sha256:0c4a3d5f1baf7eebef1f51826b28e9f190f7a98a1ff9f270ec67c6c4de5f86a0
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-056-closure-requirement.jsonld
+  sha256: sha256:b634564e2c0d643fd69b91f0de113370decdea385a74b221ac4fecba18dc7c43
+paper_ids: []
+source_claim_class: floor_axiom
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.10.01.CONSCIOUSNESS_SUBSTRATE",
+  "node_id": "A10.1",
+  "legacy_id": "tp:claim-evidence/915dabc46b6c4c97fb01",
+  "title": "Consciousness Substrate",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "Framework commitment that consciousness requires an informational substrate, identified with a postulated χ-field; the note layers several formal structures (a modified Klein-Gordon equation, integrated information Φ, soliton analogies, Hilbert-space and category-theoretic scaffolding) onto that commitment without establishing physical instantiation.",
+  "story_rendering": "Individual consciousness requires localized field structure.",
+  "formal_statement": "Postulate a χ-field substrate ψ_S whose integrated information Φ > 0 constitutes the soul.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "A10.1 asserts within the framework that consciousness is grounded in a χ-field substrate; the equations and Φ functional are formal scaffolding, not empirical demonstration of a soul-field or a reduction of persons to a scalar.",
+  "kill_condition": "Show consciousness without localized structure. Demonstrate non-local consciousness that has no field substrate. Show distributed consciousness contradicts localization.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "Equation is a recognizable wave/PDE form, but no state space, units, coupling constants, or measurable observable of ψ_S is given; m_S and J_χ, J_brain are undefined physically, so it cannot be called a native physics operation.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Forms resemble established mathematics (IIT Φ, PDE existence, soliton theory), but the 'proofs' are sketches and the uniqueness 'proof' uses a non-standard argument; nothing is formally verified beyond Z3 fragment consistency of conditionals.",
+      "operations_count": 2
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The note uses 'Logos,' 'Word,' and 'Information Soliton' with strong theological and information-theoretic freight but no linguistic operation (syntax/semantics/composition) is defined; mapping would require an explicit theory of Logos-as-language.",
+      "operations_count": 0
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Borrows IIT's Φ but re-embeds it in a non-standard field ψ_S; does not reduce to a scalar claim about persons because it is ontological, but requires premises not in the node (that ψ_S is a soul and that Φ tracks experience).",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node asserts a substrate and integration condition; it says nothing about affect, valence, arousal, or appraisal operations.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The note itself names LOGICAL_OR_MODAL_CLAIM and a Z3 fragment test; implication structure is present, but the testing note warns it does not certify physical or theological bridges.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "d4fe677ed9d518306b39271b9ad767939176fe3952d59bda81881e4a90140735",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-082-consciousness-substrate.pill.yaml",
+    "source_pill_sha256": "sha256:418177a93404fd7400fcc428a2925bee101ce53502ad3c5fec085c56bf568078",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.282971+00:00"
+  }
+}

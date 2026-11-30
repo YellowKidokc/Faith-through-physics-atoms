@@ -1,0 +1,643 @@
+{
+  "@id": "urn:theophysics:codex:rigor-template:derivations",
+  "nodeID": "CODEX-TEMPLATE-RIGOR-DERIVATIONS",
+  "nodeType": "audit_template",
+  "name": "Derivations and bridge accountability",
+  "status": "draft",
+  "version": "0.1.0",
+  "stage": "review_template",
+  "provenance": {
+    "sourcePath": "D:\\GitHub\\Faith-through-physics-atoms\\CODEX_RIGOR_AND_FOLDER_HEALTH\\01_RIGOR_CARDS\\3_DERIVATIONS.md",
+    "sha256": "8c8afbf75b76992a396193b244043eae003397e9be7bd9219e1f4ace6c5adb41"
+  },
+  "edges": [],
+  "registry_status": "PACKAGE_LOCAL_TEMPLATE_NOT_CANON_ASSIGNED",
+  "canonical_admission": false,
+  "payload": {
+    "category": "DERIVATIONS",
+    "guiding_question": "Can each step be reconstructed without adding unrecorded assumptions?",
+    "fields": [
+      {
+        "field_id": "RIGOR.DERIVATIONS.001",
+        "group": "Argument reconstruction",
+        "label": "Target conclusion ID",
+        "question": "Target conclusion ID — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.002",
+        "group": "Argument reconstruction",
+        "label": "Premise IDs",
+        "question": "Premise IDs — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.003",
+        "group": "Argument reconstruction",
+        "label": "Definitions and notation",
+        "question": "Definitions and notation — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.004",
+        "group": "Argument reconstruction",
+        "label": "Inference rule at each step",
+        "question": "Inference rule at each step — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.005",
+        "group": "Argument reconstruction",
+        "label": "Intermediate lemmas",
+        "question": "Intermediate lemmas — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.006",
+        "group": "Argument reconstruction",
+        "label": "Ordered derivation steps",
+        "question": "Ordered derivation steps — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.007",
+        "group": "Argument reconstruction",
+        "label": "Dependency directed graph",
+        "question": "Dependency directed graph — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.008",
+        "group": "Argument reconstruction",
+        "label": "Proof strategy",
+        "question": "Proof strategy — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.009",
+        "group": "Argument reconstruction",
+        "label": "Witnesses and constructions",
+        "question": "Witnesses and constructions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.010",
+        "group": "Argument reconstruction",
+        "label": "Case split coverage",
+        "question": "Case split coverage — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.011",
+        "group": "Logical discipline",
+        "label": "Quantifier introduction and elimination",
+        "question": "Quantifier introduction and elimination — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.012",
+        "group": "Logical discipline",
+        "label": "Necessity versus sufficiency",
+        "question": "Necessity versus sufficiency — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.013",
+        "group": "Logical discipline",
+        "label": "Converse and inverse checks",
+        "question": "Converse and inverse checks — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.014",
+        "group": "Logical discipline",
+        "label": "Existence versus construction",
+        "question": "Existence versus construction — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.015",
+        "group": "Logical discipline",
+        "label": "Possibility versus actuality",
+        "question": "Possibility versus actuality — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.016",
+        "group": "Logical discipline",
+        "label": "Type and arity consistency",
+        "question": "Type and arity consistency — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.017",
+        "group": "Logical discipline",
+        "label": "Units and dimensional checks",
+        "question": "Units and dimensional checks — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.018",
+        "group": "Logical discipline",
+        "label": "Equality versus correspondence",
+        "question": "Equality versus correspondence — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.019",
+        "group": "Logical discipline",
+        "label": "Scope of negation",
+        "question": "Scope of negation — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.020",
+        "group": "Logical discipline",
+        "label": "Classical versus constructive dependence",
+        "question": "Classical versus constructive dependence — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.021",
+        "group": "Cross-domain steps",
+        "label": "Native objects defined on both sides",
+        "question": "Native objects defined on both sides — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.022",
+        "group": "Cross-domain steps",
+        "label": "Bridge statement and direction",
+        "question": "Bridge statement and direction — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.023",
+        "group": "Cross-domain steps",
+        "label": "Mapping domain and codomain",
+        "question": "Mapping domain and codomain — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.024",
+        "group": "Cross-domain steps",
+        "label": "Preserved invariants",
+        "question": "Preserved invariants — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.025",
+        "group": "Cross-domain steps",
+        "label": "Injectivity and surjectivity when claimed",
+        "question": "Injectivity and surjectivity when claimed — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.026",
+        "group": "Cross-domain steps",
+        "label": "Inverse or bijection when claimed",
+        "question": "Inverse or bijection when claimed — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.027",
+        "group": "Cross-domain steps",
+        "label": "Lossy mappings acknowledged",
+        "question": "Lossy mappings acknowledged — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.028",
+        "group": "Cross-domain steps",
+        "label": "Empirical identification distinguished from theorem",
+        "question": "Empirical identification distinguished from theorem — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.029",
+        "group": "Cross-domain steps",
+        "label": "Additional premises at crossing",
+        "question": "Additional premises at crossing — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.030",
+        "group": "Cross-domain steps",
+        "label": "Counterexample to bridge",
+        "question": "Counterexample to bridge — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.031",
+        "group": "Audit and resilience",
+        "label": "Independent reconstruction",
+        "question": "Independent reconstruction — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.032",
+        "group": "Audit and resilience",
+        "label": "Missing derivation steps",
+        "question": "Missing derivation steps — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.033",
+        "group": "Audit and resilience",
+        "label": "Circular dependency check",
+        "question": "Circular dependency check — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.034",
+        "group": "Audit and resilience",
+        "label": "Strongest alternative derivation",
+        "question": "Strongest alternative derivation — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.035",
+        "group": "Audit and resilience",
+        "label": "Ablation of each bridge",
+        "question": "Ablation of each bridge — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.036",
+        "group": "Audit and resilience",
+        "label": "Countermodel search",
+        "question": "Countermodel search — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.037",
+        "group": "Audit and resilience",
+        "label": "Boundary cases",
+        "question": "Boundary cases — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.038",
+        "group": "Audit and resilience",
+        "label": "Formalization alignment",
+        "question": "Formalization alignment — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.039",
+        "group": "Audit and resilience",
+        "label": "What failure affects downstream",
+        "question": "What failure affects downstream — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DERIVATIONS.040",
+        "group": "Audit and resilience",
+        "label": "Conclusion after removing unsupported steps",
+        "question": "Conclusion after removing unsupported steps — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      }
+    ],
+    "completion_policy": "No blanket completion. Applicability and evidence assessed per field. No universal truth score.",
+    "extensions": [],
+    "assessment_method": [
+      "Write the strongest precise version of the conclusion first.",
+      "Reconstruct the argument using numbered steps with explicit premise references and inference rules.",
+      "Check each step in its native domain before attempting translation to another.",
+      "For a structural correspondence, state both objects and the map; require only the structure actually claimed.",
+      "Distinguish a formal implication from identifying a mathematical object with a real or theological referent.",
+      "Keep a short plain-language derivation beside the technical derivation so each can expose omissions in the other."
+    ],
+    "adversarial_checks": [
+      "Test the converse separately.",
+      "Look for a quantifier-scope or modal-strength change.",
+      "Check for circular references and inconsistent premises.",
+      "Construct a case where the native result holds but the proposed identification fails."
+    ],
+    "scoped_metrics": [
+      "Steps independently reconstructed / steps requiring reconstruction",
+      "Bridges with explicit added premises / bridges reviewed",
+      "Open derivation gaps / steps inspected"
+    ]
+  }
+}

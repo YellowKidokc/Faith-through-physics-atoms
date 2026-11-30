@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/b0afe3b4ec3bacc7268f
+node_id: tp:axioms/01/AX-139
+claim_id: tp:AXIOMS/D19.4
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: 'Law IV: The Grace Dynamics.'
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Show grace dynamics are inconsistent. Demonstrate entropy reversal without external operator.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: 'Law IV: The Grace Dynamics.'
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-139
+  claim_id: tp:AXIOMS/D19.4
+  source_pill: mothership/pills/axioms/01_canonical/AX-139-law-iv-grace-dynamics.pill.yaml
+  source_pill_sha256: sha256:5c92b58cf5469e706e3ebfebb3a53c75f237986d18a2c14a75a7196e49711c11
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-139-law-iv-grace-dynamics.jsonld
+    sha256: sha256:b950937ab6d5794e9563d36e906b91447909d2bb771dffd37543c6bb1ba9f918
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-139-law-iv-grace-dynamics.pill.yaml
+  sha256: sha256:5c92b58cf5469e706e3ebfebb3a53c75f237986d18a2c14a75a7196e49711c11
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-139-law-iv-grace-dynamics.jsonld
+  sha256: sha256:b950937ab6d5794e9563d36e906b91447909d2bb771dffd37543c6bb1ba9f918
+paper_ids: []
+source_claim_class: definition
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

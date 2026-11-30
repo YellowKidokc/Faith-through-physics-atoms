@@ -1,0 +1,643 @@
+{
+  "@id": "urn:theophysics:codex:rigor-template:boundaries",
+  "nodeID": "CODEX-TEMPLATE-RIGOR-BOUNDARIES",
+  "nodeType": "audit_template",
+  "name": "Failure conditions objections and applicability",
+  "status": "draft",
+  "version": "0.1.0",
+  "stage": "review_template",
+  "provenance": {
+    "sourcePath": "D:\\GitHub\\Faith-through-physics-atoms\\CODEX_RIGOR_AND_FOLDER_HEALTH\\01_RIGOR_CARDS\\8_BOUNDARIES.md",
+    "sha256": "9d230c055ce26dbaad458bac663850b3e4b69965cf8b4c2108aeb054f5669f0a"
+  },
+  "edges": [],
+  "registry_status": "PACKAGE_LOCAL_TEMPLATE_NOT_CANON_ASSIGNED",
+  "canonical_admission": false,
+  "payload": {
+    "category": "BOUNDARIES",
+    "guiding_question": "Where can the claim fail, stop applying, or require revision?",
+    "fields": [
+      {
+        "field_id": "RIGOR.BOUNDARIES.001",
+        "group": "Domain limits",
+        "label": "Declared application domain",
+        "question": "Declared application domain — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.002",
+        "group": "Domain limits",
+        "label": "Excluded domains",
+        "question": "Excluded domains — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.003",
+        "group": "Domain limits",
+        "label": "Boundary and initial conditions",
+        "question": "Boundary and initial conditions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.004",
+        "group": "Domain limits",
+        "label": "Finite versus infinite regime",
+        "question": "Finite versus infinite regime — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.005",
+        "group": "Domain limits",
+        "label": "Scale and resolution limits",
+        "question": "Scale and resolution limits — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.006",
+        "group": "Domain limits",
+        "label": "Approximation assumptions",
+        "question": "Approximation assumptions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.007",
+        "group": "Domain limits",
+        "label": "Measurement limitations",
+        "question": "Measurement limitations — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.008",
+        "group": "Domain limits",
+        "label": "Closed-system assumptions",
+        "question": "Closed-system assumptions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.009",
+        "group": "Domain limits",
+        "label": "External-source assumptions",
+        "question": "External-source assumptions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.010",
+        "group": "Domain limits",
+        "label": "Receiver capacity assumptions",
+        "question": "Receiver capacity assumptions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.011",
+        "group": "Failure specification",
+        "label": "Exact falsification condition",
+        "question": "Exact falsification condition — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.012",
+        "group": "Failure specification",
+        "label": "Counterexample form",
+        "question": "Counterexample form — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.013",
+        "group": "Failure specification",
+        "label": "Observable prediction versus conceptual test",
+        "question": "Observable prediction versus conceptual test — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.014",
+        "group": "Failure specification",
+        "label": "Threshold and tolerance predeclared",
+        "question": "Threshold and tolerance predeclared — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.015",
+        "group": "Failure specification",
+        "label": "Failure adjudication rule",
+        "question": "Failure adjudication rule — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.016",
+        "group": "Failure specification",
+        "label": "What is not a falsifier and why",
+        "question": "What is not a falsifier and why — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.017",
+        "group": "Failure specification",
+        "label": "Possibility of test failure",
+        "question": "Possibility of test failure — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.018",
+        "group": "Failure specification",
+        "label": "Protected core versus revisable auxiliary",
+        "question": "Protected core versus revisable auxiliary — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.019",
+        "group": "Failure specification",
+        "label": "Immunizing explanation risk",
+        "question": "Immunizing explanation risk — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.020",
+        "group": "Failure specification",
+        "label": "Tests postponed and reasons",
+        "question": "Tests postponed and reasons — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.021",
+        "group": "Objections",
+        "label": "Strongest objection in original wording",
+        "question": "Strongest objection in original wording — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.022",
+        "group": "Objections",
+        "label": "Objection source and exact locator",
+        "question": "Objection source and exact locator — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.023",
+        "group": "Objections",
+        "label": "Logical objection",
+        "question": "Logical objection — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.024",
+        "group": "Objections",
+        "label": "Empirical objection",
+        "question": "Empirical objection — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.025",
+        "group": "Objections",
+        "label": "Mathematical objection",
+        "question": "Mathematical objection — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.026",
+        "group": "Objections",
+        "label": "Historical or textual objection",
+        "question": "Historical or textual objection — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.027",
+        "group": "Objections",
+        "label": "Theological objection",
+        "question": "Theological objection — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.028",
+        "group": "Objections",
+        "label": "Ethical or interpretive objection",
+        "question": "Ethical or interpretive objection — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.029",
+        "group": "Objections",
+        "label": "Response and remaining cost",
+        "question": "Response and remaining cost — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.030",
+        "group": "Objections",
+        "label": "Reviewer disagreement preserved",
+        "question": "Reviewer disagreement preserved — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.031",
+        "group": "Disposition",
+        "label": "Confirmed failure versus suspected failure",
+        "question": "Confirmed failure versus suspected failure — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.032",
+        "group": "Disposition",
+        "label": "Local versus structural impact",
+        "question": "Local versus structural impact — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.033",
+        "group": "Disposition",
+        "label": "Affected records and papers",
+        "question": "Affected records and papers — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.034",
+        "group": "Disposition",
+        "label": "Unsupported inference quarantined",
+        "question": "Unsupported inference quarantined — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.035",
+        "group": "Disposition",
+        "label": "Minimal repair proposal",
+        "question": "Minimal repair proposal — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.036",
+        "group": "Disposition",
+        "label": "New assumptions introduced by repair",
+        "question": "New assumptions introduced by repair — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.037",
+        "group": "Disposition",
+        "label": "Retest required after repair",
+        "question": "Retest required after repair — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.038",
+        "group": "Disposition",
+        "label": "Objection unresolved with owner",
+        "question": "Objection unresolved with owner — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.039",
+        "group": "Disposition",
+        "label": "What got right overstated wrong",
+        "question": "What got right overstated wrong — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.BOUNDARIES.040",
+        "group": "Disposition",
+        "label": "Revised warranted conclusion",
+        "question": "Revised warranted conclusion — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      }
+    ],
+    "completion_policy": "No blanket completion. Applicability and evidence assessed per field. No universal truth score.",
+    "extensions": [],
+    "assessment_method": [
+      "Specify the domain and strength of the claim before writing a falsifier.",
+      "Separate logical counterexamples, empirical anomalies, numerical failures and interpretive disagreements.",
+      "Predeclare tolerances and adjudication rules; retain every registered test even if it becomes inconvenient.",
+      "For each objection, preserve the original criticism and respond to that version rather than a weaker substitute.",
+      "Classify consequences as local or structural with explicit downstream references.",
+      "After a repair, list added assumptions and rerun affected tests; do not treat a revised model as if the original never failed."
+    ],
+    "adversarial_checks": [
+      "Can any possible outcome count against this claim?",
+      "Would the proposed failure condition actually contradict the quantified proposition?",
+      "Is the explanation being protected by an untested auxiliary?",
+      "Does boundary narrowing improve accuracy while honestly reducing scope?"
+    ],
+    "scoped_metrics": [
+      "Registered defeat tests run / defeat tests planned",
+      "Unresolved objections / objections inventoried",
+      "Repaired claims retested / repaired claims requiring retest"
+    ]
+  }
+}

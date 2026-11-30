@@ -1,0 +1,17 @@
+--- previous/ver.html
++++ revised/ver.html
+@@ -6,7 +6,7 @@
+ A plain answer looks like: "Held: 7. Broke: 1 (C14, dimensional). Overstated: 2 — defensible versions attached. Grade: receipted; canon pending ruling." 
+ What it reads, what it writes 
+ Reads Everything: all CHAPEL outputs, all A receipts, FAL kill conditions, DEF / ISO / RIV. 
+-Writes Per claim: held / broke / overstated / defensible version, blast radius; per paper: one grade; the plain lines for sections 08 and 10 (written last). Any route promotion needs a receipt named here. 
++Writes Per claim: held / broke / overstated / defensible version, blast radius — kept visible per claim, never averaged into one score; per paper: one grade for the record's state; the plain lines for sections 08 and 10 (written last, after results). Refreshed from receipts after a real execution, with the earlier draft retained. Any route promotion needs a receipt named here. 
+ Highest grade it can award RECEIPTED (canon is a human ruling) 
+ What it cannot do Promote to canon. It recommends; David rules. 
+ Our format 
+@@ -29,4 +29,4 @@
+ Flags it can raise 
+ ROUTE_MISMATCH 
+ CANON_UNDECIDED 
+-Output file <DOCID>~~<YY>CHAPEL<MMDD>.VER-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← RIV Rivals hub KERNEL The kernel — types, envelope, routes, flags → 
++Output file <DOCID>~~<YY>CHAPEL<MMDD>.VER-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← RIV Rivals hub KERNEL The kernel — types, envelope, routes, flags → close ✕ 

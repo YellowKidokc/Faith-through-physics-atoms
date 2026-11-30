@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/b3211601991d973e8405",
+  "node_id": "tp:ten-laws/01/law-07-quantum",
+  "claim_id": "tp:TL/L07/C1",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Heisenberg uncertainty DxDp >= hbar/2; measurement collapses superposition. The mapping: uncertainty <-> the epistemic limit that leaves room for faith; collapse <-> commitment (faith as the engagement that actualizes); complementarity <-> the irreducible tension between divine sovereignty and human freedom. Collapse condition proposed as threshold F*Q >= Theta_c. Canonical status correction: the threshold is a proposed pinning protocol, not a prediction; the F_critical = 0.31-0.35 figure is RETIRED. The F-normalisation defect is open: the earlier P x F formulation broke Born-rule normalization for F > 1; Repair A (basis selection) vs Repair B (renormalisation) awaits David's ruling (OI-0002).",
+  "framework_lane": {
+    "value": "ten_laws",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "If the quantum-to-faith reduction map is shown to be purely metaphorical with no structural content beyond 'uncertainty = not knowing,' the mapping fails.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Quantum systems hold all possibilities until engagement collapses them into one. The proposal: faith is that kind of engagement - not passive uncertainty but the commitment that actualizes. Canon is blunt about the state of play: the collapse threshold is a proposed protocol, not a prediction; the old threshold numbers are retired; and the math of how faith enters the amplitude broke once already and remains open pending a repair ruling. The physics is established; the faith mapping is partial and not proven.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:ten-laws/01/law-07-quantum",
+    "claim_id": "tp:TL/L07/C1",
+    "source_pill": "mothership/pills/ten-laws/01_canonical/TL-01-007-law-07-quantum-heisenberg-faith.pill.yaml",
+    "source_pill_sha256": "sha256:8fbe6badf408e8528ec501d50e709cb0c9150087f6b4c7a3670890b7cf0d5af7",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "ten-laws/01_canonical/TL-01-007-law-07-quantum-heisenberg-faith.jsonld",
+      "sha256": "sha256:ee853637d1bd7c4489e790f060a3a40866a7673d09be1b457b78eb50192a820a"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/ten-laws/01_canonical/TL-01-007-law-07-quantum-heisenberg-faith.pill.yaml",
+      "sha256": "sha256:8fbe6badf408e8528ec501d50e709cb0c9150087f6b4c7a3670890b7cf0d5af7"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "ten-laws/01_canonical/TL-01-007-law-07-quantum-heisenberg-faith.jsonld",
+      "sha256": "sha256:ee853637d1bd7c4489e790f060a3a40866a7673d09be1b457b78eb50192a820a"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "isomorphism",
+  "source_verification_status": "informal",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

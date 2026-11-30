@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.19.08.LAW_VIII_SIGN_ALGEBRA",
+  "node_id": "D19.8",
+  "legacy_id": "tp:claim-evidence/5224569f2ca8a3594c24",
+  "title": "Law VIII: Sign Algebra",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "Defines moral orientation as a Z₂-valued sign σ ∈ {±1} preserved under all 'self'/unitary transformations, flipped only by an external 'grace' operator. Provides algebraic, category-theoretic, information-theoretic, Clifford, topological, and Z₂-gauge/Lagrangian presentations. All physics content is analogy; all theology content is bridge; the native domain is a formal Z₂ structure plus a definitional constraint.",
+  "story_rendering": "Law VIII: Moral orientation is binary, preserved under self-transformation, flippable by external non-unitary operations.",
+  "formal_statement": "Assign a Z₂-valued sign to a moral orientation and stipulate that self-transformations (which commute with the sign operator) preserve it while an external 'grace' operator flips it.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D19.8 supplies a real Z₂ / Clifford / category-theoretic algebraic structure and a formal-analogue Z₂ field model, but supplies no empirical observable, no scale, and no derivation of the self-operation commutation premise; the physical and theological identifications are bridges, not contents of this definition.",
+  "kill_condition": "Disprove any of: binary sign, self-conservation, or external flip requirement.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The node supplies a Z₂-symmetric scalar-field Lagrangian, SSB, domain walls, and Langevin dynamics — all standard formal physics machinery — but no state space is experimentally anchored, no σ is identified with any measured quantity, no scales are given, and no test is proposed. This is formal analogue, not native physics.",
+      "operations_count": 4
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "Real, standard, checkable mathematics: Z₂ group, superselection, Clifford Cl₁(ℝ), Z₂ rep theory, H¹(·; Z₂). The proofs run inside their own assumptions — validity of the algebra is not contested. The load-bearing claim that only 'self'-operations commute with Σ̂ is a definitional stipulation, not a theorem.",
+      "operations_count": 8
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "Only a surface binary dichotomy; no linguistic grammar, semantics, or type-theoretic map is stated, and no translation/invariant between language and Z₂ is given. Similar words ('sign') alone are not sufficient per criteria.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node makes no claim about subjective experience, awareness, or first-person states. It says nothing about what it is like to be an agent; 'moral orientation' is not linked to any phenomenal property. Filling this lens would require manufacturing an operation.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node uses a binary scalar for moral orientation but does not claim that scalar is an emotion, a valence, or an affective state. Reducing affective life to a ±1 sign would be exactly the reduction Rule 9 forbids; the node does not do so.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The node's own math-ledger note explicitly frames the formal verification as consistency of a conditional, not truth of premises. That is exactly a logic operation: implication and consistency under stated premises. Logic does not reach the physical or theological bridges.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "b20140c730b207c3a5d8888582a8f430b323b4b063212e6e69326e1c2ba816e8",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-143-law-viii-sign-algebra.pill.yaml",
+    "source_pill_sha256": "sha256:9bcb24c496f7576f1cc34b911b30a9a93d4db1c92688fe8a0f67fa166d36db2d",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.239180+00:00"
+  }
+}

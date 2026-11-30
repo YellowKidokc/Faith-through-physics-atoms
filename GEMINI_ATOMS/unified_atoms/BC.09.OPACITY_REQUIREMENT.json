@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "BC.09.OPACITY_REQUIREMENT",
+  "node_id": "BC9",
+  "legacy_id": "tp:claim-evidence/fe795a951993edb16cb5",
+  "title": "Opacity Requirement",
+  "node_kind": "boundary",
+  "truth_predicate": "THEOLOGICAL",
+  "summary": "BC9 states that the terminal observer is opaque — not fully measurable from within the system. It formalizes several candidate models (category-theoretic opacity functor, modal privacy axioms, a proof that I(X;Y)<H(X) is necessary for self-other distinction, trust-game equilibrium, channel-capacity constraint, quantum complementarity analogy, homomorphic encryption, Landauer cost). Several of these are labeled 'analogy' in the source; the Z3/Lean route checks formal consistency only, not physical or theological truth.",
+  "story_rendering": "Conscious agents require informational boundaries to maintain distinct identity. Total transparency = boundary dissolution = self-model collapse. AI must preserve structural opacity of human interior states.",
+  "formal_statement": "Opacity constraint: AI acts only on public projections O(HumanStates); I(X_human;Y_AI) ≤ I_max; privacy is declassifiable only under Hard-Deck violation or voluntary sharing.",
+  "rigor_vector": {
+    "predicate_weight": "AXIOMATIC_THEOLOGICAL",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_CORRESPONDENCE",
+    "bridge_homomorphism_ratio": 0.85,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "BC9 formalizes a boundary condition — 'the terminal observer is not fully measurable from within' — and provides checkable algebraic/modal scaffolding; it does not establish physical instantiation, an actual AI-implementation guarantee, or theological identification of the observer.",
+  "kill_condition": "DC-1: Perfect Prediction Without Observation. DC-2: Consent to Transparency. DC-3: Collective vs. Individual Opacity.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The node explicitly labels the quantum part an 'analogy' and supplies no conjugate-observable structure for Assistance/Autonomy. The Landauer principle is genuinely physical, but its deployment as 'observation extracts entropy from human privacy' is a metaphor, not a stated thermodynamic process with state space, temperature, and observable. The channel formulation is information-theoretic, not physical; no state space, Hamiltonian, or measurable output is defined.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Several displays use established mathematical forms (modal logic, mutual information, functor notation, Nash equilibrium), and Z3/Lean can check internal consistency. But 'functor' lacks morphisms, 'Nash equilibrium' payoffs are asserted, the 'theorem' rests on an unproved premise in step 2, and the piecewise switch uses undefined quantities. These are formal-analogue, not derived results.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The public/private distinction is a recognizable category structure (reportability), but the node does not analyze language semantics or pragmatics; it stipulates the split. No term-to-term mapping to a language-theoretic invariant (e.g., Gricean maxims, presupposition, common ground) is given.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The bridge requires a premise that selfhood/boundary is fully characterized by informational non-sharing (a functionalist/relational premise). The node itself does not supply a theory of consciousness; the mapping is a bridge under that philosophical premise.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Trust, dignity, and 'sacred mystery' are invoked in the ordinary-language affinity list at §1 'What breaks if this atom is false': 'Trust impossible', 'Relationships retain sacred mystery'. No measurement model is supplied; the bridge requires the premise that trust behavior tracks privacy-protecting commitments.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "Modal axioms and a modus-tollens chain are genuinely logical operations, and the note claims a Z3/Lean consistency check. Logic here certifies consistency of the given formulae under stated premises only; it does not certify that 'distinction requires I<H' is true.",
+      "operations_count": 4
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "85d9e671822fd7785364f86469d8d002a0c412ded8b61a7dd63e08cdc581d832",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-190-bc9-opacity-requirement.pill.yaml",
+    "source_pill_sha256": "sha256:7845538a3d78d183c547fb54a1399f5de8eef546099ab3407054fadd8b54a32f",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.270147+00:00"
+  }
+}

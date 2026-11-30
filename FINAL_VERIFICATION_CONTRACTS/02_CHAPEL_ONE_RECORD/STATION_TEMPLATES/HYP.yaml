@@ -1,0 +1,44 @@
+station_code: HYP
+name: Hypothesis carried on a claim
+common_sense_question: If this claim is right, what follows, and how would we distinguish
+  it?
+model_grade_ceiling: DRAFT
+plain_line: Not assessed yet.
+state: not_assessed
+records:
+- local_record_id: HYP-001
+  claim_refs: []
+  plain_line: Not assessed yet.
+  value: null
+  applicability: unknown
+  reason: null
+  epistemic_status: open-question
+  source_refs: []
+  missing_information:
+  - Source-specific analysis not performed.
+  technical_payload:
+    parent_claim_refs: []
+    hypothesis_kind: null
+    conditional_statement: null
+    premises: []
+    prediction: null
+    observable_or_formal_property: null
+    units_or_type: null
+    population_domain: null
+    time_window: null
+    expected_direction_magnitude: null
+    baseline: null
+    rival_predictions: []
+    protocol_ref: null
+    decision_rule: null
+    failure_threshold: null
+    power_or_sensitivity_plan: null
+    control_refs: []
+    preregistration_ref: null
+    prospective_or_retrospective: null
+    falsifier_refs: []
+    next_test: null
+    nonempirical_assessment_limit: null
+  proposed_flags: []
+missing_information:
+- This is a blank field-complete skeleton, not a completed run.

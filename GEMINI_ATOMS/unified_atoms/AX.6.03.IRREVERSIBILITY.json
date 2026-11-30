@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.6.03.IRREVERSIBILITY",
+  "node_id": "A6.3",
+  "legacy_id": "tp:claim-evidence/c5f69896b382be60b031",
+  "title": "Irreversibility",
+  "node_kind": "boundary",
+  "truth_predicate": "THEOLOGICAL",
+  "summary": "A framework-commitment node asserting that quantum collapse is irreversible ('you cannot uncollapse a measurement'), used as the formal/conceptual boundary establishing a unidirectional arrow of time and conservation of fact. No explicit mathematics or test route; upstream A5.1; downstream E6.1. The note explicitly disclaims independent proof, canon admission, or neutral-domain derivation.",
+  "story_rendering": "Collapse is thermodynamically irreversible.",
+  "formal_statement": "Assert a boundary: collapse has no inverse, fixing a one-way arrow and 'conservation of fact'.",
+  "rigor_vector": {
+    "predicate_weight": "AXIOMATIC_THEOLOGICAL",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node fixes an irreversibility boundary and labels it a framework commitment; it does not establish physics, mathematics, or theology, and its Landauer and Poincaré appeals are bridge candidates, not evidence.",
+  "kill_condition": "Show a quantum measurement that is fully reversible. Demonstrate collapse can be undone (violating 2nd Law). Show entropy doesn't increase during measurement.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node names a physics-adjacent process (collapse) but supplies no state space, no allowed transformation, no observable, no constraints, and explicitly records test route NONE under NO_EXPLICIT_MATH. Under the physics rule, this cannot be native. It is a bridge that imports a physical vocabulary to carry an ontological claim.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The displayed form is a label, not an equation. 'Irreversible process' does have standard formal content (non-invertible map, dissipative semigroup, entropy monotonicity), so a valid mathematical model could be built — but the node builds none. Formal analogue is the strongest honest classification; any Lean/Z3 check would only test the trivial displayed conditional.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The claim is constructed by negating an inverse form of the verb, which is a real linguistic operation (denying an available morphological inverse), but the node supplies no definition of its load-bearing terms. So it is a bridge, not a native semantic analysis.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "'Witness' and 'Consciousness' appear as load-bearing terms, but no operation on experience, attention, or report is specified. The mapping depends on a prior premise (observer-dependent collapse) not established in this node. This is a bridge, and a weak one.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no affective state, valence, appraisal, or motivational operation. 'Urgency of Now' and 'choices have eternal consequences' are rhetorical consequences of a metaphysical claim, not operations on emotion. Manufacturing an emotion operation would violate the no-fill rule.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node is largely a set of implications and consistency conditions, which are legitimately logical in form, but the load-bearing implication (irreversibility ⇒ possibility of Judgment/Omega) is asserted, not derived, and mixes domains. Logic can check the implication's validity, not the truth of its premises.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "e4b565d1bb135a2b1a326e3329d8a302736af0e6e87e595139cc4343beb6cc3c",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-047-irreversibility.pill.yaml",
+    "source_pill_sha256": "sha256:19c1c0f4ffc77fb8cb89d1c81ffb09ea6d10754254ae5fe54774630239ab4bd6",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.259515+00:00"
+  }
+}

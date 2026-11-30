@@ -1,0 +1,52 @@
+{
+  "display_order": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10"
+  ],
+  "feeds": {
+    "01": [
+      "CLS"
+    ],
+    "02": [
+      "DEF"
+    ],
+    "03": [
+      "PRF"
+    ],
+    "04": [
+      "EVD"
+    ],
+    "05": [
+      "A-L4",
+      "A-Z3"
+    ],
+    "06": [
+      "A-PY"
+    ],
+    "07": [
+      "RIV"
+    ],
+    "08": [
+      "FAL",
+      "VER"
+    ],
+    "09": [
+      "LNK",
+      "ISO"
+    ],
+    "10": [
+      "VER"
+    ]
+  },
+  "orbit_strip": "ORB",
+  "hypothesis_view": "HYP",
+  "note": "Question order is independent from station order and page identity."
+}

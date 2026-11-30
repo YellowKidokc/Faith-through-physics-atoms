@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.12.01.INTEGRATION_ATTRACTOR",
+  "node_id": "D12.1",
+  "legacy_id": "tp:claim-evidence/e214f0e6ba290c69be4c",
+  "title": "Integration Attractor",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "Defines a high-coherence fixed point A+ = {x : Φ(x) = Φmax} of a scalar coherence field on a metric space, with logistic dynamics dΦ/dt = σγ(Φmax−Φ)Φ for σ = +1 having global asymptotic stability at Φmax and transcritical bifurcation at σ = 0. The node labels Φmax as 'heaven' and reads σ = 0 as a moral decision point; the mathematics is internally well-formed (Lean/Z3 candidate), but the physical and theological identifications are interpretive bridges, not established operations.",
+  "story_rendering": "Coherent terminus = eternal life — infinite coherence stability. σ=+1 attractor.",
+  "formal_statement": "Defines a stable fixed point A+ = {Φ = Φmax} of a logistic coherence flow and proves (conditionally, for σ = +1) global asymptotic convergence, with σ = 0 as a transcritical bifurcation.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "The node is a well-formed formal conditional about one scalar ODE; it does not define a physical system, an observable for Φ, a consciousness measure, an affective variable, or the theological referent 'heaven,' all of which are labeled glosses or claimed bridges with no admitted warrant in this node.",
+  "kill_condition": "Show the +1 attractor is unstable (trajectories escape). Demonstrate infinite coherence is physically impossible.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The ODE is a valid logistic/carrying-capacity model, but the node supplies no state space for a physical system, no observable identified with Φ, no units, no scale, and no proposed measurement. Φ is described as 'coherence' with no operational definition. Thermodynamic and Logos-Field framing in §2.4 is verbal, not a measured free-energy relation.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "Definitions, Lyapunov function, transcritical normal form, and LaSalle argument are standard and check the described claims in 1D. The note itself flags Z3/Lean tractability. Two gaps: existence of A+ requires Φmax to be attained on M (not shown), and the 'Morse function' remark in §2.4 is loose (Φmax is a maximum, identified as index 0 for the inverted potential, but no nondegeneracy check).",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node explicitly marks 'heaven' in the definition gloss but §7 says 'Admitted bridges: None,' producing a controlled equivocation between a mathematical fixed point and an eschatological referent. This is a labeled structural correspondence in vocabulary, not a semantics-native operation; term-by-term mapping is named ('coherence' ↔ 'Φ', 'heaven' ↔ 'Φmax') but the invariant is only the shared maximality, not an established referent.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The symbol Φ and phrase 'integration' evoke Integrated Information Theory, but no bridge premise is given; the node does not measure, define, or operationalize consciousness. The bridge would require an explicit premise 'Φ_D12.1 = Φ_IIT' (or similar), which is absent and would need independent warrant.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Emotion is not modeled: σ is a sign parameter, and 'moral orientation' is read theologically, not affectively. The bridge would require a premise tying σ to volition or affect, which is not provided; the node itself warns against reducing the person to the scalar Φ.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The node contains genuine formal implications and case analysis, testable as a conditional in Lean/Z3. Logic verifies the conditional and its consistency; it does not verify that σ exists as a physical or moral parameter, that Φmax is attained, or that the whole node is true.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "604d215a09d32b85357aa9b570cb4f335349a5011e7535aae50eb72916c29898",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-095-integration-attractor.pill.yaml",
+    "source_pill_sha256": "sha256:dd699ea33af2f50aee08c938f541e5742e0f0f9d1566307c4739154a7b70dccf",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.229314+00:00"
+  }
+}

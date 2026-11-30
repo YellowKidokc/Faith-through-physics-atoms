@@ -49,6 +49,7 @@ class Identity:
     body_text: str
     term: str | None = None
     occurrences: list[Occurrence] = field(default_factory=list)
+    divergences: list[DivergenceRecord] = field(default_factory=list)
 
 
 @dataclass
@@ -112,6 +113,7 @@ class IdentityStore:
                     incoming_sha256=body_hash,
                     incoming_address_uuid=address.uuid,
                 )
+                existing_identity.divergences.append(record)
                 self.divergences.append(record)
                 raise Divergence(
                     term=term,

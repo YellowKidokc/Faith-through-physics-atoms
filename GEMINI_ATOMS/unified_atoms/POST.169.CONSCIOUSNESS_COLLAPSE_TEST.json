@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.169.CONSCIOUSNESS_COLLAPSE_TEST",
+  "node_id": "PROT18.2",
+  "legacy_id": "tp:claim-evidence/debfa242a99e190e8fad",
+  "title": "Consciousness Collapse Test",
+  "node_kind": "protocol",
+  "truth_predicate": "FORMAL",
+  "summary": "An experimental protocol proposing to detect a consciousness-gravity coupling by regressing gravimeter residuals (Delta-g) on a consciousness-side master-equation block (K, Q, C, Phi, zeta) after controlling for environmental nuisance; includes null/alternative hypotheses, power analysis, and a Bayesian and information-theoretic test route, but no executed data. The note explicitly marks its own route as DATA_REQUIRED and disclaims that formal verification establishes the empirical premise.",
+  "story_rendering": "Protocol: Measure gravitational deviation in high-coherence states.",
+  "formal_statement": "Proposed consciousness-gravity coupling test via nested regression on gravimeter residuals",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node specifies a measurement protocol and its kill condition; it does not establish that consciousness couples to gravity, and the chi-field stress-energy term is a proposal awaiting an alpha_chi bound.",
+  "kill_condition": "Run the experiment and get null result.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The regression, the gravimeter, and the modified Einstein field equation are physically well-formed structures; however, no executed data, no specified alpha_chi, and no demonstrated coupling are present. The note itself labels the route DATA_REQUIRED and insists formal verification does not certify the empirical premise.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The statistical apparatus is standard and internally coherent; the mathematics is genuine operations of inference, not a renaming of theological claims. Its validity as a model does not establish instantiation.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node performs a genuine register transfer from a metaphysical-sounding claim into an operational measurement sentence; this is a real linguistic operation because it specifies an observable. It is not a full operationalization because Phi and zeta are not defined here.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Phi and zeta index a proposed consciousness-side block but are not operationalized; the mapping rests on IIT as an additional philosophical premise. Per rule 9, the presence of a scalar does not license reduction of persons to that scalar.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no emotion construct; coherence and meditation are used as behavioral states, not affect. No operation is warranted.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The null/alternative partition is a legitimate logical operation with an explicit kill condition. Logic establishes implication only, not the truth of premises.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "f7be66fa321a1ed1409faadec76d40ddf91db561a96b8c06af829b3052ae746b",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-126-consciousness-collapse-test.pill.yaml",
+    "source_pill_sha256": "sha256:20143cd658d66b3524adcc43b9b486e7f3d96a51644e13805ed81c29b5264eed",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.337922+00:00"
+  }
+}

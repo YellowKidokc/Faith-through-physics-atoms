@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.19.06.LAW_VI_COHERENCE_NON_INCREASE",
+  "node_id": "D19.6",
+  "legacy_id": "tp:claim-evidence/6e15be6a93298a2766ab",
+  "title": "Law VI: Coherence Non-Increase",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "A scaffold definition stating that closed systems cannot increase their own coherence, formalized as dC/dt ≤ 0 and bound to the second law of thermodynamics, von Neumann entropy non-decrease under unitary evolution, and the data processing inequality. The node explicitly carries an interpretive extension into moral/grace language ('self-salvation impossibility') which is not a native physical claim.",
+  "story_rendering": "Law VI: Closed systems cannot increase own coherence.",
+  "formal_statement": "Monotone non-increase constraint on an entropy-like coherence functional for closed systems",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D19.6 defines a coherence-monotonicity scaffold assembled from the second law, von Neumann subadditivity, and DPI, and flags itself as an AX_SCAFFOLD definition whose physical and theological bridges are not admitted here.",
+  "kill_condition": "Show closed system coherence increase. Identical to defeating AX-025.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The thermodynamic and quantum-information operations listed are legitimate physics, but the node's named object 'coherence C_chi' is not given a physical state space, observable, or units; the physics operations attach to entropy/S, not to a defined C. Therefore the physics content is a valid analogue for the claimed law rather than a native operation on a specified coherence variable.",
+      "operations_count": 4
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Standard entropy inequalities and DPI are real mathematics; the master inequality dC/dt ≤ 0 is a generic monotonicity constraint with no independent derivation of C. The math is sound as a model of an entropy-like functional, but the coherence variable itself is undefined.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "There is a real linguistic operation in the closed-system qualifier and the modal 'cannot,' but no stated mapping to a linguistic theory. Treating as structural correspondence only insofar as the scoping behavior is explicit; otherwise this is close to no_mapping.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The move from entropy of a chi-field to 'cognitive decay' requires the additional premise that mind is a chi-field described by these equations. That is an interpretive bridge, not a native consciousness operation, and the node itself lists no admitted bridges.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node offers no emotional-state variables, no valence or arousal operation, and no emotional process. Only 'moral entropy' and 'grace flow' are named, which are ethical/theological, not affective. Filling this lens would be manufacturing.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The subadditivity argument is valid conditional logic and the unitary argument is formally valid; but the derivation of 'self-salvation impossibility' depends on the unproven premise that self-transformation is unitary. Logic checks validity, not the truth of that premise.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "7a6a7709ff84b1bda0de45f2c1856960b8ae9093dd15379c388009b203b57c2e",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-141-law-vi-coherence-non-increase.pill.yaml",
+    "source_pill_sha256": "sha256:31b5ebc7c80f24df9e6f750b722b18e06e50d9a80ba0403c560b394e3c43f4d5",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.237692+00:00"
+  }
+}

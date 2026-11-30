@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": [
+    "677 source references and preserved snapshots match current original bytes",
+    "Existing claim register counts and no-promotion fields validated",
+    "Generated JSON files parse; original source snapshots are not silently repaired",
+    "All twelve audit lanes have checklists, source references, exact requirement excerpts and worksheets",
+    "3203 generated Markdown local/source links resolve",
+    "HTML front-door links resolve",
+    "15/15 pre-existing stack manifest entries match current files"
+  ],
+  "read_only_source_guarantee": true,
+  "semantic_review": "not a full corpus/claim audit",
+  "lean_builds": 0,
+  "paid_calls": 0,
+  "canonical_promotions": 0,
+  "holds": {
+    "reused_claim_id_groups": 3,
+    "source_hash_differences": 2
+  }
+}

@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/611901da09db439ed766
+node_id: tp:axioms/01/AX-004
+claim_id: tp:AXIOMS/D1.1
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: Information ≡ that which reduces uncertainty about the state of a system.
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Show a system where uncertainty reduction fails to capture information. Show information that doesn't reduce uncertainty.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: Information ≡ that which reduces uncertainty about the state of a system.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-004
+  claim_id: tp:AXIOMS/D1.1
+  source_pill: mothership/pills/axioms/01_canonical/AX-004-information-definition.pill.yaml
+  source_pill_sha256: sha256:ec167c22a2ec5d6bd27cb777cefc5e9a087fd35e1d24089d905f5800b1e8d395
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-004-information-definition.jsonld
+    sha256: sha256:1a7e7986f82a4327fa038471f0f1c8ea714e59fb93d62bc00b5c45baf265457f
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-004-information-definition.pill.yaml
+  sha256: sha256:ec167c22a2ec5d6bd27cb777cefc5e9a087fd35e1d24089d905f5800b1e8d395
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-004-information-definition.jsonld
+  sha256: sha256:1a7e7986f82a4327fa038471f0f1c8ea714e59fb93d62bc00b5c45baf265457f
+paper_ids: []
+source_claim_class: definition
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

@@ -1,0 +1,282 @@
+{
+    "$defs": {
+        "BridgeGradeEnum": {
+            "description": "",
+            "enum": [
+                "structural_identity",
+                "structural_isomorphism",
+                "structural_analogy",
+                "metaphorical",
+                "ungraded"
+            ],
+            "title": "BridgeGradeEnum",
+            "type": "string"
+        },
+        "BridgeRecord": {
+            "additionalProperties": false,
+            "description": "",
+            "properties": {
+                "boundaryConditions": {
+                    "items": {},
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "commutativityTests": {
+                    "items": {
+                        "$ref": "#/$defs/CommutativityTest"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "conflictMatrix": {
+                    "items": {
+                        "$ref": "#/$defs/ConflictEntry"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "grade": {
+                    "$ref": "#/$defs/BridgeGradeEnum"
+                },
+                "hubOntology": {},
+                "invariantMonitors": {
+                    "items": {
+                        "$ref": "#/$defs/InvariantMonitor"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "linkedProofs": {
+                    "items": {},
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "mappingTable": {
+                    "items": {
+                        "$ref": "#/$defs/MappingEntry"
+                    },
+                    "type": "array"
+                },
+                "nodeID": {},
+                "nodeType": {
+                    "const": "bridge"
+                },
+                "preservedRelations": {
+                    "items": {},
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "propagatesFalsification": {},
+                "reverseMapping": {
+                    "items": {
+                        "$ref": "#/$defs/MappingEntry"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "sourceDomain": {},
+                "status": {
+                    "$ref": "#/$defs/BridgeStatusEnum"
+                },
+                "targetDomain": {},
+                "validationReceipt": {
+                    "$ref": "#/$defs/ValidationReceipt"
+                }
+            },
+            "required": [
+                "nodeID",
+                "nodeType",
+                "status",
+                "sourceDomain",
+                "targetDomain",
+                "hubOntology",
+                "mappingTable",
+                "grade",
+                "propagatesFalsification",
+                "validationReceipt"
+            ],
+            "title": "BridgeRecord",
+            "type": "object"
+        },
+        "BridgeStatusEnum": {
+            "description": "",
+            "enum": [
+                "proposed",
+                "active",
+                "verified",
+                "weakened",
+                "falsified",
+                "deprecated",
+                "superseded"
+            ],
+            "title": "BridgeStatusEnum",
+            "type": "string"
+        },
+        "CommutativityTest": {
+            "additionalProperties": false,
+            "description": "",
+            "properties": {
+                "evidence": {},
+                "name": {},
+                "passed": {}
+            },
+            "required": [
+                "name",
+                "passed"
+            ],
+            "title": "CommutativityTest",
+            "type": "object"
+        },
+        "ConflictEntry": {
+            "additionalProperties": false,
+            "description": "",
+            "properties": {
+                "claim": {},
+                "conflict": {},
+                "resolution": {}
+            },
+            "required": [
+                "claim",
+                "conflict"
+            ],
+            "title": "ConflictEntry",
+            "type": "object"
+        },
+        "InvariantMonitor": {
+            "additionalProperties": false,
+            "description": "",
+            "properties": {
+                "invariant": {},
+                "lastChecked": {},
+                "monitorID": {},
+                "reviewTrigger": {},
+                "status": {
+                    "$ref": "#/$defs/MonitorStatusEnum"
+                },
+                "subject": {}
+            },
+            "required": [
+                "monitorID",
+                "subject",
+                "invariant",
+                "reviewTrigger",
+                "status"
+            ],
+            "title": "InvariantMonitor",
+            "type": "object"
+        },
+        "MappingEntry": {
+            "additionalProperties": false,
+            "description": "",
+            "properties": {
+                "kind": {
+                    "$ref": "#/$defs/BridgeGradeEnum"
+                },
+                "source": {},
+                "target": {}
+            },
+            "required": [
+                "source",
+                "target"
+            ],
+            "title": "MappingEntry",
+            "type": "object"
+        },
+        "MonitorStatusEnum": {
+            "description": "",
+            "enum": [
+                "active",
+                "review_needed",
+                "retired"
+            ],
+            "title": "MonitorStatusEnum",
+            "type": "string"
+        },
+        "OntologyTerm": {
+            "additionalProperties": false,
+            "description": "",
+            "properties": {
+                "definition": {},
+                "term": {}
+            },
+            "required": [
+                "term",
+                "definition"
+            ],
+            "title": "OntologyTerm",
+            "type": "object"
+        },
+        "PivotOntology": {
+            "additionalProperties": false,
+            "description": "",
+            "properties": {
+                "@id": {},
+                "bridgeGrades": {
+                    "items": {
+                        "$ref": "#/$defs/BridgeGradeEnum"
+                    },
+                    "type": "array"
+                },
+                "name": {},
+                "protocol": {},
+                "protocolVersion": {},
+                "role": {},
+                "terms": {
+                    "items": {
+                        "$ref": "#/$defs/OntologyTerm"
+                    },
+                    "type": "array"
+                }
+            },
+            "required": [
+                "@id",
+                "name",
+                "protocol",
+                "protocolVersion",
+                "role",
+                "terms",
+                "bridgeGrades"
+            ],
+            "title": "PivotOntology",
+            "type": "object"
+        },
+        "ValidationReceipt": {
+            "additionalProperties": false,
+            "description": "",
+            "properties": {
+                "result": {},
+                "ruleVersion": {},
+                "timestamp": {},
+                "validator": {}
+            },
+            "required": [
+                "ruleVersion",
+                "timestamp",
+                "result"
+            ],
+            "title": "ValidationReceipt",
+            "type": "object"
+        }
+    },
+    "$id": "https://faiththruphysics.com/schemas/claim-beacon",
+    "$schema": "https://json-schema.org/draft/2019-09/schema",
+    "additionalProperties": true,
+    "metamodel_version": "1.11.0",
+    "title": "claim-beacon",
+    "type": "object",
+    "version": null
+}

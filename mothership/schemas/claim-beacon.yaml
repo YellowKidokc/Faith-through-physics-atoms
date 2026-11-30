@@ -1,0 +1,193 @@
+id: https://faiththruphysics.com/schemas/claim-beacon
+name: claim-beacon
+prefixes:
+  linkml: https://w3id.org/linkml/
+  cb: https://faiththruphysics.com/protocol/claim-beacon/v0.1/
+  schema: https://schema.org/
+default_range: string
+
+description: >-
+  LinkML expression of the Claim Beacon protocol v0.1: bridge records,
+  invariant monitors, and the shared pivot ontology used to track
+  cross-domain mappings and falsification propagation.
+
+classes:
+  BridgeRecord:
+    attributes:
+      nodeID:
+        identifier: true
+        required: true
+      nodeType:
+        range: string
+        equals_string: bridge
+        required: true
+      status:
+        range: BridgeStatusEnum
+        required: true
+      sourceDomain:
+        required: true
+      targetDomain:
+        required: true
+      hubOntology:
+        required: true
+      mappingTable:
+        range: MappingEntry
+        multivalued: true
+        inlined_as_list: true
+        required: true
+      preservedRelations:
+        multivalued: true
+        required: false
+      reverseMapping:
+        range: MappingEntry
+        multivalued: true
+        inlined_as_list: true
+        required: false
+      boundaryConditions:
+        multivalued: true
+        required: false
+      grade:
+        range: BridgeGradeEnum
+        required: true
+      propagatesFalsification:
+        range: boolean
+        required: true
+      commutativityTests:
+        range: CommutativityTest
+        multivalued: true
+        inlined_as_list: true
+        required: false
+      conflictMatrix:
+        range: ConflictEntry
+        multivalued: true
+        inlined_as_list: true
+        required: false
+      invariantMonitors:
+        range: InvariantMonitor
+        multivalued: true
+        inlined_as_list: true
+        required: false
+      linkedProofs:
+        multivalued: true
+        required: false
+      validationReceipt:
+        range: ValidationReceipt
+        inlined: true
+        required: true
+
+  MappingEntry:
+    attributes:
+      source:
+        required: true
+      target:
+        required: true
+      kind:
+        range: BridgeGradeEnum
+        required: false
+
+  CommutativityTest:
+    attributes:
+      name:
+        required: true
+      passed:
+        range: boolean
+        required: true
+      evidence:
+        required: false
+
+  ConflictEntry:
+    attributes:
+      claim:
+        required: true
+      conflict:
+        required: true
+      resolution:
+        required: false
+
+  InvariantMonitor:
+    attributes:
+      monitorID:
+        identifier: true
+        required: true
+      subject:
+        required: true
+      invariant:
+        required: true
+      reviewTrigger:
+        required: true
+      lastChecked:
+        range: date
+        required: false
+      status:
+        range: MonitorStatusEnum
+        required: true
+
+  ValidationReceipt:
+    attributes:
+      ruleVersion:
+        required: true
+      timestamp:
+        range: datetime
+        required: true
+      validator:
+        required: false
+      result:
+        range: string
+        required: true
+
+  PivotOntology:
+    attributes:
+      "@id":
+        slot_uri: schema:url
+        identifier: true
+        range: uriorcurie
+        required: true
+      name:
+        required: true
+      protocol:
+        required: true
+      protocolVersion:
+        required: true
+      role:
+        required: true
+      terms:
+        range: OntologyTerm
+        multivalued: true
+        inlined_as_list: true
+        required: true
+      bridgeGrades:
+        range: BridgeGradeEnum
+        multivalued: true
+        required: true
+
+  OntologyTerm:
+    attributes:
+      term:
+        required: true
+      definition:
+        required: true
+
+enums:
+  BridgeStatusEnum:
+    permissible_values:
+      proposed:
+      active:
+      verified:
+      weakened:
+      falsified:
+      deprecated:
+      superseded:
+
+  BridgeGradeEnum:
+    permissible_values:
+      structural_identity:
+      structural_isomorphism:
+      structural_analogy:
+      metaphorical:
+      ungraded:
+
+  MonitorStatusEnum:
+    permissible_values:
+      active:
+      review_needed:
+      retired:

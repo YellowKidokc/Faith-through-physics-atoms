@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "TH.12.02.HELL_AS_LOW_PHI_ATTRACTOR",
+  "node_id": "T12.2",
+  "legacy_id": "tp:claim-evidence/c49bb33c5d4d6300028c",
+  "title": "Hell As Low-Phi Attractor",
+  "node_kind": "theorem",
+  "truth_predicate": "DERIVED",
+  "summary": "Defines 'Hell' as the low-Φ attractor of a proposed soul-dynamics system, using a scalar evolution equation for integrated information Φ with moral sign σ = −1, Lyapunov stability, basin/separatrix, mutual-information decay, Fisher geometry, and category-theoretic terminality. Mathematical attractor theory is internally coherent; the identification of Φ with 'soul coherence', σ with 'vice', and the attractor with Hell are interpretive bridges, not physics.",
+  "story_rendering": "-1 states asymptote to minimal coherence (hell).",
+  "formal_statement": "Define 'Hell' as the attractor of a scalar Φ-ODE under σ = −1, and argue framework-internal necessity via trilemma exclusion against universalism.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "Establishes a mathematically coherent low-Φ attractor model and a framework-internal necessity argument, but does not establish that physical or psychological 'Hell' is this attractor; the identification is an interpretive bridge requiring the additional premise that eschatological ruin tracks informational decoherence.",
+  "kill_condition": "Show σ=-1 trajectory stabilizes at non-zero Φ. Demonstrate decoherence has a floor (can't reach zero). Show annihilationism is correct (soul ceases to exist rather than persisting in decoherence).",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The ODE, fixed-point, Lyapunov, and basin constructions are legitimate dynamical-systems mathematics, but there is no physical state space, units, measurable observable, or proposed empirical test tying Φ to any physical quantity. It is a valid formal model, not native physics.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "high",
+      "why": "The constructions (attractor, Lyapunov, basin, terminal object) are recognized mathematics and internally coherent for the stated ODE. They are formal analogues because the 'soul' interpretation of P, Φ, and σ is an interpretation layer, not part of the proof. The curvature-divergence claim (R→∞ as Φ→ε) is asserted without a specified metric beyond a pointer to A13.2, so it is flagged as needing audit.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The node's central act is a redefinition: it takes an inherited theological word ('Hell') and binds it by an identity-symbol to a formal object. That is a semantic/terminological operation, not a native linguistics operation; it functions as an interpretive bridge whose added premise is the metaphysical claim that eschatological ruin tracks informational fragmentation.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "IIT is a serious theory of consciousness, but this node uses its formalism as a model for a hypothesized 'soul' without specifying the substrate, measurement, or a system boundary. Calling it a native consciousness operation would require empirical Φ values; none exist here. Low confidence because the equation is genuine IIT-shaped, but the object it applies to is theologically stipulated.",
+      "operations_count": 2
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "medium",
+      "why": "The node uses 'Hell' — an emotionally charged theological term — but its operations are attractor dynamics, information decay, and stability analysis. No affect variable, valence/arousal axis, appraisal structure, or emotion-regulation process is defined or measured. Treating Φ or σ as an emotion scalar would commit rule 9's error: reducing persons/affect to a scalar. Hence no_mapping.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The argument is valid conditionally (an internal-dependency consistency claim) but logic checks implication, not the truth of premises. The trilemma is a coherent exclusion structure, not a proof that Hell is a low-Φ attractor. The Z3 run (if genuine) establishes only that the displayed conditional fragment is consistent.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "d1a37b87746bc120c99fb085a04b567cb67b9cfcee356daa254f2492ba24a63a",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-099-hell-as-low-phi-attractor.pill.yaml",
+    "source_pill_sha256": "sha256:c8b2b5bd1399c534202d31b84f728dfe87d6cc53d4645a860687e3ffc8d0cd84",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.291744+00:00"
+  }
+}

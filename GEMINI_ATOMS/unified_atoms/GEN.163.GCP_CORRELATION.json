@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.163.GCP_CORRELATION",
+  "node_id": "EV15.2",
+  "legacy_id": "tp:claim-evidence/c7f2b99343179f066fba",
+  "title": "GCP Correlation",
+  "node_kind": "evidence",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "An evidence-status atom claiming the Global Consciousness Project reports Z > 7 (p < 10^-12) event-correlated deviations in random-number-generator networks, offered inside the framework as empirical support for mind-matter coupling ('Logos Field'), with the node itself marking the evidence as contested and the verification route as DATA_REQUIRED.",
+  "story_rendering": "Global Consciousness Project: Z > 7, p < 10⁻¹² correlations with global events.",
+  "formal_statement": "Statistical threshold assertion (Z > 7, p < 10^-12) offered as empirical evidence",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "EV15.2 states a contested statistical correlation and a theological interpretation of it; it does not, by itself, establish a physical field, a consciousness measure, or an emotion mapping.",
+  "kill_condition": "Show GCP correlations are statistical artifacts (look-elsewhere effect). Demonstrate selection bias in event choice. Replicate with null result.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The node states a statistical threshold and asserts event-correlated deviations, but supplies no explicit state space, no specified observable beyond the RNG output, and no test that separates the claim from EM or geomagnetic confounds. A Z-score is a statistical claim, not a physical operation; the physics instantiation (Logos Field as mediator) is proposed, not established.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "A Z-score threshold and a p-value bound are recognized statistical-mathematical operations. What is NOT established by the mathematics is that the null model is correctly specified or that the deviation is physically attributable to the claimed cause.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The note uses phrases like 'Voltmeter for the Spirit', 'Axiom of Collective Efficacy', and 'Proof of Interaction', which are rhetorical-theological framings of a statistical claim, not operations in a formal language. No term-by-term mapping with a named invariant is provided.",
+      "operations_count": 0
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node invokes 'Total Integration (Phi) of the Witness' and 'Minds as primary excitations of the Logos Field' but does not specify a state space, an integration measure applied to data, or a mapping from RNG deviation to a mind-state. The bridge from statistics to consciousness is supplied by the framework's premise (God as admitted root / Logos Field), not by the data.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "Emotional language ('global events shake the world emotionally') is illustrative, not operational. No scalar, dimension, or measurement procedure for emotion is defined in the node. Reducing collective emotion to an RNG deviation would be a category error the node itself does not warrant.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node has a checkable implication form and names a kill condition, but logic checks validity, not the truth of the premises. The note explicitly disclaims that verification certifies the theological or physical bridges.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "102111a821dc15bf1f672a2408de945eec94c86053d4f020510a6a20146d0f9a",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-111-gcp-correlation.pill.yaml",
+    "source_pill_sha256": "sha256:6527c2e17becd0e44ba20f9f9b04fe8f94043c52ad7657fcf4a97540159fbe65",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.333317+00:00"
+  }
+}

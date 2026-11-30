@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "BC.07.BC7_INFORMATION_CONSERVATION",
+  "node_id": "BC7",
+  "legacy_id": "tp:claim-evidence/705a892e7bd62a0a3f49",
+  "title": "BC7 — Information Conservation",
+  "node_kind": "boundary",
+  "truth_predicate": "THEOLOGICAL",
+  "summary": "A boundary/framework node claiming total information is conserved and that a soul's identifying information (N_S) is invariant under all transformations, including death. It assembles real physics and mathematics fragments (unitarity, Liouville, a Noether-style symmetry-to-conservation analogue, Kolmogorov invariance up to an additive constant, the no-hiding theorem) but supplies no state space, Hamiltonian, or observable that would make soul-information conservation a physical claim. The native operation is a conservation-law constraint (dN_S/dt = 0); everything soul-specific is an interpretive bridge resting on the admitted root God and an undefined chi-field.",
+  "story_rendering": "Information preserved through all transformations — no information permanently lost.",
+  "formal_statement": "Conservation constraint on a claimed soul-number: dN_S/dt = 0 with Psi_soul = f(chi(x,t); N_S)",
+  "rigor_vector": {
+    "predicate_weight": "AXIOMATIC_THEOLOGICAL",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node asserts, but does not physically derive, that soul-identifying information is conserved; the physics and mathematics quoted are real analogues, and the load-bearing soul claims rest on the admitted root God plus an undefined chi-field.",
+  "kill_condition": "Show information is permanently destroyed in some process. Demonstrate black hole information paradox resolves with information loss. Find a unitarity violation in nature.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The node cites real physics operations, but the load-bearing claim that soul information Psi_soul = f(chi(x,t); N_S) is conserved has no specified state space, Hamiltonian, observable, or measured quantity, and the chi-field is undefined in this note. The physics entries are valid models standing in for an unestablished instantiation.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The displayed forms are ordinary mathematics: a zero-derivative constraint, an additive-constant invariance, and a stated but unproved categorical structure. Z3 and Lean testing establish consistency of the conditional, not the truth of the premises or physical instantiation.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "Terms are transferred term-by-term (conserved, fixed point, volume, isomorphisms), which is an explicit structural mapping at the vocabulary level with a named invariant (N_S), but the map itself is not defined, so this stays correspondence rather than identity.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "No consciousness science (access, report, or behavioral criterion) is used. The mapping rests on the theological and metaphysical premise that personal identity is a conserved information pattern, plus the framework's admitted root God.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no affect, valence, motivation, or emotional-state machinery. The scalar N_S is not an emotional variable and must not be treated as one.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "Logic can check that the stated consequences follow from the framework's premises and that the formal encoding is consistent. It cannot establish that the premises are true.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "d1f96254ee19b1d02c6bffc92c285417c17d479e39d4f9b3add361f607a73507",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-064-information-conservation.pill.yaml",
+    "source_pill_sha256": "sha256:309f1b9d822cea0239a4bee09d404c45b07a5accf00b3c8774048c351a33747b",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.208066+00:00"
+  }
+}

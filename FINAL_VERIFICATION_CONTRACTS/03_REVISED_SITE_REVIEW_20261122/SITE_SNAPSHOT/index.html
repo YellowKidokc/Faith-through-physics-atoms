@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHAPEL — Ten Questions, One Record</title><style>
+:root{--ink:#e6e4dc;--mute:#9c9a92;--line:#2c2c2a;--bg:#0f0f0e;--card:#181817;--acc:#afa9ec;--acc2:#5dcaa5;--door:#f0997b;--orb:#85b7eb;--kern:#fac775}
+*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:960px;margin:0 auto;padding:36px 24px 80px}a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:30px;font-weight:600;margin:0 0 4px}h2{font-size:21px;font-weight:600;margin:40px 0 12px;padding-top:12px;border-top:1px solid var(--line)}
+p{margin:0 0 12px}.meta{color:var(--mute);font-size:14px;margin-bottom:24px}.small{font-size:14px;color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--mute);font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;background:#232322;padding:1px 5px;border-radius:4px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px}
+.t-station{background:#26215c;color:#cecbf6}.t-stand{background:#04342c;color:#9fe1cb}.t-door{background:#4a1b0c;color:#f5c4b3}.t-kernel{background:#412402;color:#fac775}
+.letters{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:16px 0}
+.letter{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 10px;text-align:center;color:var(--ink)}
+.letter:hover{border-color:var(--acc);text-decoration:none}.letter b{display:block;font-size:40px;color:var(--acc);line-height:1}.letter span{display:block;font-size:13px;color:var(--mute);margin-top:6px}
+.qrow{display:grid;grid-template-columns:48px 1fr 1fr 150px;gap:10px;align-items:start;padding:12px 10px;border-bottom:1px solid var(--line)}
+.qrow:hover{background:var(--card)}.qrow .n{color:var(--mute);font-size:14px}.qrow .q{font-weight:600}.qrow .a{color:var(--mute);font-size:14px}
+.rule{border-left:3px solid var(--acc2);padding:10px 14px;background:var(--card);margin:12px 0;border-radius:0 8px 8px 0}.door{border-left-color:var(--door)}.orb{border-left-color:var(--orb)}.kern{border-left-color:var(--kern)}
+.paper{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;margin:16px 0;overflow:hidden}
+.paper .ghost{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:96px;font-weight:700;letter-spacing:.3em;color:rgba(175,169,236,.12);pointer-events:none}
+.paper .ghost span{margin-left:.3em}
+.flow{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.flow .box{flex:1 1 110px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center;font-size:13px}.flow .box b{display:block;font-size:14px}.flow .arrow{align-self:center;color:var(--mute)}
+.strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:12px 0}.strip div{background:var(--card);border:1px solid var(--orb);border-radius:8px;padding:8px;font-size:12px;text-align:center}.strip b{display:block;color:var(--orb);font-size:14px}
+details{margin:10px 0}summary{cursor:pointer;padding:8px 0}pre{background:#0b0b0a;border:1px solid var(--line);border-radius:8px;padding:14px;font-size:13px;line-height:1.5;overflow-x:auto;white-space:pre-wrap}.prof{border-left:2px solid var(--line);padding-left:10px;margin:4px 0}.prof.daily{border-left-color:var(--acc)}.t-daily{background:#26215c;color:#cecbf6}.t-ext{background:#2c2c2a;color:#d3d1c7}
+.show{display:inline-block;margin:6px 0 2px;padding:7px 12px;border:1px solid var(--acc);border-radius:8px;font-size:14px}.show:hover{background:#1c1a2e;text-decoration:none}
+.codebtn{font:600 12px ui-monospace,Menlo,Consolas,monospace;padding:3px 8px;margin:0 3px 3px 0;border-radius:999px;border:1px solid var(--line);background:#232322;color:var(--ink);cursor:pointer}.codebtn:hover{border-color:var(--acc)}
+.yaml[hidden]{display:none}.qwrap{border-bottom:1px solid var(--line)}.qwrap .qrow{border-bottom:0}
+:target{outline:2px solid var(--acc);outline-offset:6px;border-radius:10px;animation:pulse 1.6s ease-out 1}@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(175,169,236,.6)}100%{box-shadow:0 0 0 18px rgba(175,169,236,0)}}
+.namer{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 14px}.namer .id{font:600 16px ui-monospace,Menlo,Consolas,monospace;color:var(--acc)}.namer .maplink{padding:6px 10px;border:1px solid var(--orb);border-radius:8px;font-size:13px;color:var(--orb)}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.pill{font-size:13px;padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;color:var(--ink)}.pill.on{border-color:var(--acc);background:#26215c}.pill b{color:var(--mute);font-weight:600;margin-right:4px}
+.panel{display:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:8px 0 16px}.panel.on{display:block}
+.xp{position:relative}.xp .xbtn{position:absolute;top:6px;right:6px;font-size:12px;padding:2px 8px;border-radius:6px;border:1px solid var(--line);background:#232322;color:var(--mute);cursor:pointer}.xp .xbtn:hover{color:var(--ink);border-color:var(--acc)}
+#overlay{position:fixed;inset:0;background:rgba(0,0,0,.86);display:none;z-index:50;padding:4vh 4vw}#overlay.on{display:block}#overlay .inner{background:var(--bg);border:1px solid var(--acc);border-radius:14px;height:92vh;overflow:auto;padding:28px;max-width:1400px;margin:0 auto;font-size:16px}#overlay .inner pre{font-size:15px}#overlay .close{position:fixed;top:5vh;right:5vw;z-index:51}
+nav.crumbs{font-size:14px;color:var(--mute);margin-bottom:16px}nav.pn{display:flex;justify-content:space-between;margin-top:40px;padding-top:12px;border-top:1px solid var(--line);font-size:14px}
+@media (max-width:720px){.letters{grid-template-columns:repeat(3,1fr)}.qrow{grid-template-columns:36px 1fr}.qrow .a,.qrow .s{display:none}.strip{grid-template-columns:repeat(3,1fr)}}
+</style></head>
+<body><main id="hub">
+
+<header id="sec-header"><h1 id="h-title">CHAPEL</h1>
+<p class="meta" id="h-meta">We write papers → naming → the map → ten questions → CHAPEL → ORBITS → the witness stand → the set. Every step: a short statement, then see it on the paper · POF 2828 · Nov 22, 2026</p></header>
+
+<section id="sec-paper-intro"><h2 id="h-pi">1. We write papers</h2>
+<p id="p-pi1">That is the whole activity. We write down what we think is true about the world — about physics, about God, about where the two meet — as carefully as we can, in papers a person can read from the first line. Some of what we write will turn out wrong. The point is to write it so that when it is wrong, you can see exactly where.</p>
+<p id="p-pi2">Here is one. Everything on this page is shown on it.</p>
+<a class="show" id="show-paper" href="godroot.html">See the paper — God as Root →</a>
+<p class="small" id="p-pi3">Longer version: <a id="lnk-paper" href="paper.html">what a paper is here, how it is addressed, what one paper's folder holds</a>.</p></section>
+
+<section id="sec-naming-short"><h2 id="h-ns">2. Naming</h2>
+<p id="p-ns1">Every paper gets one permanent address and keeps it: <code>SERIES.POSITION.SLUG</code>. The series says what family it belongs to, the position says where in the family it sits, the slug says which one. Anything made from the paper hangs off that address with <code>::</code>; anything the chapel writes about it carries the address plus the date and the station. Nothing is ever renamed.</p>
+<a class="show" id="show-namer" href="godroot.html#namer">See the naming on this paper → <code>GOD.01.ROOT</code></a>
+<p class="small" id="p-ns2">Longer version: <a id="lnk-naming" href="paper.html#sec-naming">the naming table and the two code systems</a>.</p></section>
+
+<section id="sec-map-short"><h2 id="h-ms">3. The map</h2>
+<p id="p-ms1">Top-left of every paper, beside its address, is the map: one click opens the whole series — every paper, what each rests on, what rests on it, the FAQs, the stations. The map is built from one register, so when a paper is added the map is rebuilt, not redrawn.</p>
+<a class="show" id="show-map" href="godroot.html#map">See the map link on this paper →</a>
+<p class="small" id="p-ms2">The God IS series map is being redone (GPT, Nov 22); the link repoints there when it lands.</p></section>
+
+<section id="sec-questions"><h2 id="h-q">4. Ten questions every paper has to answer</h2>
+<p id="p-q">Each is a question a sharp twelve-year-old would ask about any claim. Each has one station that answers it, in plain words first and receipts underneath. Click a question for its page; click a code to open the record it writes. A question can have more than one feeder (05 has Lean and Z3; 08 has the door and the verdict; 09 has links and bridge grading). Question numbers are not station numbers and not page ids. H — hypothesis form — is a view carried on every claim, not a station.</p>
+<div id="qlist"><div class="qwrap" id="qw-01"><a class="qrow" id="q-01" href="cls.html"><span class="n">01</span><span class="q">What exactly are you saying?</span><span class="a">Claims</span><span class="s"><button class="codebtn" id="btn-CLS-01" data-t="y-01-CLS" title="show the CLS record (YAML)">CLS</button></span></a><pre class="yaml" id="y-01-CLS" hidden>local_id: C001
+existing_claim_ref: null
+plain_line: Not extracted yet.
+statement_technical: null
+raw_statement: null
+source_spans: []
+logical_form:
+  quantifier · modality · scope · time_context
+  conditional_premises: []
+  exact_negation: null
+  negation_status: not_assessed
+discovery:
+  referent · distinctions · relations · operations · constraints · invariants · consequences · open_questions
+classification:
+  primary_profile: other_open
+  additional_profiles: []
+  species · framework_lanes · domains · source_labels
+  classification_basis: null
+  status: PROPOSED
+terms: []
+profile_details: {}
+burden:
+  truth_conditions · defeat_conditions · defeat_kind
+  needed_support · source_reported_support · support_gaps · added_premises
+links: []            # → EVD · PRF · A-L4 · A-Z3 · A-PY · ORB records, each with its own id and receipt
+review:
+  state: PENDING
+  source_reported_statuses · what_not_established · conflicts
+extensions: {}</pre></div>
+<div class="qwrap" id="qw-02"><a class="qrow" id="q-02" href="def.html"><span class="n">02</span><span class="q">What do your words mean?</span><span class="a">Foundations</span><span class="s"><button class="codebtn" id="btn-DEF-02" data-t="y-02-DEF" title="show the DEF record (YAML)">DEF</button></span></a><pre class="yaml" id="y-02-DEF" hidden># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+DEF:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the DEF page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre></div>
+<div class="qwrap" id="qw-03"><a class="qrow" id="q-03" href="prf.html"><span class="n">03</span><span class="q">Show me your work.</span><span class="a">Derivations</span><span class="s"><button class="codebtn" id="btn-PRF-03" data-t="y-03-PRF" title="show the PRF record (YAML)">PRF</button></span></a><pre class="yaml" id="y-03-PRF" hidden># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+PRF:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the PRF page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre></div>
+<div class="qwrap" id="qw-04"><a class="qrow" id="q-04" href="evd.html"><span class="n">04</span><span class="q">Who else says so, and where?</span><span class="a">Sources</span><span class="s"><button class="codebtn" id="btn-EVD-04" data-t="y-04-EVD" title="show the EVD record (YAML)">EVD</button></span></a><pre class="yaml" id="y-04-EVD" hidden># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+EVD:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the EVD page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre></div>
+<div class="qwrap" id="qw-05"><a class="qrow" id="q-05" href="al4.html"><span class="n">05</span><span class="q">Did a machine agree with you?</span><span class="a">Formal checks</span><span class="s"><button class="codebtn" id="btn-A-L4-05" data-t="y-05-A-L4" title="show the A-L4 record (YAML)">A-L4</button><button class="codebtn" id="btn-A-Z3-05" data-t="y-05-A-Z3" title="show the A-Z3 record (YAML)">A-Z3</button></span></a><pre class="yaml" id="y-05-A-L4" hidden># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+A-L4:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the A-L4 page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre><pre class="yaml" id="y-05-A-Z3" hidden># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+A-Z3:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the A-Z3 page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre></div>
+<div class="qwrap" id="qw-06"><a class="qrow" id="q-06" href="apy.html"><span class="n">06</span><span class="q">Did you run it, and what happened?</span><span class="a">Computational tests</span><span class="s"><button class="codebtn" id="btn-A-PY-06" data-t="y-06-A-PY" title="show the A-PY record (YAML)">A-PY</button></span></a><pre class="yaml" id="y-06-A-PY" hidden># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+A-PY:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the A-PY page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre></div>
+<div class="qwrap" id="qw-07"><a class="qrow" id="q-07" href="riv.html"><span class="n">07</span><span class="q">What's the best other explanation?</span><span class="a">Alternatives</span><span class="s"><button class="codebtn" id="btn-RIV-07" data-t="y-07-RIV" title="show the RIV record (YAML)">RIV</button></span></a><pre class="yaml" id="y-07-RIV" hidden># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+RIV:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the RIV page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre></div>
+<div class="qwrap" id="qw-08"><a class="qrow" id="q-08" href="fal.html"><span class="n">08</span><span class="q">What would prove you wrong?</span><span class="a">Failure and boundaries</span><span class="s"><button class="codebtn" id="btn-FAL-08" data-t="y-08-FAL" title="show the FAL record (YAML)">FAL</button><button class="codebtn" id="btn-VER-08" data-t="y-08-VER" title="show the VER record (YAML)">VER</button></span></a><pre class="yaml" id="y-08-FAL" hidden># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+FAL:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the FAL page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre><pre class="yaml" id="y-08-VER" hidden># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+VER:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the VER page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre></div>
+<div class="qwrap" id="qw-09"><a class="qrow" id="q-09" href="lnk.html"><span class="n">09</span><span class="q">What does this rest on, and what rests on it?</span><span class="a">Dependencies</span><span class="s"><button class="codebtn" id="btn-LNK-09" data-t="y-09-LNK" title="show the LNK record (YAML)">LNK</button><button class="codebtn" id="btn-ISO-09" data-t="y-09-ISO" title="show the ISO record (YAML)">ISO</button></span></a><pre class="yaml" id="y-09-LNK" hidden># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+LNK:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the LNK page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre><pre class="yaml" id="y-09-ISO" hidden># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+ISO:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the ISO page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre></div>
+<div class="qwrap" id="qw-10"><a class="qrow" id="q-10" href="ver.html"><span class="n">10</span><span class="q">So what did you add, and how sure are you?</span><span class="a">Contribution</span><span class="s"><button class="codebtn" id="btn-VER-10" data-t="y-10-VER" title="show the VER record (YAML)">VER</button></span></a><pre class="yaml" id="y-10-VER" hidden># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+VER:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the VER page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre></div></div>
+<a class="show" id="show-pills" href="godroot.html#pills">See the ten sections on this paper — the pills under the header →</a></section>
+
+<section id="sec-chapel"><h2 id="h-c">5. CHAPEL — the word laid over the paper</h2>
+<div class="paper" id="paper"><div class="ghost" aria-hidden="true">C<span>H</span><span>A</span><span>P</span><span>E</span><span>L</span></div>
+<p id="p-c1">Every paper gets a chapel: a small room where its claims are brought, witnessed, and tested. Six letters, six things the record must hold. Click a letter.</p>
+<div class="letters" id="letters"><a class="letter" id="letter-C" href="cls.html"><b>C</b>Claims<span>CLS</span></a>
+<a class="letter" id="letter-H" href="cls.html"><b>H</b>Hypothesis<span>carried on each claim</span></a>
+<a class="letter" id="letter-A" href="apy.html"><b>A</b>Analysis<span>A-PY</span></a>
+<a class="letter" id="letter-P" href="prf.html"><b>P</b>Proof<span>PRF</span></a>
+<a class="letter" id="letter-E" href="evd.html"><b>E</b>Evidence<span>EVD</span></a>
+<a class="letter" id="letter-L" href="lnk.html"><b>L</b>Links<span>LNK</span></a></div>
+<p class="small" id="p-c2">H is not a room: every claim is carried in hypothesis form, pointing at its kill condition. A holds the three machine checks — <a id="lnk-A-PY" href="apy.html">A-PY</a> · <a id="lnk-A-Z3" href="az3.html">A-Z3</a> · <a id="lnk-A-L4" href="al4.html">A-L4</a>.</p></div>
+<div class="rule door" id="rule-door"><strong>The door — <a id="lnk-FAL" href="fal.html">FAL</a>.</strong> Falsification has no letter because every chapel has to pass through it. No block closes, nothing enters canon, until every claim has a written kill condition.</div>
+<a class="show" id="show-claims" href="godroot.html#panel-01">See the claims on this paper — the YAML →</a></section>
+
+<section id="sec-orbits-short"><h2 id="h-os">6. ORBITS — the strip on top</h2>
+<div class="rule orb" id="rule-orb"><strong><a id="lnk-ORB" href="orb.html">ORB</a>.</strong> Before anything can be formalized or graded, name what is doing what, to what, under what rules, and what is not allowed to change.</div>
+<div class="strip" id="hub-strip"><div id="hub-orb-O"><b>O</b>Operator</div><div id="hub-orb-R"><b>R</b>Readout</div><div id="hub-orb-B"><b>B</b>Boundary</div><div id="hub-orb-I"><b>I</b>Invariant</div><div id="hub-orb-T"><b>T</b>Transition</div><div id="hub-orb-S"><b>S</b>State</div></div>
+<a class="show" id="show-orbits" href="godroot.html#orbits">See the strip on this paper →</a></section>
+
+<section id="sec-stand"><h2 id="h-s">7. The witness stand</h2>
+<p id="p-s">CHAPEL is the record: what the paper says and what receipts it can produce. The stand is the judgment: <a id="lnk-DEF" href="def.html">DEF</a> · <a id="lnk-ISO" href="iso.html">ISO</a> · <a id="lnk-RIV" href="riv.html">RIV</a> · <a id="lnk-VER" href="ver.html">VER</a>. The record goes in, a verdict comes out, David rules on canon.</p>
+<div class="flow" id="flow">
+<div class="box"><b>CLS</b>claims</div><div class="arrow">→</div><div class="box"><b>ORB</b>orbits</div><div class="arrow">→</div><div class="box"><b>PRF · EVD · LNK</b></div><div class="arrow">→</div><div class="box"><b>A</b>PY · Z3 · L4</div><div class="arrow">→</div><div class="box"><b>FAL</b>door</div><div class="arrow">→</div><div class="box"><b>DEF · ISO · RIV · VER</b></div><div class="arrow">→</div><div class="box"><b>block</b></div></div>
+<a class="show" id="show-verdict" href="godroot.html#verdict">See the verdict box on this paper →</a>
+<p class="small" id="p-s2">Underneath all of it: <a id="lnk-KERNEL" href="kernel.html">KERNEL</a> — the eight types, the sentence form, the eleven routes, and the flags every station uses when it says why something does not pass.</p></section>
+
+<section id="sec-set"><h2 id="h-set">8. Here is the set</h2>
+<p id="p-set1">Seventeen pages: this hub, the paper page, the God as Root shell, fourteen stations. Each station page gives its question, what a plain answer looks like, what it reads, what it writes, the record format, the highest grade it can award, and the flags it can raise. The short code on the page is the slug of the page, the station folder, and the station field in every run id — <code>AXGI.01.GODROOT::26CHAPEL1122.CLS-001</code>.</p>
+<p id="p-set0"><strong>Who edits what.</strong> One editor owns these pages and the shell integration (Fable). Codex maintains the Python generation and validation instruments (<code>FINAL_VERIFICATION_CONTRACTS/02_CHAPEL_ONE_RECORD</code>: field registry, one-record template, schemas, validator, renderer) and the clickable mind map, and contributes records and checks by versioned reference. Nobody forks a second editable site, runs a mass migration, or replaces the Claims authority in <code>01_CLAIMS</code>.</p>
+<p id="p-set2"><strong>Two registers, one object.</strong> Every station returns a plain line and a technical payload. A plain line may never claim more than its payload. The plain lines for 08 and 10 are written last, by VER.</p>
+<p id="p-set3"><strong>Grades.</strong> A model's output is always DRAFT. Only an authorized execution, recorded as a separate receipt, can raise it to RECEIPTED (or mark it FAILED / REFUSED / NOT_RUN); a fixture receipt is not a run. Per-claim states stay visible side by side; there is no averaged score. Canon is a human ruling. Nothing moves its own grade.</p>
+<p id="p-set4"><strong>Next.</strong> Prototype the block on one paper — <strong>God as Root</strong>, <code>GOD.01.ROOT</code> — with every station's section filled, the ORBITS strip on top, the map top-left, ten pills under the header, dark, every element id'd. Then carry it to every paper.</p></section>
+
+</main>
+<div id="overlay"><button class="codebtn close" id="ov-close">close ✕</button><div class="inner" id="ov-inner"></div></div>
+<script id="js">
+(function(){
+ // code buttons toggle a hidden yaml block
+ document.querySelectorAll('[data-t]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();var t=document.getElementById(b.dataset.t);if(t){t.hidden=!t.hidden;}});});
+ // pills toggle panels
+ document.querySelectorAll('.pill[data-p]').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById(b.dataset.p);var on=t.classList.contains('on');document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('on')});document.querySelectorAll('.pill').forEach(function(x){x.classList.remove('on')});if(!on){t.classList.add('on');b.classList.add('on');}});});
+ // every pre / details / rule box gets an expand button -> big overlay
+ var ov=document.getElementById('overlay'),inner=document.getElementById('ov-inner');
+ document.querySelectorAll('pre, details, .rule, .panel, .paper').forEach(function(el){
+   if(el.closest('#overlay'))return; el.classList.add('xp');
+   var b=document.createElement('button');b.className='xbtn';b.type='button';b.textContent='⤢ expand';b.title='open large';
+   b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var c=el.cloneNode(true);c.querySelectorAll('.xbtn').forEach(function(x){x.remove()});c.querySelectorAll('details').forEach(function(d){d.open=true});if(c.tagName==='DETAILS')c.open=true;c.classList.remove('panel');c.style.display='block';inner.innerHTML='';inner.appendChild(c);ov.classList.add('on');});
+   el.appendChild(b);
+ });
+ document.getElementById('ov-close').addEventListener('click',function(){ov.classList.remove('on')});
+ ov.addEventListener('click',function(e){if(e.target===ov)ov.classList.remove('on')});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')ov.classList.remove('on')});
+ // open the targeted panel if the URL hash names one
+ if(location.hash){var h=document.querySelector(location.hash);if(h&&h.classList.contains('panel')){h.classList.add('on');var pb=document.querySelector('.pill[data-p="'+h.id+'"]');if(pb)pb.classList.add('on');}}
+})();
+</script>
+</body></html>

@@ -1,0 +1,643 @@
+{
+  "@id": "urn:theophysics:codex:rigor-template:contribution",
+  "nodeID": "CODEX-TEMPLATE-RIGOR-CONTRIBUTION",
+  "nodeType": "audit_template",
+  "name": "Contribution synthesis and communication",
+  "status": "draft",
+  "version": "0.1.0",
+  "stage": "review_template",
+  "provenance": {
+    "sourcePath": "D:\\GitHub\\Faith-through-physics-atoms\\CODEX_RIGOR_AND_FOLDER_HEALTH\\01_RIGOR_CARDS\\10_CONTRIBUTION.md",
+    "sha256": "5fad42c5f8a6fe255457851fc3bdfb0f7dfd9ae94246c9c7b1ae324c19b5f453"
+  },
+  "edges": [],
+  "registry_status": "PACKAGE_LOCAL_TEMPLATE_NOT_CANON_ASSIGNED",
+  "canonical_admission": false,
+  "payload": {
+    "category": "CONTRIBUTION",
+    "guiding_question": "What does this add, at what warranted level, and can a reader follow it?",
+    "fields": [
+      {
+        "field_id": "RIGOR.CONTRIBUTION.001",
+        "group": "Contribution",
+        "label": "Central research question",
+        "question": "Central research question — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.002",
+        "group": "Contribution",
+        "label": "Prior-art search scope and date",
+        "question": "Prior-art search scope and date — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.003",
+        "group": "Contribution",
+        "label": "Closest original works",
+        "question": "Closest original works — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.004",
+        "group": "Contribution",
+        "label": "Exact difference from prior work",
+        "question": "Exact difference from prior work — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.005",
+        "group": "Contribution",
+        "label": "New theorem or derivation",
+        "question": "New theorem or derivation — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.006",
+        "group": "Contribution",
+        "label": "New empirical result",
+        "question": "New empirical result — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.007",
+        "group": "Contribution",
+        "label": "New computational result",
+        "question": "New computational result — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.008",
+        "group": "Contribution",
+        "label": "New synthesis or correspondence",
+        "question": "New synthesis or correspondence — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.009",
+        "group": "Contribution",
+        "label": "New method dataset or tool",
+        "question": "New method dataset or tool — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.010",
+        "group": "Contribution",
+        "label": "Novelty not independently established status",
+        "question": "Novelty not independently established status — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.011",
+        "group": "Explanatory value",
+        "label": "What this explains",
+        "question": "What this explains — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.012",
+        "group": "Explanatory value",
+        "label": "What remains unexplained",
+        "question": "What remains unexplained — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.013",
+        "group": "Explanatory value",
+        "label": "How versus why distinction",
+        "question": "How versus why distinction — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.014",
+        "group": "Explanatory value",
+        "label": "Predictive versus interpretive contribution",
+        "question": "Predictive versus interpretive contribution — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.015",
+        "group": "Explanatory value",
+        "label": "Scope gained and assumptions spent",
+        "question": "Scope gained and assumptions spent — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.016",
+        "group": "Explanatory value",
+        "label": "Simpler competing explanation",
+        "question": "Simpler competing explanation — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.017",
+        "group": "Explanatory value",
+        "label": "Practical use case",
+        "question": "Practical use case — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.018",
+        "group": "Explanatory value",
+        "label": "Counterfactual without this contribution",
+        "question": "Counterfactual without this contribution — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.019",
+        "group": "Explanatory value",
+        "label": "Independent corroboration",
+        "question": "Independent corroboration — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.020",
+        "group": "Explanatory value",
+        "label": "Limits on generalization",
+        "question": "Limits on generalization — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.021",
+        "group": "Reader pathways",
+        "label": "Executive summary",
+        "question": "Executive summary — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.022",
+        "group": "Reader pathways",
+        "label": "One-sentence distinct paper contribution",
+        "question": "One-sentence distinct paper contribution — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.023",
+        "group": "Reader pathways",
+        "label": "Series-level paragraph and pivot",
+        "question": "Series-level paragraph and pivot — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.024",
+        "group": "Reader pathways",
+        "label": "High-school version",
+        "question": "High-school version — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.025",
+        "group": "Reader pathways",
+        "label": "Original version",
+        "question": "Original version — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.026",
+        "group": "Reader pathways",
+        "label": "Formal or PhD version",
+        "question": "Formal or PhD version — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.027",
+        "group": "Reader pathways",
+        "label": "Skeptic reconstruction",
+        "question": "Skeptic reconstruction — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.028",
+        "group": "Reader pathways",
+        "label": "Glossary and equation cards",
+        "question": "Glossary and equation cards — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.029",
+        "group": "Reader pathways",
+        "label": "Audio visual and accessibility pathways",
+        "question": "Audio visual and accessibility pathways — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.030",
+        "group": "Reader pathways",
+        "label": "Lossless source and export packet",
+        "question": "Lossless source and export packet — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.031",
+        "group": "Audit and stewardship",
+        "label": "Traceable claims in summary",
+        "question": "Traceable claims in summary — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.032",
+        "group": "Audit and stewardship",
+        "label": "Metaphor versus formal relation labels",
+        "question": "Metaphor versus formal relation labels — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.033",
+        "group": "Audit and stewardship",
+        "label": "Uncertainty communicated plainly",
+        "question": "Uncertainty communicated plainly — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.034",
+        "group": "Audit and stewardship",
+        "label": "Corrections preserved with attribution",
+        "question": "Corrections preserved with attribution — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.035",
+        "group": "Audit and stewardship",
+        "label": "Human review and canon separate",
+        "question": "Human review and canon separate — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.036",
+        "group": "Audit and stewardship",
+        "label": "Publication status separate",
+        "question": "Publication status separate — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.037",
+        "group": "Audit and stewardship",
+        "label": "Reproducible research package",
+        "question": "Reproducible research package — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.038",
+        "group": "Audit and stewardship",
+        "label": "Citation and reuse permissions",
+        "question": "Citation and reuse permissions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.039",
+        "group": "Audit and stewardship",
+        "label": "Open questions and next experiment",
+        "question": "Open questions and next experiment — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CONTRIBUTION.040",
+        "group": "Audit and stewardship",
+        "label": "Honest final audit without composite truth score",
+        "question": "Honest final audit without composite truth score — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      }
+    ],
+    "completion_policy": "No blanket completion. Applicability and evidence assessed per field. No universal truth score.",
+    "extensions": [],
+    "assessment_method": [
+      "Identify the closest prior work with dated searches before claiming novelty.",
+      "State the exact increment: theorem, measurement, model, synthesis, method or interpretation.",
+      "Compare explanatory gain against additional assumptions and unresolved costs.",
+      "Compress each paper to a distinct contribution sentence and preserve the build-to-test pivot in the series summary.",
+      "Prepare audience projections from the same source-linked records; do not let simplified prose strengthen the result.",
+      "Maintain an attributed final audit and an explicit next test that could advance or weaken the contribution."
+    ],
+    "adversarial_checks": [
+      "Remove novelty adjectives and check what specific result remains.",
+      "Check whether the summary promises more than the paper establishes.",
+      "Ask whether the practical example is an illustration or actual evidence.",
+      "Ensure that accessibility, popularity and model agreement are not counted as independent confirmation."
+    ],
+    "scoped_metrics": [
+      "Summary claims traceable to records / summary claims stated",
+      "Closest prior works examined / works selected for comparison",
+      "Audience projections checked for fidelity / projections generated"
+    ]
+  }
+}

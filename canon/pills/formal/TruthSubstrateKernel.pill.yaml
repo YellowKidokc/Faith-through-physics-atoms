@@ -1,0 +1,26 @@
+schema_version: canon-catalog/1.0
+id: tp:lean/TruthSubstrateKernel
+type: formal_source
+status: SOURCE_INSPECTED_BUILD_UNVERIFIED
+source:
+  path: lean/Theophysics/TruthSubstrateKernel.lean
+  sha256: sha256:2c3da54925e070a6ff88ae59e97c9937b5d507c81179552b3a8bf02e4d82fb02
+declarations:
+- truthApt_content_yields_assertion
+- truth_substrate_model_exists
+- lie_hosting_model_exists
+- certified_assertion_holds
+- lie_is_not_certifiable
+- lie_requires_truth_conditions
+- no_truth_conditions_no_assertion
+- true_denial_is_certifiable
+- false_denial_is_a_lie
+- truthAptless_world_has_raw_utterance
+- truthAptless_world_has_no_assertion
+assumption_structures:
+- World
+- Utterance
+- Assertion
+- Certificate
+scope: Lean declarations are conditional on their typed premises and structures; this record is not a build receipt or empirical proof.
+paper_refs: []

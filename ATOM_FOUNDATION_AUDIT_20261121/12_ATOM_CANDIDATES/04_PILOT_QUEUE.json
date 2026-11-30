@@ -1,0 +1,29 @@
+[
+  {
+    "working_key": "74facd11cd00b64b7362",
+    "title": "Existence / first-bit bundle",
+    "source_claim_id": "tp:AXIOMS/P0",
+    "source_id": "SRC00108",
+    "source_sha256": "f77068409dfad7b386e65e077bbf0d397702472a7139fe48b7c5c095ccca8385",
+    "state": "DISCOVERY_NOT_RUN",
+    "new_atom_id": null
+  },
+  {
+    "working_key": "1d8ef09a17dda52b4129",
+    "title": "Observer / distinction definition",
+    "source_claim_id": "tp:AXIOMS/D5.1",
+    "source_id": "SRC00022",
+    "source_sha256": "7351e47fc07f9098eba44dfdacd0ddb69f1788af92d7a42af7d2e336d4d65603",
+    "state": "DISCOVERY_NOT_RUN",
+    "new_atom_id": null
+  },
+  {
+    "working_key": "5fdaaa5df9dd9c456b52",
+    "title": "Observer plus existence / information",
+    "source_claim_id": "tp:AXIOMS/P2",
+    "source_id": "SRC00089",
+    "source_sha256": "c8f86555b52d575d617294143f6ef495abb4c59e2757f63337af082f4af8eaca",
+    "state": "DISCOVERY_NOT_RUN",
+    "new_atom_id": null
+  }
+]

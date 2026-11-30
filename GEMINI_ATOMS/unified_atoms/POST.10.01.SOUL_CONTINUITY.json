@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.10.01.SOUL_CONTINUITY",
+  "node_id": "P10.1",
+  "legacy_id": "tp:claim-evidence/5b639106414b20e42ab7",
+  "title": "Soul Continuity",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A framework-extended property asserting that a hypothesized 'soul field' Ψ_S(t) is continuous in time — no discontinuities in personal identity — with weak soul-body coupling g_SB (10⁻¹⁸–10⁻¹⁵) modeled by an interaction Hamiltonian and Klein-Gordon equation. The node supplies formal notation and analogies, not an empirically instantiated theory; its own ledger screens it as FORMAL_NOTATION_OR_BRIDGE / MANUAL_NORMALIZATION.",
+  "story_rendering": "Soul coupling g ~ 10⁻¹⁸ to 10⁻¹⁵ — weak but non-zero.",
+  "formal_statement": "Assert temperature-free smoothness of a postulated soul field under weak coupling to neural dynamics",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "P10.1 encodes a continuous soul field weakly coupled to neural activity as framework-extended notation; it does not supply a state space, observable, or measurement that would make the coupling a physical claim, and every bridge to identity, decoherence, or χ-field remains an interpretive premise.",
+  "kill_condition": "Measure soul coupling and show g = 0. Demonstrate consciousness has no field coupling at any strength. Show PEAR effects are not due to soul-field coupling.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The equations are recognizably physics-shaped (Hamiltonian coupling, Klein-Gordon, QFT running, Landauer bound), but the soul field has no defined state space with units, no identified observable, no apparatus, and no reported test. The node itself screens this as FORMAL_NOTATION_OR_BRIDGE. It is a valid mathematical model awaiting physical instantiation, not native physics.",
+      "operations_count": 5
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The continuity, perturbation, and interval statements are internally well-formed mathematical assertions and are the actual content of the node: Ψ_S(t) continuous in t is a clean analytical claim. Category-theoretic language is present but under-specified (no objects, no composition law), so it is named but not operationalized.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The node's work here is terminological: it translates a theological-anthropological term ('soul') into a field-theoretic register and labels the result with rhetoric ('Goldilocks'). The bridge is performed by language, not by argument; the further premise needed is that personal identity supervenes on Ψ_S.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "No phenomenal, access, or report-level operation is defined. The step from 'weak coupling' to 'soul maintains coherence' is an inference pattern borrowed from decoherence theory, and the identification of 'soul' with a conscious subject is the bridging premise, not a result. Rule 9 forbids reading a scalar coupling as a measure of personhood.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "The node mentions 'peak experiences' once in the context of coupling renormalization, but provides no operation, variable, or measurement relating emotion to Ψ_S. Under Rule 9 and Rule 3, an incidental reference is not a mapping.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The elimination argument is logically well-formed as a disjunction, but its premises are asserted, not tested. Per Rule 10, validity of the implication does not establish that any disjunct is physically true. The node explicitly warns against closed-loop circularity, which is a genuine logical merit.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "238b747f77f20ef54ce542f15e4e45109741656e2fb9e0efdfcd8d48df8e6d27",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-085-soul-continuity.pill.yaml",
+    "source_pill_sha256": "sha256:2807d9358138acd51d73fe2aa6b268f66e692144ce12dcfffe61cd74e166965e",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.284205+00:00"
+  }
+}

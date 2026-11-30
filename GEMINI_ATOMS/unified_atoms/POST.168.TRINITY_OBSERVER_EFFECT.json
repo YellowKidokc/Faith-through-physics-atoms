@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.168.TRINITY_OBSERVER_EFFECT",
+  "node_id": "PROT18.1",
+  "legacy_id": "tp:claim-evidence/37439c8a3d3f4615567d",
+  "title": "Trinity Observer Effect",
+  "node_kind": "protocol",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A proposed experimental protocol that would test whether an observer's integrated-information level Phi covariantly changes an effective decoherence/collapse rate gamma of a quantum system. It specifies hypotheses (H0 vs H1), a photon-polarization interference-visibility measurement, Phi category operationalization, Bayesian and frequentist analysis plans, and null/positive-result implications. The node explicitly labels itself HY_EVIDENCE/protocol with test route DATA_REQUIRED and admits no bridges; the 'Trinity' framing is a theological interpretive label, not an operation of the protocol.",
+  "story_rendering": "Protocol: Measure gamma variance with observer Phi level.",
+  "formal_statement": "Phi-gamma coupling measurement via interference-visibility decay across observer Phi categories",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "PROT18.1 is a proposed measurement protocol and formal hypothesis test for a Φ-dependent decoherence rate; it does not establish that such coupling exists, does not operationalize Φ_threshold, and does not derive its 'Trinity' label from the protocol, so its equation should be read as a modeling claim requiring DATA_REQUIRED empirical adjudication.",
+  "kill_condition": "Run the experiment and get null result.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node proposes a state space (photon polarization), an allowed transformation (decoherence/decay rate modified by Φ), and an observable (interference visibility decay rate). However, the physical instantiation of 'Phi-coupling' to a quantum rate is not established and would be an extraordinary claim; the standard decoherence term is physical, the additive α·ln(Φ/Φ0) term is speculative. Hence valid as a formal model, not yet native physics.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "high",
+      "why": "The probability, Bayesian, information-theoretic, and category-theoretic constructions are coherent mathematics and are stated explicitly. But they function as models, not as established physical mathematics of consciousness. The category-theoretic functor naturality is asserted, not proved; it is a modeling assumption.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node's linguistic move is to bind a theological phrase ('Trinity') to an operational measurement description. It does not contain a linguistic or semantic transformation in any technical sense; the operation is a naming convention under an interpretive bridge.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "Φ is a formal construct from IIT whose operationalization via PCI is contested; treating it as a manipulative independent variable whose value physically couples to a decoherence rate is a formal modeling choice, not established consciousness science. The node does not reduce persons to a scalar; it categorizes observer states, which is a mitigating design feature.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node does not model affect, valence, arousal, or any emotional process. 'Attention' and 'distracted observer' appear as nuisance covariates, not as emotional variables.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "Logic is the one domain in which the node natively operates: hypotheses are stated as quantified formulas, a decision rule is given, error rates are named, and the node itself warns that formal verification checks consistency only, not truth. The node correctly scopes logic.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "bd98d4702c7fe2c75d2a3c7cd28dc5a1c63b87eccfa1a7c64ab1e9f52b9a1213",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-125-trinity-observer-effect.pill.yaml",
+    "source_pill_sha256": "sha256:c1b4aab14f4e90023bcc347d1b55bb6b2041fef3f9ebfeb5bc91243e26bc2378",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.337115+00:00"
+  }
+}

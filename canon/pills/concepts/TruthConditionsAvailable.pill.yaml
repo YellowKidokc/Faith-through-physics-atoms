@@ -1,0 +1,12 @@
+schema_version: canon-concept/1.0
+id: tp:truth/TruthConditionsAvailable
+type: truth_node
+status: CANDIDATE_CLASSIFICATION_NOT_ADMITTED
+label: Truth conditions available
+description: The Lean predicate states that some proposition in the typed world is truth-apt.
+source:
+  path: lean/Theophysics/TruthSubstrateKernel.lean
+  sha256: sha256:2c3da54925e070a6ff88ae59e97c9937b5d507c81179552b3a8bf02e4d82fb02
+  span: 41-42
+related_id: tp:lean/TruthSubstrateKernel
+review_required: true

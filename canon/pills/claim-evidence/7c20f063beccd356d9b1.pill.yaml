@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/7c20f063beccd356d9b1
+node_id: tp:axioms/01/AX-094
+claim_id: tp:AXIOMS/A12.2
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: Sign determines asymptotic fate — no neutral terminus.
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Show a neutral terminus exists (neither heaven nor hell). Demonstrate moral trajectories that reach stable intermediate state. Show trimodal or continuous outcome distribution.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: Sign determines asymptotic fate — no neutral terminus.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-094
+  claim_id: tp:AXIOMS/A12.2
+  source_pill: mothership/pills/axioms/01_canonical/AX-094-bimodal-outcome.pill.yaml
+  source_pill_sha256: sha256:0518c838c950c4b9de53ad183ea305ebf0b0a1e88f7cebdd0c673a95134bd8ff
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-094-bimodal-outcome.jsonld
+    sha256: sha256:e61221b0844eea3b41ceae267dfc25bccd9229458f96458a3410158886901eb4
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-094-bimodal-outcome.pill.yaml
+  sha256: sha256:0518c838c950c4b9de53ad183ea305ebf0b0a1e88f7cebdd0c673a95134bd8ff
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-094-bimodal-outcome.jsonld
+  sha256: sha256:e61221b0844eea3b41ceae267dfc25bccd9229458f96458a3410158886901eb4
+paper_ids: []
+source_claim_class: floor_axiom
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

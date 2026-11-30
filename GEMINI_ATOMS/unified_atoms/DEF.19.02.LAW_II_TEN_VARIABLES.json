@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.19.02.LAW_II_TEN_VARIABLES",
+  "node_id": "D19.2",
+  "legacy_id": "tp:claim-evidence/5f31f68892363ecd5339",
+  "title": "Law II: Ten Variables",
+  "node_kind": "definition",
+  "truth_predicate": "STRUCTURAL",
+  "summary": "A scaffold definition proposing a 10-tuple state space X = (G, M, E, S, T, K, R, Q, F, C) as the complete variable set for a unified 'theophysical' description, with claimed pairwise independence, completeness, irreducibility, and dimension 10. Physics-flavored identifiers (entropy, energy, proper time, quantumness, IIT phi) are assigned alongside theological identifiers (grace, sin, faith), but the node admits a canon boundary: God is presupposed as root, and Lean/Z3 checks only internal consistency of the displayed conditional, not physical or theological bridges.",
+  "story_rendering": "Law II: The Ten Variables.",
+  "formal_statement": "Define a 10-coordinate state space X = (G, M, E, S, T, K, R, Q, F, C) and assert its dimension, independence, completeness, and irreducibility",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_CORRESPONDENCE",
+    "bridge_homomorphism_ratio": 0.85,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D19.2 defines a 10-tuple vocabulary and states valid formal operations (integrals, entropy, dimension count) but does not establish physical instantiation, empirical testability, or theological identification; Lean/ADVANCED_ANALYTIC_MODEL screening certifies only that displayed formal conditionals are internally consistent, not that the 10 variables name anything in reality.",
+  "kill_condition": "Show fewer or more variables are needed. Demonstrate one variable is redundant or one is missing.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "Individual formulas (proper time, mass integral, stress-energy energy, von Neumann entropy, fidelity) are genuine physics expressions, but the node does not say how to operate on the composite state (G,M,E,S,T,K,R,Q,F,C) as a physical state, does not fix units across variables (mixing bits, J, K, kg, s), and does not supply testable dynamics beyond the Master Equation reference. So there is term-by-term correspondence, not a native composite operation.",
+      "operations_count": 6
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The R^10 state space, the constrained orthant, the dimension argument, and the entropy inequality are genuine mathematical operations and statements. However, the independence theorem is argued informally (theological rationales for 'G independent of M: grace can exist without matter (pure spirit)') rather than proven, so the mathematical result that dim(S)=10 depends on an unproven premise. Mathematical operations themselves are native; the antecedent supporting them is not.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The naming pairs one physical or mathematical quantity with a theological term (e.g., 'S - Sin/Entropy', 'C = Φ ... Theological Interpretation: Soul'). No invariant is specified that survives both readings, so this is a semantic/interpretive bridge, not a structural correspondence.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "Φ is a recognized measure in Integrated Information Theory (formal analogue) but the node does not specify how Φ is computed, what partitions are allowed, or how the 'soul' theological reading connects to Φ. The theorem-style claim that Φ is a variable in R^10 is a formal placement, not a demonstration that conscious systems live in that space.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "'Love' and 'communion' are labeled onto a Hamiltonian-like coupling. No psychological operation (no valence, arousal, appraisal, affect dynamics) is defined; the closest is the borrowing of love language. This is interpretive, not formal.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The logic machinery (contradiction, entailment, categorical formulation) is genuine. But the load-bearing premises (independence, exhaustiveness) are asserted rather than established, so logic checks internal implication only, not the truth of premises.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "c0937ef8f51e8f6605eacdd1771c14a6c18e03b6b020c243396e5277f40b5322",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-137-law-ii-ten-variables.pill.yaml",
+    "source_pill_sha256": "sha256:4b236929a5d03c17c715cd1a2d4597fe1b0ae7a46283142502d24a616c99ee13",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.235023+00:00"
+  }
+}

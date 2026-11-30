@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.74.CHI_REQUIRES_OBSERVER_FOR_ACTUALIZATION",
+  "node_id": "LN5.1",
+  "legacy_id": "tp:claim-evidence/59e1ce58a499f0a74735",
+  "title": "Chi Requires Observer For Actualization",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "An FW_EXTENDED ontological scaffold claim that a chi-field remains in superposition until an observer's observation actualizes it, formalized only as the conditional Actual(chi) implies the existence of some O that Observes(O, chi). The note itself records screening lane NO_EXPLICIT_MATH and test route NONE, admits God as the framework's root, and explicitly refuses canon admission, physical instantiation, or identity claims from its own formal notation.",
+  "story_rendering": "Without observers, χ remains pure potential, never actualized.",
+  "formal_statement": "Assert a one-way existential condition: chi becomes actual only if some unspecified O observes chi.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "LN5.1 states only that Actual(chi) implies the existence of some observer O of chi, in an ontology whose root is God and with no state space, definition of O, or test, so that physics and consciousness readings are interpretive bridges rather than results, and emotion has no mapping.",
+  "kill_condition": "Show χ-field actualizes in regions with zero observers. Demonstrate reality exists fully without observation (realism). Show χ is already actual, not potential.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The vocabulary is borrowed from quantum measurement (superposition, observer, actualization), but the note supplies no state space, no self-adjoint operator, no Born rule, no decoherence model, no scale, and no possible test (route NONE). Under rule 8 this cannot be native; treating it as a physics claim requires the extra premise that χ is a physical field and that observation maps to a physical interaction — a philosophical/theological bridge placed in Section 2.3 / Section 7 but not admitted.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "There is a real, checkable mathematical object here — a first-order conditional — but no axioms, no definitions of Actual, Observes, or χ, no quantification domain, and no model theory beyond satisfiability. It is a formal analogue (schema), not a substantive mathematical theory; and per rule 7, Z3/Lean pass status is not evidence for anything beyond consistency.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The note's load-bearing move is lexical: a physics-loaded term is carried into an ontological claim via a dash-apposition. That is a genuine, nameable structural correspondence at the level of term-role (subject, process, condition), with its invariant being cross-section repeatability of the slogan. It is not a linguistic theory, but the terminological transfer is the actual operation the note performs.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The note says observer without specifying a conscious subject; nothing about awareness, attention, or phenomenal access appears. Reading it as a consciousness claim requires an added premise — either a Wigner-style interpretation or the theological premise that God is the observer. The note itself flags the theological door as explicit bridge candidates only.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affective state, valence, appraisal, arousal, or emotion-theoretic construct appears anywhere in the node. The mathematical form contains no emotional variable (rule 9). The rhetorical layer's phrase about order, intelligibility, and consistency in thought and observation is cognitive, not affective.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "Implication, quantification, and the contrapositive are genuine logical operations and the arrow is the note's own formal core. The badge logical_necessity is an in-framework status label, not a proof of logical necessity — the conditional as written is one-way and does not establish that observation is sufficient. Downstream A6.1 inherits the asymmetry.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "41728ae8c6487c072dbc349a3789620468f7ae924546136d1825342adb4083a0",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-044-chi-requires-observer-for-actualization.pill.yaml",
+    "source_pill_sha256": "sha256:4e965236a5de6298c3e4607a91e0c969210005a958585b094941cedb6ae70576",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.255121+00:00"
+  }
+}

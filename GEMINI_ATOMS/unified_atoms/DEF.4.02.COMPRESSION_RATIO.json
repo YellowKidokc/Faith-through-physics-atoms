@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.4.02.COMPRESSION_RATIO",
+  "node_id": "D4.2",
+  "legacy_id": "tp:claim-evidence/a6d180ddfc05f0760bef",
+  "title": "Compression Ratio",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A scaffold definition equating compression ratio with Kolmogorov complexity divided by raw length, CR(x) = K(x)/|x|. The note supplies no derivation, no test route (NO_EXPLICIT_MATH / NONE), and no admitted bridges; its own source ledger flags it as a formal display rather than an audited result. The only substantive content is a definitional ratio plus explicit canon boundaries warning that formal notation does not prove physical instantiation or theological identification.",
+  "story_rendering": "Compression Ratio Λ[ψ] ≡ K(ψ)/|ψ| (complexity per unit content).",
+  "formal_statement": "Definitional stipulation: name a quantity CR(x) = K(x)/|x| as 'compression ratio' for this framework, with a stated (unverified) dependency on A2.2 and projected support for E4.1.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "NONE",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D4.2 defines a normalized Kolmogorov complexity term and claims dependence on A2.2 and support for E4.1, but supplies no proof, no test, and no admitted bridges; the equation CR(x) = K(x)/|x| must be read as a definitional display, not as evidence of physics, consciousness, or theological identification.",
+  "kill_condition": "Show compression ratio is meaningless for physical systems. Demonstrate Λ doesn't distinguish structured from random systems.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node states no state space, no allowed transformation, no observable, no scale, and no possible test. 'CR(x) = K(x)/|x|' is a definitional ratio over symbolic strings; no physical system is specified. Section 2.4 ('Scientific theories ... observe and formalize the empirical regularities') is generic boilerplate, not an operation. Per rule 8, this cannot be native physics.",
+      "operations_count": 0
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "There is a real, nameable mathematical quantity - a normalized Kolmogorov complexity - but the note does not resolve the standard issues (uncomputability, machine-dependence up to O(1), division-by-zero at |x|=0) and admits no proof or test ('NO_EXPLICIT_MATH', test route 'NONE'). Calling it a formal analogue rather than a native operation is the honest classification: the equation is intelligible math but is presented as a display, not developed as a theorem-bearing operation.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node is, at bottom, a lexical stipulation: it tells the reader how the framework will use the phrase. That is a legitimate linguistic act (definition) but not an operation in a linguistic theory. The extra philosophical premise that definitions in this framework should be read as 'structural articulation' is what performs the bridge.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node says nothing about experiences, awareness, subjectivity, or cognitive state. Section 2.1's 'order, intelligibility, and consistency ... in thought' is a rhetorical gloss on the definition, not a consciousness operation. Per rules 9 and 11, this warrants no mapping.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affective term, no valence, no arousal, no appraisal process appears. Treating the scalar CR as an affective magnitude would violate rule 9.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "There is a nameable logical move - the claim that a definitional node supports downstream inference - but no formal derivation is provided and test route is NONE. The 'structural correspondence' status fits: an explicit term-by-term dependency mapping (A2.2 -> D4.2 -> E4.1) with the named invariant of non-circularity, but without any executed check.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "a04dd9f2ddce955d440f2ecb46fd2ff79a8c617ce5e49d8ece22f914ef4c5157",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-030-compression-ratio.pill.yaml",
+    "source_pill_sha256": "sha256:e0818a87796cbef1ba134ff5b0cb07cfa3447ca41ced3bc9420a2cdd170bc3f7",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.216839+00:00"
+  }
+}

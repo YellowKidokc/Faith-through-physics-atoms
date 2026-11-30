@@ -1,0 +1,17 @@
+schema_version: math-notation-definition-pill/1.0
+id: tp:symbol/eta
+type: math_notation_definition
+status: SOURCE_RECORDED_REVIEW_REQUIRED
+symbol: eta
+aliases:
+- η
+- \eta
+target_equation_id: tp:eq/master-equation/v3
+definition: null
+plain_background: null
+scope_note: The source registry identifies the symbol and target; its precise meaning
+  must be checked against the equation version and paper context.
+source:
+  path: canon/atoms/symbols/eta.json
+  sha256: sha256:d4085a7aabd939a9f69065cd138da6b32a7f022e3bb9b336330d63442e1db6c2
+translation_layer_id: tp:system/math-translation-layer

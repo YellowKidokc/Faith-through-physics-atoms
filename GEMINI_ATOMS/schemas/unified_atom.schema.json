@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://faiththruphysics.com/schemas/gemini-unified-atom-1.0.json",
+  "title": "Gemini Unified Epistemic Atom",
+  "description": "Unified high-rigor epistemic atom combining 069 Operator Maps, Mothership Pills, Lean 4 Gauntlets, and the Canonization API Standard.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "canonical_slug",
+    "node_id",
+    "title",
+    "truth_predicate",
+    "rigor_vector",
+    "boundary_statement",
+    "kill_condition",
+    "lenses",
+    "provenance"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "gemini-unified-atom/1.0"
+    },
+    "canonical_slug": {
+      "type": "string",
+      "pattern": "^[A-Z0-9]+(\\.[A-Z0-9]+)+\\.[A-Z0-9_]+$",
+      "description": "Canonical identity standard: SERIES.POSITION.SLUG (e.g. AX.01.EXISTENCE)"
+    },
+    "node_id": {
+      "type": "string",
+      "description": "Node identifier (e.g. A1.1, BC4, T3.1)"
+    },
+    "legacy_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "node_kind": {
+      "type": "string",
+      "enum": ["axiom", "definition", "lemma", "theorem", "prediction", "evidence", "boundary", "identification", "floor_axiom"]
+    },
+    "truth_predicate": {
+      "type": "string",
+      "enum": [
+        "FORMAL",
+        "EMPIRICAL",
+        "HISTORICAL",
+        "THEOLOGICAL",
+        "INTERPRETIVE",
+        "UNRESOLVED",
+        "STRUCTURAL",
+        "DERIVED"
+      ],
+      "description": "Typed truth predicate separating mathematical theorem from theological premise or physical observable."
+    },
+    "summary": {
+      "type": "string"
+    },
+    "story_rendering": {
+      "type": "string",
+      "description": "Accessible layman plain English explanation preserving logical structure."
+    },
+    "formal_statement": {
+      "type": "string",
+      "description": "Precise mathematical, symbolic, or logical statement."
+    },
+    "rigor_vector": {
+      "type": "object",
+      "required": [
+        "predicate_weight",
+        "formal_verification_status",
+        "epistemic_firewall_status"
+      ],
+      "properties": {
+        "predicate_weight": {
+          "type": "string",
+          "enum": ["PROVED_DEDUCTIVE", "OBSERVED_EMPIRICAL", "ATTESTED_HISTORICAL", "AXIOMATIC_THEOLOGICAL", "MODEL_INTERPRETIVE"]
+        },
+        "formal_verification_status": {
+          "type": "string",
+          "enum": ["LEAN4_VERIFIED", "Z3_SATISFIABLE", "FORMAL_ANALOGUE", "NOT_MACHINE_CHECKED"]
+        },
+        "lean_reference": {
+          "type": "string"
+        },
+        "bridge_grade": {
+          "type": "string",
+          "enum": ["NONE", "METAPHORICAL", "STRUCTURAL_ANALOGY", "STRUCTURAL_CORRESPONDENCE", "STRUCTURAL_ISOMORPHISM", "STRUCTURAL_IDENTITY"]
+        },
+        "bridge_homomorphism_ratio": {
+          "type": ["number", "null"],
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "negative_control_tested": {
+          "type": "boolean"
+        },
+        "negative_control_result": {
+          "type": "string"
+        },
+        "epistemic_firewall_status": {
+          "type": "string",
+          "enum": ["MAINTAINED", "LEAKAGE_DETECTED", "NOT_APPLICABLE"]
+        }
+      }
+    },
+    "boundary_statement": {
+      "type": "string",
+      "description": "Mandatory demarcation statement explicitly declaring what the node DOES NOT prove."
+    },
+    "kill_condition": {
+      "type": "string",
+      "description": "Precise falsification condition."
+    },
+    "lenses": {
+      "type": "object",
+      "required": ["physics", "mathematics", "language", "consciousness", "emotion", "logic"],
+      "properties": {
+        "physics": { "$ref": "#/$defs/lens_evaluation" },
+        "mathematics": { "$ref": "#/$defs/lens_evaluation" },
+        "language": { "$ref": "#/$defs/lens_evaluation" },
+        "consciousness": { "$ref": "#/$defs/lens_evaluation" },
+        "emotion": { "$ref": "#/$defs/lens_evaluation" },
+        "logic": { "$ref": "#/$defs/lens_evaluation" }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["source_operator_map", "source_file_sha256"],
+      "properties": {
+        "source_operator_map": { "type": "string" },
+        "source_file_sha256": { "type": "string" },
+        "source_pill_path": { "type": "string" },
+        "source_pill_sha256": { "type": "string" },
+        "author": { "type": "string" },
+        "ai_collaboration_declared": { "type": "boolean" },
+        "unification_timestamp": { "type": "string" }
+      }
+    }
+  },
+  "$defs": {
+    "lens_evaluation": {
+      "type": "object",
+      "required": ["mapping_status", "confidence", "why"],
+      "properties": {
+        "mapping_status": {
+          "type": "string",
+          "enum": ["native_operation", "formal_analogue", "structural_correspondence", "interpretive_bridge", "no_mapping"]
+        },
+        "confidence": {
+          "type": "string",
+          "enum": ["low", "medium", "high"]
+        },
+        "why": { "type": "string" },
+        "operations_count": { "type": "integer" }
+      }
+    }
+  }
+}

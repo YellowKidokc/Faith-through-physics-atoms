@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.135.INFORMATION_STAGE",
+  "node_id": "P2_stage",
+  "legacy_id": "tp:legacy/P2_stage",
+  "title": "Information Stage",
+  "node_kind": "other",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A stage node in the v2.3 extended framework asserting 'Observer + Existence generates Information — the ontological substrate', with the formal notation Information = Observer(Existence). It is classified FORMAL_NOTATION_OR_BRIDGE / MANUAL_NORMALIZATION, explicitly not canon-admitting, and functions as a scaffold between upstream A1.2/A1.3 and downstream sequence nodes. No state space, observable, scale, or empirical test is specified.",
+  "story_rendering": "A stage node in the v2.3 extended framework asserting 'Observer + Existence generates Information — the ontological substrate', with the formal notation Information = Observer(Existence). It is classified FORMAL_NOTATION_OR_BRIDGE / MANUAL_NORMALIZATION, explicitly not canon-admitting, and functions as a scaffold between upstream A1.2/A1.3 and downstream sequence nodes. No state space, observable, scale, or empirical test is specified.",
+  "formal_statement": "Formal-notation stub: asserts a single un-typed operator application Information = Observer(Existence) and packages it as a documentation scaffold.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "NONE",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "P2_stage seals only that this framework writes Information = Observer(Existence) as notation under A1.2/A1.3, not that this relation is physical, computational, or theologically identified.",
+  "kill_condition": "Demonstrate counterexample to Information Stage or falsify primitive boundary.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node names 'Information' and 'Observer' but supplies no state space, allowed transformation, observable, constraint, scale, or test protocol. Naming a domain as 'Physics' in the Bridges panel does not supply these; rule 8 forbids calling this native physics.",
+      "operations_count": 0
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The equation is syntactically an operator application but lacks type declarations, premises, and codomain, so it is notation rather than a mathematical model. The node itself flags 'FORMAL_NOTATION_OR_BRIDGE' with route 'MANUAL_NORMALIZATION' and warns that automated checks do not certify bridges.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is a real, explicit, term-by-term mapping between the generated record and the six registers with a named invariant (no canon upgrade). That is structural correspondence at the documentation level only; it does not establish correspondence between 'Observer', 'Existence', 'Information' and any linguistic or informational semantics.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node's predecessor is P1_Consciousness_Stage and 'Observer' is the natural bridge term, but P2_stage never defines an observer, a first-person perspective, or a relation to P1. Any consciousness operation here requires the added premise that 'Observer' denotes a subject of experience rather than a formal placeholder.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affective term, valence, arousal, appraisal, or person-level state appears anywhere in the node. The rhetorical layer's 'order, intelligibility, and consistency' is cognitive, not emotional.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The logical operation actually performed and claimed is consistency of a displayed conditional, plus a stated dependency ordering (A1.2, A1.3 → P2_stage → downstream). Implication is asserted; truth of premises is explicitly outside scope.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "f0b78977d92c6ce3d8e7d6d840982ac4797334b1b08c61d6e438740ec41940ee",
+    "source_pill_path": "mothership/pills",
+    "source_pill_sha256": "UNKNOWN",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.309366+00:00"
+  }
+}

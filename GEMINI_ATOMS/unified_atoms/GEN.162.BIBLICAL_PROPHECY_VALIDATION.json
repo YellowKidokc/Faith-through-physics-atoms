@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.162.BIBLICAL_PROPHECY_VALIDATION",
+  "node_id": "EV15.1",
+  "legacy_id": "tp:claim-evidence/066f0b964c2b025ac4bb",
+  "title": "Biblical Prophecy Validation",
+  "node_kind": "evidence",
+  "truth_predicate": "HISTORICAL",
+  "summary": "Evidence-mode node claiming that biblical 'stretched heavens' passages encode cosmic expansion ~2,700 years before Hubble, treated inside the framework as cross-domain validation evidence with the Logos as the informing source. The note supplies no dataset, no lexical audit table, no comparative-cosmology counts, and no test statistic; its formal core is the bare phrase 'Cross-domain validation evidence' and its test route is DATA_REQUIRED.",
+  "story_rendering": "Biblical 'stretched heavens' passages describe cosmic expansion ~2,700 years before Hubble.",
+  "formal_statement": "Assert a historical-text-to-physics validation claim as evidence while deferring all actual verification to DATA_REQUIRED",
+  "rigor_vector": {
+    "predicate_weight": "ATTESTED_HISTORICAL",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "EV15.1 may assert that biblical 'stretched heavens' language is proposed as pre-Hubble expansion evidence, but it performs no physics, supplies no dataset, and does not admit any bridge to canon.",
+  "kill_condition": "Show 'stretched heavens' language refers to tent-making, not cosmic expansion. Demonstrate the passages have no cosmological content.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node names a real physics process (cosmic expansion) but performs no physics operation: no state space, no metric, no observable, no measurement pipeline, no scale or test. The physics content is entirely on the side of the comparison object, not the node's own machinery.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The displayed 'Mathematical Core' is a natural-language phrase, not an equation; the lean/Z3 result is a consistency check on that placeholder. Valid as a formal model shell, zero physical or psychological instantiation.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "An explicit term-level and invariance-level claim is made (specificity of natah, contrast with Greek/Egyptian/Babylonian static imagery), which fits structural correspondence in principle — but the node reports no counts, no corpus, no rater protocol, so the invariant is asserted rather than demonstrated.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node references a Witness (Phi) and information injection into a mind, but supplies no operation on experience, attention, report, or state; it is a theological claim about revelation, not a consciousness operation.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affective state, valenced variable, appraisal, or measurement appears; 'feel connected to the cosmos' is the node's description of an instrumentalist view, not an operation of the node.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The implication is valid only given the unstated bridge premise (single agent identity across creation and communication); logic checks the form, not the truth of premises. The node's own closed-loop warning is a genuine logical self-constraint and should be credited.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "da96fbe2315965f7fe32cb39bb6d35ec5bb09f735091991966c5822e4c153546",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-110-biblical-prophecy-validation.pill.yaml",
+    "source_pill_sha256": "sha256:5b0332644f8173e790e9148828609608d570b7b73649f7e5434cf5360803620c",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.332439+00:00"
+  }
+}

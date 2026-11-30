@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.1.01.INFORMATION_DEFINITION",
+  "node_id": "D1.1",
+  "legacy_id": "tp:claim-evidence/611901da09db439ed766",
+  "title": "Information Definition",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "A scaffold definition identifying 'information' with Shannon entropy (resolved uncertainty). It cites Shannon's Khinchin uniqueness axioms, the Renyi family, mutual-information chain rule and data-processing inequality, plus source- and channel-coding theorems. It then proposes but does not admit bridges to thermodynamics, black-hole entropy, quantum information, a chi-field, and integrated information Phi. Its own math ledger records screening lane NO_EXPLICIT_MATH and test route NONE; the node is a definitional boundary, not a physical derivation.",
+  "story_rendering": "Information ≡ that which reduces uncertainty about the state of a system.",
+  "formal_statement": "Definitional identification of 'information' with Shannon entropy H(X) = -sum p log p, with Khinchin uniqueness and operational coding theorems",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node formally defines information as Shannon entropy and cites real information-theory theorems; it does not establish the chi-field, thermodynamics-of-everything, integrated-information consciousness, or any theological bridge, which remain labeled bridge candidates awaiting definition and test.",
+  "kill_condition": "Show a system where uncertainty reduction fails to capture information. Show information that doesn't reduce uncertainty.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node imports canonical physics results (Landauer, channel capacity, Bekenstein) that are genuine physics, but the node itself only defines information. No state space, observable, or novel prediction is generated in this atom. The chi-field claim lacks a defined state space, observable, and test, so no native chi-physics operation can be credited from this node.",
+      "operations_count": 4
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "Every operation listed is a genuine, textbook result in information theory, stated correctly; the uniqueness theorem is accurately attributed to Khinchin. These formulas are the mathematical content of the node and are native mathematical operations, not analogues.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "Mapping an English word to a formal quantity is an interpretive-definitional move, not a native linguistic operation; no syntax, semantics, or pragmatics formalism is presented. The codeword theorem is a real bridge from distribution to symbol length but is invoked to support the definition rather than derived here.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node only asserts a downstream dependency ('Cannot define Phi...'), not a conscious-agent operation. No state space, subject, or measurement of Phi is provided here. Any consciousness reading requires the extra premise that Phi-formalisms capture subjective experience, which the node does not supply.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "There is no emotional, affective, or valence structure in the node; probability distributions and codeword lengths carry no affect. Forcing a mapping would reduce emotional persons to a scalar (entropy), violating rule 9.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The node performs genuine logical work: a conditional uniqueness derivation, a conditional implication for DPI, and a dependency-implication argument. Logic here checks implication and consistency, not the physical or theological truth of premises.",
+      "operations_count": 3
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "c04d66c601d0a5a0e6ca587c32029fc25542228976cb0173cd0b48d93f8efab3",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-004-information-definition.pill.yaml",
+    "source_pill_sha256": "sha256:ec167c22a2ec5d6bd27cb777cefc5e9a087fd35e1d24089d905f5800b1e8d395",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.209627+00:00"
+  }
+}

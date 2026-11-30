@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/ed99874ed5049bcdcb2a",
+  "node_id": "https://faiththruphysics.com/claims/A042/L9/C3",
+  "claim_id": "tp:A042/L9/C3",
+  "source_role": "example",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Atonement enters as external source term W_grace satisfying dS_m/dt = σ − W_grace/T; without it, suppression maximizes ν_loss (conserved displacement).",
+  "framework_lane": {
+    "value": "other",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Demonstrate sustained behavioral suppression with ν_loss → 0 and no external source term, measured across the named displacement channels.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Suppressing wrongdoing without grace doesn't remove the cost — it relocates it. Only an outside source term can actually close the ledger.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "https://faiththruphysics.com/claims/A042/L9/C3",
+    "claim_id": "tp:A042/L9/C3",
+    "source_pill": "mothership/pills/_information_object_standard/06_EXAMPLES/claim-atom-standard-1.0/tp-standard/claims/A042/L9/C3.pill.yaml",
+    "source_pill_sha256": "sha256:0bf26fd26af5e670efb822628cf9b03310547352e476358234c1d86a5b80e95b",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "_information_object_standard/06_EXAMPLES/claim-atom-standard-1.0/tp-standard/claims/A042/L9/C3.jsonld",
+      "sha256": "sha256:f6c5fe5c3e6c9fb15887d99746770dfeb78a7184e0a249abc51b12717254b670"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/_information_object_standard/06_EXAMPLES/claim-atom-standard-1.0/tp-standard/claims/A042/L9/C3.pill.yaml",
+      "sha256": "sha256:0bf26fd26af5e670efb822628cf9b03310547352e476358234c1d86a5b80e95b"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "_information_object_standard/06_EXAMPLES/claim-atom-standard-1.0/tp-standard/claims/A042/L9/C3.jsonld",
+      "sha256": "sha256:f6c5fe5c3e6c9fb15887d99746770dfeb78a7184e0a249abc51b12717254b670"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "theorem",
+  "source_verification_status": "informal",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

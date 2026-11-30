@@ -1,0 +1,643 @@
+{
+  "@id": "urn:theophysics:codex:rigor-template:claims",
+  "nodeID": "CODEX-TEMPLATE-RIGOR-CLAIMS",
+  "nodeType": "audit_template",
+  "name": "Claims and proposition integrity",
+  "status": "draft",
+  "version": "0.1.0",
+  "stage": "review_template",
+  "provenance": {
+    "sourcePath": "D:\\GitHub\\Faith-through-physics-atoms\\CODEX_RIGOR_AND_FOLDER_HEALTH\\01_RIGOR_CARDS\\1_CLAIMS.md",
+    "sha256": "d88fed75334c2ed3de7cabda95712d74c980a916ce2d54f4fff583b2bca6bd2c"
+  },
+  "edges": [],
+  "registry_status": "PACKAGE_LOCAL_TEMPLATE_NOT_CANON_ASSIGNED",
+  "canonical_admission": false,
+  "payload": {
+    "category": "CLAIMS",
+    "guiding_question": "What exactly is asserted, about what, and with what burden?",
+    "fields": [
+      {
+        "field_id": "RIGOR.CLAIMS.001",
+        "group": "Identity and scope",
+        "label": "Native claim ID",
+        "question": "Native claim ID — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.002",
+        "group": "Identity and scope",
+        "label": "Stable parent paper ID",
+        "question": "Stable parent paper ID — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.003",
+        "group": "Identity and scope",
+        "label": "Source edition and content hash",
+        "question": "Source edition and content hash — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.004",
+        "group": "Identity and scope",
+        "label": "Exact source span and locator",
+        "question": "Exact source span and locator — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.005",
+        "group": "Identity and scope",
+        "label": "Atomic proposition",
+        "question": "Atomic proposition — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.006",
+        "group": "Identity and scope",
+        "label": "Plain-language formulation",
+        "question": "Plain-language formulation — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.007",
+        "group": "Identity and scope",
+        "label": "Technical formulation",
+        "question": "Technical formulation — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.008",
+        "group": "Identity and scope",
+        "label": "Subject and predicate arity",
+        "question": "Subject and predicate arity — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.009",
+        "group": "Identity and scope",
+        "label": "Quantifier scope",
+        "question": "Quantifier scope — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.010",
+        "group": "Identity and scope",
+        "label": "Domain of discourse",
+        "question": "Domain of discourse — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.011",
+        "group": "Meaning and burden",
+        "label": "Claim species and truth predicate",
+        "question": "Claim species and truth predicate — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.012",
+        "group": "Meaning and burden",
+        "label": "Descriptive versus normative content",
+        "question": "Descriptive versus normative content — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.013",
+        "group": "Meaning and burden",
+        "label": "Modal strength: possible necessary actual",
+        "question": "Modal strength: possible necessary actual — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.014",
+        "group": "Meaning and burden",
+        "label": "Conditional antecedents",
+        "question": "Conditional antecedents — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.015",
+        "group": "Meaning and burden",
+        "label": "Existence and uniqueness assertions",
+        "question": "Existence and uniqueness assertions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.016",
+        "group": "Meaning and burden",
+        "label": "Definitions versus empirical assertions",
+        "question": "Definitions versus empirical assertions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.017",
+        "group": "Meaning and burden",
+        "label": "Theological commitment openly declared",
+        "question": "Theological commitment openly declared — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.018",
+        "group": "Meaning and burden",
+        "label": "Historical versus universal scope",
+        "question": "Historical versus universal scope — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.019",
+        "group": "Meaning and burden",
+        "label": "Magnitude and direction claimed",
+        "question": "Magnitude and direction claimed — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.020",
+        "group": "Meaning and burden",
+        "label": "Comparator or reference class",
+        "question": "Comparator or reference class — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.021",
+        "group": "Precision and decomposition",
+        "label": "Operational meaning of key terms",
+        "question": "Operational meaning of key terms — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.022",
+        "group": "Precision and decomposition",
+        "label": "Ambiguous senses separated",
+        "question": "Ambiguous senses separated — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.023",
+        "group": "Precision and decomposition",
+        "label": "Compound proposition decomposition",
+        "question": "Compound proposition decomposition — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.024",
+        "group": "Precision and decomposition",
+        "label": "Negation stated precisely",
+        "question": "Negation stated precisely — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.025",
+        "group": "Precision and decomposition",
+        "label": "Exceptions and boundary clauses",
+        "question": "Exceptions and boundary clauses — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.026",
+        "group": "Precision and decomposition",
+        "label": "Claim versus quotation distinction",
+        "question": "Claim versus quotation distinction — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.027",
+        "group": "Precision and decomposition",
+        "label": "Intended audience and reading level",
+        "question": "Intended audience and reading level — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.028",
+        "group": "Precision and decomposition",
+        "label": "Dependencies stated as IDs",
+        "question": "Dependencies stated as IDs — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.029",
+        "group": "Precision and decomposition",
+        "label": "Potential equivocation",
+        "question": "Potential equivocation — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.030",
+        "group": "Precision and decomposition",
+        "label": "Whether conclusion is embedded in definition",
+        "question": "Whether conclusion is embedded in definition — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.031",
+        "group": "Standing and change",
+        "label": "Source-stated standing versus reviewed standing",
+        "question": "Source-stated standing versus reviewed standing — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.032",
+        "group": "Standing and change",
+        "label": "Supporting record IDs",
+        "question": "Supporting record IDs — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.033",
+        "group": "Standing and change",
+        "label": "Challenging record IDs",
+        "question": "Challenging record IDs — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.034",
+        "group": "Standing and change",
+        "label": "Unaddressed proposition components",
+        "question": "Unaddressed proposition components — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.035",
+        "group": "Standing and change",
+        "label": "Version change and rationale",
+        "question": "Version change and rationale — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.036",
+        "group": "Standing and change",
+        "label": "Supersedes relationship",
+        "question": "Supersedes relationship — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.037",
+        "group": "Standing and change",
+        "label": "Merge and split lineage",
+        "question": "Merge and split lineage — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.038",
+        "group": "Standing and change",
+        "label": "Registry authority for identity",
+        "question": "Registry authority for identity — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.039",
+        "group": "Standing and change",
+        "label": "Independent reviewer and date",
+        "question": "Independent reviewer and date — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.CLAIMS.040",
+        "group": "Standing and change",
+        "label": "Minimal warranted conclusion",
+        "question": "Minimal warranted conclusion — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      }
+    ],
+    "completion_policy": "No blanket completion. Applicability and evidence assessed per field. No universal truth score.",
+    "extensions": [],
+    "assessment_method": [
+      "Split compound propositions without losing qualifiers; retain the original wording and exact span.",
+      "State the subject, predicate, quantifiers, modality and domain before assigning a burden.",
+      "Mark whether the statement defines, assumes, derives, observes or interprets; multiple senses require separate records.",
+      "Connect each proposition component to its support and its unresolved portion.",
+      "Compare the plain and technical formulations for added strength.",
+      "Keep version lineage when a claim is split or merged; do not silently recycle IDs."
+    ],
+    "adversarial_checks": [
+      "Swap all for some, must for may, and explains for is consistent with; identify which changes alter the claim.",
+      "Try an admissible counterexample under the actual scope.",
+      "Remove rhetorical language and check whether the proposition remains the same.",
+      "Check whether a quoted source’s position was mistaken for the author’s own assertion."
+    ],
+    "scoped_metrics": [
+      "Propositions with exact spans / propositions requiring anchoring",
+      "Compound propositions decomposed / compound propositions reviewed",
+      "Unresolved ambiguous terms / terms requiring disambiguation"
+    ]
+  }
+}

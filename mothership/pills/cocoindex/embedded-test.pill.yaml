@@ -1,0 +1,9 @@
+face:
+  uuid: test-uuid
+  name: Embedded Test
+  term: embedded-test
+  status: proposed
+  target_type: claim
+veins:
+  tags:
+  - html

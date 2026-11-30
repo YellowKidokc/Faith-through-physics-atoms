@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.171.SOCIAL_COHERENCE_MONITORING",
+  "node_id": "PROT18.4",
+  "legacy_id": "tp:claim-evidence/262e4a8175b54eca570a",
+  "title": "Social Coherence Monitoring",
+  "node_kind": "protocol",
+  "truth_predicate": "FORMAL",
+  "summary": "A measurement protocol for detecting discontinuities (jumps) in a scalar 'coherence' signal C(t) around a conversion event t_c, using limit-non-equality, segmented regression, Bayesian change point models, information-theoretic mutual information, category-theoretic morphisms, and dynamical-systems bifurcation framing. It is a scaffolding protocol whose empirical anchor is a coherence time series and whose theological layer is explicitly labeled as a bridge candidate.",
+  "story_rendering": "Protocol: Measure discontinuity in conversion events.",
+  "formal_statement": "Detect a discontinuous jump in a scalar coherence time series around a proposed conversion event t_c and test whether β₃ ≠ 0.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "PROT18.4 is a measurement protocol, not evidence: it specifies how a discontinuity in a chosen coherence signal could be tested, while its phase-transition, EEG-consciousness, grace-as-barrier-lowering, and latent-heat analogies remain labeled bridges requiring an operationalized C(t), a specified t_c rule, and empirical data.",
+  "kill_condition": "Show conversion is gradual (no discontinuity). Demonstrate psychological continuity through religious conversion.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The node repurposes textbook phase-transition, potential-flow, and EEG coherence formulas. The mathematics is legitimate, but nothing in the node establishes that C(t) labels a measurable physical order parameter of conversion, nor fixes units, state space, instrument, or a falsifying prediction. Phase-transition formulas are presented as analogy.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "All operations are standard, correctly stated, and internally checkable mathematical objects (analysis limits, segmented regression, Bayesian change-point, mutual information, morphism naming, SNR bound). Their validity as mathematics is native; their status as claims about conversion is not.",
+      "operations_count": 6
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The node explicitly frames itself as a translator between registers (human, metaphysical, theological, scientific, mathematical, external-reference) rather than asserting a linguistic transformation. The bridge is the framework's own reading convention, not a linguistic theory.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node gestures toward consciousness via EEG global-field coherence, but provides no theory of consciousness, no operational definition of 'integration' beyond the coherence metric itself, and no mapping from coherence values to conscious states. The step from coherence to consciousness is an additional premise the framework does not supply.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The only emotion-adjacent content is a verbally hedged analogy ('may be analogous'). No scalar is defined for emotion, no affect taxonomy, no measurement proposal. Calling this anything stronger than an interpretive bridge would manufacture an operation.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "Implication, contraposition, null/alternative disjunction, and consistency checks are genuine logical operations and are stated correctly. The framework further states the right meta-constraint (verification ≠ truth of premises), so the logic layer is clean.",
+      "operations_count": 3
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "08deecd965bc6e1dc2aaf217a5fda965a9389d97b9e9c85c59ca4d6ef584f0be",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-128-social-coherence-monitoring.pill.yaml",
+    "source_pill_sha256": "sha256:fca3a62c8e57b75d387bbc12885a783e909d8d3fc4ae0b621cc6e602d374ba3f",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.339539+00:00"
+  }
+}

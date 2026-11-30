@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/eb2bb9c4c7a6313c311a",
+  "node_id": "tp:axioms/01/AX-127",
+  "claim_id": "tp:AXIOMS/PROT18.3",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Protocol: Measure coherence distribution shape (bimodal vs. Gaussian).",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Measure coherence distribution and show it's unimodal/Gaussian. Show no bimodal signature.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Protocol: Measure coherence distribution shape (bimodal vs. Gaussian).",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-127",
+    "claim_id": "tp:AXIOMS/PROT18.3",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-127-grace-negentropy-detection.pill.yaml",
+    "source_pill_sha256": "sha256:df3170ce3a72c41024a8ee096e931f0b1e1992d5edb0c7593eb6154f9aaf94d2",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-127-grace-negentropy-detection.jsonld",
+      "sha256": "sha256:afcf4f0bc2c1d69a19b7719d9d8046d49da0957cecc246c7d3a122c679deac44"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-127-grace-negentropy-detection.pill.yaml",
+      "sha256": "sha256:df3170ce3a72c41024a8ee096e931f0b1e1992d5edb0c7593eb6154f9aaf94d2"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-127-grace-negentropy-detection.jsonld",
+      "sha256": "sha256:afcf4f0bc2c1d69a19b7719d9d8046d49da0957cecc246c7d3a122c679deac44"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "empirical",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

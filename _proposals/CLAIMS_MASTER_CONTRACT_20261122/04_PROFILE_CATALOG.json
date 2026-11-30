@@ -1,0 +1,337 @@
+[
+  {
+    "profile_id": "bridge",
+    "name": "Cross-domain correspondence",
+    "display_priority": "daily",
+    "burden": "Two named structures, explicit map, preserved/lost relations, domain restrictions, inverse/commutation requirements, rival maps. An analogy is not identity.",
+    "fields": [
+      "source_structure",
+      "target_structure",
+      "mapping",
+      "preserved",
+      "lost",
+      "scope",
+      "reverse_map",
+      "commutation_test_refs",
+      "rival_maps",
+      "open_bridge_premises"
+    ],
+    "standing": "working_consolidation_proposal_not_ratified",
+    "source_basis": "v1.1 register anatomies / truth capsule / lane framework; model, statistical, causal and other details are explicit consolidation extensions"
+  },
+  {
+    "profile_id": "formal",
+    "name": "Mathematical / logical consequence",
+    "display_priority": "daily",
+    "burden": "Exact statement, definitions and assumptions; separate an asserted theorem from a checked proof and intended application.",
+    "fields": [
+      "formal_statement",
+      "definitions",
+      "premises",
+      "inference_rules",
+      "lemma_refs",
+      "proof_refs",
+      "receipt_refs",
+      "interpretation_boundary"
+    ],
+    "standing": "working_consolidation_proposal_not_ratified",
+    "source_basis": "v1.1 register anatomies / truth capsule / lane framework; model, statistical, causal and other details are explicit consolidation extensions"
+  },
+  {
+    "profile_id": "theological",
+    "name": "Theological / confessed-root claim",
+    "display_priority": "daily",
+    "burden": "Declare the admitted root and context. State Scriptural, doctrinal, interpretive and historical burdens separately.",
+    "fields": [
+      "root_premises",
+      "scripture_refs",
+      "translation_context",
+      "doctrinal_context",
+      "interpretive_premises",
+      "confession_scope",
+      "open_questions"
+    ],
+    "standing": "working_consolidation_proposal_not_ratified",
+    "source_basis": "v1.1 register anatomies / truth capsule / lane framework; model, statistical, causal and other details are explicit consolidation extensions"
+  },
+  {
+    "profile_id": "definitional",
+    "name": "Definition / meaning claim",
+    "display_priority": "daily",
+    "burden": "Preserve source usage, disciplinary definition and framework stipulation as distinct senses; typing alone is not defining.",
+    "fields": [
+      "term",
+      "source_sense",
+      "reference_definition_refs",
+      "stipulation",
+      "type_context",
+      "scope",
+      "changed_sense",
+      "dependent_claim_refs"
+    ],
+    "standing": "working_consolidation_proposal_not_ratified",
+    "source_basis": "v1.1 register anatomies / truth capsule / lane framework; model, statistical, causal and other details are explicit consolidation extensions"
+  },
+  {
+    "profile_id": "model",
+    "name": "Conditional model claim",
+    "display_priority": "daily",
+    "burden": "Given specified model assumptions, what follows? Model behavior does not establish applicability.",
+    "fields": [
+      "model_ref",
+      "assumptions",
+      "equations",
+      "parameters",
+      "initial_conditions",
+      "boundary_conditions",
+      "predicted_behavior",
+      "application_bridge_refs"
+    ],
+    "standing": "working_consolidation_proposal_not_ratified",
+    "source_basis": "v1.1 register anatomies / truth capsule / lane framework; model, statistical, causal and other details are explicit consolidation extensions"
+  },
+  {
+    "profile_id": "empirical",
+    "name": "Observation / empirical generalization",
+    "display_priority": "daily",
+    "burden": "Specify population, measurement, denominator, uncertainty, provenance, controls and generalization scope.",
+    "fields": [
+      "population",
+      "operational_quantity",
+      "units",
+      "measurement_refs",
+      "protocol_refs",
+      "sample_denominator",
+      "uncertainty",
+      "controls",
+      "replication_refs",
+      "scope_limits"
+    ],
+    "standing": "working_consolidation_proposal_not_ratified",
+    "source_basis": "v1.1 register anatomies / truth capsule / lane framework; model, statistical, causal and other details are explicit consolidation extensions"
+  },
+  {
+    "profile_id": "normative",
+    "name": "Moral / normative value claim",
+    "display_priority": "daily",
+    "burden": "State the moral standard, factual premises, affected agents and any descriptive-to-normative bridge.",
+    "fields": [
+      "moral_standard",
+      "normative_premises",
+      "factual_premises",
+      "agents_context",
+      "knowledge_capacity",
+      "normative_bridge",
+      "countercases"
+    ],
+    "standing": "working_consolidation_proposal_not_ratified",
+    "source_basis": "v1.1 register anatomies / truth capsule / lane framework; model, statistical, causal and other details are explicit consolidation extensions"
+  },
+  {
+    "profile_id": "metaphysical",
+    "name": "Grounding / existence / ontology",
+    "display_priority": "daily",
+    "burden": "State the commitments and exact entailment; assess alternatives and countermodels without inventing an empirical falsifier.",
+    "fields": [
+      "entities",
+      "grounding_relations",
+      "necessity_kind",
+      "premises",
+      "alternative_grounds",
+      "countermodels",
+      "assessment_limits"
+    ],
+    "standing": "working_consolidation_proposal_not_ratified",
+    "source_basis": "v1.1 register anatomies / truth capsule / lane framework; model, statistical, causal and other details are explicit consolidation extensions"
+  },
+  {
+    "profile_id": "predictive",
+    "name": "Prediction / hypothesis",
+    "display_priority": "daily",
+    "burden": "Record a prospective expected outcome, protocol, metric, timeframe and failure condition; label retrospective predictions.",
+    "fields": [
+      "derived_from",
+      "expected_outcome",
+      "metric",
+      "protocol_ref",
+      "timeframe",
+      "failure_threshold",
+      "preregistration_ref",
+      "retrospective"
+    ],
+    "standing": "working_consolidation_proposal_not_ratified",
+    "source_basis": "v1.1 register anatomies / truth capsule / lane framework; model, statistical, causal and other details are explicit consolidation extensions"
+  },
+  {
+    "profile_id": "historical",
+    "name": "Historical assertion",
+    "display_priority": "extended",
+    "burden": "Event, witnesses, testimony, transmission, preservation, corroboration and inference; documents are not automatic proof of events.",
+    "fields": [
+      "event",
+      "dates",
+      "witness_refs",
+      "testimony_refs",
+      "transmission",
+      "document_refs",
+      "preservation",
+      "independence",
+      "rivals"
+    ],
+    "standing": "working_consolidation_proposal_not_ratified",
+    "source_basis": "v1.1 register anatomies / truth capsule / lane framework; model, statistical, causal and other details are explicit consolidation extensions"
+  },
+  {
+    "profile_id": "statistical",
+    "name": "Statistical / probabilistic claim",
+    "display_priority": "extended",
+    "burden": "Denominator, estimator, uncertainty, selection, dependence and model assumptions.",
+    "fields": [
+      "population",
+      "sample_denominator",
+      "estimator",
+      "uncertainty",
+      "selection",
+      "dependence",
+      "multiplicity",
+      "model_assumptions"
+    ],
+    "standing": "working_consolidation_proposal_not_ratified",
+    "source_basis": "v1.1 register anatomies / truth capsule / lane framework; model, statistical, causal and other details are explicit consolidation extensions"
+  },
+  {
+    "profile_id": "causal",
+    "name": "Causal / counterfactual claim",
+    "display_priority": "extended",
+    "burden": "Separate association from causation; specify intervention, counterfactual, confounders and identifiability.",
+    "fields": [
+      "cause",
+      "effect",
+      "causal_model",
+      "intervention",
+      "counterfactual",
+      "confounders",
+      "identifiability",
+      "causal_evidence_refs"
+    ],
+    "standing": "working_consolidation_proposal_not_ratified",
+    "source_basis": "v1.1 register anatomies / truth capsule / lane framework; model, statistical, causal and other details are explicit consolidation extensions"
+  },
+  {
+    "profile_id": "interpretive",
+    "name": "Textual / hermeneutic / linguistic claim",
+    "display_priority": "extended",
+    "burden": "Exact text and version, contextual sense, grammar, competing readings; do not infer doctrine from a keyword.",
+    "fields": [
+      "text_ref",
+      "language",
+      "lemma_morphology",
+      "context",
+      "interpretive_rule",
+      "translation",
+      "rival_readings"
+    ],
+    "standing": "working_consolidation_proposal_not_ratified",
+    "source_basis": "v1.1 register anatomies / truth capsule / lane framework; model, statistical, causal and other details are explicit consolidation extensions"
+  },
+  {
+    "profile_id": "first_person",
+    "name": "Consciousness / experiential report",
+    "display_priority": "extended",
+    "burden": "Separate reported experience, inference about its cause and general theory of consciousness.",
+    "fields": [
+      "reporter",
+      "report_ref",
+      "experience_description",
+      "report_conditions",
+      "phenomenal_scope",
+      "causal_interpretation_refs",
+      "limits"
+    ],
+    "standing": "working_consolidation_proposal_not_ratified",
+    "source_basis": "v1.1 register anatomies / truth capsule / lane framework; model, statistical, causal and other details are explicit consolidation extensions"
+  },
+  {
+    "profile_id": "informational",
+    "name": "Information / computation claim",
+    "display_priority": "extended",
+    "burden": "Specify distinguishability, encoding, semantics, measure, substrate and computational model; no silent conversion among senses.",
+    "fields": [
+      "information_sense",
+      "encoding",
+      "semantics",
+      "measure",
+      "substrate",
+      "algorithm_ref",
+      "complexity_assumptions",
+      "scope"
+    ],
+    "standing": "working_consolidation_proposal_not_ratified",
+    "source_basis": "v1.1 register anatomies / truth capsule / lane framework; model, statistical, causal and other details are explicit consolidation extensions"
+  },
+  {
+    "profile_id": "policy",
+    "name": "Policy / engineering prescription",
+    "display_priority": "extended",
+    "burden": "Explicit objective, value premises, feasibility, costs, alternatives and outcome measures.",
+    "fields": [
+      "objective",
+      "value_premises",
+      "constraints",
+      "feasibility",
+      "costs",
+      "alternatives",
+      "outcome_metrics"
+    ],
+    "standing": "working_consolidation_proposal_not_ratified",
+    "source_basis": "v1.1 register anatomies / truth capsule / lane framework; model, statistical, causal and other details are explicit consolidation extensions"
+  },
+  {
+    "profile_id": "methodological",
+    "name": "Method / process efficacy claim",
+    "display_priority": "extended",
+    "burden": "A claim about a procedure differs from the procedure and from its execution; link protocol and receipts.",
+    "fields": [
+      "process_ref",
+      "claimed_capability",
+      "input_class",
+      "evaluation_protocol_ref",
+      "baseline",
+      "failure_modes",
+      "execution_refs"
+    ],
+    "standing": "working_consolidation_proposal_not_ratified",
+    "source_basis": "v1.1 register anatomies / truth capsule / lane framework; model, statistical, causal and other details are explicit consolidation extensions"
+  },
+  {
+    "profile_id": "translation",
+    "name": "Everyday / story rendering claim",
+    "display_priority": "extended",
+    "burden": "Identify the source proposition and what the rendering preserves or adds. A story is not evidence.",
+    "fields": [
+      "source_claim_ref",
+      "rendering",
+      "preserved_meaning",
+      "added_imagery",
+      "audience",
+      "equivalence_review_ref"
+    ],
+    "standing": "working_consolidation_proposal_not_ratified",
+    "source_basis": "v1.1 register anatomies / truth capsule / lane framework; model, statistical, causal and other details are explicit consolidation extensions"
+  },
+  {
+    "profile_id": "other_open",
+    "name": "Uncovered or mixed burden",
+    "display_priority": "extension",
+    "burden": "Do not force a fit. Propose a named extension and its burden; split independently defeasible assertions.",
+    "fields": [
+      "proposed_profile",
+      "reason_existing_profiles_fail",
+      "needed_fields",
+      "burden",
+      "review_hold"
+    ],
+    "standing": "working_consolidation_proposal_not_ratified",
+    "source_basis": "v1.1 register anatomies / truth capsule / lane framework; model, statistical, causal and other details are explicit consolidation extensions"
+  }
+]

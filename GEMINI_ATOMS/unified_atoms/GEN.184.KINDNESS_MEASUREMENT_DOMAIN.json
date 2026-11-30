@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.184.KINDNESS_MEASUREMENT_DOMAIN",
+  "node_id": "F5",
+  "legacy_id": "tp:claim-evidence/0583e52838f5258806d3",
+  "title": "Kindness Measurement Domain",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Defines a 'kindness' metric as cost-normalized coherence transfer from self to other, with an operator form, a diffusion-reaction field equation, a constrained-optimization 'efficiency' theorem, and cross-domain analogies (information theory, category theory, thermodynamics, Φ-integration). Status: HY_EVIDENCE / fruit; candidate draft, not admitted. Equations are proposed definitions and formal analogies, not established physics or empirical measurement.",
+  "story_rendering": "Kindness = rate of coherence transfer from self to others at personal cost.",
+  "formal_statement": "cost_normalized_coherence_transfer_measurement",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "F5 offers a specification and set of formal/interpretive bridges for a 'kindness' metric over quantity-less coherence variables — LEAN-checkable as self-consistent, but not empirical, not physical, and not admitted to canon.",
+  "kill_condition": "Show kindness without coherence transfer. Show coherence transfer that isn't kind.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The diffusion-reaction form is a recognized PDE family, but no state space, observable, units, scale, or test is specified; the Boltzman-form cost has no defined ensemble. Equations are structural templates, not physical models of any system.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The metric, the Lagrangian formulation, and the functor assignment are mathematically typed and consistent as a specification (which is what LEAN_SPECIFICATION checks). But convexity/differentiability for FOC, functor-law preservation, and the choice of ε and ΔC are not established — so 'formal_analogue' rather than a native operation on any given domain.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node defines 'kindness' by stipulation over a formal metric rather than by lexical or corpus analysis of the Greek term. The identification is a bridge claim the note explicitly marks as not admitted.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "Explicit term-by-term identification with IIT's Φ is given and the invariant (ΔΦ sign convention) is named, so this is a real structural correspondence. But Φ is not measured for agents here, and the mapping inherits IIT's contested measurability — so not a native operation.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Emotion enters only as a component in a composite score (E_empathy) and via a neural/behavioral correlate list — both interpretive bridging from a formal metric to psychological constructs. Nothing in the node reduces persons to a scalar, but the composite score risks it if used alone.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "LEAN_SPECIFICATION can certify type-level consistency of a 'definition' or 'specification', not physical or theological truth. The node's own Screening Note is explicit: 'Definition may type-check, but correctness of the interpretation is a separate bridge claim.' So the logical operations are real but only formal-analogue for the intended semantics.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "93b337a6fc83bb8416b9424a818cefe6d1077c4df4c6e785fbb88eede2e928c6",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-156-kindness.pill.yaml",
+    "source_pill_sha256": "sha256:75ae427126352e641e7c6bb0dcbe59c69b218d52cf7a07fc9688ee5c6410f0b1",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.349556+00:00"
+  }
+}

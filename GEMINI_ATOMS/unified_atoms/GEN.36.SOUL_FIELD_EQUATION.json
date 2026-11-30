@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.36.SOUL_FIELD_EQUATION",
+  "node_id": "E10.1",
+  "legacy_id": "tp:claim-evidence/cdeb980b2610279ee670",
+  "title": "Soul Field Equation",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "Scaffold equation node proposing a 'soul field' Ψ_S as a massive scalar Klein-Gordon field sourced by a χ-field, cross-presented as a modified Schrödinger equation with a 'grace term' (Ĝ·Ψ_S). It asserts Lorentz covariance, Noether soul-number conservation, a propagator, a mode expansion, and boundary conditions at death and resurrection, then maps Φ (IIT integrated information) onto coherence of Ψ_S. All physics content is stipulated, not derived; no state space, observable, or empirical test is given beyond Z3/Lean consistency. The node itself flags no admitted bridges and requires human review before canon admission.",
+  "story_rendering": "(□ + m_S²)Ψ_S = 0 — Klein-Gordon equation for the soul field.",
+  "formal_statement": "Relabeling established field-theoretic operators (Klein-Gordon propagator, Noether charge, Fock expansion) as soul operations, then asserting an IIT Φ functional of the resulting field.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "The node supplies a formally checkable relabeling of a massive scalar field as a soul field under Z3/Lean consistency testing only; it does not establish that any physical Ψ_S exists, that grace is a field term, that Φ is a functional of Ψ_S, or that persons are conserved scalars.",
+  "kill_condition": "Show the soul field doesn't obey Klein-Gordon. Detect m_S and show it's inconsistent. Demonstrate soul field has wrong spin for scalar (should be spinor?).",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "Equations are standard, recognizable physics (Klein-Gordon, Noether, Fock expansion) in form, so a formal physical model exists. But there is no defined state space with observables, no value or units for m_S, m_χ, g, no experimental protocol, and no identification of Ψ_S with any measured quantity. The 'grace term' Ĝ is undefined. Hence formal_analogue, not native_operation.",
+      "operations_count": 5
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The displayed mathematics is legitimate, well-known, internally checkable algebra/field theory. The manipulations (Green's function inversion, Noether charge, mode expansion) are real mathematical operations. What is unverified is whether the claimed 'yields' relations hold across the two inconsistent core equations.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is an explicit, consistent term-by-term relabeling vocabulary (Ψ_S↦soul, m_S↦mass/localization, Ĝ↦grace) with a stated invariant: the retained mathematical syntax. That is a genuine structural mapping at the lexical level, but it is not a semantic derivation of the soul claims.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node explicitly imports IIT (D5.2) as an upstream concept and proposes a proportionality. No derivation, no f, no Φ value, no phenomenology is provided. Reducing persons to a coefficient vector and to a conserved scalar N_S conflicts with rule 9 (person ≠ scalar). The bridge requires the theological/anthropological premise that a person is a field excitation, which is not established.",
+      "operations_count": 2
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no affect, valence, arousal, appraisal, or emotion-dynamics content. The closest is the phrase 'moral space' in 'souls follow the \"path of least action\" in moral space', which is moral-normative, not emotional. Mapping 'grace' or 'moral space' to emotion would be manufactured.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "Logic is genuinely operating here: the node runs a satisfiability/consistency check and explicitly limits its scope. The nodes' own boundary statements ('does not certify unstated physical or theological bridges') are correctly logical in form. The reason for medium, not high, is the unresolved equivalence claim between the two core equations.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "0c26c5735024b324192533e2cddae84203cf67475578440b4a7252494bec7bec",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-087-soul-field-equation.pill.yaml",
+    "source_pill_sha256": "sha256:5871f27b2a4ff6b408c2328dccf61b9bcd418ecf07a7dff9d29cd7d3ec6ca7aa",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.227655+00:00"
+  }
+}

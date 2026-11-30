@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.10.02.SOUL_CONSERVATION",
+  "node_id": "A10.2",
+  "legacy_id": "tp:claim-evidence/9bda528172cc52aa3def",
+  "title": "Soul Conservation",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "A framework_commitment axiom asserting that a 'soul-field' Ψ_S is conserved (cannot be created or destroyed within the system). It assembles several formal devices — a Klein-Gordon/U(1) Noether current, a conserved 'soul number' N_S, unitary norm preservation, a topological winding number, an operator commutator [N̂_S, Ĥ_S]=0, and a fixed-point/spectral argument — as candidate structural supports. Per its own Canon Boundary, these are formal relations under visible assumptions, not empirical physics or proof of theological claims.",
+  "story_rendering": "Soul-stuff is conserved — no soul is created or destroyed.",
+  "formal_statement": "Formal conservation conditional: if ψ_S is a U(1)-symmetric Klein-Gordon-type field with finite energy and vanishing boundary flux, then its Noether charge N_S ('soul number') is conserved.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "A10.2 establishes a formal conditional in which a U(1)-symmetric scalar's Noether charge is conserved, and it labels that charge 'soul number'; it does not establish that a physical soul-field exists, that any person's identity is ψ_S, or that the conservation law describes death, justice, or resurrection.",
+  "kill_condition": "Show soul information is destroyed at death. Demonstrate information loss in brain death. Show no conservation law applies to consciousness.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The displayed equations (Klein-Gordon Lagrangian, U(1) Noether current, winding number, commutator, Cauchy–Schwarz norm argument) are legitimate textbook mathematical physics, but the note never supplies a state space with a specified physical substrate, an observable with units, a coupling to known fields, a scale, or a discriminating measurement. Its own Canon Boundary says formal expressions 'encode specific structural relations under visible assumptions.' It is therefore a formal analogue, not a native physical operation.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "Each displayed derivation is a recognized mathematical operation (Noether's first theorem, Cauchy–Schwarz norm preservation, Ehrenfest commutator, operator-norm convergence, functorial invariance). Several are valid conditionals; the category-theoretic 'conservation' is circular (conservation assumed in the morphism definition). Mathematics here is real mathematics; its subject matter is unspecified.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is a sustained, explicit term-for-term substitution (ψ_S ↔ soul-field, N_S ↔ soul number, norm ↔ soul-stuff) with a named rule: every occurrence of ψ_S is read as the soul. As a linguistic operation this is a systematic re-labeling, but it carries the semantic ambiguity of 'soul' (personhood vs. field), so it is structural correspondence, not native language analysis.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Mapping from a formal quantum-information procedure (partial trace) to a claim about persistence of consciousness requires the additional metaphysical premise that consciousness is identical with the ψ_S subsystem. That premise is not a result of quantum mechanics; the note's own Canon Boundary forbids smuggling unstated premises across the threshold. Hence interpretive bridge, not native.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no emotional operation, variable, valence, appraisal, or affect dynamics. 'Hope' and 'consolation' appear as rhetorical framing ('the Axiom of Hope'), not as operations; the note itself stresses that formal expressions do not by themselves prove the theological realities. Manufacturing an emotion lens operation would violate the standing rule against invented mappings.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "Logic here is genuine: a well-formed conditional with a stated premise set and a stated conclusion; the required 'Flux → 0 at infinity' boundary clause is explicit. The logic certifies internal implication, not the physical truth of premises or the theological reading of 'soul'.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "50c687fe8f743a6461a372ba96131f31d5573a0e1c50668dd747d60b7e478f39",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-083-soul-conservation.pill.yaml",
+    "source_pill_sha256": "sha256:f429d2815fc9ef33fa065a60568eb6befec93da865e4a3403ce43a9e2991f638",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.283609+00:00"
+  }
+}

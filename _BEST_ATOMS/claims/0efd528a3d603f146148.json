@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/0efd528a3d603f146148",
+  "node_id": "tp:ten-laws/01/law-10-coherence",
+  "claim_id": "tp:TL/L10/C1",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "chi(X) = C_W[ prod_{i=1..9} X_i ], X in [0,1]^9. C_W is a wrapper/normalizer, NOT a tenth multiplicand inside the product; currently the identity map on [0,1] pending explicit definition; map_zero C_W(0) = 0 preserves the veto through the wrapper. Lean proves the wrapper structure (chi_zero_if_any_factor_zero; wrapper adds no tenth multiplicand) - it does not prove the wrapper is Christ; that identification is a bridge claim. The chi = C identity is what the framework converges on if all nine mappings hold: nine independent equations, same structure, same asymmetry position, same functional form - the convergence is the argument. Open at source: C_W boundary behavior (AM-5 closure conditions), identity-map ratification, and the spacetime-integral form (DEFERRED, not canon).",
+  "framework_lane": {
+    "value": "ten_laws",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Kill condition 4 (canonical): if the law asymmetry terms do NOT cancel at full integration, chi = C fails. Attack surface note (canonical): a critic must break one of the nine; attacking Law 10 directly misses the structure - Law 10 is the wrapper of the nine.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Multiply the nine laws together and wrap the product - that wrapped value is coherence. The wrapper math is machine-proved: zero in any factor kills the whole, and the wrapper adds no secret tenth term. The claim that this wrapped coherence IS Christ is a separate claim - asserted by convergence of the nine, not proven - and it stands or falls with them: break one law and the integral changes; break all nine and the framework falls. Its own kill condition is named: if the asymmetry terms do not cancel at full integration, the identity fails.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:ten-laws/01/law-10-coherence",
+    "claim_id": "tp:TL/L10/C1",
+    "source_pill": "mothership/pills/ten-laws/01_canonical/TL-01-010-law-10-coherence-coherence-christ.pill.yaml",
+    "source_pill_sha256": "sha256:7d4948522959f4ff47c3583fb335cdc698ae495cd36bdcd20a62bdb52272fd7d",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "ten-laws/01_canonical/TL-01-010-law-10-coherence-coherence-christ.jsonld",
+      "sha256": "sha256:f14e189b4e570266958f6cce30bdec827fbbb306247aba0cd740f96fd1f293d2"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/ten-laws/01_canonical/TL-01-010-law-10-coherence-coherence-christ.pill.yaml",
+      "sha256": "sha256:7d4948522959f4ff47c3583fb335cdc698ae495cd36bdcd20a62bdb52272fd7d"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "ten-laws/01_canonical/TL-01-010-law-10-coherence-coherence-christ.jsonld",
+      "sha256": "sha256:f14e189b4e570266958f6cce30bdec827fbbb306247aba0cd740f96fd1f293d2"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "isomorphism",
+  "source_verification_status": "informal",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

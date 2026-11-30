@@ -1,0 +1,126 @@
+{
+  "timestamp_utc": "2026-11-22T17:51:29.007360+00:00",
+  "source": "D:\\GitHub\\Faith-through-physics-atoms\\_proposals\\CLAIMS_MASTER_CONTRACT_20261122",
+  "destination": "D:\\GitHub\\Faith-through-physics-atoms\\FINAL_VERIFICATION_CONTRACTS\\01_CLAIMS",
+  "verified_files": 29,
+  "files": [
+    {
+      "relative_path": "00_START_HERE.md",
+      "sha256": "0e0eb55f921fd543d587af14708198d4a79021fa25380f4ea1587c7d091cd248"
+    },
+    {
+      "relative_path": "01_REPOSITORY_TEXT_INVENTORY.csv",
+      "sha256": "5353bc3d9a0489be1aa69db92d8bc6b7b5da271fa7d7f1f07efe153ef159289d"
+    },
+    {
+      "relative_path": "01_SCAN_EXCEPTIONS.json",
+      "sha256": "8a49d2c7357f0364a34fdc9ecbc9f7ffbf840e0216fdf2e2cf7144b4277dde78"
+    },
+    {
+      "relative_path": "02_CLAIM_SOURCE_INDEX.csv",
+      "sha256": "43893ef3e73ee508f7c1e135d156346826a7c3a16cc6955aad5dc01cc532f385"
+    },
+    {
+      "relative_path": "03_DOCUMENT_HEADING_INDEX.csv",
+      "sha256": "5c437d490993cb7389b5c578755adb6601e14ab7400177ac7b8c3607abca3d8e"
+    },
+    {
+      "relative_path": "03_OBSERVED_FIELD_CATALOG.csv",
+      "sha256": "619dfe7eec11992c033a602516679e61e2dbfc6b5e570e9e66ec021cdb1c13e7"
+    },
+    {
+      "relative_path": "03_OBSERVED_VOCABULARIES.json",
+      "sha256": "13dbf4f9aa5e4f9dad3d2f4fff7aad6060d6a0cf037ff22360c33b3bd58dd1b4"
+    },
+    {
+      "relative_path": "04_CLAIM_TYPES_AND_BURDENS.md",
+      "sha256": "16965c85889ca299bfb8bf533ed07a51dde1bc120e589f6fb76b824c2dec7998"
+    },
+    {
+      "relative_path": "04_PROFILE_CATALOG.json",
+      "sha256": "3c74df6d5170794ad8ff2c64f3209e03b2de9b5cf668d324dfdc70142457a2eb"
+    },
+    {
+      "relative_path": "05_FULL_CLAIMS_REFERENCE_TEMPLATE.yaml",
+      "sha256": "e7ec45724b3e810c5b06762754be1a48bd98acb277f39fc39af0d8a353159570"
+    },
+    {
+      "relative_path": "05_MASTER_CLAIM_TEMPLATE.json",
+      "sha256": "e20e6aa0b2efd0f5cdad4c3b8ce7c4aeddc6838b04bc95d3c4e31b3b0fd172c3"
+    },
+    {
+      "relative_path": "05_MASTER_CLAIM_TEMPLATE.yaml",
+      "sha256": "1f72b3225c613c71e576aa761f755c59fbff29be0572ead7ccf6baf8a9e78ce6"
+    },
+    {
+      "relative_path": "05_OUTPUT_ENVELOPE_TEMPLATE.json",
+      "sha256": "fc2b3bbc37ff460fe1e5e2d7b1c895f9fb167068615970b01c04f4ec627f690a"
+    },
+    {
+      "relative_path": "06_SINGLE_CALL_OUTPUT.schema.json",
+      "sha256": "57d686eaa1b33a2391cbdeda485bf4c6e8d221e653383068f00c13f21f0bc36c"
+    },
+    {
+      "relative_path": "07_SINGLE_CLAIMS_API_PROMPT.md",
+      "sha256": "019889604c218f51c902ac4a1622909e855e435e107d6651b8fef028a2224ecc"
+    },
+    {
+      "relative_path": "08_FILLED_PROFILE_EXAMPLES.json",
+      "sha256": "3c1bc1104d474596ce9063feaf808d2d7a0ff932dcc453d77d45539efa8f70d0"
+    },
+    {
+      "relative_path": "08_FILLED_PROFILE_EXAMPLES.yaml",
+      "sha256": "0b0c78f05fe2857170d91e404f2701e9ceadf1ef44f8641c40ea4ab3b73372ce"
+    },
+    {
+      "relative_path": "08_ILLUSTRATIVE_INPUT.txt",
+      "sha256": "db2b64bcac8d312032c48e88bc83b483f3bc9bae83c3fa80e0e68f035968209c"
+    },
+    {
+      "relative_path": "09_CONFLICTS_AND_COMPATIBILITY.md",
+      "sha256": "0d87ee086bfae0c560bf7fe3be6b29939101357292c3d446f927cf7054a52001"
+    },
+    {
+      "relative_path": "10_REQUEST_BUILDER_RECEIPT.json",
+      "sha256": "c22752eca77e745950ff27c4e15ac20203a5863a922d07c853720b45edd09ed8"
+    },
+    {
+      "relative_path": "10_VALIDATE_CLAIMS.py",
+      "sha256": "ba9bd4510b9b76549b9e09a4e038a2a1b6399cccf5a6d9eebbc05ca7d5e6ca71"
+    },
+    {
+      "relative_path": "10_VALIDATION_RECEIPT.json",
+      "sha256": "2aebfbb281cf63f3dcead08c187fecf383030769d2f94e77bad007a8e5a01b70"
+    },
+    {
+      "relative_path": "11_IMPLEMENTATION_HANDOFF.md",
+      "sha256": "5a28a0ba79825ad87f966eba5a8fc93948cf33a1641626186637bbb413879bba"
+    },
+    {
+      "relative_path": "12_SCAN_RECEIPT.json",
+      "sha256": "aeb5a39b8e20432579999bebab3b08a034bbe03730567e23062b5a83fa13e073"
+    },
+    {
+      "relative_path": "13_CORE_SOURCE_MANIFEST.json",
+      "sha256": "1cf74ac134c52157da70f92f2f8294c3cb111ad4281d44dcd8e1c15df9cb1fdf"
+    },
+    {
+      "relative_path": "14_PACKAGE_MANIFEST.json",
+      "sha256": "a01cf5c98c575fed1cd24546144832ecf7c6d8768613bc4d4a2001b8a8c507e8"
+    },
+    {
+      "relative_path": "BUILD_CLAIMS_REQUEST.py",
+      "sha256": "dba28690d016f81356b1650b88475b8e801d6edfdc40a5588855eaaf9eb41742"
+    },
+    {
+      "relative_path": "DRY_RUN_REQUEST/INPUT_MANIFEST.json",
+      "sha256": "613f655620a9b469c964cdff916db6e25cb3cea2d65b672f01c158a71c7817ce"
+    },
+    {
+      "relative_path": "DRY_RUN_REQUEST/PREPARED_REQUEST.json",
+      "sha256": "86ca3c46ac928d7a3ff3a235cc3cdfddd607a6a708e4ed3e677db47027877af2"
+    }
+  ],
+  "deletions": 0,
+  "source_files_changed": false
+}

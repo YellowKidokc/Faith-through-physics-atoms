@@ -1,0 +1,17 @@
+--- previous/lnk.html
++++ revised/lnk.html
+@@ -6,7 +6,7 @@
+ A plain answer looks like: "Rests on God Is and the Law 5 cost-bearer parameter. If this fails, the Fruits mapping loses its parent; nothing else moves." 
+ What it reads, what it writes 
+ Reads CLS dependencies + the linked-record index + ORB bridge premises. 
+-Writes Up: the records that must hold first. Down: the records that fall if this does. Sideways: records that share an operator or invariant. Blast radius per claim. 
++Writes Up: the records that must hold first. Down: the records that fall if this does. Sideways: records that share an operator or invariant. Blast radius per claim. One failed support route does not make a dependent false; it makes the dependent's support open. 
+ Highest grade it can award DRAFT 
+ What it cannot do Judge the parent. It only maps who depends on whom. 
+ Our format 
+@@ -27,4 +27,4 @@
+ Flags it can raise 
+ ORPHAN (no parent record) 
+ CYCLE 
+-Output file <DOCID>~~<YY>CHAPEL<MMDD>.LNK-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← EVD Evidence hub A-PY Analysis — Python → 
++Output file <DOCID>~~<YY>CHAPEL<MMDD>.LNK-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← EVD Evidence hub A-PY Analysis — Python → close ✕ 

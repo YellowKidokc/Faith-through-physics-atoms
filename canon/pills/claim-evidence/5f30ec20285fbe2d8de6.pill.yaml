@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/5f30ec20285fbe2d8de6
+node_id: tp:ten-laws/01/law-02-mass-energy-momentum
+claim_id: tp:TL/L02/C1
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: 'Newton''s Second Law F = dp/dt and Third Law F_12 = -F_21. Momentum conservation: internal forces sum to zero, so total momentum change requires an external force - redirection of a closed system requires external input. Amended (AM-2) from the retired Einstein-Meaning framing; E = mc^2 retained: mass and energy are the same thing measured differently. The mapping: mass/inertia is what resists change; meaning is what gives weight to existence; a life cannot be redirected from inside a closed system - the external force is read as grace. Action-reaction: every moral action produces counter-pressure.'
+framework_lane:
+  value: ten_laws
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: If the momentum framing reduces to trivial mechanics with no structural parallel to meaning/purpose dynamics, the mapping is cosmetic.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: 'You cannot redirect yourself. That is not a therapy insight - it is momentum conservation. Internal forces sum to zero; only an external force changes the total. The proposed reading: a closed life stays on its trajectory until something from outside acts on it, and the framework names that something grace. The mechanics are established; the meaning mapping is proposed, not proven - it remains open whether the parallel is structural or cosmetic. Its own kill condition says exactly how it would die.'
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:ten-laws/01/law-02-mass-energy-momentum
+  claim_id: tp:TL/L02/C1
+  source_pill: mothership/pills/ten-laws/01_canonical/TL-01-002-law-02-mass-energy-momentum-newton-momentum.pill.yaml
+  source_pill_sha256: sha256:b8ad069ece529958ebb43180577accd5c1f1e9a3bef96aea18939b4fcb317bbe
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: ten-laws/01_canonical/TL-01-002-law-02-mass-energy-momentum-newton-momentum.jsonld
+    sha256: sha256:8f49aec7d31c7eff57d0922aaee008ae0b33e1f45382184ffea7846b6cd9d608
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/ten-laws/01_canonical/TL-01-002-law-02-mass-energy-momentum-newton-momentum.pill.yaml
+  sha256: sha256:b8ad069ece529958ebb43180577accd5c1f1e9a3bef96aea18939b4fcb317bbe
+- kind: original_atom_hash
+  path: ten-laws/01_canonical/TL-01-002-law-02-mass-energy-momentum-newton-momentum.jsonld
+  sha256: sha256:8f49aec7d31c7eff57d0922aaee008ae0b33e1f45382184ffea7846b6cd9d608
+paper_ids: []
+source_claim_class: isomorphism
+source_verification_status: informal
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

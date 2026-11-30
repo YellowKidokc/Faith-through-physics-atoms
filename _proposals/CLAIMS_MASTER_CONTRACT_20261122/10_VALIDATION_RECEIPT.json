@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "tests": [
+    {
+      "name": "19 illustrative burden profiles",
+      "outcome": {
+        "claim_count": 19,
+        "syntactic_and_anchor_checks": "PASS",
+        "semantic_completeness": "NOT_ESTABLISHED",
+        "execution_verification": "NOT_PERFORMED"
+      }
+    },
+    {
+      "name": "forged_machine_status",
+      "outcome": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "admission_attempt",
+      "outcome": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "quote_mismatch",
+      "outcome": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "duplicate_local_id",
+      "outcome": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "selected_profile_missing",
+      "outcome": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "scope_coverage_missing",
+      "outcome": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "propagation_attempt",
+      "outcome": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "review_promotion",
+      "outcome": "REJECTED_AS_EXPECTED"
+    }
+  ],
+  "provider_calls": 0,
+  "limits": "Validates structure, literal anchors and coverage accounting; not entailment, actual exhaustive extraction, source credibility or formal proof."
+}

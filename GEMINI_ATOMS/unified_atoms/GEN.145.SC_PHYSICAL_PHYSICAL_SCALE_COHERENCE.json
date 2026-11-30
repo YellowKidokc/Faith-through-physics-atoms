@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.145.SC_PHYSICAL_PHYSICAL_SCALE_COHERENCE",
+  "node_id": "SC-PHYSICAL",
+  "legacy_id": "tp:claim-evidence/b0dfe33cf6b5eaf3dd19",
+  "title": "SC-PHYSICAL — Physical Scale Coherence",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A scale_definition atom asserting that at physical scale coherence equals structural order and thermodynamic organization. It gathers order-parameter, information-theoretic, dynamical-systems, category-theoretic and thermodynamic formalisms around a symbol chi_P, adds an asserted 'coherence conservation' theorem, and proposes a coarse-graining handoff to neural scale. It is an FW_EXTENDED scaffold definition depending on A2.2, not an empirical result; its equations are candidate encodings to be classified and audited.",
+  "story_rendering": "At physical scale (10⁻¹⁰ to 10⁰ m), coherence = structural order, thermodynamic organization.",
+  "formal_statement": "Stipulate χ_P as a cross-scale 'coherence = structural order' variable and propose its conservation and handoff to neural scale",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "Dies if the conservation theorem cannot be repaired, if χ_P is not observable-distinct from existing order parameters, or if the neural handoff kernel W is never specified.",
+  "kill_condition": "Show structural order doesn't require informational substrate. Demonstrate chemistry without coherence principle.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The equations are recognizable physical formalisms, but the node unifies them by assertion ('These order parameters ARE χ_P'), giving no single state space, no measurement protocol for χ_P, no scale range, and no test distinguishing χ_P from the order parameters it renames. The 'coherence conservation' theorem is asserted, not derived.",
+      "operations_count": 5
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The entropy, mutual-information, complexity, Lyapunov, basin, and topological-entropy objects are standard mathematics used with their standard definitions. The category-theoretic claim is stated without defining h or Phys, so it is native for the textbook pieces and aspirational for the functor.",
+      "operations_count": 7
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node performs a stipulation: it fixes 'coherence' at physical scale. That is a term-to-term definition, not a measurement, and its invariant is term stability down the chain.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The only consciousness-adjacent content is a proposed coarse-graining plus an integrated-information emergence term. No subject, phenomenology, or measure of experience is defined, so the bridge from order to experience is not performed here.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no valence, arousal, appraisal, or affective process. The rhetorical mention of 'human experience… in thought and observation' is not an emotional operation.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The argument is formally structured (premises, steps, QED) but step 4 identifies coherence with conserved information in a way that contradicts step 1's entropy increase; it is a plausible-looking but unvalid argument, not a proof.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "f63dd963525d96daeb20e4d8e937e0d3eded8a0d386a9a25d06ad8e3ba9d3ed9",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-176-physical-scale-coherence.pill.yaml",
+    "source_pill_sha256": "sha256:0c83ec7e75126dc82d1266f966fda201b741f8d82ab5b202d97a6fa8851ce814",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.316924+00:00"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/99e1c22573181a1e88ed",
+  "node_id": "tp:axioms/01/AX-022",
+  "claim_id": "tp:AXIOMS/E3.2",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Universal Coherence Definition — formal specification of total cosmic coherence.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show total cosmic coherence is not well-defined. Demonstrate coherence is not additive or measurable at cosmic scale.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Universal Coherence Definition — formal specification of total cosmic coherence.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-022",
+    "claim_id": "tp:AXIOMS/E3.2",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-022-universal-coherence-definition.pill.yaml",
+    "source_pill_sha256": "sha256:345434576dfb17c7a567f98ee45470c73b6438a66ae15295e613157b33d341e0",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-022-universal-coherence-definition.jsonld",
+      "sha256": "sha256:90a34e06bf3e677217b6ee54d87a3e9f4109213ff58e5d47583cfddac9a4e94e"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-022-universal-coherence-definition.pill.yaml",
+      "sha256": "sha256:345434576dfb17c7a567f98ee45470c73b6438a66ae15295e613157b33d341e0"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-022-universal-coherence-definition.jsonld",
+      "sha256": "sha256:90a34e06bf3e677217b6ee54d87a3e9f4109213ff58e5d47583cfddac9a4e94e"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "mathematical",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

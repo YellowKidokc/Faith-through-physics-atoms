@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.78.MODIFIED_SCHR_DINGER_WITH_COLLAPSE",
+  "node_id": "E6.1",
+  "legacy_id": "tp:claim-evidence/dbd28773d4d2f114b538",
+  "title": "Modified Schrödinger With Collapse",
+  "node_kind": "equation",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A proposed extension of the Schrödinger equation adding an objective-collapse term -(Γ/2)(|ψ⟩ - P̂|ψ⟩), presented inside a theological/ontological framework whose admitted root is God. The node itself supplies only the formal expression plus framing text; the ledger flags it as NO_EXPLICIT_MATH with test route NONE, so the equation is a claim to be audited rather than an established physical law.",
+  "story_rendering": "d|Ψ⟩/dt = -(i/ℏ)Ĥ|Ψ⟩ - γ(χ)P̂|Ψ⟩ — Modified Schrödinger equation with χ-dependent collapse term.",
+  "formal_statement": "Assert a collapse-modified Schrödinger equation as a framework equation, with the physics instantiation and mathematical audit both outstanding.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "E6.1 offers a legible collapse-modified evolution expression but supplies no operator definitions, no scale, no test route, and no admitted bridge, so it classifies as a formal analogue within an FW_EXTENDED scaffold, not a physical law or a verified result.",
+  "kill_condition": "Show the γ(χ) term violates energy conservation. Demonstrate the modified equation gives wrong predictions for known experiments. Show non-Hermitian collapse term is inconsistent.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The expression has the form of a collapse-modified Schrödinger equation (cf. GRW/CSL family), but the node gives no state space definition, no observable, no test, no coupling regime, and the ledger explicitly records NO_EXPLICIT_MATH / test route NONE. That is a formal analogue at best, not a native physical operation.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The operator structure is mathematically legible as a generator with a contraction-like term, but the node supplies no type declarations, no proof obligations, and the audit lane says NO_EXPLICIT_MATH. It is a formal analogue, not a worked mathematical operation.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The language operation here is naming and framing, not a linguistic mechanism. The 'plain terms' line restates the title; it bridges rather than translates.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no operation over experience, awareness, or first-person states. 'Collapse' is not tied to observation by an agent in the note; the human layer's claim that it 'reflects how order, intelligibility, and consistency are maintained in thought and observation' is a decorative analogy with no mechanism.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affective terms, no valence/arousal variables, no person-level operation. The note only says order and consistency 'reflect' something in thought; that is not an emotional operation.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The note makes explicit chain and consistency claims (upstream, downstream, no circularity) with a named invariant. That is a genuine logical bookkeeping operation, though it does not evaluate the truth of the equation.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "886df4898790eb92b3b6df0f1611c90e100c65f4ae8449618e8711ccd1b7d98d",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-050-modified-schr-dinger-with-collapse.pill.yaml",
+    "source_pill_sha256": "sha256:7d82975e29d34ff14b2a834cb8283258cb063b648a5209a066345fe22ce81a52",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.260989+00:00"
+  }
+}

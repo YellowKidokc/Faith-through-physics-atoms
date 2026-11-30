@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/f5146cd83500cdae4edb
+node_id: tp:axioms/01/AX-002
+claim_id: tp:AXIOMS/A1.2
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: For anything to be describable or knowable, it must be distinguishable from something else.
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Show a property of reality that requires no distinction. Show that existence without distinguishability is coherent. Show something can be known without being distinguished from anything.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: For anything to be describable or knowable, it must be distinguishable from something else.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-002
+  claim_id: tp:AXIOMS/A1.2
+  source_pill: mothership/pills/axioms/01_canonical/AX-002-distinction.pill.yaml
+  source_pill_sha256: sha256:c8fde46a903345f65b2f0c892b0d77626ec5c40340057df56d9f4d11a0279b11
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-002-distinction.jsonld
+    sha256: sha256:47f1206fa4ddbdd7cb6495da7f38a9886689c6f4c268e381399681f2a9190fb6
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-002-distinction.pill.yaml
+  sha256: sha256:c8fde46a903345f65b2f0c892b0d77626ec5c40340057df56d9f4d11a0279b11
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-002-distinction.jsonld
+  sha256: sha256:47f1206fa4ddbdd7cb6495da7f38a9886689c6f4c268e381399681f2a9190fb6
+paper_ids: []
+source_claim_class: floor_axiom
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

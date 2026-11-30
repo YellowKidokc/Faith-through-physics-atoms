@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.19.03.LAW_III_ENTROPY_SIN",
+  "node_id": "D19.3",
+  "legacy_id": "tp:claim-evidence/fb5f78e6191a6169f489",
+  "title": "Law III: Entropy-Sin",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "A scaffold definition asserting an entropy-sin correspondence via a summed 'total entropy' S = σ_physical + σ_moral, with Shannon/Gibbs entropy defined over both physical and moral state distributions and a second-law analogue dS/dt ≥ 0 holding only under an explicit G=0 (no-grace) assumption. The math is internally type-checkable; the physical and moral instantiations, the conversion constant α, and the Second-Law transfer are labeled bridge claims with no admitted evidence.",
+  "story_rendering": "Law III: The Entropy-Sin Correspondence.",
+  "formal_statement": "Define-and-bridge: defines a sum S = σ_physical + σ_moral (each a Shannon/Gibbs entropy) and asserts a G=0 Second-Law analogue dS/dt|_{G=0} ≥ 0 over that sum.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D19.3 defines a formally consistent scalar S = σ_physical + σ_moral and a G=0 conditional inequality over it; it does not establish that moral entropy is physically instantiated, that α is measurable, or that the combined Second Law holds beyond the stipulated G=0 condition.",
+  "kill_condition": "Show entropy and sin are not isomorphic. Demonstrate sin without entropy increase. Show entropy increase without moral dimension.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The Gibbs entropy formula and Second Law are native physics; but the node's claim is about S = σ_physical + σ_moral and dS/dt ≥ 0. The added moral term has no physical state space, no Hamiltonian, no observable, no coupling mechanism. The physical derivative term alone is standard, so the whole structure is a formally valid model, not a physically instantiated claim.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "high",
+      "why": "The displayed Shannon/Gibbs entropy algebra, additivity on product distributions, bounds, and mutual-information criterion are standard and internally consistent — a valid formal model. The 'functor' language is looser than a real functor property (morphism preservation not shown). Theorems 2 and 4 fail as mathematics without the stipulated moral second-law premise; that stipulation is not mathematical.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "There is a coherent term-by-term naming: 'entropy' mapped to 'sin-disorder', 'temperature' mapped to 'moral intensity' via α, 'grace' mapped to an external work source. The named invariant is 'deviation from order' (both computed with the same Shannon functional form). That is a structural correspondence at the vocabulary and functional-form level, but not a genuine identity of terms: 'moral bit' has no independent readout.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "The node names a 'moral state' distribution and speaks of 'moral information lost' and being 'restored', but never discusses experience, subjectivity, attention, or first-person consciousness. 'Moral state' is a formal slot, not a phenomenal state. Rule 9: we do not reduce persons to a scalar because the node uses a scalar.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "The node explicitly operates in moral/disorder terms (sin, virtue, grace), not affective or emotional terms. 'Moral force' is a structural metaphor; no affect variable, valence, arousal, or appraisal structure is defined. Filling this lens would be manufacturing an operation.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The displayed conditionals are consistent under their stated premises and the algebraic manipulation is sound. But consistency is not truth of premises; the G=0 conditional is a firewall, not a derivation. The Z3/Lean consistency check does not lift to physical or theological truth (rule 7, 10).",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "e6c6d31fd485d8ffcc0d269a5bbc0fcc1bb52a545d10dcffa7057bcdb8c176d4",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-138-law-iii-entropy-sin.pill.yaml",
+    "source_pill_sha256": "sha256:db42a60e0a08826a0524c6f646473242243f696e3ca2b8176ee0b3e60106c755",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.235586+00:00"
+  }
+}

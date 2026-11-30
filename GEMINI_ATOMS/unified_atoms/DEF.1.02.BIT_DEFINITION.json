@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.1.02.BIT_DEFINITION",
+  "node_id": "D1.2",
+  "legacy_id": "tp:claim-evidence/ed9a2fb2bac792522ef6",
+  "title": "Bit Definition",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "Defines a bit as the minimal unit of information (one binary distinction), grounding binary representation, Shannon entropy units, Boolean completeness, qubit output, and complexity classes; the Landauer and Bekenstein expressions are displayed as audited math-ledger equations but their physical reading is explicitly flagged as a separate bridge claim.",
+  "story_rendering": "Bit = minimal unit of distinction (binary choice).",
+  "formal_statement": "Define the bit as the minimal unit of binary distinction and attach the standard information-theoretic, Boolean, and quantum-measurement structures to it",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D1.2 defines a bit and attaches legitimate standard mathematics plus displayed physics equations, but it does not establish physical instantiation, a derivation of χ-field entropy in bits, or any theological identification.",
+  "kill_condition": "Show an information unit more fundamental than binary distinction. Show a domain where binary decomposition fails completely.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node displays real, textbook physics equations (Landauer, Bekenstein, spin measurement) and a named experiment (Stern–Gerlach, 1922), but it does not supply a state space, a specified allowed transformation for any framework-specific quantity, or a framework-level test; the node itself warns that interpretation is a separate bridge claim. Hence formal analogue, not native framework physics.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "These are standard, correctly stated results in information theory, Boolean algebra, coding, and quantum information; each has explicit inputs, transformations, outputs, and invariants.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is a genuine term-by-term mapping between 'one binary distinction' and the logical/complementary structure of a minimal predicate contrast, with the invariant being excluded-middle complementation; but the node does not establish that natural language encoding is binary in any nontrivial sense.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node contains no operation on a conscious subject: no state space of experience, no transformation, no observable. The 'human door' paragraph is a thematic register, not a mechanism.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affective state, valence, arousal, or emotional transformation appears anywhere in the node. The node's use of a scalar (a bit) must not be read as reducing affect to a scalar.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The bit is literally the two-element Boolean algebra; the connective completeness results are theorem-grade logic, and the LEAN_SPECIFICATION route would check consistency of the stated formal conditional, not the truth of any premise.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "5d5aaf80e7969452095395b3203516c01261127b0c920c1d9a64a68b28b6322a",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-005-bit-definition.pill.yaml",
+    "source_pill_sha256": "sha256:5a865f06cf40f594a37ac4e4674fb37d30a6134016d3cc84f8d4354f61a6e49e",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.210398+00:00"
+  }
+}

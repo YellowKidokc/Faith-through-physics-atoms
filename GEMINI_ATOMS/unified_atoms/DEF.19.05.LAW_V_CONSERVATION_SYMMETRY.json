@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.19.05.LAW_V_CONSERVATION_SYMMETRY",
+  "node_id": "D19.5",
+  "legacy_id": "tp:claim-evidence/20bb6a2a95c9a46d82e2",
+  "title": "Law V: Conservation Symmetry",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "Defines 'Law V': every continuous symmetry of a posited chi-field χ generates a conserved quantity, via a Noether-style derivation on a stated Lagrangian, plus category-theoretic, information-theoretic, and topological extensions. The mathematics is standard Noether machinery re-labeled onto a chi-field; the physics instantiation (χ, 'consciousness' term, 'grace field') is asserted, not established. Status is AX_SCAFFOLD / definition and the note itself disclaims canon admission and ontological identity with theology.",
+  "story_rendering": "Law V: Every continuous symmetry of χ generates a conserved quantity.",
+  "formal_statement": "Noether correspondence: continuous symmetry of a stated Lagrangian implies a conserved current — applied here to a posited chi-field.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "The node is a definitional scaffold restating Noether's theorem for an undefined chi-field; it does not establish any physical, psychological, or theological identification.",
+  "kill_condition": "Show Noether's theorem fails for χ-field. Demonstrate χ symmetries don't generate conservation laws.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The Noether derivation is textbook-correct as mathematics, but the chi-field, its potential V(χ), the 'consciousness' coupling L_consciousness = σ·G[χ], and the identification of A_μ as a 'grace field' are posited, not derived or observed. No state space, observable read-out, or empirical test is specified. Hence formal analogue, not native physics.",
+      "operations_count": 4
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The Noether derivation, entropy invariance, and Poisson-algebra closure are legitimate mathematical results with named hypotheses. The category-theoretic 'Noether functor' is asserted with a proof sketch but its faithfulness/essential-surjectivity claims are not fully established in the note (essential surjectivity of Noether's map is generally non-trivial and not generally true; 'hidden symmetries' is a name, not a proof).",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The note uses standard physics/math vocabulary with framework-specific referents attached (χ, grace, sign algebra, Trinity structure). Term-by-term mapping exists but the invariant carried across is only the formal Noether structure — the referents are redefined, not transported. Hence structural correspondence, not native language operation.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node names a 'consciousness' term in the Lagrangian but gives no state space, no first-person or third-person observable, no relation between χ and any measured neural or phenomenal variable. Naming a term 'consciousness' is not a consciousness operation. The bridge to consciousness requires an additional premise (that σ·G[χ] models some aspect of experience); the note does not supply it.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node never mentions emotion, affect, valence or arousal, and does not reduce persons to scalar quantities of feeling. No operation appropriate to an emotion lens is present.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The Noether proof is a valid formal conditional and the note is careful to limit what it entails. But the jump from 'soul-field conservation' or 'Trinity structure' to a conserved theological entity is not a logical entailment — it is a named identification (theology), not a derived theorem. Logic lens correctly classifies the derivation as conditional, not as establishing premises.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "2a9e9b4475395f6653497d14a220a442eeb0cb2fad0bf41fb3e9c17d802e7f3f",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-140-law-v-conservation-symmetry.pill.yaml",
+    "source_pill_sha256": "sha256:1ef9aac06d2babf544bc3491dfe933e3d89d1cb9af18580941258032ebc1274e",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.236677+00:00"
+  }
+}

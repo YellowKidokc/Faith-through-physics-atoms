@@ -1,0 +1,97 @@
+schema_version: canon-catalog/1.0
+status: CANDIDATE_DRAFT_NOT_ADMITTED
+object_types:
+- paper
+- paper_component
+- claim
+- argument
+- premise
+- inference
+- conclusion
+- proof_obligation
+- formal_source
+- formal_proof_receipt
+- empirical_evidence
+- textual_evidence
+- evidence
+- source
+- definition
+- operator
+- truth_node
+- scientific_concept
+- math_translation_system
+- math_notation_definition
+- math_notation
+- math_translation
+- axiom
+- assumption
+- symbol
+- equation
+- bridge
+- analogy
+- objection
+- counterexample
+- prediction
+- test
+- result
+- person
+- place
+- event
+- time_period
+- vocabulary
+- protocol
+- registry
+- unclassified
+claim_classes:
+- floor_axiom
+- definition
+- theorem
+- bridge
+- empirical_anchor
+- prediction
+- boundary
+evidence_tiers:
+- source_text
+- formal_proof_given_assumptions
+- empirical_observation
+- structural_analogy
+- theological_interpretation
+- unverified
+review_fields:
+- source_path
+- source_sha256
+- claim_ids
+- evidence_ids
+- formal_source_ids
+- defeat_condition
+- verification_status
+- human_ruling
+identity_contract:
+  paper_id: Permanent key for a paper and every relation that uses it.
+  node_id: Permanent semantic identity; duplicate source records retain separate record IDs.
+  record_id: Unique catalog identity for one physical source record.
+relation_types:
+- usedByPaper
+- defines
+- dependsOn
+- supports
+- challenges
+- provesGivenAssumptions
+- hasPremise
+- hasInference
+- hasConclusion
+- hasProofObligation
+- usesOperator
+- constrainsTruthNode
+- tests
+- reportsResult
+- bridgesTo
+- citesSource
+- mentions
+rigor_contract:
+  paper_membership: Exact paper_id, node_id, source path, source hash, source span, relation, and review status required.
+  proof: State proposition, premises, formal artifact, build receipt, checked theorem dependencies, and remaining interpretation gap.
+  evidence: State source identity, extract or dataset location, method, relevant observation, limits, and whether it supports or challenges the claim.
+  truth_node: Specify proposition, domain, truth conditions, dependencies, and defeat condition; no automatic promotion to verified.
+  operator: Specify input type, output type, transformation, assumptions, and scope.
+rule: A source mention does not establish a claim link, a Lean build, a historical fact, or admission to canon. Add person, place, event, and timeline records only with explicit source spans and identities.

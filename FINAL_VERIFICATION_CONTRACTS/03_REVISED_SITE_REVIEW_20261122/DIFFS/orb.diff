@@ -1,0 +1,8 @@
+--- previous/orb.html
++++ revised/orb.html
+@@ -29,4 +29,4 @@
+ Flags it can raise 
+ EQUIVOCATION_RISK (a term changes type across sections) 
+ UNDEFINED_OPERATOR 
+-Output file <DOCID>~~<YY>CHAPEL<MMDD>.ORB-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← CLS Claims hub PRF Proof → 
++Output file <DOCID>~~<YY>CHAPEL<MMDD>.ORB-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← CLS Claims hub PRF Proof → close ✕ 

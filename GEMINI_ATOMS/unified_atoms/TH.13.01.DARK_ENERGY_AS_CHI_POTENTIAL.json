@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "TH.13.01.DARK_ENERGY_AS_CHI_POTENTIAL",
+  "node_id": "T13.1",
+  "legacy_id": "tp:claim-evidence/329acdc1902af0f873cf",
+  "title": "Dark Energy As Chi Potential",
+  "node_kind": "theorem",
+  "truth_predicate": "FORMAL",
+  "summary": "Defines dark energy as the vacuum potential energy V(chi_0) of a chi-field, deriving an effective cosmological constant Lambda_eff = (8 pi G kappa / c^4) V(chi_0) from an upstream 'GR-QM Bridge' equation, plus corollary stability, coincidence-tracking, category-theoretic, and information-theoretic forms. It is a framework-internal scalar-field dark-energy model with an explicit but unadmitted identification of the same field with consciousness.",
+  "story_rendering": "Dark energy is the vacuum potential energy of the chi-field.",
+  "formal_statement": "Identify dark energy with the vacuum potential energy of a chi scalar field and convert it to an effective cosmological constant.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node is a self-consistent formal definition of dark energy as a scalar-field vacuum potential; it is not a derivation of Lambda's observed value, not an identification of the chi-field with any consciousness, and not a proof that the chi-field exists.",
+  "kill_condition": "Measure dark energy properties inconsistent with scalar field potential. Show dark energy is truly constant (not field-dependent).",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The scalar-field dark-energy construction is standard quintessence mathematics and is a legitimate physical model class, so the mathematics is valid as a model. But the node itself concedes convention dependence, sign confusion, a dimensional-analysis detour, and its own screening note says 'correctness of the interpretation is a separate bridge claim.' No independent observable beyond w and Lambda_dot is specified, and no state-space/test protocol is given. So: valid formal analogue, not established physics of the chi-field, and not native evidence.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The stability computation, the dimensional audit, and the definition structure are ordinary mathematical operations performed on stated symbols. They are internal to the formalism. Lean/Z3 consistency checking (as the node notes) certifies only the conditional, not instantiation.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The named operation is real (a definitional sentence plus a cross-domain term import), but the freighted move - chi = consciousness field - requires an extra premise the node never states, so it only works as a bridge. This is a bridge, not a translation, because the physical sense is typed and the mental sense is not.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "There is no operation recognized in consciousness science here. The step from a scalar vacuum to experience lacks any mechanism, measure, or invariant. Per the rules, calling this native or even a structural correspondence would be manufacture. The bridge premise that would be needed - that a physical scalar field is (or grounds) subjectivity - is never stated.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no affective terms, no valenced state, no appraisal structure, and no scalar-to-feeling reduction. It mentions 'consciousness' but never emotion. An empty array is the honest result and is stronger than an invented mapping.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "Implication, algebraic equivalence, and mid-proof contradiction repair are genuine logic operations. But the node's own audit note is decisive: 'Automated formal verification tests consistency of the displayed formal conditional... It does not certify unstated physical or theological bridges.' Logic here establishes conditional validity only.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "31121183beb32fe17d6d7e2dca41fd16b76a4abeeb53932661bb6cd2393ed76b",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-104-dark-energy-as-chi-potential.pill.yaml",
+    "source_pill_sha256": "sha256:cb76d4e22df764d61148827ae930d11211e612d8e708db564ec61e52bc086db9",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.294350+00:00"
+  }
+}

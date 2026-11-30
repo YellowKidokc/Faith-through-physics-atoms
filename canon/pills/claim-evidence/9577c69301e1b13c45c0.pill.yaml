@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/9577c69301e1b13c45c0
+node_id: tp:axioms/01/AX-134
+claim_id: tp:AXIOMS/FALS18.3
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: If another religion satisfies all 8 BCs, uniqueness fails.
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: This IS the defeat condition. Find another religion satisfying all 8 BCs.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: If another religion satisfies all 8 BCs, uniqueness fails.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-134
+  claim_id: tp:AXIOMS/FALS18.3
+  source_pill: mothership/pills/axioms/01_canonical/AX-134-bc-falsification.pill.yaml
+  source_pill_sha256: sha256:ed3d1921a1443026eaaf95047c4cdcf76c30d5726ddfb62d4c03fa86dfde7d51
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-134-bc-falsification.jsonld
+    sha256: sha256:d2f287b71553dd586c0a42f5b3a01f0220e3f3a3833aa1af56814a9b08ee1a5d
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-134-bc-falsification.pill.yaml
+  sha256: sha256:ed3d1921a1443026eaaf95047c4cdcf76c30d5726ddfb62d4c03fa86dfde7d51
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-134-bc-falsification.jsonld
+  sha256: sha256:d2f287b71553dd586c0a42f5b3a01f0220e3f3a3833aa1af56814a9b08ee1a5d
+paper_ids: []
+source_claim_class: empirical_anchor
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

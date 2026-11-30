@@ -1,0 +1,33 @@
+CHAPEL · EVD — Evidence CHAPEL › EVD 
+EVD Evidence 
+CHAPEL · record · feeds section 04 of the block · page id CHAPEL.EVD 
+The question 
+Who else says so, and where? 
+A plain answer looks like: "Augustine saw this in 400 AD; here's the page. The PEAR data are at this DOI. Nothing yet for C14." 
+What it reads, what it writes 
+Reads CLS claims + the paper's citations + ORB readouts. 
+Writes For each claim: sources a reader can open, typed as witness (historical convergence) / data / scripture / prior framework record, with locator and verified-quote flag; claims with no support marked plainly. An observed or textual readout becomes evidence only with its provenance and an explicit bearing relation — what it supports, and how. 
+Highest grade it can award DRAFT 
+What it cannot do Weigh evidence against rivals. That is RIV and VER. 
+Our format 
+One row per item. Every row carries the shared field envelope, then the station's own fields. 
+Shared envelope (every station) 
+value 
+applicability (applicable / not-applicable / unknown) 
+reason (if not applicable) 
+epistemic status (author-stated / reviewer-inferred / premise / derived / open-question) 
+source refs (id, hash, locator, quote only if verified) 
+missing information 
+EVD fields 
+claim id 
+source id 
+type (witness / data / scripture / record) 
+provenance (where it came from, who recorded it) 
+locator 
+quote (only if verified) 
+bearing: what it supports exactly, and how (confirms / consistent with / constrains) 
+what it does not support 
+Flags it can raise 
+EVIDENCE_OPEN 
+STATUS_TRUTH_CONFLATION (canonical or recurring ≠ established) 
+Output file <DOCID>~~<YY>CHAPEL<MMDD>.EVD-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← PRF Proof hub LNK Links → close ✕ 

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "checks": [
+    "Oversize request rejected without truncation",
+    "Request prepared with input and contract hashes",
+    "Existing request not overwritten"
+  ],
+  "provider_calls": 0
+}

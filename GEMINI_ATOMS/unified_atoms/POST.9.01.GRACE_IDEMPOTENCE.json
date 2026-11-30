@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.9.01.GRACE_IDEMPOTENCE",
+  "node_id": "P9.1",
+  "legacy_id": "tp:claim-evidence/20c84dc96521eb925e97",
+  "title": "Grace Idempotence",
+  "node_kind": "other",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "P9.1 asserts that applying grace twice equals applying grace once, formalized as idempotence (Ĝ² = Ĝ) of a non-Hermitian 2x2 matrix acting on a two-state 'moral' Hilbert space with a |+> fixed point. The algebraic claim is verifiable; the physical, theological, and psychological claims attached to it are interpretive bridges admitted only under the framework's root premise (God as admitted root) and are not established by Lean/Z3 checks.",
+  "story_rendering": "Ĝ² = Ĝ — grace once applied is complete (no need for repeated application).",
+  "formal_statement": "Classify a theological slogan about non-accumulation of grace as an idempotent finite-dimensional linear operator and prove Ĝ² = Ĝ by basis case-chasing plus linearity.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "The mathematics of Ĝ² = Ĝ is valid and self-contained; every soteriological, thermodynamic, and physical-saturation claim attached to it is an interpretive bridge that presupposes the framework's admitted root and is not established by Lean, Z3, or the displayed equations.",
+  "kill_condition": "Show Ĝ² ≠ Ĝ. Demonstrate grace needs repeated application. Show the operator form is wrong.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node supplies an exponential saturation form and gestures at Lindblad steady states and free-energy minima, but no quantum state space, Hamiltonian, Lindbladian, observable, units, or measurement protocol is given. The 'soul at |+>' is not an element of any established physical Hilbert space. The equation is a formal shape, not a physical law; calling it native would violate rule 8.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The matrix computation, eigenvalue 0/1 characterization, functional calculus formula, and splitting construction are standard and correct. The note itself flags Ĝ† ≠ Ĝ, so it is idempotent but not an orthogonal projector — that distinction is handled correctly.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The English phrase plus German/other-language residue ('ÄœÂ² = Äœ') shows the node is a compression of a slogan into a binary operation. The structural correspondence is explicit: 'applied'→∘, 'twice'→squaring, 'once'→identity applied once. But the invariant (non-accumulation of merit) is asserted, not derived, and does not survive translation if 'grace' is taken as a mass noun rather than an operator.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node uses 'soul' and 'moral orientation' as the carrier of |+> / |->, but provides no model of experience, attention, integration, or self-model. Idempotence of an operator says nothing about phenomenal states. Per rule 9, treating a person's state as a two-component vector is not a consciousness operation; the bridge requires an undeclared premise that moral state = conscious state.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The claim 'redundant grace doesn't accumulate' can be read as an affective habituation thesis (diminishing returns of repeated reassurance), but the node never specifies an emotional variable, measurement, or population. The exponential form is borrowed, not fit. Per rule 9, a scalar G_max must not be taken to be a person's affective state.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The proof is a valid case analysis plus linearity extension. The logical check only establishes that the stated algebraic relation follows from the stated definitions. Per rule 10 it does not establish the physical reality of the moral Hilbert space or the theological truth of 'grace does not accumulate'.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "75d42a47d6e365aca10d9feb6837d7961ae56f414bc711265617d27d507e67ea",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-076-grace-idempotence.pill.yaml",
+    "source_pill_sha256": "sha256:14f6fc407c75641b267e0a01cdd7a3c8f2d7e1e29234b64c1cfec8c3fae0f799",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.279017+00:00"
+  }
+}

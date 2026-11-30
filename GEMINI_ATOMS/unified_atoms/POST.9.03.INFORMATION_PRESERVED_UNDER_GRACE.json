@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.9.03.INFORMATION_PRESERVED_UNDER_GRACE",
+  "node_id": "P9.3",
+  "legacy_id": "tp:claim-evidence/80fd68b6b873406c9a4f",
+  "title": "Information Preserved Under Grace",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "P9.3 asserts that a 'grace operator' G acting on a moral degree of freedom (sigma: -1 -> +1) leaves identity-sector information invariant, so the pre-grace and post-grace person are claimed isomorphic as information structures. It is a property/framework-extended claim in the Moral domain, supported by quantum-channel trace preservation, a commutator argument, category-theoretic functor language, and a self-styled identity theorem, plus theological interpretation (continuity of the saved person).",
+  "story_rendering": "Grace preserves information content of soul while transforming moral orientation.",
+  "formal_statement": "State a claimed information-invariance of personal identity under a 'grace' transformation, using quantum-channel trace preservation as formal support.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "P9.3 establishes, at best, that a formally specified CPTP map on a partitioned Hilbert space leaves the identity-factor observable invariant; it does not establish that a theological act of grace exists, that persons are information structures, or that the saved person is numerically the same as the lost person without additional philosophical and theological premises.",
+  "kill_condition": "Show grace destroys personal information. Demonstrate identity discontinuity across grace event. Find information loss during moral transformation.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The math is standard quantum-information and field-theory machinery (CPTP channels, commutators, continuity equations), but no physical state space, Hamiltonian, measurable observable, energy scale, or experimental protocol is specified for the 'grace operator' or 'soul field'. It is a valid formal model, not established physics.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The displayed proofs are valid algebraic manipulations within standard quantum information and category theory. Trace preservation and commutator arguments are correctly stated as mathematics. This does not certify the semantic labeling ('grace', 'soul').",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The node's core claim is carried by a metaphor ('sign flip') and a word-level conflation of 'information' with 'person'; the math supports a labeled quantity, the language performs the bridge to personal identity.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Consciousness continuity is asserted via Phi but no independent definition, measurement, or empirical protocol for Phi on the 'soul' is supplied. Bridges to actual consciousness science are interpretive.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "Emotional continuity is claimed as memory-correlation preservation, which is a structural claim about tensor factorization, not an account of affect. It is a term-by-term correspondence only under an unstated redefinition of emotion as memory structure.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The trace-preservation proof is a genuine formal derivation. The 'Personal Identity Theorem' is an argument schema with undischarged premises (psychological and causal continuity), so the strongest justified conclusion is that it is valid only conditional on those premises.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "004481cfdfa4ccc5692fd3e4eb2a928f9bb62269b1661c89fd814284e77c5bc2",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-078-information-preserved-under-grace.pill.yaml",
+    "source_pill_sha256": "sha256:88b97423902bc7cdfab0520491aa6bdf5eddd529fc7c94f27c0073e7faf612e2",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.280621+00:00"
+  }
+}

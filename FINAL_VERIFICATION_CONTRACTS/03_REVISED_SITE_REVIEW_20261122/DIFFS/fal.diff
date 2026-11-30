@@ -1,0 +1,25 @@
+--- previous/fal.html
++++ revised/fal.html
+@@ -6,7 +6,7 @@
+ A plain answer looks like: "If a weighted sum fits the Boeing data better than a product out of sample, this claim fails in that domain." 
+ What it reads, what it writes 
+ Reads CLS (every claim) + its hypothesis form + A receipts + ORB boundaries. 
+-Writes One concrete kill condition per claim — an observation or result that could actually occur — plus the boundary inside which the claim is asserted. The block does not close until every claim in 01 has one. 
++Writes One concrete kill condition per claim — an observation or result that could actually occur — plus the boundary inside which the claim is asserted, written before any test runs. A confessed root (admitted-root route) gets an explicit assessment boundary, not an invented empirical falsifier. The block does not close until every claim in 01 has one or the other. 
+ Highest grade it can award DRAFT 
+ What it cannot do Run the test. It writes what the test would be. 
+ Our format 
+@@ -20,11 +20,11 @@
+ missing information 
+ FAL fields 
+ claim id 
+-kill condition (concrete, observable) 
++kill condition (concrete, observable) — or, for a confessed root, the assessment boundary 
+ boundary (where the claim is asserted) 
+ which station would detect it 
+ status: written / tested / survived / killed 
+ Flags it can raise 
+ UNFALSIFIABLE_AS_STATED 
+ BOUNDARY_MISSING 
+-Output file <DOCID>~~<YY>CHAPEL<MMDD>.FAL-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← A-L4 Analysis — Lean 4 hub DEF Definitions → 
++Output file <DOCID>~~<YY>CHAPEL<MMDD>.FAL-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← A-L4 Analysis — Lean 4 hub DEF Definitions → close ✕ 

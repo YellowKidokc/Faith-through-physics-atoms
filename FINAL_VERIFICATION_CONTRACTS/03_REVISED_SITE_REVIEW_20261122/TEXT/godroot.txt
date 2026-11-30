@@ -1,0 +1,142 @@
+GOD.01.ROOT — God as Root (CHAPEL shell) CHAPEL › God as Root (prototype shell) GOD.01.ROOT series GOD · position 01 · slug ROOT ◉ map display label · aliases AX_GI_01 · AX_GI_01_FL_01 (recorded, not equated, nothing renamed — edition choice unresolved) · this is the CHAPEL shell around the paper, not the paper text 
+God as Root 
+The first paper to carry the block (David, Nov 22, 2026 — God Is first, Math Is Moral later). Body text belongs to the crew's 066 page; this shell shows where the record sits on it. Record state: UNDER_FINAL_REVIEW · audience: private_review (public mode shows plain lines only; full YAML needs a reviewed allowlisted projection). 01 Claims 02 Foundations 03 Derivations 04 Sources 05 Formal checks 06 Computational tests 07 Alternatives 08 Failure and boundaries 09 Dependencies 10 Contribution 
+01 Claims — What exactly are you saying? · fed by CLS 
+local_id: C001
+existing_claim_ref: null
+plain_line: Not extracted yet.
+statement_technical: null
+raw_statement: null
+source_spans: []
+logical_form:
+  quantifier · modality · scope · time_context
+  conditional_premises: []
+  exact_negation: null
+  negation_status: not_assessed
+discovery:
+  referent · distinctions · relations · operations · constraints · invariants · consequences · open_questions
+classification:
+  primary_profile: other_open
+  additional_profiles: []
+  species · framework_lanes · domains · source_labels
+  classification_basis: null
+  status: PROPOSED
+terms: []
+profile_details: {}
+burden:
+  truth_conditions · defeat_conditions · defeat_kind
+  needed_support · source_reported_support · support_gaps · added_premises
+links: []            # → EVD · PRF · A-L4 · A-Z3 · A-PY · ORB records, each with its own id and receipt
+review:
+  state: PENDING
+  source_reported_statuses · what_not_established · conflicts
+extensions: {} 
+02 Foundations — What do your words mean? · fed by DEF 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+DEF:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the DEF page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 
+03 Derivations — Show me your work. · fed by PRF 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+PRF:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the PRF page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 
+04 Sources — Who else says so, and where? · fed by EVD 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+EVD:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the EVD page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 
+05 Formal checks — Did a machine agree with you? · fed by A-L4 · A-Z3 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+A-L4:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the A-L4 page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+A-Z3:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the A-Z3 page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 
+06 Computational tests — Did you run it, and what happened? · fed by A-PY 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+A-PY:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the A-PY page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 
+07 Alternatives — What's the best other explanation? · fed by RIV 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+RIV:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the RIV page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 
+08 Failure and boundaries — What would prove you wrong? · fed by FAL · VER 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+FAL:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the FAL page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+VER:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the VER page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 
+09 Dependencies — What does this rest on, and what rests on it? · fed by LNK · ISO 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+LNK:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the LNK page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+ISO:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the ISO page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 
+10 Contribution — So what did you add, and how sure are you? · fed by VER 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+VER:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the VER page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 
+ORBITS O Operator R Readout B Boundary I Invariant T Transition S State 
+Filled by ORB from Codex's template §1–5. Until the ORB run exists on this paper, the six slots are empty on purpose — unknown is not zero. 
+Body Paper body — crew's 066 shell. Not copied here. The prototype wires that page's claim drawers (formal statement, derivation chain, kill condition, proof box, status badge) to CLS / PRF / FAL / A output; this page is the wiring diagram, not a second copy. Authorship stays with the shell's author; changes go back as an edit list. 
+Verdict Witness stand — DEF · ISO · RIV · VER . DEF terms: not assessed · ISO bridges: not assessed · RIV rivals: not assessed · VER right / wrong / overstated per claim: not assessed (per-claim states stay visible; nothing is averaged) · canon: UNDECIDED (David rules). ← hub the paper CLS Claims → close ✕ 

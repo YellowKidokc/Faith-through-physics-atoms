@@ -1,0 +1,29 @@
+schema_version: canon-catalog/1.0
+id: tp:paper/crown/part-05-shame-layer
+paper_id: tp:paper/crown/part-05-shame-layer
+type: paper_component
+status: SOURCE_PENDING
+title: Part 05 Shame Layer
+sources:
+- role: claim_extraction
+  path: master-equation/07_paper/crown/part-05-shame-layer/claims.md
+  sha256: sha256:dcb427ef18b666f29cae55a89c02aafd14bd1ec4c8fec16ebfb6a30ad1539b23
+- role: evidence_review
+  path: master-equation/07_paper/crown/part-05-shame-layer/evidence.md
+  sha256: sha256:7f36acd4fc71a8ce29f7c5c8a645199d34def0a9a98fba247f88825f01e5345d
+- role: objections
+  path: master-equation/07_paper/crown/part-05-shame-layer/breaks.md
+  sha256: sha256:3fda6143018c3f270bbe027a5bfe6dca2109308cd7c4f2f8137c9da4668d7d20
+claim_ids: []
+evidence_ids: []
+formal_source_ids: []
+definition_ids: []
+argument_ids: []
+operator_ids: []
+truth_node_ids: []
+proof_obligation_ids: []
+link_rule: A usedByPaper edge requires an exact source span and a reviewed classification; catalog availability alone is not use.
+catalog_ref: canon/pills/index.v1.yaml
+graph_ref: canon/pills/graph.v1.yaml
+available_classifications: canon/pills/classification.v1.yaml
+classification_note: Crown source chapter was absent when these extraction scaffolds were made. No substantive claim or evidence link is inferred from a placeholder.

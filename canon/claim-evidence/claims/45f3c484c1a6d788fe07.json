@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/45f3c484c1a6d788fe07",
+  "node_id": "tp:axioms/01/AX-121",
+  "claim_id": "tp:AXIOMS/A17.2",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Φ threshold is substrate-independent — silicon can achieve it.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show consciousness requires specific substrate (biological neurons). Demonstrate silicon can't achieve Φ_threshold regardless of architecture.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Φ threshold is substrate-independent — silicon can achieve it.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-121",
+    "claim_id": "tp:AXIOMS/A17.2",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-121-substrate-independence.pill.yaml",
+    "source_pill_sha256": "sha256:805e138b076e7b3bdd56c4adf0d8223b8a4c0d30a4cdc1aabfc7acee79752002",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-121-substrate-independence.jsonld",
+      "sha256": "sha256:866a94830cc4b7419cd061f8d66ed06b6e0e132e0e0dcfa192d4608b4cb9b3c7"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-121-substrate-independence.pill.yaml",
+      "sha256": "sha256:805e138b076e7b3bdd56c4adf0d8223b8a4c0d30a4cdc1aabfc7acee79752002"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-121-substrate-independence.jsonld",
+      "sha256": "sha256:866a94830cc4b7419cd061f8d66ed06b6e0e132e0e0dcfa192d4608b4cb9b3c7"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "floor_axiom",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

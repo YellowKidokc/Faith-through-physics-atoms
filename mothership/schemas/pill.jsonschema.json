@@ -1,0 +1,211 @@
+{
+    "$defs": {
+        "Edge": {
+            "additionalProperties": false,
+            "description": "A typed relation to another pill or external entity.",
+            "properties": {
+                "relation": {},
+                "strength": {},
+                "target": {}
+            },
+            "required": [
+                "relation",
+                "target"
+            ],
+            "title": "Edge",
+            "type": "object"
+        },
+        "Face": {
+            "additionalProperties": false,
+            "description": "Human-readable identity header for a pill.",
+            "properties": {
+                "claim_id": {
+                    "description": "Canonical claim identifier, e.g. tp:DEMO/L0/C1."
+                },
+                "name": {
+                    "description": "Short display name of the pill."
+                },
+                "node_id": {
+                    "description": "Hierarchical node locator in the Faith Through Physics graph."
+                },
+                "plain": {
+                    "description": "Plain-language statement of the pill's content."
+                },
+                "status": {
+                    "$ref": "#/$defs/StatusEnum"
+                },
+                "target_type": {
+                    "$ref": "#/$defs/TargetTypeEnum"
+                },
+                "term": {
+                    "description": "Normalized term or label for indexing."
+                },
+                "uuid": {
+                    "description": "Stable, globally unique identifier for this pill."
+                }
+            },
+            "required": [
+                "uuid",
+                "node_id",
+                "name",
+                "status",
+                "target_type"
+            ],
+            "title": "Face",
+            "type": "object"
+        },
+        "Metadata": {
+            "additionalProperties": false,
+            "description": "Provenance metadata for a pill file.",
+            "properties": {
+                "generated_at": {},
+                "sha256": {},
+                "source_path": {}
+            },
+            "title": "Metadata",
+            "type": "object"
+        },
+        "Person": {
+            "additionalProperties": false,
+            "description": "",
+            "properties": {
+                "@type": {},
+                "name": {}
+            },
+            "required": [
+                "name"
+            ],
+            "title": "Person",
+            "type": "object"
+        },
+        "Pill": {
+            "additionalProperties": false,
+            "description": "A canonical identity capsule with a face and veins.",
+            "properties": {
+                "_metadata": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/Metadata"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Provenance about how the pill was generated."
+                },
+                "face": {
+                    "description": "The human-readable identity and locator for this pill."
+                },
+                "veins": {
+                    "$ref": "#/$defs/Veins",
+                    "description": "Structured metadata, claims, evidence, and relations."
+                }
+            },
+            "required": [
+                "face",
+                "veins"
+            ],
+            "title": "Pill",
+            "type": "object"
+        },
+        "StatusEnum": {
+            "description": "",
+            "enum": [
+                "proposed",
+                "canonical",
+                "retired",
+                "diverged"
+            ],
+            "title": "StatusEnum",
+            "type": "string"
+        },
+        "TargetTypeEnum": {
+            "description": "",
+            "enum": [
+                "claim",
+                "definition",
+                "axiom",
+                "paper",
+                "companion",
+                "evidence"
+            ],
+            "title": "TargetTypeEnum",
+            "type": "string"
+        },
+        "Veins": {
+            "additionalProperties": false,
+            "description": "Structured body of the pill.",
+            "properties": {
+                "@context": {
+                    "items": {},
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "aiContributionDeclared": {},
+                "audienceLevel": {},
+                "author": {
+                    "items": {
+                        "$ref": "#/$defs/Person"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "axiomRoot": {},
+                "challengeStatus": {},
+                "claimClass": {},
+                "dateCreated": {},
+                "dateModified": {},
+                "edges": {
+                    "items": {
+                        "$ref": "#/$defs/Edge"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "evidenceType": {},
+                "falsificationCondition": {},
+                "glyphs": {
+                    "items": {},
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "kernelChecked": {},
+                "keywords": {
+                    "items": {},
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "mathFormNormal": {},
+                "stage": {},
+                "tags": {
+                    "items": {},
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "verificationStatus": {},
+                "version": {}
+            },
+            "title": "Veins",
+            "type": "object"
+        }
+    },
+    "$id": "https://faiththruphysics.com/schemas/pill",
+    "$schema": "https://json-schema.org/draft/2019-09/schema",
+    "additionalProperties": true,
+    "metamodel_version": "1.11.0",
+    "title": "faith-through-physics-pill",
+    "type": "object",
+    "version": "0.1.0"
+}

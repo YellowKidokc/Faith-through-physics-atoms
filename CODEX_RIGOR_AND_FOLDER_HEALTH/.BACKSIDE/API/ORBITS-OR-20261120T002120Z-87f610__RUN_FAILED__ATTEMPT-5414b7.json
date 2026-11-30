@@ -1,0 +1,8 @@
+{
+  "status": "FAILED_OR_INCOMPLETE",
+  "error": "Incomplete output at COMPARISON;no result promoted",
+  "successful_calls": 4,
+  "run_id": "ORBITS-OR-20261120T002120Z-87f610",
+  "no_automatic_retry": true,
+  "estimated_reserved_total_usd": 0.05313428
+}

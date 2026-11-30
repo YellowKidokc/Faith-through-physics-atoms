@@ -1,0 +1,1576 @@
+{
+  "$defs": {
+    "Block": {
+      "properties": {
+        "class": {
+          "const": "block",
+          "title": "Class",
+          "type": "string"
+        },
+        "id": {
+          "description": "Canonical URI for the node",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "aliases": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "layer": {
+          "enum": [
+            "physics",
+            "information",
+            "consciousness",
+            "theology"
+          ],
+          "title": "Layer",
+          "type": "string"
+        },
+        "grade": {
+          "enum": [
+            "C0",
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6"
+          ],
+          "title": "Grade",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "unread",
+            "read",
+            "canonized",
+            "disputed",
+            "blocked",
+            "retired",
+            "source_material"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "created": {
+          "format": "date",
+          "title": "Created",
+          "type": "string"
+        },
+        "last_updated": {
+          "format": "date",
+          "title": "Last Updated",
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "corpus_refs": {
+          "description": "Optional corpus entity references; never authoritative.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Corpus Refs",
+          "type": "array"
+        },
+        "overclaim": {
+          "description": "Exact phrasing that is FORBIDDEN.",
+          "title": "Overclaim",
+          "type": "string"
+        }
+      },
+      "required": [
+        "class",
+        "id",
+        "title",
+        "layer",
+        "grade",
+        "status",
+        "created",
+        "last_updated",
+        "overclaim"
+      ],
+      "title": "Block",
+      "type": "object"
+    },
+    "Claim": {
+      "properties": {
+        "class": {
+          "const": "claim",
+          "title": "Class",
+          "type": "string"
+        },
+        "id": {
+          "description": "Canonical URI for the node",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "aliases": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "layer": {
+          "enum": [
+            "physics",
+            "information",
+            "consciousness",
+            "theology"
+          ],
+          "title": "Layer",
+          "type": "string"
+        },
+        "grade": {
+          "enum": [
+            "C0",
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6"
+          ],
+          "title": "Grade",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "unread",
+            "read",
+            "canonized",
+            "disputed",
+            "blocked",
+            "retired",
+            "source_material"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "created": {
+          "format": "date",
+          "title": "Created",
+          "type": "string"
+        },
+        "last_updated": {
+          "format": "date",
+          "title": "Last Updated",
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "corpus_refs": {
+          "description": "Optional corpus entity references; never authoritative.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Corpus Refs",
+          "type": "array"
+        },
+        "statement": {
+          "description": "One sentence, atomic claim statement.",
+          "title": "Statement",
+          "type": "string"
+        }
+      },
+      "required": [
+        "class",
+        "id",
+        "title",
+        "layer",
+        "grade",
+        "status",
+        "created",
+        "last_updated",
+        "statement"
+      ],
+      "title": "Claim",
+      "type": "object"
+    },
+    "Crossing": {
+      "properties": {
+        "class": {
+          "const": "crossing",
+          "title": "Class",
+          "type": "string"
+        },
+        "id": {
+          "description": "Canonical URI for the node",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "aliases": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "layer": {
+          "enum": [
+            "physics",
+            "information",
+            "consciousness",
+            "theology"
+          ],
+          "title": "Layer",
+          "type": "string"
+        },
+        "grade": {
+          "enum": [
+            "C0",
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6"
+          ],
+          "title": "Grade",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "unread",
+            "read",
+            "canonized",
+            "disputed",
+            "blocked",
+            "retired",
+            "source_material"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "created": {
+          "format": "date",
+          "title": "Created",
+          "type": "string"
+        },
+        "last_updated": {
+          "format": "date",
+          "title": "Last Updated",
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "corpus_refs": {
+          "description": "Optional corpus entity references; never authoritative.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Corpus Refs",
+          "type": "array"
+        },
+        "boundary": {
+          "description": "The two layers/territories the crossing bridges.",
+          "title": "Boundary",
+          "type": "string"
+        }
+      },
+      "required": [
+        "class",
+        "id",
+        "title",
+        "layer",
+        "grade",
+        "status",
+        "created",
+        "last_updated",
+        "boundary"
+      ],
+      "title": "Crossing",
+      "type": "object"
+    },
+    "Domain": {
+      "properties": {
+        "class": {
+          "const": "domain",
+          "title": "Class",
+          "type": "string"
+        },
+        "id": {
+          "description": "Canonical URI for the node",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "aliases": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "layer": {
+          "enum": [
+            "physics",
+            "information",
+            "consciousness",
+            "theology"
+          ],
+          "title": "Layer",
+          "type": "string"
+        },
+        "grade": {
+          "enum": [
+            "C0",
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6"
+          ],
+          "title": "Grade",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "unread",
+            "read",
+            "canonized",
+            "disputed",
+            "blocked",
+            "retired",
+            "source_material"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "created": {
+          "format": "date",
+          "title": "Created",
+          "type": "string"
+        },
+        "last_updated": {
+          "format": "date",
+          "title": "Last Updated",
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "corpus_refs": {
+          "description": "Optional corpus entity references; never authoritative.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Corpus Refs",
+          "type": "array"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        }
+      },
+      "required": [
+        "class",
+        "id",
+        "title",
+        "layer",
+        "grade",
+        "status",
+        "created",
+        "last_updated"
+      ],
+      "title": "Domain",
+      "type": "object"
+    },
+    "Edge": {
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "edge_type": {
+          "enum": [
+            "derives",
+            "supports",
+            "challenges",
+            "assumes",
+            "weaves_to",
+            "crosses",
+            "grades",
+            "contradicts",
+            "quotes",
+            "formalizes",
+            "analogous_to",
+            "paper_has_claim",
+            "paper_in_series",
+            "paper_in_domain",
+            "claim_in_domain",
+            "series_contains",
+            "domain_contains",
+            "framework_governs",
+            "topic_tagged",
+            "source_for"
+          ],
+          "title": "Edge Type",
+          "type": "string"
+        },
+        "from_node": {
+          "title": "From Node",
+          "type": "string"
+        },
+        "to_node": {
+          "title": "To Node",
+          "type": "string"
+        },
+        "contract_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Contract Ref"
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Required for analogies; tentative by definition.",
+          "title": "Confidence"
+        },
+        "open": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "True if the contradicts edge represents an open adversarial thread.",
+          "title": "Open"
+        }
+      },
+      "required": [
+        "id",
+        "edge_type",
+        "from_node",
+        "to_node"
+      ],
+      "title": "Edge",
+      "type": "object"
+    },
+    "Framework": {
+      "properties": {
+        "class": {
+          "const": "framework",
+          "title": "Class",
+          "type": "string"
+        },
+        "id": {
+          "description": "Canonical URI for the node",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "aliases": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "layer": {
+          "enum": [
+            "physics",
+            "information",
+            "consciousness",
+            "theology"
+          ],
+          "title": "Layer",
+          "type": "string"
+        },
+        "grade": {
+          "enum": [
+            "C0",
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6"
+          ],
+          "title": "Grade",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "unread",
+            "read",
+            "canonized",
+            "disputed",
+            "blocked",
+            "retired",
+            "source_material"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "created": {
+          "format": "date",
+          "title": "Created",
+          "type": "string"
+        },
+        "last_updated": {
+          "format": "date",
+          "title": "Last Updated",
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "corpus_refs": {
+          "description": "Optional corpus entity references; never authoritative.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Corpus Refs",
+          "type": "array"
+        },
+        "version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Version"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        }
+      },
+      "required": [
+        "class",
+        "id",
+        "title",
+        "layer",
+        "grade",
+        "status",
+        "created",
+        "last_updated"
+      ],
+      "title": "Framework",
+      "type": "object"
+    },
+    "Paper": {
+      "properties": {
+        "class": {
+          "const": "paper",
+          "title": "Class",
+          "type": "string"
+        },
+        "id": {
+          "description": "Canonical URI for the node",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "aliases": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "layer": {
+          "enum": [
+            "physics",
+            "information",
+            "consciousness",
+            "theology"
+          ],
+          "title": "Layer",
+          "type": "string"
+        },
+        "grade": {
+          "enum": [
+            "C0",
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6"
+          ],
+          "title": "Grade",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "unread",
+            "read",
+            "canonized",
+            "disputed",
+            "blocked",
+            "retired",
+            "source_material"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "created": {
+          "format": "date",
+          "title": "Created",
+          "type": "string"
+        },
+        "last_updated": {
+          "format": "date",
+          "title": "Last Updated",
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "corpus_refs": {
+          "description": "Optional corpus entity references; never authoritative.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Corpus Refs",
+          "type": "array"
+        },
+        "abstract": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Abstract"
+        },
+        "publication_date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Publication Date"
+        },
+        "doi": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Doi"
+        },
+        "authors": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Authors",
+          "type": "array"
+        }
+      },
+      "required": [
+        "class",
+        "id",
+        "title",
+        "layer",
+        "grade",
+        "status",
+        "created",
+        "last_updated"
+      ],
+      "title": "Paper",
+      "type": "object"
+    },
+    "Receipt": {
+      "properties": {
+        "class": {
+          "const": "receipt",
+          "title": "Class",
+          "type": "string"
+        },
+        "id": {
+          "description": "Canonical URI for the node",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "aliases": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "layer": {
+          "enum": [
+            "physics",
+            "information",
+            "consciousness",
+            "theology"
+          ],
+          "title": "Layer",
+          "type": "string"
+        },
+        "grade": {
+          "enum": [
+            "C0",
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6"
+          ],
+          "title": "Grade",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "unread",
+            "read",
+            "canonized",
+            "disputed",
+            "blocked",
+            "retired",
+            "source_material"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "created": {
+          "format": "date",
+          "title": "Created",
+          "type": "string"
+        },
+        "last_updated": {
+          "format": "date",
+          "title": "Last Updated",
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "corpus_refs": {
+          "description": "Optional corpus entity references; never authoritative.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Corpus Refs",
+          "type": "array"
+        },
+        "date_acquired": {
+          "format": "date",
+          "title": "Date Acquired",
+          "type": "string"
+        },
+        "location": {
+          "title": "Location",
+          "type": "string"
+        },
+        "hash": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hash"
+        }
+      },
+      "required": [
+        "class",
+        "id",
+        "title",
+        "layer",
+        "grade",
+        "status",
+        "created",
+        "last_updated",
+        "date_acquired",
+        "location"
+      ],
+      "title": "Receipt",
+      "type": "object"
+    },
+    "Series": {
+      "properties": {
+        "class": {
+          "const": "series",
+          "title": "Class",
+          "type": "string"
+        },
+        "id": {
+          "description": "Canonical URI for the node",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "aliases": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "layer": {
+          "enum": [
+            "physics",
+            "information",
+            "consciousness",
+            "theology"
+          ],
+          "title": "Layer",
+          "type": "string"
+        },
+        "grade": {
+          "enum": [
+            "C0",
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6"
+          ],
+          "title": "Grade",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "unread",
+            "read",
+            "canonized",
+            "disputed",
+            "blocked",
+            "retired",
+            "source_material"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "created": {
+          "format": "date",
+          "title": "Created",
+          "type": "string"
+        },
+        "last_updated": {
+          "format": "date",
+          "title": "Last Updated",
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "corpus_refs": {
+          "description": "Optional corpus entity references; never authoritative.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Corpus Refs",
+          "type": "array"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "scope": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Scope"
+        }
+      },
+      "required": [
+        "class",
+        "id",
+        "title",
+        "layer",
+        "grade",
+        "status",
+        "created",
+        "last_updated"
+      ],
+      "title": "Series",
+      "type": "object"
+    },
+    "SourceDocument": {
+      "properties": {
+        "class": {
+          "const": "source_document",
+          "title": "Class",
+          "type": "string"
+        },
+        "id": {
+          "description": "Canonical URI for the node",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "aliases": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "layer": {
+          "enum": [
+            "physics",
+            "information",
+            "consciousness",
+            "theology"
+          ],
+          "title": "Layer",
+          "type": "string"
+        },
+        "grade": {
+          "enum": [
+            "C0",
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6"
+          ],
+          "title": "Grade",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "unread",
+            "read",
+            "canonized",
+            "disputed",
+            "blocked",
+            "retired",
+            "source_material"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "created": {
+          "format": "date",
+          "title": "Created",
+          "type": "string"
+        },
+        "last_updated": {
+          "format": "date",
+          "title": "Last Updated",
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "corpus_refs": {
+          "description": "Optional corpus entity references; never authoritative.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Corpus Refs",
+          "type": "array"
+        },
+        "document_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Document Type"
+        },
+        "date_acquired": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Date Acquired"
+        },
+        "location": {
+          "title": "Location",
+          "type": "string"
+        },
+        "hash": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hash"
+        }
+      },
+      "required": [
+        "class",
+        "id",
+        "title",
+        "layer",
+        "grade",
+        "status",
+        "created",
+        "last_updated",
+        "location"
+      ],
+      "title": "SourceDocument",
+      "type": "object"
+    },
+    "Testimony": {
+      "properties": {
+        "class": {
+          "const": "testimony",
+          "title": "Class",
+          "type": "string"
+        },
+        "id": {
+          "description": "Canonical URI for the node",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "aliases": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "layer": {
+          "enum": [
+            "physics",
+            "information",
+            "consciousness",
+            "theology"
+          ],
+          "title": "Layer",
+          "type": "string"
+        },
+        "grade": {
+          "enum": [
+            "C0",
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6"
+          ],
+          "title": "Grade",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "unread",
+            "read",
+            "canonized",
+            "disputed",
+            "blocked",
+            "retired",
+            "source_material"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "created": {
+          "format": "date",
+          "title": "Created",
+          "type": "string"
+        },
+        "last_updated": {
+          "format": "date",
+          "title": "Last Updated",
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "corpus_refs": {
+          "description": "Optional corpus entity references; never authoritative.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Corpus Refs",
+          "type": "array"
+        },
+        "witness": {
+          "title": "Witness",
+          "type": "string"
+        },
+        "attested_date": {
+          "format": "date",
+          "title": "Attested Date",
+          "type": "string"
+        }
+      },
+      "required": [
+        "class",
+        "id",
+        "title",
+        "layer",
+        "grade",
+        "status",
+        "created",
+        "last_updated",
+        "witness",
+        "attested_date"
+      ],
+      "title": "Testimony",
+      "type": "object"
+    },
+    "Topic": {
+      "properties": {
+        "class": {
+          "const": "topic",
+          "title": "Class",
+          "type": "string"
+        },
+        "id": {
+          "description": "Canonical URI for the node",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "aliases": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "layer": {
+          "enum": [
+            "physics",
+            "information",
+            "consciousness",
+            "theology"
+          ],
+          "title": "Layer",
+          "type": "string"
+        },
+        "grade": {
+          "enum": [
+            "C0",
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6"
+          ],
+          "title": "Grade",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "unread",
+            "read",
+            "canonized",
+            "disputed",
+            "blocked",
+            "retired",
+            "source_material"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "created": {
+          "format": "date",
+          "title": "Created",
+          "type": "string"
+        },
+        "last_updated": {
+          "format": "date",
+          "title": "Last Updated",
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "corpus_refs": {
+          "description": "Optional corpus entity references; never authoritative.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Corpus Refs",
+          "type": "array"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        }
+      },
+      "required": [
+        "class",
+        "id",
+        "title",
+        "layer",
+        "grade",
+        "status",
+        "created",
+        "last_updated"
+      ],
+      "title": "Topic",
+      "type": "object"
+    },
+    "Work": {
+      "properties": {
+        "class": {
+          "const": "work",
+          "title": "Class",
+          "type": "string"
+        },
+        "id": {
+          "description": "Canonical URI for the node",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "aliases": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "layer": {
+          "enum": [
+            "physics",
+            "information",
+            "consciousness",
+            "theology"
+          ],
+          "title": "Layer",
+          "type": "string"
+        },
+        "grade": {
+          "enum": [
+            "C0",
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6"
+          ],
+          "title": "Grade",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "unread",
+            "read",
+            "canonized",
+            "disputed",
+            "blocked",
+            "retired",
+            "source_material"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "created": {
+          "format": "date",
+          "title": "Created",
+          "type": "string"
+        },
+        "last_updated": {
+          "format": "date",
+          "title": "Last Updated",
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "corpus_refs": {
+          "description": "Optional corpus entity references; never authoritative.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Corpus Refs",
+          "type": "array"
+        },
+        "weave_slot": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Weave Slot"
+        },
+        "series": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Series"
+        }
+      },
+      "required": [
+        "class",
+        "id",
+        "title",
+        "layer",
+        "grade",
+        "status",
+        "created",
+        "last_updated"
+      ],
+      "title": "Work",
+      "type": "object"
+    }
+  },
+  "description": "Top-level pill format expected in markdown frontmatter.",
+  "properties": {
+    "canon": {
+      "discriminator": {
+        "mapping": {
+          "block": "#/$defs/Block",
+          "claim": "#/$defs/Claim",
+          "crossing": "#/$defs/Crossing",
+          "domain": "#/$defs/Domain",
+          "framework": "#/$defs/Framework",
+          "paper": "#/$defs/Paper",
+          "receipt": "#/$defs/Receipt",
+          "series": "#/$defs/Series",
+          "source_document": "#/$defs/SourceDocument",
+          "testimony": "#/$defs/Testimony",
+          "topic": "#/$defs/Topic",
+          "work": "#/$defs/Work"
+        },
+        "propertyName": "class"
+      },
+      "oneOf": [
+        {
+          "$ref": "#/$defs/Work"
+        },
+        {
+          "$ref": "#/$defs/Claim"
+        },
+        {
+          "$ref": "#/$defs/Receipt"
+        },
+        {
+          "$ref": "#/$defs/Testimony"
+        },
+        {
+          "$ref": "#/$defs/Crossing"
+        },
+        {
+          "$ref": "#/$defs/Block"
+        },
+        {
+          "$ref": "#/$defs/Paper"
+        },
+        {
+          "$ref": "#/$defs/SourceDocument"
+        },
+        {
+          "$ref": "#/$defs/Series"
+        },
+        {
+          "$ref": "#/$defs/Domain"
+        },
+        {
+          "$ref": "#/$defs/Topic"
+        },
+        {
+          "$ref": "#/$defs/Framework"
+        }
+      ],
+      "title": "Canon"
+    },
+    "edges": {
+      "items": {
+        "$ref": "#/$defs/Edge"
+      },
+      "title": "Edges",
+      "type": "array"
+    }
+  },
+  "required": [
+    "canon"
+  ],
+  "title": "YellowPill",
+  "type": "object",
+  "$id": "https://faiththruphysics.com/schemas/theophysics/pilot"
+}

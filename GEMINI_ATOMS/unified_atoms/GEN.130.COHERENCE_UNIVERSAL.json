@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.130.COHERENCE_UNIVERSAL",
+  "node_id": "U1",
+  "legacy_id": "tp:claim-evidence/a87a590ba1337416803c",
+  "title": "Coherence Universal",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Asserts 'Coherence is the fundamental organizing principle of reality,' then surrounds that assertion with several distinct mathematical objects that share the word 'coherence': von Neumann entropy-negated C=-S, off-diagonal l1 coherence, IIT Phi, a variational extremization principle, a coherence 'beta function' under RG, and a category-theoretic 'Coh'. The node does not reconcile these into one operation; the physical extremization claim and the 'grace input' term are asserted, not derived.",
+  "story_rendering": "Coherence is the fundamental organizing principle of reality.",
+  "formal_statement": "Definition/assertion of 'Coherence' as fundamental organizing principle, with a mixed kit of standard quantum-information measures attached, plus an asserted variational extremization principle gated on a theological premise (BC6).",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "LEAN4_VERIFIED",
+    "lean_reference": "Theophysics_Coherence.lean",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "U1 may assert that 'coherence is the fundamental organizing principle of reality' inside this framework, but it does not derive that claim from quantum information, does not unify its own competing definitions of coherence, and its extremization 'theorem' depends on a theological premise (BC6) that is not a physics operation.",
+  "kill_condition": "Show reality organized by a principle other than coherence. Demonstrate fundamental disorder that isn't deficiency.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The entropy and CPTP operations are textbook valid, but they are applied to standard quantum information objects, whereas the node's physics claim ('reality extremizes coherence,' 'grace input 𝒢') lacks a specified state space, observable, scale, and testable prediction. One step is explicitly gated on a theological premise (BC6), so the physical extremization claim is a formal analogy with a smuggled premise, not a native physical law.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Several genuine mathematical objects (von Neumann entropy, l1 coherence, CPTP monotonicity, IIT Φ, category-theoretic purification) are assembled in one node without reconciling incompatible sign/basis conventions. The formal verification route (Z3/Lean under ALGEBRAIC_OR_FINITE_MODEL) tests internal satisfiability of displayed conditionals, not physical instantiation. Hence formal_analogue, not native.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The load-bearing linguistic operation is a polysemy-conflation: one word carries at least four distinct technical senses. This is a real lexical structure, but the invariant (the word 'coherence') is preserved while meaning shifts, which is the opposite of a controlled mapping.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node uses IIT's Φ and asserts 'High Φ implies high coherence,' but the consciousness-phenomenology identity is imported from IIT (an external, contested premise) rather than derived here. That is an interpretive bridge, and the bridge premise is IIT's own identity thesis.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node makes no operation on affective states. 'Good' is mentioned only as a downstream consequence (S26) and 'grace input' is a theological term, not an emotional one. Inventing an affect operation here would violate the no-manufacture rule.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "One proof (CPTP monotonicity) is logically valid given the definition. The headline 'Theorem' is a non-sequitur: step 6 does not follow from steps 1–5, and step 5 injects a theological conditional that changes the subject from entropy-max to coherence-max. That is a formal analogue in the proof, but an invalid implication in the theorem.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "f9c2885dd547158b48bb8109b9a43ec7445985cf0e50876031ad0a7a19727b06",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-148-coherence-universal.pill.yaml",
+    "source_pill_sha256": "sha256:66c6f4b8c17edecf45738e97214102701a3599b0e8626e688c1c9f2428856475",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.305395+00:00"
+  }
+}

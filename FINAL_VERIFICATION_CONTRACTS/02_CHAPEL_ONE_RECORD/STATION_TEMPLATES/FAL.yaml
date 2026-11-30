@@ -1,0 +1,41 @@
+station_code: FAL
+name: Falsification and boundaries
+common_sense_question: What would defeat or narrow this exact claim?
+model_grade_ceiling: DRAFT
+plain_line: Not assessed yet.
+state: not_assessed
+records:
+- local_record_id: FAL-001
+  claim_refs: []
+  plain_line: Not assessed yet.
+  value: null
+  applicability: unknown
+  reason: null
+  epistemic_status: open-question
+  source_refs: []
+  missing_information:
+  - Source-specific analysis not performed.
+  technical_payload:
+    target_claim_refs: []
+    target_version: null
+    defeat_kind: null
+    boundary: null
+    predeclared_condition: null
+    condition_origin: null
+    protocol_ref: null
+    metric: null
+    threshold: null
+    controls: []
+    stopping_rule: null
+    detecting_station: null
+    hypothesis_refs: []
+    preregistration_ref: null
+    criterion_revision_refs: []
+    historical_attempt_refs: []
+    support_routes_affected: []
+    surviving_routes: []
+    proposed_narrower_claim: null
+    assessment_limits: []
+  proposed_flags: []
+missing_information:
+- This is a blank field-complete skeleton, not a completed run.

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.9.04.SUPERPOSITION_PRESERVED_UNTIL_FAITH",
+  "node_id": "P9.4",
+  "legacy_id": "tp:claim-evidence/f19e420d1b950cabec6a",
+  "title": "Superposition Preserved Until Faith",
+  "node_kind": "property",
+  "truth_predicate": "THEOLOGICAL",
+  "summary": "A framework-extended property claiming that a moral state vector in a two-outcome Hilbert space stays in coherent superposition under unitary moral evolution and under merely-available grace, and is collapsed only by a voluntary faith-measurement operator M_faith tied to BC8. Quantum-mechanical language is used structurally; the note itself concedes no neutral-domain derivation and treats physical and theological instantiation as bridges.",
+  "story_rendering": "Moral superposition preserved until voluntary collapse (faith decision).",
+  "formal_statement": "Preservation of a two-component moral superposition under unitary evolution, terminated by a voluntary faith-measurement operator",
+  "rigor_vector": {
+    "predicate_weight": "AXIOMATIC_THEOLOGICAL",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "P9.4 formally preserves a two-state moral superposition until a stipulated voluntary measurement; it does not establish a physical Hilbert space, an empirical collapse signal, or a deductive proof of libertarian free will.",
+  "kill_condition": "Show moral decision doesn't resemble quantum collapse. Demonstrate faith is not voluntary. Show moral state is already determined (no superposition).",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The equations are standard quantum formalism applied to a two-state space, but the note gives no physical state space, no measurable observable, no scale, no decoherence rates, and no reproducible experiment; it explicitly labels the moral application an 'analogy' and the Stern-Gerlach comparison a 'Physical Analogy' with a 'Key difference'. Hence valid mathematics, not established physics.",
+      "operations_count": 4
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The displayed algebra (normalization, unitarity, density matrix, spectral projectors, entropy) is internally standard and typable; the Z3/Lean route only checks consistency of the displayed forms. The category-theoretic and M_faith probability lines are weaker: M_faith's two stated probabilities do not visibly sum to 1 unless P_accept is defined consistently, and the 'coproduct' claim is asserted without a constructed category.",
+      "operations_count": 6
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The note performs an explicit term-by-term relabeling (measurement/collapse/coherence tied to faith/grace/χ-field) and even flags a disanalogy, which is more than mere word association. However, the 'invariant' it preserves is syntactic/semantic role, not a formal invariant; the claim that 'the measurement problem is solved by BC8' is a re-description rather than a linguistic discovery.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The note invokes consciousness (Φ>0), agent causation, and libertarian free will, but provides no consciousness measure, no operational criterion for Φ>0, and no phenomenology protocol beyond a qualitative 'experimental signature'. The step from 'superposition preserved' to 'libertarian free will' is definitional. The bridge requires the theological premise of an agent-created soul with voluntary coupling.",
+      "operations_count": 2
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "medium",
+      "why": "The note speaks of 'phenomenological collapse characteristics' during conversion and 'self-perception' discontinuity, but no emotion construct, valence, arousal, appraisal, or affect dynamic is defined or operated on. Conversion phenomenology is cited as an experimental signature of a formal collapse, not as an emotion model. Manufacturing an affect operation here would be unsupported.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The preservation arguments are valid conditional deductions from stated premises, and the note correctly limits Z3/Lean to consistency. The 'theorem' linking superposition to libertarian free will is logically the weak point: it derives equivalence from a definitional restatement rather than from independent premises, and the M_faith probability pair is presented as if it summed to one without showing it. Logic checks implication and consistency, not the truth of the moral-Hilbert-space premise.",
+      "operations_count": 3
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "efbfeb18ac492c9b424da3a24e3b16b8bf16735fbd2d923f63671619c8b169cb",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-079-superposition-preserved-until-faith.pill.yaml",
+    "source_pill_sha256": "sha256:40d95b272d6ca93c01822bc2573ddb249ca3ce4854f4e988c18d4c6d1c54cc39",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.281271+00:00"
+  }
+}

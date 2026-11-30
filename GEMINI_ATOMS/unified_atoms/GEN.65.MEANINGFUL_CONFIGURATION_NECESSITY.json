@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.65.MEANINGFUL_CONFIGURATION_NECESSITY",
+  "node_id": "LN3.1",
+  "legacy_id": "tp:claim-evidence/61903e3f03d79ccc17fb",
+  "title": "Meaningful Configuration Necessity",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A framework-axiom stating that not every configuration is meaningful; meaningfulness requires coherent structure, formalized as Meaningful(config) → Coherent(config). The page is explicitly FW_EXTENDED, admits no bridge, and carries no test route (NONE / NO_EXPLICIT_MATH).",
+  "story_rendering": "Without coherence measure, no distinction between meaningful and meaningless configurations.",
+  "formal_statement": "One-way logical entailment from meaningfulness to coherence, with consistency audited but no validity proof.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "NONE",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "LN3.1 asserts, on framework stipulation rather than derivation or empirical test, that only coherent configurations are meaningful — and does not by itself prove the claim, ground its predicates, or bridge to physics, information theory, or theology.",
+  "kill_condition": "Show meaningfulness can be defined without any coherence measure. Demonstrate a meaning-free universe that functions identically to ours.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No state space, allowed transformation, observable, constraint set, or scale is given. The node names 'configurations' without defining a physical state space, and the only test route is NONE. Claiming a physical operation would be manufactured.",
+      "operations_count": 0
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The displayed formula is a well-formed conditional, so a formal model exists — but 'Meaningful' and 'Coherent' are not defined as set-theoretic or logical predicates, and no theorem is proved. It is a template, not a developed mathematical result.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "There is a partial term-by-term correspondence between the plain-language sentence and the formal conditional (Meaningful↔'meaningful', Coherent↔'coherent structure'), but the invariant is only 'antecedent entails consequent'. No semantic, syntactic, or pragmatic machinery is developed.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No phenomenal, intentional, or access-consciousness operation is described. The word 'meaningful' is used about configurations, not about experience, and the node explicitly warns against smuggling unstated premises across thresholds.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affective state, valence, appraisal, or regulation process is described. Nothing in the node is scalarized, and no person is reduced to a quantity—there is simply no affective content to map.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The only genuine domain operation the node performs is logical: it asserts one-way entailment and is audited for consistency. That is a recognized logic operation; however, calling it 'logical_necessity' overstates what a bare conditional plus a consistency check delivers.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "171a862fadb94cd2b9f6bdc4663c59e6b77ed3f2e8bdb84ce34095386e68f1fa",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-026-meaningful-configuration-necessity.pill.yaml",
+    "source_pill_sha256": "sha256:82c4e051bd459067773256bf342c6a5e21fa2fb11abb47c84daeb729cb631efa",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.248464+00:00"
+  }
+}

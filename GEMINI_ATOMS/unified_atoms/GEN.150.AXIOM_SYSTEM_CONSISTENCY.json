@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.150.AXIOM_SYSTEM_CONSISTENCY",
+  "node_id": "META-1",
+  "legacy_id": "tp:claim-evidence/c562fbb715c62d942952",
+  "title": "Axiom System Consistency",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A meta-axiom asserting that the 188-node Theophysics axiom system is internally consistent (no φ with T ⊢ φ and T ⊢ ¬φ). The node frames consistency as model-existence (Con(T) ⇔ ∃M ⊨ T), proposes relative consistency via Con(ZFC) ⇒ Con(T), model construction (U = spacetime × consciousness × moral states; χ, O, G, Λ), category of interpretations (Interp ≠ ∅), Gentzen cut-elimination, DAG acyclicity of dependencies, and a scalar χ_logical metric. The displayed physics-flavored model is a structure sketch, not a physical theory; nothing in the node supplies empirically testable operators, and the node itself flags DATA_REQUIRED and that a theorem prover cannot establish the empirical premise.",
+  "story_rendering": "Axiom System Consistency: The 188-axiom Theophysics system is internally consistent - no axiom contradicts another, no derivation leads to both P and not-P, and the system admits at least one model.",
+  "formal_statement": "Assert and warrant that the 188-axiom Theophysics system T is logically consistent (no φ with T⊢φ and T⊢¬φ).",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "LEAN4_VERIFIED",
+    "lean_reference": "OldAxiomSubstrateRequirement.lean",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "META-1 is a meta-axiom asserting classical consistency of the 188-node system and outlining formal strategies (model-existence, relative consistency, cut-elimination, DAG acyclicity); it does not exhibit a formalized T, a verified model, or any empirical measurement, so its logical claim is genuine in kind but unestablished in fact.",
+  "kill_condition": "### DC-1: Derived Contradiction. ### DC-2: No Model. ### DC-3: Circular Dependency Collapse. ### DC-4: Domain Conflict.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node asserts a physics-flavored conservation equation and lists physical constraints (QM, second law, cosmology) but supplies no state space, no operator algebra for χ, no observable dictionary, no units, and no test protocol beyond 'DATA_REQUIRED'. The conservation law is asserted structurally, not derived from a Lagrangian or symmetry argument. Therefore physics is an interpretive bridge, not a native operation.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The displayed formulas (model-existence equivalence, non-derivability of contradiction, relative consistency, DAG acyclicity, cut-elimination) are legitimate formal statements on their own; but they are asserted of a theory T_Theophysics whose formal language, signature, and axioms are not exhibited. The 'model' M = (U, χ, O, G, Λ) is a suggestive tuple, not a defined structure in a specified signature, and the claimed Con(ZFC) ⇒ Con(T) is not proven at the node's level of detail. Hence formal analogue rather than native established mathematics.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node uses a term-by-term mapping (axioms→Γ, conclusions→Δ, cut-elimination→no ⊥-proof) with a named invariant (preservation of derivability under cut-elimination). But the intended 'language' here is formal proof language, not natural language semantics; the operation is a formal analogue of natural-language consistency talk. When the node speaks of 'no contradictions', it silently conflates syntactic derivability of ⊥ with the everyday-language sense of 'contradiction'. That terminological ambiguity is exactly what the language lens should flag.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Consciousness appears as one factor in the model universe U and via a threshold on a measure Φ. Φ is not defined as any known consciousness measure (no IIT Φ, no GWT, no report criterion); the operation is a structural placeholder, i.e., an interpretive bridge that depends on additional premises identifying Φ with a real consciousness quantity. The node itself says nothing that would allow a consciousness-science test.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node does not assert any affective, emotional, or valence operation; the only psychological-flavored ingredient is 'moral states' inside U, which the node never defines or operationalizes. Manufacturing an emotion operation would violate the boundary rule that no lens should be filled for appearance.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The node's central claim — consistency of a formal theory — is a recognized logical/metalogical operation. The consistency non-derivability statement, the model-existence equivalence, the well-foundedness argument, and the explosion reasoning are all standard logic. Logic is therefore the only lens with a native operation. Importantly, native here means 'the operation is a genuine logical operation', not 'the result is established' — actually checking T ⊢ ¬∃φ requires a formalized T, which the node does not give.",
+      "operations_count": 3
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "2f64847001e8f1c1570db357c4e37c2aa2ab4fca7042a78bdfd000707e9570ed",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-181-meta-1-axiom-system-consistency.pill.yaml",
+    "source_pill_sha256": "sha256:e0b70ef13aed3e4759dfad9ff8d9db59061a460e760ce8aa14cfe4175a18f774",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.320763+00:00"
+  }
+}

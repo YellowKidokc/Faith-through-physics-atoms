@@ -14,7 +14,7 @@ REPO = Path(__file__).resolve().parents[1]
 AXIOMS = REPO / "axioms" / "01_canonical"
 OUT = REPO / "_runtime" / "axiom_mindmap" / "axiom_mindmap.html"
 MODE_CLASSIFICATION = REPO / "_docs" / "AXIOMS_PART1_MODE_CLASSIFICATION.md"
-GLYPH_REL = "../../theophysics_glyphs/svg"
+GLYPH_REL = "../../mothership/theophysics_glyphs/svg"
 
 
 CLASS_COLORS = {

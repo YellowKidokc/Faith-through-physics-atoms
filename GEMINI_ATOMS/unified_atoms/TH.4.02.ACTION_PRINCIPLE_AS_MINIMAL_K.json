@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "TH.4.02.ACTION_PRINCIPLE_AS_MINIMAL_K",
+  "node_id": "T4.2",
+  "legacy_id": "tp:claim-evidence/d2fbd847b94a19203b53",
+  "title": "Action Principle As Minimal-K",
+  "node_kind": "theorem",
+  "truth_predicate": "DERIVED",
+  "summary": "Claims that the principle of least action (δS=0) is a special case of Kolmogorov compression (min K(trajectory)); framed as an Ontological-domain FW_EXTENDED theorem whose admitted root is God, with no empirical instantiation or formal proof supplied in the note.",
+  "story_rendering": "Action principle = minimal-K path selection.",
+  "formal_statement": "Assert an equivalence between stationary action and Kolmogorov-minimal description without an encoding map.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "T4.2 asserts, but does not prove, that stationary action coincides with minimal Kolmogorov description; no physical instantiation, encoding map, or empirical test is supplied.",
+  "kill_condition": "Show action extremization and K-minimization diverge for any system. Demonstrate a path that minimizes action but maximizes K.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "δS=0 is a genuine physical/mathematical operation, but the node provides no state space, no Lagrangian, no observable, no scale, and no test. The equivalence with min-K is asserted symbolically only.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "A genuine bridge could exist only with an explicit encoding map (path ↔ program) and a named invariant. Neither is present; the statement 'special case' is asserted.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The claim is verbal; 'compression' is used metaphorically for physical selection without any linguistic mechanism defined. No grammar, semantics, or translation operation is present.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node does not address experience, awareness, phenomenality, or first-person access. 'Order, intelligibility, and consistency ... in thought and observation' is a rhetorical aside, not an operation on consciousness.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affect, valence, arousal, or appraisal operation appears. Node contains no scalar that could be misread as emotional intensity - and none should be.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The biconditional can be checked for consistency, but consistency is not truth; and the '↔' is stronger than what is argued. Logic does not reach the physical or theological bridge.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "75f9006fea910b163b3b6844aa332bd7365de4449c75ffb9cfcd8249b74eccd6",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-033-action-principle-as-minimal-k.pill.yaml",
+    "source_pill_sha256": "sha256:23cf3af3683b0382a6c3c509c10ce4fe91d7569e575f055366a09159bbe71292",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.251267+00:00"
+  }
+}

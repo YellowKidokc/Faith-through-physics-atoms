@@ -1,0 +1,28 @@
+{
+  "schema_version": "science-concept-registry/1.0",
+  "status": "CANDIDATE_REGISTRY_NOT_CANON_ADMISSION",
+  "rule": "A name match is a retrieval lead, not endorsement, evidence, proof, or scientific-standing assessment. Review the exact source and distinguish standard theory from proposed modification.",
+  "standing_values": ["established", "active_research", "contested", "speculative", "discredited", "historical", "unreviewed"],
+  "concepts": [
+    {"id": "tp:science/general-relativity", "name": "General relativity", "kind": "theory", "patterns": ["general relativity", "Einstein's gravity", "Einstein gravity", "Einstein-Frame"], "scientific_standing": "unreviewed", "review_status": "needs_primary_sources"},
+    {"id": "tp:science/schrodinger-equation", "name": "Schrödinger equation", "kind": "equation", "patterns": ["Schrödinger equation", "Schrodinger equation", "Schrödinger's equation", "Schrodinger's equation"], "scientific_standing": "unreviewed", "review_status": "needs_primary_sources"},
+    {"id": "tp:science/schrodingers-cat", "name": "Schrödinger's cat", "kind": "thought_experiment", "patterns": ["Schrödinger's cat", "Schrodinger's cat"], "scientific_standing": "unreviewed", "review_status": "needs_primary_sources"},
+    {"id": "tp:science/modified-schrodinger-collapse", "name": "Modified Schrödinger equation with collapse", "kind": "proposed_model", "patterns": ["Modified Schrödinger", "Modified Schrodinger", "χ-dependent collapse", "chi-dependent collapse"], "scientific_standing": "unreviewed", "review_status": "framework_proposal_needs_test"},
+    {"id": "tp:science/newtonian-gravity", "name": "Newtonian gravity", "kind": "theory", "patterns": ["Newtonian gravity", "Newton's law of gravitation", "Newton's gravity"], "scientific_standing": "unreviewed", "review_status": "needs_primary_sources"},
+    {"id": "tp:science/special-relativity", "name": "Special relativity", "kind": "theory", "patterns": ["special relativity", "Lorentz invariance"], "scientific_standing": "unreviewed", "review_status": "needs_primary_sources"},
+    {"id": "tp:science/quantum-mechanics", "name": "Quantum mechanics", "kind": "theory", "patterns": ["quantum mechanics", "quantum theory"], "scientific_standing": "unreviewed", "review_status": "needs_primary_sources"},
+    {"id": "tp:science/noether-theorem", "name": "Noether's theorem", "kind": "theorem", "patterns": ["Noether's theorem", "Noether theorem"], "scientific_standing": "unreviewed", "review_status": "needs_primary_sources"},
+    {"id": "tp:science/thermodynamics", "name": "Thermodynamics", "kind": "theory_family", "patterns": ["thermodynamics", "second law of thermodynamics"], "scientific_standing": "unreviewed", "review_status": "needs_primary_sources"},
+    {"id": "tp:science/shannon-information", "name": "Shannon information theory", "kind": "theory", "patterns": ["Shannon information theory", "Shannon channel", "Shannon entropy"], "scientific_standing": "unreviewed", "review_status": "needs_primary_sources"},
+    {"id": "tp:science/godel-incompleteness", "name": "Gödel incompleteness theorems", "kind": "theorem_family", "patterns": ["Gödel incompleteness", "Godel incompleteness", "Gödel's incompleteness"], "scientific_standing": "unreviewed", "review_status": "needs_primary_sources"},
+    {"id": "tp:science/decoherence", "name": "Quantum decoherence", "kind": "mechanism", "patterns": ["quantum decoherence", "decoherence"], "scientific_standing": "unreviewed", "review_status": "needs_primary_sources"},
+    {"id": "tp:science/copenhagen-interpretation", "name": "Copenhagen interpretation", "kind": "interpretation", "patterns": ["Copenhagen interpretation"], "scientific_standing": "unreviewed", "review_status": "needs_primary_sources"},
+    {"id": "tp:science/many-worlds", "name": "Many worlds interpretation", "kind": "interpretation", "patterns": ["many-worlds interpretation", "many worlds interpretation", "Everett interpretation"], "scientific_standing": "unreviewed", "review_status": "needs_primary_sources"},
+    {"id": "tp:science/objective-collapse", "name": "Objective collapse models", "kind": "model_family", "patterns": ["objective collapse", "spontaneous collapse", "GRW collapse"], "scientific_standing": "unreviewed", "review_status": "needs_primary_sources"},
+    {"id": "tp:science/integrated-information-theory", "name": "Integrated information theory", "kind": "theory", "patterns": ["integrated information theory", "IIT consciousness"], "scientific_standing": "unreviewed", "review_status": "needs_primary_sources"},
+    {"id": "tp:science/orch-or", "name": "Orchestrated objective reduction", "kind": "hypothesis", "patterns": ["Orch OR", "Orch-OR", "orchestrated objective reduction"], "scientific_standing": "unreviewed", "review_status": "needs_primary_sources"},
+    {"id": "tp:science/global-consciousness-project", "name": "Global Consciousness Project", "kind": "research_program", "patterns": ["Global Consciousness Project", "GCP event"], "scientific_standing": "unreviewed", "review_status": "needs_primary_sources"},
+    {"id": "tp:science/holographic-principle", "name": "Holographic principle", "kind": "principle", "patterns": ["holographic principle"], "scientific_standing": "unreviewed", "review_status": "needs_primary_sources"},
+    {"id": "tp:science/rdm", "name": "RDM", "kind": "ambiguous_term", "patterns": ["RDM"], "scientific_standing": "unreviewed", "review_status": "acronym_expansion_required"}
+  ]
+}

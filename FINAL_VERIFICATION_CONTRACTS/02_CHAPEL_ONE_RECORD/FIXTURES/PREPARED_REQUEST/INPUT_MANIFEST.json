@@ -1,0 +1,15 @@
+{
+  "status": "PREPARED_NOT_SENT",
+  "source_id": "source-001",
+  "source_path": "D:\\GitHub\\Faith-through-physics-atoms\\FINAL_VERIFICATION_CONTRACTS\\02_CHAPEL_ONE_RECORD\\FIXTURES\\source.txt",
+  "source_sha256": "7e2eee389e395c12ce030c49623022dd2e42ec08bc2aa1f14f39c6072062306f",
+  "text_sha256": "7e2eee389e395c12ce030c49623022dd2e42ec08bc2aa1f14f39c6072062306f",
+  "source_characters": 52,
+  "provider_calls": 0,
+  "contract_hashes": {
+    "ONE_COMBINED_REVIEW_CALL.md": "eadb384c507986b218a72881da231162834616b8143b6bf253155c1fa80da5ed",
+    "MODEL_DRAFT.schema.json": "0b2e43abee5d78d73ee0e05e68af692637c93707a5fb19cfa3ca439494c1ad6a",
+    "FIELD_REGISTRY.json": "811ea72089c8552a0599f43e34baf5175295dff6218914c06025415cbc33747d",
+    "04_PROFILE_CATALOG.json": "3c74df6d5170794ad8ff2c64f3209e03b2de9b5cf668d324dfdc70142457a2eb"
+  }
+}

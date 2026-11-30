@@ -1,0 +1,29 @@
+schema_version: canon-catalog/1.0
+id: tp:paper/crown/part-00-hook
+paper_id: tp:paper/crown/part-00-hook
+type: paper_component
+status: SOURCE_PENDING
+title: Part 00 Hook
+sources:
+- role: claim_extraction
+  path: master-equation/07_paper/crown/part-00-hook/claims.md
+  sha256: sha256:5b8197c7097c7b0a7d8ececf7f184415c5c72747dd6dcacc023094cae496f58d
+- role: evidence_review
+  path: master-equation/07_paper/crown/part-00-hook/evidence.md
+  sha256: sha256:04cfaa16a27945648182f73eaf01881b665f24aceab48615ca782787b23d1534
+- role: objections
+  path: master-equation/07_paper/crown/part-00-hook/breaks.md
+  sha256: sha256:f962e7a5bc75f3136b3653851bc80904ad6c52654b08a287188ce8358c01fd2f
+claim_ids: []
+evidence_ids: []
+formal_source_ids: []
+definition_ids: []
+argument_ids: []
+operator_ids: []
+truth_node_ids: []
+proof_obligation_ids: []
+link_rule: A usedByPaper edge requires an exact source span and a reviewed classification; catalog availability alone is not use.
+catalog_ref: canon/pills/index.v1.yaml
+graph_ref: canon/pills/graph.v1.yaml
+available_classifications: canon/pills/classification.v1.yaml
+classification_note: Crown source chapter was absent when these extraction scaffolds were made. No substantive claim or evidence link is inferred from a placeholder.

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.2.01.LOGOS_FIELD_DEFINITION",
+  "node_id": "D2.1",
+  "legacy_id": "tp:claim-evidence/5be8a4495e5071135b25",
+  "title": "Logos Field Definition",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Defines χ as a real-valued Lorentz-scalar field on a manifold M, described as a 'self-grounding informational substrate', with an audited (but non-empirical) Master Equation integral, a Klein-Gordon-style EOM, a Lagrangian, ontological priority ordering, a category-theoretic 'initial object' claim, and an explicit John 1:1 interpretive mapping. Almost everything beyond χ: M→ℝ is a proposed bridge, not an established physical field.",
+  "story_rendering": "Logos Field χ(x,t) = self-grounding informational substrate.",
+  "formal_statement": "Naming/typing: define χ as a real Lorentz-scalar field on M ('self-grounding informational substrate') as the shared referent for all downstream χ-dependent equations",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D2.1 names the referent χ for the framework's downstream equations under an explicit 'God is the admitted root' premise; it does not establish that χ is a physical field, that it causally couples to consciousness, or that it is the Johannine Logos — those remain labeled bridges requiring additional premises.",
+  "kill_condition": "Show the chi-field is not necessary — another substrate works equally well. Show self-grounding is achievable without a field structure. Demonstrate χ leads to internal contradictions.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "χ is typed as a scalar field and given a real Lagrangian, but no state space over which it is measurable, no unit normalization, no empirical prediction, and no observational signature are specified. It shares the formal structure of scalar-field physics (Higgs/inflaton analogues are explicitly cited) but instantiates nothing testable. The Master Equation integral mixes symbols G, M, E, S, T, K, R, Q, F, C without definitions — a formal placeholder, not a physical law.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node presents several recognizable mathematical structures (scalar field on a manifold, Lagrangian, EOM, mode expansion, universal morphism) but each has either undefined collaborators (a, a†; G,M,E,...,C), a type inconsistency (integral over all t producing a function of t), a notation collision (χ vs Φ), or a categorical error (initial object vs limit). It is mathematically *styled* but not mathematically specified.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node's linguistic moves are real (etymology, semantic/syntactic distinction, Floridi citation) and the mapping can be made term-by-term. But the invariant is weak: it's a gloss, not a preserved structural feature. 'Logos = χ-field' is not a semantic equivalence — it's an identification asserted by premise (see interpretive_bridge rather than structural_correspondence for that specific mapping).",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node asserts that consciousness couples to χ ('χ coupled to consciousness (Φ > 0)') and grounds the observer effect 'A5.1–A6.2', but this is a bridge that requires at least: (a) a theory of consciousness that makes 'Φ' meaningful as a state, (b) an interaction term with a measurable coupling, and (c) an empirical signature distinguishing χ-coupled from χ-uncoupled observers. None are given. The 'Φ' symbol appears to be from IIT (integrated information) in the surrounding framework, but is used here as a field-mode symbol and as 'consciousness > 0' — not compatible uses.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no affect, valence, arousal, appraisal, or emotion-operator structure. Not every lens must be filled. The framework's stated claim that χ grounds 'coherence' is ontological, not emotional — and 'coherence' here is a logical/structural term.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node maintains honest logical framing (blast radius, kill condition, dependency chain, circularity warning 'Do not use downstream conclusions to prove upstream premises'). But no formal implication proof of the classification is given, and the trichotomy of failure is logically correct but shifts the burden to A2.2 (which is itself scaffold). Logic here audits consistency, not truth.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "272dfcb1b1cf1f264d218cc0d011d9eddc8de8172ade5e7c21344f4438312951",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-010-logos-field-definition.pill.yaml",
+    "source_pill_sha256": "sha256:6afd35e836e5339e089d91f71e1960bfa295b2da700bded61cef3ecb328319a2",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.211093+00:00"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.57.IT_FROM_BIT",
+  "node_id": "LN1.2",
+  "legacy_id": "tp:claim-evidence/c2027e67577371ba99f6",
+  "title": "It From Bit",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Wheeler-derived ontological priority claim that physical configurations ('It') supervene on informational states ('Bit'), presented via a surjective map B→P, measurement-as-bit-extraction, participatory history H:O×M→R, digital-physics op counts, MERA/HaPPY tensor networks, holographic bit counting, ER=EPR, and quantum Darwinism — all within a framework whose admitted root is God, with the node itself marked FW_EXTENDED / logical_necessity and screened NO_EXPLICIT_MATH with test route NONE.",
+  "story_rendering": "Physical reality supervenes on information (Wheeler's principle extended).",
+  "formal_statement": "Assert an ontological priority formula (Physics ← Information) over a set of equations drawn from quantum information and holography; the operation is bridge-stating, not derivation.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "LN1.2 states and organizes Wheeler-style information priority and its supporting physics models; it does not prove the surjection, does not admit any bridge, screens as NO_EXPLICIT_MATH with test route NONE, and constructs no native physics, consciousness, or emotion operation on its own.",
+  "kill_condition": "Find a physical phenomenon that cannot be described informationally. Show supervenience runs the other direction (information supervenes on matter).",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The listed structures are genuine physics/math (Born rule, Bekenstein–Hawking, Margolus–Levitin, MERA), but the load-bearing claim 'Physics ← Information (ontological priority)' is not a physical law with a state space, observable, and test; the note itself screens it NO_EXPLICIT_MATH with route NONE and lists native domains as 'Physics, Mathematics, Theology, Information Theory' with admitted bridges: None. So physics content is real but the node's operation is an interpretive bridge over it.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Each equation is a valid formal object in its own right (surjection, tensor contraction, projective probability), but the note's screening classifies this as NO_EXPLICIT_MATH, and nowhere do the pieces compose into a single theorem: there is no proof that the surjective f exists, no typing discipline that makes H well-defined, and no identification of B with a specific Hilbert/lattice space. The math is a model, not a derivation, so 'formal_analogue' rather than 'native_operation'.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The dyad is defined by stipulation, not by an operation within a linguistic domain (no grammar, semantics, or translation operation is performed). It is an interpretive bridge between physics vocabulary and an ontological formula.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Wheeler's 'participatory universe' is a physics framework in which any apparatus counts as observer; the note's leap to 'conscious observation' and χ-field collapse imports a specific consciousness premise (A5.1, A5.2) not derived here. The bridge premise is the χ-field and the consciousness-collapse identification.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no affective, motivational, or valence operation. Using information content as an affective analogue would reduce persons to scalars (rule 9), and the note itself does not make such a claim.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The note has a clean conditional ('No It without Bit' if the surjection exists) that Z3/Lean can check for consistency under premises; but logic cannot license the premise itself. The note's own audit note says it 'does not certify unstated physical or theological bridges.' Hence formal_analogue, not native proof.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "27f300df77e54e4e7a76054c999dc9868186405fbbff1f27f98faaa63206c2af",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-007-it-from-bit.pill.yaml",
+    "source_pill_sha256": "sha256:30d24e397e35831ccb624005dc8299e4aa22b94c765f63d98e4e22ca8ceb69af",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.242790+00:00"
+  }
+}

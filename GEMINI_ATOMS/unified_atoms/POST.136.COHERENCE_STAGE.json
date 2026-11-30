@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.136.COHERENCE_STAGE",
+  "node_id": "P3_stage",
+  "legacy_id": "tp:legacy/P3_stage",
+  "title": "Coherence Stage",
+  "node_kind": "other",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A forward-extended (FW_EXTENDED) 'stage' node asserting that meaningful information must exhibit coherence to be distinguishable from noise, expressed only as a formal notation 'Information(meaningful) → Coherent(Information)' nested under the admitted root 'God'. It supplies boundaries and dependency placement (upstream A2.2, D3.1; downstream sequence continuation) rather than a native operation in any of the six lenses; no admitted bridge, no empirical content, no measurable observable.",
+  "story_rendering": "A forward-extended (FW_EXTENDED) 'stage' node asserting that meaningful information must exhibit coherence to be distinguishable from noise, expressed only as a formal notation 'Information(meaningful) → Coherent(Information)' nested under the admitted root 'God'. It supplies boundaries and dependency placement (upstream A2.2, D3.1; downstream sequence continuation) rather than a native operation in any of the six lenses; no admitted bridge, no empirical content, no measurable observable.",
+  "formal_statement": "Assertion of a coherence condition on meaningful information, expressed as an uninterpreted conditional, under an admitted God-root, with no admitted bridge.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "LEAN4_VERIFIED",
+    "lean_reference": "Theophysics_Coherence.lean",
+    "bridge_grade": "NONE",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "P3_stage defines a boundary and dependency placement for 'Coherence Stage' as a formal-notation bridge under God as admitted root; it does not establish physics, consciousness, emotion, or a mathematical operation, and grants no canon admission.",
+  "kill_condition": "Demonstrate counterexample to Coherence Stage or falsify primitive boundary.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node supplies no state space, no allowed transformation, no observable, no scale, and no candidate test; 'coherent' is undefined here as a physical quantity. A named 'native domain' claim in Bridges does not create an operation. Physics operations require state space, transformation, observable, constraints, scale, and possible test — all absent.",
+      "operations_count": 0
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The expression is syntactically a conditional over undefined predicates, not a defined operation. Nothing is stated about the domain, the typing of Information, or what Coherent is. This is a formal analogue/schema, not a worked mathematical operation.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node's only content is a natural-language sentence plus title. The operation is a definitional gesture in English, not a linguistic operation with defined semantics. Bridge premise: an ordinary-language reading of 'meaningful' is assumed to carry over into the formal notation.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No subject, no experience, no access, no reportability, no unity of consciousness, no qualia are specified. Nothing in the node is a consciousness operation; only 'God as admitted root' and a coherence predicate. To map would reduce personhood or experience to an uninterpreted conditional.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affect, valence, arousal, appraisal, regulation, or interpersonal dynamic is present. The node names no feeling, no emotion, and no evaluative process. Manufacturing a scalar affect mapping from this conditional would violate rule 9.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The bare structure is a conditional and thus a logic-shaped schema. But the 'must' in the English sentence is a necessity-modal claim that the formal expression does not capture, and premises are undefined, so the logic yields no independent warrant. Consistency of a conditional is not evidence of its premises.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "3702c1716a494c0e02d264fed6d1e53d90e8f0e571d4b05be41a916f867ecdd3",
+    "source_pill_path": "mothership/pills",
+    "source_pill_sha256": "UNKNOWN",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.309962+00:00"
+  }
+}

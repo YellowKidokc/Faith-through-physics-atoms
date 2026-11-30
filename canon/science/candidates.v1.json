@@ -1,0 +1,1639 @@
+{
+  "schema_version": "science-candidate-scan/1.0",
+  "registry_path": "canon/science/registry.v1.json",
+  "registry_sha256": "sha256:1a0a102ce4bd4ef7cd9a971029d784b987dcb6d1ded315d314d396b76ac32bd8",
+  "scanned_sources": 390,
+  "scanned_jsonld_atoms": 269,
+  "rule": "Mentions and source labels are retrieval leads only. They do not establish agreement, scientific standing, evidential support, or a valid bridge.",
+  "sightings": [
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "axioms/01_canonical/AX-016-order-requirement.jsonld",
+      "source_sha256": "sha256:7cb5eb8ec5d292a49d9feb934a0abd2aa4d6270e25d3c9bdb2bb9d46ee7a3584",
+      "atom_id": "tp:axioms/01/AX-016",
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 99,
+          "offset": 3355,
+          "excerpt": "oherence measure (AX-017), all Laws, and the moral framework (coherence = good, decoherence = evil).\",     \"intendedStatus\": \"active\",     \"importStatusReason\": \"Status lo",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "axioms/01_canonical/AX-045-superposition.jsonld",
+      "source_sha256": "sha256:5d3c528e4b640366dc2194638b1ce74faead63857fc3289357a9e9aaa86f07b0",
+      "atom_id": "tp:axioms/01/AX-045",
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 86,
+          "offset": 2830,
+          "excerpt": "ollapse)\",     \"fourModeRelevance\": \"M2 (Entropic — superposition fragile under decoherence)\",     \"worldviewsEliminated\": \"Hard Determinism\",     \"propagationTest\": \"YES ",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "axioms/01_canonical/AX-046-collapse.jsonld",
+      "source_sha256": "sha256:7ef51ac7590397b5bd69d64dda25d90764dcbd185597518bd2566eb93444046b",
+      "atom_id": "tp:axioms/01/AX-046",
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 61,
+          "offset": 1693,
+          "excerpt": "Condition\": \"Show collapse doesn't occur (MWI — all branches real). Demonstrate decoherence fully explains apparent collapse without actual state reduction. Show objective",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/objective-collapse",
+      "source_path": "axioms/01_canonical/AX-046-collapse.jsonld",
+      "source_sha256": "sha256:7ef51ac7590397b5bd69d64dda25d90764dcbd185597518bd2566eb93444046b",
+      "atom_id": "tp:axioms/01/AX-046",
+      "mentions": [
+        {
+          "term": "objective collapse",
+          "line": 61,
+          "offset": 1775,
+          "excerpt": "coherence fully explains apparent collapse without actual state reduction. Show objective collapse occurs without observers.\",   \"sourceReference\": \"C:\\\\theophysics\\\\_CANONICAL_S",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/thermodynamics",
+      "source_path": "axioms/01_canonical/AX-047-irreversibility.jsonld",
+      "source_sha256": "sha256:e4ea6acb35aa5fecd166963da5ef8f246277c2dfa55284f9060443106bc7015e",
+      "atom_id": "tp:axioms/01/AX-047",
+      "mentions": [
+        {
+          "term": "thermodynamics",
+          "line": 71,
+          "offset": 2173,
+          "excerpt": ",     \"oldID\": \"A6.3\",     \"treeLevel\": \"Q6\",     \"treeBranch\": \"Q6-M (Collapse thermodynamics)\",     \"questionType\": \"Type 4 (What must X be?)\",     \"domain\": \"Ontological\",",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/modified-schrodinger-collapse",
+      "source_path": "axioms/01_canonical/AX-048-collapse-rate-gamma.jsonld",
+      "source_sha256": "sha256:1a180da2a6d95290206eb193620bf979799e82431e0c4ee15fa6b182ee366d36",
+      "atom_id": "tp:axioms/01/AX-048",
+      "mentions": [
+        {
+          "term": "Modified Schrödinger",
+          "line": 94,
+          "offset": 3005,
+          "excerpt": "iewsEliminated\": \"—\",     \"propagationTest\": \"YES — Collapse rate propagates to Modified Schrödinger (AX-050), Φ-dependent collapse (AX-051), and experimental predictions.\",     \"i",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/schrodinger-equation",
+      "source_path": "axioms/01_canonical/AX-050-modified-schr-dinger-with-collapse.jsonld",
+      "source_sha256": "sha256:7c744d7648f16ba2d4fb738ff8eda0f37dadd61e0ef79469b3417a496e188fb9",
+      "atom_id": "tp:axioms/01/AX-050",
+      "mentions": [
+        {
+          "term": "Schrödinger equation",
+          "line": 36,
+          "offset": 947,
+          "excerpt": "ematical\",   \"statementTechnical\": \"d|Ψ⟩/dt = -(i/ℏ)Ĥ|Ψ⟩ - γ(χ)P̂|Ψ⟩ — Modified Schrödinger equation with χ-dependent collapse term.\",   \"statementPlain\": \"d|Ψ⟩/dt = -(i/ℏ)Ĥ|Ψ⟩ - γ",
+          "context_warning": "modified_model_context"
+        },
+        {
+          "term": "Schrödinger equation",
+          "line": 37,
+          "offset": 1067,
+          "excerpt": "llapse term.\",   \"statementPlain\": \"d|Ψ⟩/dt = -(i/ℏ)Ĥ|Ψ⟩ - γ(χ)P̂|Ψ⟩ — Modified Schrödinger equation with χ-dependent collapse term.\",   \"mathematicalForm\": \"d|Ψ⟩/dt = -(i/ℏ)Ĥ|Ψ⟩ -",
+          "context_warning": "modified_model_context"
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/modified-schrodinger-collapse",
+      "source_path": "axioms/01_canonical/AX-050-modified-schr-dinger-with-collapse.jsonld",
+      "source_sha256": "sha256:7c744d7648f16ba2d4fb738ff8eda0f37dadd61e0ef79469b3417a496e188fb9",
+      "atom_id": "tp:axioms/01/AX-050",
+      "mentions": [
+        {
+          "term": "Modified Schrödinger",
+          "line": 10,
+          "offset": 267,
+          "excerpt": "\",   \"nodeID\": \"tp:axioms/01/AX-050\",   \"claimID\": \"tp:AXIOMS/E6.1\",   \"name\": \"Modified Schrödinger With Collapse\",   \"author\": [     {       \"@type\": \"Person\",       \"name\": \"Dav",
+          "context_warning": null
+        },
+        {
+          "term": "Modified Schrödinger",
+          "line": 36,
+          "offset": 938,
+          "excerpt": "s\": \"mathematical\",   \"statementTechnical\": \"d|Ψ⟩/dt = -(i/ℏ)Ĥ|Ψ⟩ - γ(χ)P̂|Ψ⟩ — Modified Schrödinger equation with χ-dependent collapse term.\",   \"statementPlain\": \"d|Ψ⟩/dt = -(i/ℏ",
+          "context_warning": null
+        },
+        {
+          "term": "χ-dependent collapse",
+          "line": 36,
+          "offset": 973,
+          "excerpt": "hnical\": \"d|Ψ⟩/dt = -(i/ℏ)Ĥ|Ψ⟩ - γ(χ)P̂|Ψ⟩ — Modified Schrödinger equation with χ-dependent collapse term.\",   \"statementPlain\": \"d|Ψ⟩/dt = -(i/ℏ)Ĥ|Ψ⟩ - γ(χ)P̂|Ψ⟩ — Modified Schröd",
+          "context_warning": null
+        },
+        {
+          "term": "Modified Schrödinger",
+          "line": 37,
+          "offset": 1058,
+          "excerpt": "endent collapse term.\",   \"statementPlain\": \"d|Ψ⟩/dt = -(i/ℏ)Ĥ|Ψ⟩ - γ(χ)P̂|Ψ⟩ — Modified Schrödinger equation with χ-dependent collapse term.\",   \"mathematicalForm\": \"d|Ψ⟩/dt = -(i",
+          "context_warning": null
+        },
+        {
+          "term": "χ-dependent collapse",
+          "line": 37,
+          "offset": 1093,
+          "excerpt": "tPlain\": \"d|Ψ⟩/dt = -(i/ℏ)Ĥ|Ψ⟩ - γ(χ)P̂|Ψ⟩ — Modified Schrödinger equation with χ-dependent collapse term.\",   \"mathematicalForm\": \"d|Ψ⟩/dt = -(i/ℏ)Ĥ|Ψ⟩ - γ(χ)P̂|Ψ⟩\",   \"axiomRoot\"",
+          "context_warning": null
+        },
+        {
+          "term": "Modified Schrödinger",
+          "line": 100,
+          "offset": 3228,
+          "excerpt": "Relevance\": \"—\",     \"worldviewsEliminated\": \"—\",     \"propagationTest\": \"YES — Modified Schrödinger propagates as the fundamental equation connecting χ-field to quantum measuremen",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "axioms/01_canonical/AX-054-von-neumann-chain-termination.jsonld",
+      "source_sha256": "sha256:910f8f92d3a2a99eac8c3603bb3c594c6e88279c36f872c66498ee2f0061ece9",
+      "atom_id": "tp:axioms/01/AX-054",
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 79,
+          "offset": 2301,
+          "excerpt": "inite regress is coherent in QM (MWI claims this). Show the chain terminates at decoherence, not consciousness.\",   \"sourceReference\": \"C:\\\\theophysics\\\\_CANONICAL_STRIPPE",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 105,
+          "offset": 3316,
+          "excerpt": "\": \"—\",     \"fourModeRelevance\": \"—\",     \"worldviewsEliminated\": \"Materialism (decoherence terminates chain), Naturalism\",     \"propagationTest\": \"YES — CRITICAL THEOREM.",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "axioms/01_canonical/AX-055-terminal-observer-necessity.jsonld",
+      "source_sha256": "sha256:9ebeeece525c39e88df7b205100089650665672f77d22f08717d1e4e428e4945",
+      "atom_id": "tp:axioms/01/AX-055",
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 61,
+          "offset": 1690,
+          "excerpt": "  \"falsificationCondition\": \"Show the measurement chain terminates finitely (at decoherence or at some high but finite Φ). Demonstrate Φ = ∞ is physically meaningless. Sho",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "axioms/01_canonical/AX-058-terminal-observer-exists.jsonld",
+      "source_sha256": "sha256:4c67eb9beff0f37a946feb3ac370abc4fa7ab1515a2af757d9634a1b31525b04",
+      "atom_id": "tp:axioms/01/AX-058",
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 68,
+          "offset": 1852,
+          "excerpt": "es without infinite observer. Demonstrate Φ = ∞ is physically incoherent. Prove decoherence alone terminates the chain.\",   \"sourceReference\": \"C:\\\\theophysics\\\\_CANONICAL",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "axioms/01_canonical/AX-089-coherence-morality-identity.jsonld",
+      "source_sha256": "sha256:d4559ceaee41d0e8e347e930331e10a00a0abb11b29904e8fe660f7e94065ab2",
+      "atom_id": "tp:axioms/01/AX-089",
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 94,
+          "offset": 3185,
+          "excerpt": "oherence-morality identity propagates to virtue (AX-091), vice (AX-092), sin-as-decoherence, and the entire relational domain.\",     \"intendedStatus\": \"proposed\",     \"imp",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "axioms/01_canonical/AX-092-vice-as-decoherence.jsonld",
+      "source_sha256": "sha256:51ef290a0b547eacd651947c8b15e5f0b0acf2890a314d82aeab6f9c2e058a41",
+      "atom_id": "tp:axioms/01/AX-092",
+      "mentions": [
+        {
+          "term": "Decoherence",
+          "line": 10,
+          "offset": 276,
+          "excerpt": "eID\": \"tp:axioms/01/AX-092\",   \"claimID\": \"tp:AXIOMS/T11.2\",   \"name\": \"Vice As Decoherence\",   \"author\": [     {       \"@type\": \"Person\",       \"name\": \"David Lowe\"     }",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 36,
+          "offset": 921,
+          "excerpt": "ss\": \"theorem\",   \"statementTechnical\": \"Vice → coherence decrease — measurable decoherence signature.\",   \"statementPlain\": \"Vice → coherence decrease — measurable decohe",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 37,
+          "offset": 1006,
+          "excerpt": "erence signature.\",   \"statementPlain\": \"Vice → coherence decrease — measurable decoherence signature.\",   \"mathematicalForm\": \"Vice → ΔΦ < 0; measurable decoherence\",   \"",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 38,
+          "offset": 1080,
+          "excerpt": "rable decoherence signature.\",   \"mathematicalForm\": \"Vice → ΔΦ < 0; measurable decoherence\",   \"axiomRoot\": \"https://faiththruphysics.com/claims/axioms/01/AX-001\",   \"edg",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 50,
+          "offset": 1383,
+          "excerpt": "m Master Axiom depends_on column.\"     }   ],   \"tags\": [     \"coherence\",     \"decoherence\",     \"proof\"   ],   \"keywords\": [     \"T11.2\",     \"Q10\",     \"Relational\",   ",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 62,
+          "offset": 1720,
+          "excerpt": "n't correlate with Φ decrease. Demonstrate moral degradation without measurable decoherence. Show decoherence occurs in morally neutral contexts.\",   \"sourceReference\": \"C",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 62,
+          "offset": 1738,
+          "excerpt": " Φ decrease. Demonstrate moral degradation without measurable decoherence. Show decoherence occurs in morally neutral contexts.\",   \"sourceReference\": \"C:\\\\theophysics\\\\_C",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 73,
+          "offset": 2251,
+          "excerpt": "    \"oldID\": \"T11.2\",     \"treeLevel\": \"Q10\",     \"treeBranch\": \"Q10-T (Vice as decoherence)\",     \"questionType\": \"Type 1 (Does X hold?)\",     \"domain\": \"Relational\",    ",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 87,
+          "offset": 2732,
+          "excerpt": "undaryCondition\": \"—\",     \"fourModeRelevance\": \"M1 (Agentic — vice is choosing decoherence), M2 (Entropic — entropy assists vice)\",     \"worldviewsEliminated\": \"Nihilism,",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 89,
+          "offset": 2875,
+          "excerpt": "viewsEliminated\": \"Nihilism, Eliminativism\",     \"propagationTest\": \"YES — Vice-decoherence propagates to sin-as-decoherence, eschatological fragmentation, and hell-as-att",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 89,
+          "offset": 2908,
+          "excerpt": "inativism\",     \"propagationTest\": \"YES — Vice-decoherence propagates to sin-as-decoherence, eschatological fragmentation, and hell-as-attractor.\",     \"intendedStatus\": \"",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "axioms/01_canonical/AX-096-fragmentation-attractor.jsonld",
+      "source_sha256": "sha256:207cb7d5739f4beb4e417f9b5d9b892087721310879771479158dd3349b11179",
+      "atom_id": "tp:axioms/01/AX-096",
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 36,
+          "offset": 936,
+          "excerpt": "ition\",   \"statementTechnical\": \"Decoherent terminus = eternal death — infinite decoherence. σ=-1 attractor.\",   \"statementPlain\": \"Decoherent terminus = eternal death — i",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 37,
+          "offset": 1035,
+          "excerpt": "ttractor.\",   \"statementPlain\": \"Decoherent terminus = eternal death — infinite decoherence. σ=-1 attractor.\",   \"mathematicalForm\": \"lim(t→∞, σ=-1) C(t) = 0 (decoherence ",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 38,
+          "offset": 1114,
+          "excerpt": " decoherence. σ=-1 attractor.\",   \"mathematicalForm\": \"lim(t→∞, σ=-1) C(t) = 0 (decoherence attractor)\",   \"axiomRoot\": \"https://faiththruphysics.com/claims/axioms/01/AX-0",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 50,
+          "offset": 1428,
+          "excerpt": "m Master Axiom depends_on column.\"     }   ],   \"tags\": [     \"coherence\",     \"decoherence\",     \"definition\"   ],   \"keywords\": [     \"D12.2\",     \"Q11\",     \"Eschatolog",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 62,
+          "offset": 1765,
+          "excerpt": "the -1 attractor is not truly stable (trajectory reverses). Demonstrate eternal decoherence is not a stable state (eventually reaches equilibrium).\",   \"sourceReference\": ",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 89,
+          "offset": 2939,
+          "excerpt": "m\",     \"propagationTest\": \"YES — Fragmentation attractor propagates to hell-as-decoherence and the permanence of rejection.\",     \"intendedStatus\": \"active\",     \"importS",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "axioms/01_canonical/AX-099-hell-as-low-phi-attractor.jsonld",
+      "source_sha256": "sha256:8155910ce9c5af9f3a72f35539464fb461b46724020441c7d3b8d319e2c177b7",
+      "atom_id": "tp:axioms/01/AX-099",
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 67,
+          "offset": 1801,
+          "excerpt": "ficationCondition\": \"Show σ=-1 trajectory stabilizes at non-zero Φ. Demonstrate decoherence has a floor (can't reach zero). Show annihilationism is correct (soul ceases to",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 67,
+          "offset": 1925,
+          "excerpt": "Show annihilationism is correct (soul ceases to exist rather than persisting in decoherence).\",   \"sourceReference\": \"C:\\\\theophysics\\\\_CANONICAL_STRIPPED_OUT_REVIEW_2026-",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/quantum-mechanics",
+      "source_path": "axioms/01_canonical/AX-100-chi-mediates-unification.jsonld",
+      "source_sha256": "sha256:f2ccf0c84188b498f53cf55bba60e9f0d80c5f78ba6aeaea07aaa6d5af01e0ef",
+      "atom_id": "tp:axioms/01/AX-100",
+      "mentions": [
+        {
+          "term": "quantum mechanics",
+          "line": 36,
+          "offset": 933,
+          "excerpt": "loor_axiom\",   \"statementTechnical\": \"Fundamental theory must unify gravity and quantum mechanics.\",   \"statementPlain\": \"Fundamental theory must unify gravity and quantum mecha",
+          "context_warning": null
+        },
+        {
+          "term": "quantum mechanics",
+          "line": 37,
+          "offset": 1017,
+          "excerpt": "tum mechanics.\",   \"statementPlain\": \"Fundamental theory must unify gravity and quantum mechanics.\",   \"mathematicalForm\": \"G_μν + Λg_μν = (8πG/c⁴)T_μν + κχ_μν\",   \"axiomRoot\": ",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/global-consciousness-project",
+      "source_path": "axioms/01_canonical/AX-111-gcp-correlation.jsonld",
+      "source_sha256": "sha256:12f4acee0666135cdacc2a31e456cd1c4a85a789a86ad63e72e6b866d931867d",
+      "atom_id": "tp:axioms/01/AX-111",
+      "mentions": [
+        {
+          "term": "Global Consciousness Project",
+          "line": 36,
+          "offset": 890,
+          "excerpt": "us\": \"classified\",   \"claimClass\": \"empirical_anchor\",   \"statementTechnical\": \"Global Consciousness Project: Z > 7, p < 10⁻¹² correlations with global events.\",   \"statementPlain\": \"Globa",
+          "context_warning": null
+        },
+        {
+          "term": "Global Consciousness Project",
+          "line": 37,
+          "offset": 993,
+          "excerpt": "oject: Z > 7, p < 10⁻¹² correlations with global events.\",   \"statementPlain\": \"Global Consciousness Project: Z > 7, p < 10⁻¹² correlations with global events.\",   \"mathematicalForm\": \"Z >",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/global-consciousness-project",
+      "source_path": "axioms/01_canonical/AX-131-gcp-event-prediction.jsonld",
+      "source_sha256": "sha256:b09a3b0022ae6f4b4ce667a3611089b44488990c29e9caeef8385c579e25aa7e",
+      "atom_id": "tp:axioms/01/AX-131",
+      "mentions": [
+        {
+          "term": "GCP Event",
+          "line": 10,
+          "offset": 271,
+          "excerpt": " \"nodeID\": \"tp:axioms/01/AX-131\",   \"claimID\": \"tp:AXIOMS/PRED18.2\",   \"name\": \"GCP Event Prediction\",   \"author\": [     {       \"@type\": \"Person\",       \"name\": \"David ",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/noether-theorem",
+      "source_path": "axioms/01_canonical/AX-140-law-v-conservation-symmetry.jsonld",
+      "source_sha256": "sha256:3e6b29cebd08f44344ef87a96bc319fdbd4a2e83cb3316899c49bdc15e3d3139",
+      "atom_id": "tp:axioms/01/AX-140",
+      "mentions": [
+        {
+          "term": "Noether's theorem",
+          "line": 62,
+          "offset": 1674,
+          "excerpt": ": false,   \"challengeStatus\": \"unchallenged\",   \"falsificationCondition\": \"Show Noether's theorem fails for χ-field. Demonstrate χ symmetries don't generate conservation laws.\",",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "axioms/01_canonical/AX-149-decoherence-universal.jsonld",
+      "source_sha256": "sha256:ec7194de47752a87f2fdcec5eda95e154e40f4285cd57ba6425a7e8b42776ac5",
+      "atom_id": "tp:axioms/01/AX-149",
+      "mentions": [
+        {
+          "term": "Decoherence",
+          "line": 10,
+          "offset": 265,
+          "excerpt": "49\",   \"nodeID\": \"tp:axioms/01/AX-149\",   \"claimID\": \"tp:AXIOMS/U2\",   \"name\": \"Decoherence Universal\",   \"author\": [     {       \"@type\": \"Person\",       \"name\": \"David L",
+          "context_warning": null
+        },
+        {
+          "term": "Decoherence",
+          "line": 36,
+          "offset": 885,
+          "excerpt": "  \"status\": \"proposed\",   \"claimClass\": \"floor_axiom\",   \"statementTechnical\": \"Decoherence is the universal process of coherence loss — physical basis of the Fall.\",   \"s",
+          "context_warning": null
+        },
+        {
+          "term": "Decoherence",
+          "line": 37,
+          "offset": 993,
+          "excerpt": " process of coherence loss — physical basis of the Fall.\",   \"statementPlain\": \"Decoherence is the universal process of coherence loss — physical basis of the Fall.\",   \"m",
+          "context_warning": null
+        },
+        {
+          "term": "Decoherence",
+          "line": 38,
+          "offset": 1103,
+          "excerpt": "rocess of coherence loss — physical basis of the Fall.\",   \"mathematicalForm\": \"Decoherence = universal entropy process = physical Fall\",   \"axiomRoot\": \"https://faiththru",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 56,
+          "offset": 1617,
+          "excerpt": "m Master Axiom depends_on column.\"     }   ],   \"tags\": [     \"coherence\",     \"decoherence\"   ],   \"keywords\": [     \"U2\",     \"Q3\",     \"Ontological\",     \"UniversalPrin",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 67,
+          "offset": 1860,
+          "excerpt": ": false,   \"challengeStatus\": \"unchallenged\",   \"falsificationCondition\": \"Show decoherence doesn't correspond to theological Fall. Demonstrate disorder without moral dime",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 78,
+          "offset": 2423,
+          "excerpt": "     \"oldID\": \"U2\",     \"treeLevel\": \"Q3\",     \"treeBranch\": \"Q3-V (Universal — decoherence)\",     \"questionType\": \"Type 2 (What IS X?)\",     \"domain\": \"Ontological\",     ",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 92,
+          "offset": 2929,
+          "excerpt": "engine\",     \"boundaryCondition\": \"—\",     \"fourModeRelevance\": \"M2 (Entropic — decoherence IS mode 2)\",     \"worldviewsEliminated\": \"Nihilism, Materialism\",     \"propagat",
+          "context_warning": null
+        },
+        {
+          "term": "Decoherence",
+          "line": 94,
+          "offset": 3037,
+          "excerpt": " \"worldviewsEliminated\": \"Nihilism, Materialism\",     \"propagationTest\": \"YES — Decoherence universal propagates to grace necessity and eschatological fragmentation.\",    ",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "axioms/01_canonical/AX-150-grace-universal.jsonld",
+      "source_sha256": "sha256:ca692f72ee037026f558bcb2aace2d770c8e60bafbd6c6934a908581b3af076e",
+      "atom_id": "tp:axioms/01/AX-150",
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 36,
+          "offset": 942,
+          "excerpt": "ementTechnical\": \"Grace is the universal external operator reversing sign-state decoherence.\",   \"statementPlain\": \"Grace is the universal external operator reversing sign",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 37,
+          "offset": 1040,
+          "excerpt": "statementPlain\": \"Grace is the universal external operator reversing sign-state decoherence.\",   \"mathematicalForm\": \"Grace = unique solution to [σ̂,Û]=0 constraint\",   \"a",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 58,
+          "offset": 1607,
+          "excerpt": "n column.\"     }   ],   \"tags\": [     \"grace\",     \"sin\",     \"coherence\",     \"decoherence\",     \"variable\"   ],   \"keywords\": [     \"U3\",     \"Q10\",     \"Divine\",     \"O",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "axioms/01_canonical/AX-175-quantum-scale-coherence.jsonld",
+      "source_sha256": "sha256:7740d80110ba7110a08ebdc8ffc4d4814e42256175c391bb2b6a06bf87298535",
+      "atom_id": "tp:axioms/01/AX-175",
+      "mentions": [
+        {
+          "term": "quantum decoherence",
+          "line": 98,
+          "offset": 3108,
+          "excerpt": "nition\",     \"boundaryCondition\": \"—\",     \"fourModeRelevance\": \"M2 (Entropic — quantum decoherence)\",     \"worldviewsEliminated\": \"—\",     \"propagationTest\": \"YES — Quantum scale",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 98,
+          "offset": 3116,
+          "excerpt": "     \"boundaryCondition\": \"—\",     \"fourModeRelevance\": \"M2 (Entropic — quantum decoherence)\",     \"worldviewsEliminated\": \"—\",     \"propagationTest\": \"YES — Quantum scale",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "axioms/01_canonical/AX-179-social-scale-coherence.jsonld",
+      "source_sha256": "sha256:89c7c491aa787b2960a0bf270d264bc16f7bbda82904205545a34dd7df13e95f",
+      "atom_id": "tp:axioms/01/AX-179",
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 86,
+          "offset": 2746,
+          "excerpt": "undaryCondition\": \"—\",     \"fourModeRelevance\": \"M4 (Grace Attenuation — social decoherence weakens collective grace coupling)\",     \"worldviewsEliminated\": \"—\",     \"prop",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/thermodynamics",
+      "source_path": "master-equation/01_canonical/ME-01-001-trilemma-impossibility.jsonld",
+      "source_sha256": "sha256:fbda96d257f4db2b2bf8902936f2d8dc34b5f0364e701ce0bc5f96e2c454d859",
+      "atom_id": "tp:master-equation/01/001",
+      "mentions": [
+        {
+          "term": "thermodynamics",
+          "line": 59,
+          "offset": 3104,
+          "excerpt": "ges\": [     {       \"type\": \"dependsOn\",       \"target\": \"tp:ten-laws/01/law-05-thermodynamics\",       \"note\": \"Law 5: Justice/Mercy thermodynamic framework\",       \"status\":",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "master-equation/01_canonical/ME-01-023-s-eff-effective-entropy-factor.jsonld",
+      "source_sha256": "sha256:de3715771602d448db2ea2603d80c558b629aa0a1f75887ab95611a3c709394c",
+      "atom_id": "tp:master-equation/01/ME-01-023",
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 61,
+          "offset": 1865,
+          "excerpt": "unded by AX-092 in the axiom spine.\"     }   ],   \"tags\": [     \"entropy\",     \"decoherence\"   ],   \"keywords\": [     \"master-equation-factor\",     \"S_eff\",     \"(0, 1]\"  ",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 80,
+          "offset": 2579,
+          "excerpt": "he contribution.\",     \"axiom\": \"AX-092\",     \"tags\": [       \"entropy\",       \"decoherence\"     ]   } } ",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "master-equation/01_canonical/ME-EQ-003-entropy-sign-repair.jsonld",
+      "source_sha256": "sha256:67be31032686b205edcc0bb04ef43ccd801d4162a7f139b6da14f5fba4330a69",
+      "atom_id": "tp:master-equation/01/ME-EQ-003",
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 56,
+          "offset": 1635,
+          "excerpt": "on atom dependency.\"     }   ],   \"tags\": [     \"equation\",     \"entropy\",     \"decoherence\"   ],   \"keywords\": [     \"equation\",     \"S_eff\",     \"S_prod\",     \"η\"   ],  ",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/general-relativity",
+      "source_path": "master-equation/03_synthesis/FULL_ATOM_MIRROR_SCAN.md",
+      "source_sha256": "sha256:6e24fdca0531bcaf763485971ca9fb93a629070671d5e0bc1adf7dfabb2658f0",
+      "atom_id": null,
+      "mentions": [
+        {
+          "term": "Einstein-Frame",
+          "line": 153,
+          "offset": 12311,
+          "excerpt": "ction | Faith/Control | Control = forced measurement; Zeno = scrupulosity | | 8 Einstein-Frame | OPEN | Lorentz invariance, frame dependence | Grace/Frame-lock | Monoid findi",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/schrodingers-cat",
+      "source_path": "master-equation/03_synthesis/FULL_ATOM_MIRROR_SCAN.md",
+      "source_sha256": "sha256:6e24fdca0531bcaf763485971ca9fb93a629070671d5e0bc1adf7dfabb2658f0",
+      "atom_id": null,
+      "mentions": [
+        {
+          "term": "Schrödinger's cat",
+          "line": 107,
+          "offset": 8154,
+          "excerpt": "recisely because it is unmade. Exercising the option collapses the value. | | **Schrödinger's cat** | EXACT | L5 | The paradigm case. Alive AND dead until box opened. Q = the AN",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/special-relativity",
+      "source_path": "master-equation/03_synthesis/FULL_ATOM_MIRROR_SCAN.md",
+      "source_sha256": "sha256:6e24fdca0531bcaf763485971ca9fb93a629070671d5e0bc1adf7dfabb2658f0",
+      "atom_id": null,
+      "mentions": [
+        {
+          "term": "Lorentz invariance",
+          "line": 153,
+          "offset": 12335,
+          "excerpt": "Control = forced measurement; Zeno = scrupulosity | | 8 Einstein-Frame | OPEN | Lorentz invariance, frame dependence | Grace/Frame-lock | Monoid finding (not group); may collapse",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/shannon-information",
+      "source_path": "master-equation/03_synthesis/FULL_ATOM_MIRROR_SCAN.md",
+      "source_sha256": "sha256:6e24fdca0531bcaf763485971ca9fb93a629070671d5e0bc1adf7dfabb2658f0",
+      "atom_id": null,
+      "mentions": [
+        {
+          "term": "Shannon channel",
+          "line": 40,
+          "offset": 2627,
+          "excerpt": "transmission.  | Physics Mirror | Grade | Level | Notes | |---|---|---|---| | **Shannon channel capacity** | EXACT | L7 | C = B log2(1 + S/N). E IS this. The atom names it dir",
+          "context_warning": null
+        },
+        {
+          "term": "Shannon entropy",
+          "line": 151,
+          "offset": 12034,
+          "excerpt": "nse, alpha): Cross as unique simultaneous maximum | | 6 Shannon-Logos | SPLIT | Shannon entropy + Kolmogorov complexity | Sanctification/Growth | Shannon = units; Kolmogorov =",
+          "context_warning": null
+        },
+        {
+          "term": "Shannon channel",
+          "line": 191,
+          "offset": 14696,
+          "excerpt": "1 (M) | Spin alignment in B field | L5 | TARGET | | ISO-E-001 | ME-01-022 (E) | Shannon channel capacity | L7 | DEFINITIONAL | | ISO-E-002 | ME-01-022 (E) | DNA replication fi",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "master-equation/_theological/doctrine.md",
+      "source_sha256": "sha256:9cf242474261128aa989e80422c348a51183446eb004628bd1e011aecf944cb5",
+      "atom_id": null,
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 22,
+          "offset": 839,
+          "excerpt": "rist defeats the power holding humanity captive. This addresses the adversarial decoherence — the active opposition, not just the passive debt.  **Moral Influence (Abelard",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 38,
+          "offset": 1556,
+          "excerpt": "asizes T_ext (cost transfer) - Christus Victor emphasizes the adversary (active decoherence) - Moral Influence emphasizes W (free will transformation) - Recapitulation emp",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/general-relativity",
+      "source_path": "ten-laws/01_canonical/TL-01-001-law-01-gravity-newton-grace.jsonld",
+      "source_sha256": "sha256:cc26ecd330c91726ad1e5686d569d3ac4483e8d0d2a7538100e971353a0207d0",
+      "atom_id": "tp:ten-laws/01/law-01-gravity",
+      "mentions": [
+        {
+          "term": "Einstein-Frame",
+          "line": 91,
+          "offset": 4104,
+          "excerpt": " \"proposed\",       \"note\": \"Canonical v4 symmetry pair P1: Newton-Grace (1) <-> Einstein-Frame (8) [Gravity / Relativity].\"     }   ],   \"falsificationCondition\": \"If L maps ",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/thermodynamics",
+      "source_path": "ten-laws/01_canonical/TL-01-005-law-05-thermodynamics-clausius-judgment.jsonld",
+      "source_sha256": "sha256:fc37050c816bcdf56020365eafaf7e4a8848d6eedb06d8ea831ab68aaffb0919",
+      "atom_id": "tp:ten-laws/01/law-05-thermodynamics",
+      "mentions": [
+        {
+          "term": "thermodynamics",
+          "line": 7,
+          "offset": 190,
+          "excerpt": "ype\": \"Claim\",   \"@id\": \"https://faiththruphysics.com/claims/ten-laws/01/law-05-thermodynamics\",   \"nodeID\": \"tp:ten-laws/01/law-05-thermodynamics\",   \"claimID\": \"tp:TL/L05/C",
+          "context_warning": null
+        },
+        {
+          "term": "thermodynamics",
+          "line": 8,
+          "offset": 242,
+          "excerpt": "m/claims/ten-laws/01/law-05-thermodynamics\",   \"nodeID\": \"tp:ten-laws/01/law-05-thermodynamics\",   \"claimID\": \"tp:TL/L05/C1\",   \"name\": \"Law 5 - Clausius-Judgment (Thermodyna",
+          "context_warning": null
+        },
+        {
+          "term": "Thermodynamics",
+          "line": 10,
+          "offset": 326,
+          "excerpt": "modynamics\",   \"claimID\": \"tp:TL/L05/C1\",   \"name\": \"Law 5 - Clausius-Judgment (Thermodynamics / Judgment)\",   \"author\": [     {       \"@type\": \"Person\",       \"name\": \"David",
+          "context_warning": null
+        },
+        {
+          "term": "Thermodynamics",
+          "line": 50,
+          "offset": 1296,
+          "excerpt": "nce\",   \"lawNumber\": 5,   \"lawEponym\": \"Clausius-Judgment\",   \"lawDomainPair\": \"Thermodynamics / Judgment\",   \"lawGrade\": \"DERIVED\",   \"lawGradeScale\": \"v4 law grading scale ",
+          "context_warning": null
+        },
+        {
+          "term": "Second Law of Thermodynamics",
+          "line": 53,
+          "offset": 1564,
+          "excerpt": "ONAL. Mapping to C0-C6 unruled - tracked as OI-0011.\",   \"statementTechnical\": \"Second Law of Thermodynamics (Clausius): dS_total/dt >= 0; internal entropy production dS_internal/dt >= 0; ",
+          "context_warning": null
+        },
+        {
+          "term": "Thermodynamics",
+          "line": 53,
+          "offset": 1578,
+          "excerpt": "to C0-C6 unruled - tracked as OI-0011.\",   \"statementTechnical\": \"Second Law of Thermodynamics (Clausius): dS_total/dt >= 0; internal entropy production dS_internal/dt >= 0; ",
+          "context_warning": null
+        },
+        {
+          "term": "thermodynamics",
+          "line": 94,
+          "offset": 4673,
+          "excerpt": "amework'). This atom supplies the previously ghost target tp:ten-laws/01/law-05-thermodynamics.\"     },     {       \"type\": \"bridgesTo\",       \"target\": \"tp:ten-laws/01/law-0",
+          "context_warning": null
+        },
+        {
+          "term": "thermodynamics",
+          "line": 153,
+          "offset": 7052,
+          "excerpt": "1\",     \"canonicalURL\": \"https://faiththruphysics.com/claims/ten-laws/01/law-05-thermodynamics\",     \"version\": \"1.0.0\",     \"provenance\": {       \"sourceReference\": \"YellowK",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/thermodynamics",
+      "source_path": "ten-laws/01_canonical/TL-01-006-law-06-information-shannon-logos.jsonld",
+      "source_sha256": "sha256:7a2be379593fcdcea2f80396c251fdc66335d22367144131c300562dc99b4271",
+      "atom_id": "tp:ten-laws/01/law-06-information",
+      "mentions": [
+        {
+          "term": "thermodynamics",
+          "line": 92,
+          "offset": 3878,
+          "excerpt": "     },     {       \"type\": \"bridgesTo\",       \"target\": \"tp:ten-laws/01/law-05-thermodynamics\",       \"grade\": \"structural_analogy\",       \"propagates\": false,       \"status",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/general-relativity",
+      "source_path": "ten-laws/01_canonical/TL-01-008-law-08-relativity-einstein-frame.jsonld",
+      "source_sha256": "sha256:81c1403b55c68ad34556290c1ef43a5eb0dae94aaf6ce6dcb2ef75e918325a28",
+      "atom_id": "tp:ten-laws/01/law-08-relativity",
+      "mentions": [
+        {
+          "term": "Einstein-Frame",
+          "line": 10,
+          "offset": 299,
+          "excerpt": "ten-laws/01/law-08-relativity\",   \"claimID\": \"tp:TL/L08/C1\",   \"name\": \"Law 8 - Einstein-Frame (Relativity / Grace-Frame)\",   \"author\": [     {       \"@type\": \"Person\",      ",
+          "context_warning": null
+        },
+        {
+          "term": "Einstein-Frame",
+          "line": 49,
+          "offset": 1244,
+          "excerpt": "oposed\",   \"coherenceDirection\": \"coherence\",   \"lawNumber\": 8,   \"lawEponym\": \"Einstein-Frame\",   \"lawDomainPair\": \"Relativity / Grace-Frame\",   \"lawGrade\": \"OPEN\",   \"lawGr",
+          "context_warning": null
+        },
+        {
+          "term": "General relativity",
+          "line": 53,
+          "offset": 1545,
+          "excerpt": "ONAL. Mapping to C0-C6 unruled - tracked as OI-0011.\",   \"statementTechnical\": \"General relativity. The proposed mapping: frame transformation <-> moral perspective transformatio",
+          "context_warning": null
+        },
+        {
+          "term": "General relativity",
+          "line": 63,
+          "offset": 3035,
+          "excerpt": "  \"componentID\": \"tp:TL/L08/C1.physics-general-relativity\",       \"predicate\": \"General relativity and frame structure\",       \"status\": \"supported\"     },     {       \"component",
+          "context_warning": null
+        },
+        {
+          "term": "Einstein-Frame",
+          "line": 96,
+          "offset": 4201,
+          "excerpt": " \"proposed\",       \"note\": \"Canonical v4 symmetry pair P1: Newton-Grace (1) <-> Einstein-Frame (8) [Gravity / Relativity].\"     }   ],   \"falsificationCondition\": \"If no conc",
+          "context_warning": null
+        },
+        {
+          "term": "general relativity",
+          "line": 168,
+          "offset": 6961,
+          "excerpt": "m\",       \"boundary\"     ],     \"bridgeGrade\": \"ungraded\",     \"have\": [       \"general relativity structure (imported physical model)\",       \"gap named (OPEN grade is an honest",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/thermodynamics",
+      "source_path": "ten-laws/01_canonical/TL-01-010-law-10-coherence-coherence-christ.jsonld",
+      "source_sha256": "sha256:f14e189b4e570266958f6cce30bdec827fbbb306247aba0cd740f96fd1f293d2",
+      "atom_id": "tp:ten-laws/01/law-10-coherence",
+      "mentions": [
+        {
+          "term": "thermodynamics",
+          "line": 120,
+          "offset": 5436,
+          "excerpt": "     },     {       \"type\": \"dependsOn\",       \"target\": \"tp:ten-laws/01/law-05-thermodynamics\",       \"status\": \"proposed\",       \"note\": \"Law 10 is the wrapper of the nine;",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "unification/01_middle_seed/COHERENCE_ALGEBRA_ATLAS_SEED.md",
+      "source_sha256": "sha256:7a53b004fd98f92fd3a6f83591aebab85ba688d6dd492c96b558700460c7644c",
+      "atom_id": null,
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 15,
+          "offset": 517,
+          "excerpt": "s use of coherence into the same local meaning. 2. Treating recurring coherence/decoherence/restoration structures as accidental verbal similarity.  The correct middle is ",
+          "context_warning": null
+        },
+        {
+          "term": "decoherence",
+          "line": 30,
+          "offset": 786,
+          "excerpt": "a, M, T, A, R, X> ```  where:  - `C` = coherence state - `Delta` = degradation, decoherence, disorder, fragmentation, or failure state - `M` = measurement signs - `T` = th",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/noether-theorem",
+      "source_path": "unification/01_middle_seed/DEFINITION_PILLS_SEED_v0.1.md",
+      "source_sha256": "sha256:235a8c874a820b9bf12eaa28667918104822c33acc7f29c1db2dc7f735a5eccf",
+      "atom_id": null,
+      "mentions": [
+        {
+          "term": "Noether's theorem",
+          "line": 13,
+          "offset": 1113,
+          "excerpt": " every domain without replacing any domain's own laws\" — like the Second Law or Noether's theorem. TECHNICAL: Reduction-class: common dynamical origin (electroweak). Constraint-",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/quantum-mechanics",
+      "source_path": "unification/01_middle_seed/MATH_IS_GOD_GOLD_EXTRACTION.md",
+      "source_sha256": "sha256:cc7062f740a038e0036308899ec57921b1b0457d9cbfc244ba0eadee5a8da2bf",
+      "atom_id": null,
+      "mentions": [
+        {
+          "term": "quantum mechanics",
+          "line": 124,
+          "offset": 4823,
+          "excerpt": "ework treats consciousness-coupling as a hypothesis, not as a settled result of quantum mechanics.  ### 3. Empirical Sigma Claims  Problem:  - GCP, PEAR, prophecy-correlation nu",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/thermodynamics",
+      "source_path": "unification/01_middle_seed/METHODS_INHERITED_AND_COMPLETED.md",
+      "source_sha256": "sha256:9a707cfc62bfe17d7ac7266651cc84a68e3c654d0313ed1c7418370e58d48a0e",
+      "atom_id": null,
+      "mentions": [
+        {
+          "term": "Thermodynamics",
+          "line": 87,
+          "offset": 4041,
+          "excerpt": "UNIFICATION makes that object first-class in the atom graph.  ## 5. Noether and Thermodynamics: Universal Constraint Without Replacement  ### Method inherited  Noether-style ",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/godel-incompleteness",
+      "source_path": "_definitions/atoms/goedel-incompleteness.jsonld",
+      "source_sha256": "sha256:f826622a8d331e88eaaf0045aa2a47afccf4e0ece0f0019fb82215d0b51eb28f",
+      "atom_id": "tp:def:goedel-incompleteness",
+      "mentions": [
+        {
+          "term": "Gödel incompleteness",
+          "line": 4,
+          "offset": 378,
+          "excerpt": "\", \"permanentDefinitionID\": \"tp:def:goedel-incompleteness\",   \"preferredTerm\": \"Gödel incompleteness theorems\", \"aliases\": [\"Goedel incompleteness\", \"incompleteness theorems\"], \"as",
+          "context_warning": null
+        },
+        {
+          "term": "Gödel's Incompleteness",
+          "line": 8,
+          "offset": 1149,
+          "excerpt": "r theology\"]},   \"source\": {\"sourceName\": \"Stanford Encyclopedia of Philosophy, Gödel's Incompleteness Theorems\", \"exactShortQuotation\": \"any consistent formal system within which a ",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "_definitions/atoms/master-equation-grace.jsonld",
+      "source_sha256": "sha256:8a08add926eda104b4621cda48ac55444f0c800ad9c306d9c87f788a831c2f44",
+      "atom_id": "tp:def:master-equation/grace",
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 8,
+          "offset": 1211,
+          "excerpt": "actShortQuotation\": \"The Master Equation measures χ — the ratio of coherence to decoherence.\", \"authoritativeSourceURL\": \"https://github.com/YellowKidokc/Faith-through-phy",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/godel-incompleteness",
+      "source_path": "_definitions/evidence/goedel-sep.jsonld",
+      "source_sha256": "sha256:41d30bf146be109c9fe673b3ebad70a22b5f5777f75a295da9d6c57a1b22e82d",
+      "atom_id": "tp:evidence:def:goedel/sep",
+      "mentions": [
+        {
+          "term": "Gödel incompleteness",
+          "line": 1,
+          "offset": 239,
+          "excerpt": "deID\":\"tp:evidence:def:goedel/sep\",\"nodeType\":\"evidence\",\"name\":\"SEP source for Gödel incompleteness\",\"sourceType\":\"authoritative secondary\",\"sourceRef\":\"https://plato.stanford.edu",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "_definitions/evidence/master-equation-repository.jsonld",
+      "source_sha256": "sha256:f5ad9797a3677f30391b0c51a63afa9cdaddfde43e750f43bc8588f0c3a5fb8a",
+      "atom_id": "tp:evidence:def:master-equation-grace/repository",
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 1,
+          "offset": 531,
+          "excerpt": "xactShortQuotation\":\"The Master Equation measures χ — the ratio of coherence to decoherence.\",\"citationStatus\":\"verified\",\"edges\":[{\"type\":\"feedsInto\",\"target\":\"tp:def:mas",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/godel-incompleteness",
+      "source_path": "_definitions/registry.jsonld",
+      "source_sha256": "sha256:a059d8074f0750b3112a7b83f5cd75514670431105f35c5c593585bbf27d63a8",
+      "atom_id": "tp:definitions/registry",
+      "mentions": [
+        {
+          "term": "Gödel incompleteness",
+          "line": 10,
+          "offset": 555,
+          "excerpt": "    {\"permanentDefinitionID\": \"tp:def:goedel-incompleteness\", \"preferredTerm\": \"Gödel incompleteness theorems\", \"atom\": \"atoms/goedel-incompleteness.jsonld\", \"canonicalStatus\": \"ca",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/noether-theorem",
+      "source_path": "claim-atom-standard-1.0/tp-standard/claims/A042/L9/C1.jsonld",
+      "source_sha256": "sha256:5f56ed7caa975a48af791e78aa0cf0b6d0711f76a9c1c6084dec8bb2a59f7411",
+      "atom_id": "https://faiththruphysics.com/claims/A042/L9/C1",
+      "mentions": [
+        {
+          "term": "Noether's theorem",
+          "line": 28,
+          "offset": 797,
+          "excerpt": "chnical\": \"Time-translation symmetry preserved in the moral domain implies, via Noether's theorem, a conserved current: ∇βTαβ = 0, derived independently of GR Bianchi identities",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/shannon-information",
+      "source_path": "_information_object_standard/02_OBJECT_CATEGORY_ATLAS/_docs/THEOPHYSICS_ARCHITECTURE_v11_CANONICAL.md",
+      "source_sha256": "sha256:6d47057aa53a9bf05f8cbc3202de09ab6d44aa55aa995764da5c5eb874d9d879",
+      "atom_id": null,
+      "mentions": [
+        {
+          "term": "Shannon channel",
+          "line": 746,
+          "offset": 29050,
+          "excerpt": "s isn't a policy problem. It's a physics problem.\" │ ├── 03_synthesis\\ │   └── (Shannon channel, Eigen error catastrophe, fiat currency parallel) │ ├── 04_hypothesis\\ │   └── ",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/noether-theorem",
+      "source_path": "_information_object_standard/03_WORKFLOW_STAGE_TYPES/_docs/CLAIM_ATOM_NODE_TYPES.md",
+      "source_sha256": "sha256:1d0a3898e488b50a1f9c1ff37af709fdeff5af621bf30b868219767ed95861b9",
+      "atom_id": null,
+      "mentions": [
+        {
+          "term": "Noether's theorem",
+          "line": 91,
+          "offset": 3031,
+          "excerpt": " \"Time-translation symmetry in the moral domain implies a conserved current via Noether's theorem.\"  ---  ### 02_paradigm → PARADIGM NODE  What this claim breaks about old think",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/shannon-information",
+      "source_path": "_information_object_standard/03_WORKFLOW_STAGE_TYPES/_docs/CLAIM_ATOM_NODE_TYPES.md",
+      "source_sha256": "sha256:1d0a3898e488b50a1f9c1ff37af709fdeff5af621bf30b868219767ed95861b9",
+      "atom_id": null,
+      "mentions": [
+        {
+          "term": "Shannon channel",
+          "line": 107,
+          "offset": 3423,
+          "excerpt": "ame) ```  Example: \"Education is not a policy problem. It's a physics problem — Shannon channel with noise > signal.\"  ---  ### 03_synthesis → BRIDGE NODE  Cross-domain connec",
+          "context_warning": null
+        },
+        {
+          "term": "Shannon channel",
+          "line": 128,
+          "offset": 4049,
+          "excerpt": "E falsification            analogy/metaphorical DO NOT propagate ```  Example: \"Shannon channel capacity ↔ education transmission fidelity — structural identity, same equation",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/godel-incompleteness",
+      "source_path": "_information_object_standard/06_EXAMPLES/_definitions/atoms/goedel-incompleteness.jsonld",
+      "source_sha256": "sha256:f826622a8d331e88eaaf0045aa2a47afccf4e0ece0f0019fb82215d0b51eb28f",
+      "atom_id": "tp:def:goedel-incompleteness",
+      "mentions": [
+        {
+          "term": "Gödel incompleteness",
+          "line": 4,
+          "offset": 378,
+          "excerpt": "\", \"permanentDefinitionID\": \"tp:def:goedel-incompleteness\",   \"preferredTerm\": \"Gödel incompleteness theorems\", \"aliases\": [\"Goedel incompleteness\", \"incompleteness theorems\"], \"as",
+          "context_warning": null
+        },
+        {
+          "term": "Gödel's Incompleteness",
+          "line": 8,
+          "offset": 1149,
+          "excerpt": "r theology\"]},   \"source\": {\"sourceName\": \"Stanford Encyclopedia of Philosophy, Gödel's Incompleteness Theorems\", \"exactShortQuotation\": \"any consistent formal system within which a ",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "_information_object_standard/06_EXAMPLES/_definitions/atoms/master-equation-grace.jsonld",
+      "source_sha256": "sha256:8a08add926eda104b4621cda48ac55444f0c800ad9c306d9c87f788a831c2f44",
+      "atom_id": "tp:def:master-equation/grace",
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 8,
+          "offset": 1211,
+          "excerpt": "actShortQuotation\": \"The Master Equation measures χ — the ratio of coherence to decoherence.\", \"authoritativeSourceURL\": \"https://github.com/YellowKidokc/Faith-through-phy",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/godel-incompleteness",
+      "source_path": "_information_object_standard/06_EXAMPLES/_definitions/evidence/goedel-sep.jsonld",
+      "source_sha256": "sha256:41d30bf146be109c9fe673b3ebad70a22b5f5777f75a295da9d6c57a1b22e82d",
+      "atom_id": "tp:evidence:def:goedel/sep",
+      "mentions": [
+        {
+          "term": "Gödel incompleteness",
+          "line": 1,
+          "offset": 239,
+          "excerpt": "deID\":\"tp:evidence:def:goedel/sep\",\"nodeType\":\"evidence\",\"name\":\"SEP source for Gödel incompleteness\",\"sourceType\":\"authoritative secondary\",\"sourceRef\":\"https://plato.stanford.edu",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "_information_object_standard/06_EXAMPLES/_definitions/evidence/master-equation-repository.jsonld",
+      "source_sha256": "sha256:f5ad9797a3677f30391b0c51a63afa9cdaddfde43e750f43bc8588f0c3a5fb8a",
+      "atom_id": "tp:evidence:def:master-equation-grace/repository",
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 1,
+          "offset": 531,
+          "excerpt": "xactShortQuotation\":\"The Master Equation measures χ — the ratio of coherence to decoherence.\",\"citationStatus\":\"verified\",\"edges\":[{\"type\":\"feedsInto\",\"target\":\"tp:def:mas",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/noether-theorem",
+      "source_path": "_information_object_standard/06_EXAMPLES/claim-atom-standard-1.0/tp-standard/claims/A042/L9/C1.jsonld",
+      "source_sha256": "sha256:5f56ed7caa975a48af791e78aa0cf0b6d0711f76a9c1c6084dec8bb2a59f7411",
+      "atom_id": "https://faiththruphysics.com/claims/A042/L9/C1",
+      "mentions": [
+        {
+          "term": "Noether's theorem",
+          "line": 28,
+          "offset": 797,
+          "excerpt": "chnical\": \"Time-translation symmetry preserved in the moral domain implies, via Noether's theorem, a conserved current: ∇βTαβ = 0, derived independently of GR Bianchi identities",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/thermodynamics",
+      "source_path": "_information_object_standard/07_DATABASE_AND_GOVERNANCE/_final_api_calls/06_THE_TRANSLATION_AND_ISOMORPHISM_GRAMMAR_v1_0.md",
+      "source_sha256": "sha256:9fae0783dd0bd1fceaa0ac6b6051c88af5e24ec088819df4d4d4644b5c0f6505",
+      "atom_id": null,
+      "mentions": [
+        {
+          "term": "Thermodynamics",
+          "line": 33,
+          "offset": 1212,
+          "excerpt": " B or Christian theology says the mapped structure means. ```  Safe example:  > Thermodynamics establishes that sustained local restoration requires appropriate openness, wor",
+          "context_warning": null
+        },
+        {
+          "term": "thermodynamics",
+          "line": 33,
+          "offset": 1589,
+          "excerpt": "earned restorative action; that identification is theological, not a theorem of thermodynamics.  Unsafe example:  > Thermodynamics proves grace.  ## 3. THE TRANSLATION RECORD",
+          "context_warning": null
+        },
+        {
+          "term": "Thermodynamics",
+          "line": 37,
+          "offset": 1625,
+          "excerpt": "tification is theological, not a theorem of thermodynamics.  Unsafe example:  > Thermodynamics proves grace.  ## 3. THE TRANSLATION RECORD  ```yaml bridge_id: source_atom: so",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    },
+    {
+      "concept_id": "tp:science/decoherence",
+      "source_path": "_vocab/VOCABULARY.md",
+      "source_sha256": "sha256:7c9f9acdfe515bd681db1a9c12d1e31d60b5b0a42d985f1b0308352aa35d24ac",
+      "atom_id": null,
+      "mentions": [
+        {
+          "term": "decoherence",
+          "line": 254,
+          "offset": 10220,
+          "excerpt": "rection` | ⟠ | `faith` | | ◌ | `doubt` | λ | `logos` | ✺ | `coherence` | | ✣ | `decoherence` | ⇥ | `source-term` | ⛔ | `kill-condition` | | ∩ | `covenant` | ⊕ | `atonement",
+          "context_warning": null
+        }
+      ],
+      "relationship": "mentions",
+      "review_status": "UNREVIEWED_MATCH"
+    }
+  ],
+  "hypothesis_candidates": [
+    {
+      "atom_id": "tp:axioms/01/AX-066a",
+      "name": "Personhood — Agency, Intentionality, Relational Capacity",
+      "source_path": "axioms/01_canonical/AX-066a-personhood-agency-intentionality-relational-capacity.jsonld",
+      "source_sha256": "sha256:2e4009798ddd4d168ce640b7c2135c2e78c348b4fe3b8bbe4ce5d1aeefa121bf",
+      "source_labels": [
+        {
+          "field": "claimClass",
+          "value": "prediction"
+        }
+      ],
+      "review_status": "SOURCE_LABEL_ONLY_NOT_CONFIRMED"
+    },
+    {
+      "atom_id": "tp:axioms/01/AX-106",
+      "name": "Grace Cosmology",
+      "source_path": "axioms/01_canonical/AX-106-grace-cosmology.jsonld",
+      "source_sha256": "sha256:9da8f2fcd03b915c940d344c4081ec6880eee18f6f0fd444c25ae166cf2ce761",
+      "source_labels": [
+        {
+          "field": "claimClass",
+          "value": "prediction"
+        },
+        {
+          "field": "axiomRegistry.newType",
+          "value": "Hypothesis"
+        },
+        {
+          "field": "axiomRegistry.logicalForce",
+          "value": "empirical hypothesis"
+        }
+      ],
+      "review_status": "SOURCE_LABEL_ONLY_NOT_CONFIRMED"
+    },
+    {
+      "atom_id": "tp:axioms/01/AX-109",
+      "name": "H0 Tension Resolution",
+      "source_path": "axioms/01_canonical/AX-109-h0-tension-resolution.jsonld",
+      "source_sha256": "sha256:f7938d3f6d85fcb781ace2744402e73464b95a668e9bee36b4697b395f60dfb6",
+      "source_labels": [
+        {
+          "field": "claimClass",
+          "value": "prediction"
+        },
+        {
+          "field": "axiomRegistry.newType",
+          "value": "Prediction"
+        },
+        {
+          "field": "axiomRegistry.logicalForce",
+          "value": "testable prediction"
+        }
+      ],
+      "review_status": "SOURCE_LABEL_ONLY_NOT_CONFIRMED"
+    },
+    {
+      "atom_id": "tp:axioms/01/AX-120",
+      "name": "Phi Threshold For Consciousness",
+      "source_path": "axioms/01_canonical/AX-120-phi-threshold-for-consciousness.jsonld",
+      "source_sha256": "sha256:3777ade2308e9b4119d167e1cf30e57bd19f5505d954aed58704ce520456f7fd",
+      "source_labels": [
+        {
+          "field": "claimClass",
+          "value": "prediction"
+        },
+        {
+          "field": "axiomRegistry.newType",
+          "value": "Hypothesis"
+        },
+        {
+          "field": "axiomRegistry.logicalForce",
+          "value": "empirical hypothesis"
+        }
+      ],
+      "review_status": "SOURCE_LABEL_ONLY_NOT_CONFIRMED"
+    },
+    {
+      "atom_id": "tp:axioms/01/AX-124",
+      "name": "AI Moral Status Question",
+      "source_path": "axioms/01_canonical/AX-124-ai-moral-status-question.jsonld",
+      "source_sha256": "sha256:67a21487cef19178e959d4bb1b70fa28507c67102861b0fd605d29e40604b4f1",
+      "source_labels": [
+        {
+          "field": "claimClass",
+          "value": "prediction"
+        }
+      ],
+      "review_status": "SOURCE_LABEL_ONLY_NOT_CONFIRMED"
+    },
+    {
+      "atom_id": "tp:axioms/01/AX-130",
+      "name": "H0 Prediction 2025-2030",
+      "source_path": "axioms/01_canonical/AX-130-h0-prediction-2025-2030.jsonld",
+      "source_sha256": "sha256:8234dfd10e6db511d70d9598cb7787a72d6b7033feb2e06eb9b4c2553b376780",
+      "source_labels": [
+        {
+          "field": "claimClass",
+          "value": "prediction"
+        },
+        {
+          "field": "axiomRegistry.newType",
+          "value": "Prediction"
+        },
+        {
+          "field": "axiomRegistry.logicalForce",
+          "value": "testable prediction"
+        }
+      ],
+      "review_status": "SOURCE_LABEL_ONLY_NOT_CONFIRMED"
+    },
+    {
+      "atom_id": "tp:axioms/01/AX-131",
+      "name": "GCP Event Prediction",
+      "source_path": "axioms/01_canonical/AX-131-gcp-event-prediction.jsonld",
+      "source_sha256": "sha256:b09a3b0022ae6f4b4ce667a3611089b44488990c29e9caeef8385c579e25aa7e",
+      "source_labels": [
+        {
+          "field": "claimClass",
+          "value": "prediction"
+        },
+        {
+          "field": "axiomRegistry.newType",
+          "value": "Hypothesis"
+        },
+        {
+          "field": "axiomRegistry.logicalForce",
+          "value": "empirical hypothesis"
+        }
+      ],
+      "review_status": "SOURCE_LABEL_ONLY_NOT_CONFIRMED"
+    },
+    {
+      "atom_id": "tp:axioms/01/AX-135",
+      "name": "Master Equation Integration",
+      "source_path": "axioms/01_canonical/AX-135-master-equation-integration.jsonld",
+      "source_sha256": "sha256:bd6c48730bd1ce318227e929c6b04bb84816063a0e346098b4a083cdfe515dd5",
+      "source_labels": [
+        {
+          "field": "claimClass",
+          "value": "prediction"
+        },
+        {
+          "field": "axiomRegistry.newType",
+          "value": "Hypothesis"
+        },
+        {
+          "field": "axiomRegistry.logicalForce",
+          "value": "empirical hypothesis"
+        }
+      ],
+      "review_status": "SOURCE_LABEL_ONLY_NOT_CONFIRMED"
+    },
+    {
+      "atom_id": "tp:axioms/01/AX-152",
+      "name": "Love Measurement Domain",
+      "source_path": "axioms/01_canonical/AX-152-love-measurement-domain.jsonld",
+      "source_sha256": "sha256:73676cd6252fecbd59aa750eb7144a6c7b6e6ceefc23bbef651ae23135eee5a8",
+      "source_labels": [
+        {
+          "field": "axiomRegistry.logicalForce",
+          "value": "empirical hypothesis"
+        }
+      ],
+      "review_status": "SOURCE_LABEL_ONLY_NOT_CONFIRMED"
+    },
+    {
+      "atom_id": "tp:axioms/01/AX-153",
+      "name": "Joy Measurement Domain",
+      "source_path": "axioms/01_canonical/AX-153-joy-measurement-domain.jsonld",
+      "source_sha256": "sha256:4545e8b58d97a685b9a0cbed660307557b83103c4c1cc8f01a6eff9ad309d23e",
+      "source_labels": [
+        {
+          "field": "axiomRegistry.logicalForce",
+          "value": "empirical hypothesis"
+        }
+      ],
+      "review_status": "SOURCE_LABEL_ONLY_NOT_CONFIRMED"
+    },
+    {
+      "atom_id": "tp:axioms/01/AX-154",
+      "name": "Peace Measurement Domain",
+      "source_path": "axioms/01_canonical/AX-154-peace-measurement-domain.jsonld",
+      "source_sha256": "sha256:79472f284d5a4b3236289677583b810b3f7a6258db42537043bee63cdb2f85a0",
+      "source_labels": [
+        {
+          "field": "axiomRegistry.logicalForce",
+          "value": "empirical hypothesis"
+        }
+      ],
+      "review_status": "SOURCE_LABEL_ONLY_NOT_CONFIRMED"
+    },
+    {
+      "atom_id": "tp:axioms/01/AX-155",
+      "name": "Patience",
+      "source_path": "axioms/01_canonical/AX-155-patience.jsonld",
+      "source_sha256": "sha256:fd3542c6efa18f1ee5f9a51722bbe55f96b8b84d45aadd7bce2dde57cd23d076",
+      "source_labels": [
+        {
+          "field": "axiomRegistry.logicalForce",
+          "value": "empirical hypothesis"
+        }
+      ],
+      "review_status": "SOURCE_LABEL_ONLY_NOT_CONFIRMED"
+    },
+    {
+      "atom_id": "tp:axioms/01/AX-156",
+      "name": "Kindness",
+      "source_path": "axioms/01_canonical/AX-156-kindness.jsonld",
+      "source_sha256": "sha256:c425358a7423195567c035833f16ce8f2857fc1dc1d3cc596a5d73af45c18f89",
+      "source_labels": [
+        {
+          "field": "axiomRegistry.logicalForce",
+          "value": "empirical hypothesis"
+        }
+      ],
+      "review_status": "SOURCE_LABEL_ONLY_NOT_CONFIRMED"
+    },
+    {
+      "atom_id": "tp:axioms/01/AX-157",
+      "name": "Goodness",
+      "source_path": "axioms/01_canonical/AX-157-goodness.jsonld",
+      "source_sha256": "sha256:67ea478f62b62be81d2035636858a387ff55e93bb7f4a53dfb39d2673c976b71",
+      "source_labels": [
+        {
+          "field": "axiomRegistry.logicalForce",
+          "value": "empirical hypothesis"
+        }
+      ],
+      "review_status": "SOURCE_LABEL_ONLY_NOT_CONFIRMED"
+    },
+    {
+      "atom_id": "tp:axioms/01/AX-158",
+      "name": "Faithfulness",
+      "source_path": "axioms/01_canonical/AX-158-faithfulness.jsonld",
+      "source_sha256": "sha256:a9f15d22c09efd748dabb2b734eb394c408324847f300640b8e58b359b43a295",
+      "source_labels": [
+        {
+          "field": "axiomRegistry.logicalForce",
+          "value": "empirical hypothesis"
+        }
+      ],
+      "review_status": "SOURCE_LABEL_ONLY_NOT_CONFIRMED"
+    },
+    {
+      "atom_id": "tp:axioms/01/AX-159",
+      "name": "Gentleness",
+      "source_path": "axioms/01_canonical/AX-159-gentleness.jsonld",
+      "source_sha256": "sha256:1f4ff0f4b8995f504236c5f55102b259e697ac5e9b2e35cf9b3e8435dc4f8705",
+      "source_labels": [
+        {
+          "field": "axiomRegistry.logicalForce",
+          "value": "empirical hypothesis"
+        }
+      ],
+      "review_status": "SOURCE_LABEL_ONLY_NOT_CONFIRMED"
+    },
+    {
+      "atom_id": "tp:axioms/01/AX-160",
+      "name": "Self-Control",
+      "source_path": "axioms/01_canonical/AX-160-self-control.jsonld",
+      "source_sha256": "sha256:d6a3d61815c5345b651764958c663abc50b26c992a5cc29588693ba1408e3e96",
+      "source_labels": [
+        {
+          "field": "axiomRegistry.logicalForce",
+          "value": "empirical hypothesis"
+        }
+      ],
+      "review_status": "SOURCE_LABEL_ONLY_NOT_CONFIRMED"
+    }
+  ]
+}

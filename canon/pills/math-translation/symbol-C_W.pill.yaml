@@ -1,0 +1,17 @@
+schema_version: math-notation-definition-pill/1.0
+id: tp:symbol/C_W
+type: math_notation_definition
+status: SOURCE_RECORDED_REVIEW_REQUIRED
+symbol: C_W
+aliases:
+- Cw
+- C sub W
+target_equation_id: tp:eq/master-equation/v3
+definition: null
+plain_background: null
+scope_note: The source registry identifies the symbol and target; its precise meaning
+  must be checked against the equation version and paper context.
+source:
+  path: canon/atoms/symbols/C_W.json
+  sha256: sha256:9e15b25be3711c4ad6be67c91083d70239d4346bbbc24ba9ad996f4ca0da1a9d
+translation_layer_id: tp:system/math-translation-layer

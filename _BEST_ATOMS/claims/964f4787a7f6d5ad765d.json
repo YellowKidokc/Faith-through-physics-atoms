@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/964f4787a7f6d5ad765d",
+  "node_id": "tp:axioms/01/AX-168",
+  "claim_id": "tp:AXIOMS/O2",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Coherence is ontologically primitive — irreducible organizing principle.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show coherence derived from more fundamental principle.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Coherence is ontologically primitive — irreducible organizing principle.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-168",
+    "claim_id": "tp:AXIOMS/O2",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-168-coherence-primitive.pill.yaml",
+    "source_pill_sha256": "sha256:b7f53467cf40101a41a2d0493d7122d451ddf576d20bba39b7f3857bed93d30b",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-168-coherence-primitive.jsonld",
+      "sha256": "sha256:3d6cac5069beddc80375ca07cd416d74c910202e06fd854ebb2d71e4f9f6da3b"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-168-coherence-primitive.pill.yaml",
+      "sha256": "sha256:b7f53467cf40101a41a2d0493d7122d451ddf576d20bba39b7f3857bed93d30b"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-168-coherence-primitive.jsonld",
+      "sha256": "sha256:3d6cac5069beddc80375ca07cd416d74c910202e06fd854ebb2d71e4f9f6da3b"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "floor_axiom",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

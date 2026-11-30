@@ -1,0 +1,192 @@
+id: https://faiththruphysics.com/schemas/pill
+name: faith-through-physics-pill
+title: Faith Through Physics Pill Schema
+description: >-
+  LinkML schema for YAML pills: small, self-contained canonical identity
+  capsules with a human-readable face and a structured veins section.
+license: https://creativecommons.org/licenses/by/4.0/
+version: 0.1.0
+prefixes:
+  linkml: https://w3id.org/linkml/
+  pills: https://faiththruphysics.com/schemas/pill/
+  schema: https://schema.org/
+  tp: https://faiththruphysics.com/vocab/
+default_range: string
+
+classes:
+  Pill:
+    description: A canonical identity capsule with a face and veins.
+    attributes:
+      face:
+        range: Face
+        required: true
+        description: The human-readable identity and locator for this pill.
+      veins:
+        range: Veins
+        required: true
+        description: Structured metadata, claims, evidence, and relations.
+      _metadata:
+        range: Metadata
+        required: false
+        description: Provenance about how the pill was generated.
+
+  Face:
+    description: Human-readable identity header for a pill.
+    attributes:
+      uuid:
+        identifier: true
+        range: uriorcurie
+        required: true
+        description: Stable, globally unique identifier for this pill.
+      node_id:
+        range: string
+        required: true
+        description: Hierarchical node locator in the Faith Through Physics graph.
+      claim_id:
+        range: string
+        required: false
+        description: Canonical claim identifier, e.g. tp:DEMO/L0/C1.
+      name:
+        range: string
+        required: true
+        description: Short display name of the pill.
+      term:
+        range: string
+        required: false
+        description: Normalized term or label for indexing.
+      plain:
+        range: string
+        required: false
+        description: Plain-language statement of the pill's content.
+      status:
+        range: StatusEnum
+        required: true
+      target_type:
+        range: TargetTypeEnum
+        required: true
+
+  Veins:
+    description: Structured body of the pill.
+    attributes:
+      "@context":
+        slot_uri: tp:context
+        range: string
+        multivalued: true
+        required: false
+      author:
+        range: Person
+        multivalued: true
+        inlined_as_list: true
+        required: false
+      aiContributionDeclared:
+        range: boolean
+        required: false
+      dateCreated:
+        range: date
+        required: false
+      dateModified:
+        range: date
+        required: false
+      version:
+        range: string
+        required: false
+      claimClass:
+        range: string
+        required: false
+      stage:
+        range: string
+        required: false
+      audienceLevel:
+        range: string
+        required: false
+      evidenceType:
+        range: string
+        required: false
+      glyphs:
+        range: string
+        multivalued: true
+        required: false
+      tags:
+        range: string
+        multivalued: true
+        required: false
+      keywords:
+        range: string
+        multivalued: true
+        required: false
+      mathFormNormal:
+        range: string
+        required: false
+      axiomRoot:
+        range: uriorcurie
+        required: false
+      edges:
+        range: Edge
+        multivalued: true
+        inlined_as_list: true
+        required: false
+      verificationStatus:
+        range: string
+        required: false
+      kernelChecked:
+        range: boolean
+        required: false
+      challengeStatus:
+        range: string
+        required: false
+      falsificationCondition:
+        range: string
+        required: false
+
+  Person:
+    class_uri: schema:Person
+    attributes:
+      "@type":
+        range: string
+        required: false
+      name:
+        range: string
+        required: true
+
+  Edge:
+    description: A typed relation to another pill or external entity.
+    attributes:
+      relation:
+        range: string
+        required: true
+      target:
+        range: uriorcurie
+        required: true
+      strength:
+        range: float
+        required: false
+
+  Metadata:
+    description: Provenance metadata for a pill file.
+    attributes:
+      source_path:
+        range: string
+        required: false
+      generated_at:
+        range: datetime
+        required: false
+      sha256:
+        range: string
+        required: false
+
+enums:
+  StatusEnum:
+    permissible_values:
+      proposed:
+      canonical:
+      retired:
+      diverged:
+
+  TargetTypeEnum:
+    permissible_values:
+      claim:
+      definition:
+      axiom:
+      paper:
+      companion:
+      evidence:

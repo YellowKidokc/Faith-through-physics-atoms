@@ -1,0 +1,10 @@
+DROP TABLE IF EXISTS sync_state;
+DROP TABLE IF EXISTS link_proposals;
+DROP TABLE IF EXISTS corpus_chunks;
+DROP TABLE IF EXISTS corpus_triples;
+DROP TABLE IF EXISTS corpus_entities;
+DROP TRIGGER IF EXISTS canon_edges_delta ON canon_edges;
+DROP TRIGGER IF EXISTS canon_nodes_delta ON canon_nodes;
+DROP FUNCTION IF EXISTS notify_canon_delta();
+DROP TABLE IF EXISTS canon_edges;
+DROP TABLE IF EXISTS canon_nodes;

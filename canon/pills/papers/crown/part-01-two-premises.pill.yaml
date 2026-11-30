@@ -1,0 +1,29 @@
+schema_version: canon-catalog/1.0
+id: tp:paper/crown/part-01-two-premises
+paper_id: tp:paper/crown/part-01-two-premises
+type: paper_component
+status: SOURCE_PENDING
+title: Part 01 Two Premises
+sources:
+- role: claim_extraction
+  path: master-equation/07_paper/crown/part-01-two-premises/claims.md
+  sha256: sha256:9ee840d969cd48f44ea32f8112ec650da5e83a1fe99c0f64ef656692053b0cdc
+- role: evidence_review
+  path: master-equation/07_paper/crown/part-01-two-premises/evidence.md
+  sha256: sha256:8f00166867716f4aff5f2e61faf5b7f6eb81a2bb303b5d5ce6f42386c31479f9
+- role: objections
+  path: master-equation/07_paper/crown/part-01-two-premises/breaks.md
+  sha256: sha256:85c38d0419d18f3a83dfb15d9e68bef21815c188aac564915f39a7b3de2e10a9
+claim_ids: []
+evidence_ids: []
+formal_source_ids: []
+definition_ids: []
+argument_ids: []
+operator_ids: []
+truth_node_ids: []
+proof_obligation_ids: []
+link_rule: A usedByPaper edge requires an exact source span and a reviewed classification; catalog availability alone is not use.
+catalog_ref: canon/pills/index.v1.yaml
+graph_ref: canon/pills/graph.v1.yaml
+available_classifications: canon/pills/classification.v1.yaml
+classification_note: Crown source chapter was absent when these extraction scaffolds were made. No substantive claim or evidence link is inferred from a placeholder.

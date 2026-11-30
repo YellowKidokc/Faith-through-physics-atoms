@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "TH.11.01.VIRTUE_AS_HIGH_PHI",
+  "node_id": "T11.1",
+  "legacy_id": "tp:claim-evidence/db4e54d701152cef2034",
+  "title": "Virtue As High Phi",
+  "node_kind": "theorem",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A framework-extended theorem asserting that virtue (V) correlates monotonically and positively with integrated information (Φ) in a soul state ψ, with supporting analogies to phase coherence C, entropy S ∝ -log Φ, a χ-field coherence functional, game theory, category theory, and a 7-component virtue vector. Explicitly labelled a proportionality claim, not identity; Lean/Z3 tests only check formal consistency of the displayed conditional under stipulated premises, not physical or theological truth.",
+  "story_rendering": "Virtue correlates with high integrated information Φ — sin → coherence decrease.",
+  "formal_statement": "monotone-mapping from integrated information to virtue (Φ ↦ V)",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "T11.1 is a framework-extended theorem asserting a monotone mapping from integrated information Φ to virtue V within an admitted-God frame; its Lean/Z3 checks confirm only the consistency of the displayed conditional under premises, not physical instantiation, psychological measurement, or theological identification.",
+  "kill_condition": "Measure Φ in virtuous vs non-virtuous individuals and show no correlation. Show sin doesn't decrease coherence. Demonstrate moral behavior independent of integration level.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Physics operations are named only as analogies or as undefined functional expressions; no state space, test, or scale is supplied for Φ or χ. Calling this native physics would violate the requirement of state space, allowed transformation, observable, constraints, and testable prediction.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The equations are syntactically well-formed and partially formalizable (Z3/Lean consistency checkable), but no functional form, state space, or units are provided. It is a valid modeling sketch, not established mathematics tied to a physical or psychological instantiation.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node performs a lexical and conceptual translation project, but no semantic mapping rules, no definition of 'virtue' or 'coherence' tokens, and no testable linguistic operations are given. This is an interpretive bridge, not a native linguistic operation.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "IIT is a real formal theory, but the node applies Φ to an undefined 'soul state' whose partition structure is never specified, and it maps Φ onto virtue rather than phenomenal consciousness. This is a structural correspondence in name only — no term-by-term mapping to features of experience, and no invariant beyond the definitional formula.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Emotion and character are referenced via trait names, but no scalar reduction of persons to V is warranted, no affect model is given, and the mapping to Φ aspects is only asserted. Treat as interpretive bridge pending measurement.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The node explicitly invokes Z3 and Lean and states that only consistency of the displayed conditional is established; this is a genuine native logical operation. The theorem status is a logical-form status, not a truth status.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "0e0c5558a9329a35ad0093de29d144f2fa5aa417b9f564d3706a6bf723c3410b",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-091-virtue-as-high-phi.pill.yaml",
+    "source_pill_sha256": "sha256:28ed990ec3d3f144a54a1236063283e250c89b5d53847cf546da0e2664f338f9",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.287363+00:00"
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "schema_version": "folder-health-questions/0.1",
+  "questions": [
+    {
+      "id": "HEALTH.SCOPE",
+      "title": "Where am I and what is this folder for?",
+      "scope": "FOLDER_OPERATIONS_ONLY",
+      "questions": [
+        "What root was actually scanned, at what time, with what limits and exclusions?",
+        "Does .fisnote declare a folder ID, class, owner, purpose, allowed actions or needs?",
+        "Which identity and status statements are explicit, inferred or absent?",
+        "Which nearby files are governing notes versus ordinary manuscripts?",
+        "Is there evidence of an active owner or conflicting instructions?",
+        "What cannot be learned from this snapshot alone?"
+      ],
+      "required_answer_fields": [
+        "status",
+        "observations",
+        "evidence_refs",
+        "unknowns",
+        "next_actions"
+      ],
+      "status_values": [
+        "OBSERVED",
+        "PARTIAL",
+        "UNKNOWN",
+        "BLOCKED"
+      ],
+      "forbidden_inferences": [
+        "scientific truth",
+        "theological validity",
+        "successful Lean compile from filename",
+        "canonical admission from placement",
+        "live service health from file presence"
+      ]
+    },
+    {
+      "id": "HEALTH.INVENTORY",
+      "title": "What is physically here?",
+      "scope": "FOLDER_OPERATIONS_ONLY",
+      "questions": [
+        "How many files, folders, bytes and file types were observed within scope?",
+        "How many files were successfully hashed, unreadable, unstable, excluded or beyond limits?",
+        "Which folders are empty within the completed scan, and which were not inspected?",
+        "What are the largest and most recently modified files in scope?",
+        "Are manuscripts, media, programs and generated outputs distinguishable?",
+        "Are the reported counts scoped to observed files rather than the entire drive?"
+      ],
+      "required_answer_fields": [
+        "status",
+        "observations",
+        "evidence_refs",
+        "unknowns",
+        "next_actions"
+      ],
+      "status_values": [
+        "OBSERVED",
+        "PARTIAL",
+        "UNKNOWN",
+        "BLOCKED"
+      ],
+      "forbidden_inferences": [
+        "scientific truth",
+        "theological validity",
+        "successful Lean compile from filename",
+        "canonical admission from placement",
+        "live service health from file presence"
+      ]
+    },
+    {
+      "id": "HEALTH.ORGANIZATION",
+      "title": "Does placement fit the folder\u2019s declared purpose?",
+      "scope": "FOLDER_OPERATIONS_ONLY",
+      "questions": [
+        "What top-level groups and machine-support areas exist?",
+        "Are loose files or competing structures candidates for human review?",
+        "Are JSON, prompts, receipts, code and spreadsheet exports routed to the declared Backside?",
+        "What required paths are explicitly declared, and which are missing?",
+        "Does a proposed placement preserve provenance and avoid overwriting existing material?",
+        "What is unknown because no layout or routing contract is supplied?"
+      ],
+      "required_answer_fields": [
+        "status",
+        "observations",
+        "evidence_refs",
+        "unknowns",
+        "next_actions"
+      ],
+      "status_values": [
+        "OBSERVED",
+        "PARTIAL",
+        "UNKNOWN",
+        "BLOCKED"
+      ],
+      "forbidden_inferences": [
+        "scientific truth",
+        "theological validity",
+        "successful Lean compile from filename",
+        "canonical admission from placement",
+        "live service health from file presence"
+      ]
+    },
+    {
+      "id": "HEALTH.IDENTITY",
+      "title": "Can we identify everything without guessing authority?",
+      "scope": "FOLDER_OPERATIONS_ONLY",
+      "questions": [
+        "Which explicit frontmatter IDs exist, and where do the same IDs repeat?",
+        "Are repeated IDs identical copies, versions, or unresolved collisions?",
+        "Which ID-bearing records lack a version, source hash or parent?",
+        "Are display numbers and filenames being confused with stable identity?",
+        "Which filenames merely look like versions or canon labels?",
+        "Which registry assignments or rename decisions require human review?"
+      ],
+      "required_answer_fields": [
+        "status",
+        "observations",
+        "evidence_refs",
+        "unknowns",
+        "next_actions"
+      ],
+      "status_values": [
+        "OBSERVED",
+        "PARTIAL",
+        "UNKNOWN",
+        "BLOCKED"
+      ],
+      "forbidden_inferences": [
+        "scientific truth",
+        "theological validity",
+        "successful Lean compile from filename",
+        "canonical admission from placement",
+        "live service health from file presence"
+      ]
+    },
+    {
+      "id": "HEALTH.DUPLICATES",
+      "title": "What is repeated or competing?",
+      "scope": "FOLDER_OPERATIONS_ONLY",
+      "questions": [
+        "Which successfully hashed files have exactly identical bytes?",
+        "How many duplicate groups and redundant copies are present within scope?",
+        "Which similarly named files may be competing versions but are not proven duplicates?",
+        "Are near-duplicate or semantic comparisons actually run, or still unassessed?",
+        "What original locations and hashes must be preserved before any cleanup?",
+        "Which candidate pairs need review without deleting or selecting authority?"
+      ],
+      "required_answer_fields": [
+        "status",
+        "observations",
+        "evidence_refs",
+        "unknowns",
+        "next_actions"
+      ],
+      "status_values": [
+        "OBSERVED",
+        "PARTIAL",
+        "UNKNOWN",
+        "BLOCKED"
+      ],
+      "forbidden_inferences": [
+        "scientific truth",
+        "theological validity",
+        "successful Lean compile from filename",
+        "canonical admission from placement",
+        "live service health from file presence"
+      ]
+    },
+    {
+      "id": "HEALTH.NAVIGATION",
+      "title": "Can a reader reach the files and folders?",
+      "scope": "FOLDER_OPERATIONS_ONLY",
+      "questions": [
+        "Which supported local Markdown links were checked and found missing?",
+        "Which links leave scan scope and were therefore not followed?",
+        "Which wiki links have no observed target, one target or ambiguous targets?",
+        "Are generated HTML navigation and fragment links actually checked by this adapter?",
+        "Are network paths, anchors and external URLs unverified rather than assumed working?",
+        "What visible entry point and folder map exist, and what is missing?"
+      ],
+      "required_answer_fields": [
+        "status",
+        "observations",
+        "evidence_refs",
+        "unknowns",
+        "next_actions"
+      ],
+      "status_values": [
+        "OBSERVED",
+        "PARTIAL",
+        "UNKNOWN",
+        "BLOCKED"
+      ],
+      "forbidden_inferences": [
+        "scientific truth",
+        "theological validity",
+        "successful Lean compile from filename",
+        "canonical admission from placement",
+        "live service health from file presence"
+      ]
+    },
+    {
+      "id": "HEALTH.WORKFLOW",
+      "title": "What has actually run and what is merely present?",
+      "scope": "FOLDER_OPERATIONS_ONLY",
+      "questions": [
+        "Which files resemble receipts, and which receipt formats can this adapter verify?",
+        "Do supported receipts identify inputs, outputs, source hashes and a run ID?",
+        "Does the current observed source match the supported receipt hash?",
+        "Are actual output files present and hash-matched for supported formats?",
+        "Which files are present but unverified, stale, broken or unrecognized?",
+        "What required tasks have no explicit requirement list, making completion unknown?",
+        "Are API completion, Lean proof standing, canon and publication kept separate?"
+      ],
+      "required_answer_fields": [
+        "status",
+        "observations",
+        "evidence_refs",
+        "unknowns",
+        "next_actions"
+      ],
+      "status_values": [
+        "OBSERVED",
+        "PARTIAL",
+        "UNKNOWN",
+        "BLOCKED"
+      ],
+      "forbidden_inferences": [
+        "scientific truth",
+        "theological validity",
+        "successful Lean compile from filename",
+        "canonical admission from placement",
+        "live service health from file presence"
+      ]
+    },
+    {
+      "id": "HEALTH.AUTOMATION",
+      "title": "What can operate here and what still needs wiring?",
+      "scope": "FOLDER_OPERATIONS_ONLY",
+      "questions": [
+        "Which launchers, programs, routing configs and beacons were observed?",
+        "Were any launchers executed or services probed? If not, say not tested.",
+        "Do identified launchers have an observed code target or only a filename hint?",
+        "Which source roots and export destinations are explicitly configured?",
+        "Are live watchers, scheduled tasks or API availability actually verified?",
+        "Are credentials excluded from reading and prompt packets?",
+        "What is the smallest adapter or dependency check needed next?"
+      ],
+      "required_answer_fields": [
+        "status",
+        "observations",
+        "evidence_refs",
+        "unknowns",
+        "next_actions"
+      ],
+      "status_values": [
+        "OBSERVED",
+        "PARTIAL",
+        "UNKNOWN",
+        "BLOCKED"
+      ],
+      "forbidden_inferences": [
+        "scientific truth",
+        "theological validity",
+        "successful Lean compile from filename",
+        "canonical admission from placement",
+        "live service health from file presence"
+      ]
+    },
+    {
+      "id": "HEALTH.HISTORY",
+      "title": "What changed and can we trace or recover it?",
+      "scope": "FOLDER_OPERATIONS_ONLY",
+      "questions": [
+        "Is this the baseline snapshot, or is a prior snapshot supplied?",
+        "Which relative paths were added, missing or changed in content hash?",
+        "Can a missing path be a move, exclusion or scan truncation rather than deletion?",
+        "Are exact prior sources and receipts retained, or merely path references?",
+        "Is a Git repository marker present without implying clean or synchronized history?",
+        "What would be required to establish a verified rollback or external signature?"
+      ],
+      "required_answer_fields": [
+        "status",
+        "observations",
+        "evidence_refs",
+        "unknowns",
+        "next_actions"
+      ],
+      "status_values": [
+        "OBSERVED",
+        "PARTIAL",
+        "UNKNOWN",
+        "BLOCKED"
+      ],
+      "forbidden_inferences": [
+        "scientific truth",
+        "theological validity",
+        "successful Lean compile from filename",
+        "canonical admission from placement",
+        "live service health from file presence"
+      ]
+    },
+    {
+      "id": "HEALTH.NEXT",
+      "title": "What should happen next, and who decides?",
+      "scope": "FOLDER_OPERATIONS_ONLY",
+      "questions": [
+        "What observed problems have direct file-level evidence?",
+        "What should be checked first: scan gaps, identity collisions, stale receipts or navigation?",
+        "What is an inexpensive local check versus an optional AI interpretation?",
+        "What proposed action is read-only, additive, or a mutation requiring separate authorization?",
+        "Which conclusions remain unknown and who owns the next decision?",
+        "What exact evidence would show that the proposed next step succeeded?"
+      ],
+      "required_answer_fields": [
+        "status",
+        "observations",
+        "evidence_refs",
+        "unknowns",
+        "next_actions"
+      ],
+      "status_values": [
+        "OBSERVED",
+        "PARTIAL",
+        "UNKNOWN",
+        "BLOCKED"
+      ],
+      "forbidden_inferences": [
+        "scientific truth",
+        "theological validity",
+        "successful Lean compile from filename",
+        "canonical admission from placement",
+        "live service health from file presence"
+      ]
+    }
+  ]
+}

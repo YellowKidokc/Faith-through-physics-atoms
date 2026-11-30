@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.2.02.CHI_SEMANTIC_CONTENT",
+  "node_id": "P2.2",
+  "legacy_id": "tp:claim-evidence/fe01f02cd141f51931e8",
+  "title": "Chi Semantic Content",
+  "node_kind": "other",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A framework-extended ontological property claim that the χ-field carries semantic content and not merely syntactic information. The note supplies a slogan-formula (χ = semantic_information ⊃ syntactic_information), an audited ledger pair (Sem(χ) as a product of untyped factors G·K·Q·⟨M,R⟩ with a relational bracket, and Syn(χ) as Shannon entropy), plus a metamathematical non-containment claim. No state space, no units, no dynamics, no operationalization, and no empirical test are given; it is explicitly screened as FORMAL_NOTATION_OR_BRIDGE requiring MANUAL_NORMALIZATION, and God is admitted as root rather than derived.",
+  "story_rendering": "χ carries semantic content (meaning), not merely syntax.",
+  "formal_statement": "Assertion-by-notation that a χ-field's semantic content strictly contains its syntactic content, with a product-form semantic functional and a Shannon-entropy syntactic measure appended as formal support.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "NONE",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node asserts and notationally encodes the priority of semantic over syntactic content within an ontologically rooted framework; it does not derive that priority, does not instantiate χ physically, and does not admit the theological bridge it names.",
+  "kill_condition": "Show meaning can be fully reduced to syntax. Show a semantic-free universe that functions identically. Demonstrate Chinese Room argument defeats semantic grounding entirely.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No state space, no allowed transformation, no observable, no units, no scale, and no possible test are specified. 'χ-field' is named a field but is never given a domain, a configuration space, or an equation of motion. A 2022-2026 Shannon-entropy expression appears but entropy alone does not make a physics operation.",
+      "operations_count": 0
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The mathematics is notationally well-formed in places (Shannon entropy is a genuine, well-defined functional) and ill-typed in others (the product G·K·Q·⟨M,R⟩ has no stated domains or dimensions; '⊃' is used without disambiguation). Nothing here is a proven theorem about χ; it is a formal-analogue scaffold with one real mathematical object (entropy) embedded in a set of definitions-by-assertion. The note's own screening lane, FORMAL_NOTATION_OR_BRIDGE, matches this classification.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The term-by-term mapping is explicit (syntactic_information ↔ Shannon-entropy-style symbol statistics; semantic_information ↔ a content-bearing relation ⟨M, R⟩), and the named invariant is the alleged containment of syntax within semantics. But this is not a recognized operation inside linguistics or formal semantics: no model-theoretic interpretation function, no truth-conditional assignment, and no compositional rule are given. It is a correspondence, not a native semantic operation.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The note makes no claim about phenomenal experience, access consciousness, self-modeling, integration, or attention, and provides no operational distinction between a system that carries semantic content and one that carries only syntactic information. There is no observer, no report, no state, no transition. Assigning a consciousness operation here would be manufacturing one; the note's own block on the six lenses never reaches consciousness as a native domain.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "There is no affect, valence, arousal, appraisal, or person-scale claim anywhere in the node. The only scalar present is the untyped Sem(χ) product and the Shannon entropy Syn(χ); neither is a person-measure and neither is offered as one. Reducing 'relational content' ⟨M, R⟩ to emotion would be an overread.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "There are two real logical operations (a containment claim and a non-containment claim), both usable and auditable at the assertion level, but neither is derived, and each depends on a symbol ('⊃', '⊄') that is used before being defined. The note's screening note ('Contains notation but lacks enough typed structure for direct testing') is a direct admission that the logical content is an analogue pending formalization.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "602907431abea57fb1f362ccbfe359d8b4a2ca76b9efe9d31629e658112a3100",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-014-chi-semantic-content.pill.yaml",
+    "source_pill_sha256": "sha256:cc5c0e76604b21ceaa46ed7ca7235a0125c1db05851fa723c546011e96935307",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.244453+00:00"
+  }
+}

@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/20c84dc96521eb925e97
+node_id: tp:axioms/01/AX-076
+claim_id: tp:AXIOMS/P9.1
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: Ĝ² = Ĝ — grace once applied is complete (no need for repeated application).
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Show Ĝ² ≠ Ĝ. Demonstrate grace needs repeated application. Show the operator form is wrong.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: Ĝ² = Ĝ — grace once applied is complete (no need for repeated application).
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-076
+  claim_id: tp:AXIOMS/P9.1
+  source_pill: mothership/pills/axioms/01_canonical/AX-076-grace-idempotence.pill.yaml
+  source_pill_sha256: sha256:14f6fc407c75641b267e0a01cdd7a3c8f2d7e1e29234b64c1cfec8c3fae0f799
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-076-grace-idempotence.jsonld
+    sha256: sha256:2ca2ca9676e9350b9f615ad56c6a38b1e7a0fd28b559000dbce5c02233b19cf0
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-076-grace-idempotence.pill.yaml
+  sha256: sha256:14f6fc407c75641b267e0a01cdd7a3c8f2d7e1e29234b64c1cfec8c3fae0f799
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-076-grace-idempotence.jsonld
+  sha256: sha256:2ca2ca9676e9350b9f615ad56c6a38b1e7a0fd28b559000dbce5c02233b19cf0
+paper_ids: []
+source_claim_class: theorem
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

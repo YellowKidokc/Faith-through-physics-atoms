@@ -1,0 +1,29 @@
+schema_version: canon-catalog/1.0
+id: tp:paper/crown/part-12-the-anomaly
+paper_id: tp:paper/crown/part-12-the-anomaly
+type: paper_component
+status: SOURCE_PENDING
+title: Part 12 The Anomaly
+sources:
+- role: claim_extraction
+  path: master-equation/07_paper/crown/part-12-the-anomaly/claims.md
+  sha256: sha256:d1584ef5e28bc6506b7ab58cd081e8ac5291c4898806e0e5ee94c23229f9d582
+- role: evidence_review
+  path: master-equation/07_paper/crown/part-12-the-anomaly/evidence.md
+  sha256: sha256:40e9a1dd21cd207acfe8eaf9eac37a5da348e7f3cae3ea93a82ca56144ebf565
+- role: objections
+  path: master-equation/07_paper/crown/part-12-the-anomaly/breaks.md
+  sha256: sha256:e5ec57843c1075d9fd13e99659c744dda1174771b3bb7d47a37ea16d7d16c986
+claim_ids: []
+evidence_ids: []
+formal_source_ids: []
+definition_ids: []
+argument_ids: []
+operator_ids: []
+truth_node_ids: []
+proof_obligation_ids: []
+link_rule: A usedByPaper edge requires an exact source span and a reviewed classification; catalog availability alone is not use.
+catalog_ref: canon/pills/index.v1.yaml
+graph_ref: canon/pills/graph.v1.yaml
+available_classifications: canon/pills/classification.v1.yaml
+classification_note: Crown source chapter was absent when these extraction scaffolds were made. No substantive claim or evidence link is inferred from a placeholder.

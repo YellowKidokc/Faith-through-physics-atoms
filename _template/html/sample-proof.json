@@ -1,0 +1,111 @@
+{
+  "protocol_version": "ATLAS-ATOM-1.2",
+  "atom": {
+    "type": "proof",
+    "status": "leanProven",
+    "id": "PRF-DIST-NEG",
+    "role": "Proof (self-defeat)",
+    "title": "Negation test (self-defeat)",
+    "claim": "Uttering “no distinctions exist” distinguishes that proposition from its denial — the denial performs the very act it forbids.",
+    "commitment": "Working"
+  },
+  "identity": {
+    "uuid": "7a19e3c1-b5d4-4e2a-9c8f-1234567890ab",
+    "semantic_code": "ATOM.DIST.PRF.NEG",
+    "human_label": "Distinction Negation Test",
+    "publication_state": "canon",
+    "version": "1.0",
+    "source_hash": "sha256:proof...",
+    "last_computed": "2026-10-15T21:00:00Z"
+  },
+  "nabla": {
+    "address": "EPI/DISTINCTION/P/LOGIC/R1",
+    "vector": { "G":3, "M":2, "E":0, "S":3, "T":0, "K":3, "R":3, "Q":0, "F":0, "C":2 },
+    "hash": "[G·S][K·R]",
+    "confidence": 0.95
+  },
+  "epistemic": {
+    "class": "theorem",
+    "class_label": "Logical theorem",
+    "scope_class": { "level":"G1", "label":"domain-internal invariant", "basis":"holds in any language with negation" },
+    "derivation_status": "formally-derived",
+    "external_independence": "high"
+  },
+  "markers": {
+    "home": "EPI",
+    "native": ["EPI","LOG"],
+    "bridged": []
+  },
+  "lens": {
+    "m05": "AX-DIST · distinction precedes description",
+    "m06": "Z3 SMT-LIB · self-defeat formalization",
+    "m07": "performative contradiction not applicable",
+    "m08": "Z3 2026-10-11 · 18/18 checks"
+  },
+  "source": {
+    "document_id": "distinction-paper-v2",
+    "spans": [{"span_id":"SPAN-042", "text":"The negation test...", "lines":"88-94"}]
+  },
+  "evidence_graph": {
+    "nodes": [
+      { "id":"PRF-DIST-NEG", "role":"proof", "title":"Negation test (self-defeat)" },
+      { "id":"P-DIST", "role":"premise", "title":"Assertion requires contrast", "edge":"grounds" },
+      { "id":"AX-DIST", "role":"claim", "title":"Distinction precedes description", "edge":"supports" },
+      { "id":"Z3-2026-10-11", "role":"receipt", "title":"Z3 receipt · 18/18", "edge":"verifies" }
+    ]
+  },
+  "warrant": {
+    "claim": "Any proposition that denies the possibility of distinction is itself a distinction.",
+    "evidence": [],
+    "proof": "PRF-DIST-NEG",
+    "counterevidence": [],
+    "kill_conditions": ["Exhibit a coherent language without negation or contrast"],
+    "native_grade": "A",
+    "normalized_grade": "A",
+    "coverage": 1.0,
+    "strength": 0.98
+  },
+  "dynamics": {
+    "coherence": "The law of non-contradiction preserved",
+    "degradation": "If distinction is denied, no proposition can be stated",
+    "measurement": "Satisfiability check in Z3",
+    "threshold": "n/a — logical identity",
+    "asymmetric": "Yes — denial is costless, restatement is impossible without distinction",
+    "restoration": { "self":"n/a","external":"Re-assert distinction" },
+    "counterexample": "None known"
+  },
+  "ascent_translation_descent": {
+    "meeting_state": "CONVERGED",
+    "ascent": ["Aristotle on non-contradiction","Frege on assertion"],
+    "translation": {
+      "preserved": ["Negation","Assertion","Contrast"],
+      "lost": ["Psychological account of judgment"],
+      "introduced": ["Performative contradiction framing"],
+      "forbidden": ["Universal skepticism as self-consistent"]
+    },
+    "descent": ["Law I: Distinction","Law IV: Word as Bond"]
+  },
+  "bridges": [],
+  "reality_mirror": {
+    "class": "L",
+    "status": "anchored",
+    "anchor_object": "Law of non-contradiction",
+    "independence": "High — rediscovered across logic and speech-act theory",
+    "closed_loop_warning": false
+  },
+  "receipts": {
+    "human": { "status":"COMPLETE", "result":"Admitted", "timestamp":"2026-10-11" },
+    "python": { "status":"COMPLETE", "result":"Verified", "timestamp":"2026-10-11" },
+    "api": { "status":"COMPLETE", "result":"Verified", "timestamp":"2026-10-11" },
+    "method_convergence": "3/3 EXACT"
+  },
+  "alerts": [],
+  "computed": {
+    "blast_radius": 4,
+    "articulation_point": false,
+    "dependency_depth": 2,
+    "reachability_up": 2,
+    "reachability_down": 6,
+    "runs": 18
+  }
+}

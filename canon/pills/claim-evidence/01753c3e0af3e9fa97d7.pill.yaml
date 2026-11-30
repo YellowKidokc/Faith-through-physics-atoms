@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/01753c3e0af3e9fa97d7
+node_id: tp:axioms/01/AX-169
+claim_id: tp:AXIOMS/O3
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: Consciousness is ontologically primitive — irreducible capacity for experience.
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Show consciousness is emergent from non-conscious matter. Solve the Hard Problem reductively.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: Consciousness is ontologically primitive — irreducible capacity for experience.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-169
+  claim_id: tp:AXIOMS/O3
+  source_pill: mothership/pills/axioms/01_canonical/AX-169-consciousness-primitive.pill.yaml
+  source_pill_sha256: sha256:5bcfdf509ee6ad8382bed1cf8dab80124ea6e69d05558df43a94d591ab91b760
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-169-consciousness-primitive.jsonld
+    sha256: sha256:24736ae78fc8a14e7e58645d6651ee0472ad8ba7ec35cccf7a8e66c0984c3fca
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-169-consciousness-primitive.pill.yaml
+  sha256: sha256:5bcfdf509ee6ad8382bed1cf8dab80124ea6e69d05558df43a94d591ab91b760
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-169-consciousness-primitive.jsonld
+  sha256: sha256:24736ae78fc8a14e7e58645d6651ee0472ad8ba7ec35cccf7a8e66c0984c3fca
+paper_ids: []
+source_claim_class: floor_axiom
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

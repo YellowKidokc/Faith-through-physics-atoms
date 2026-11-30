@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.165.SOCIAL_COHERENCE_5_7_SIGMA",
+  "node_id": "EV15.4",
+  "legacy_id": "tp:claim-evidence/e74a5deb1d94ccc6a215",
+  "title": "Social Coherence 5.7 Sigma",
+  "node_kind": "evidence",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "An evidence-typed node claiming that TM/group prayer studies show a 5.7σ reduction in social violence, framed as proof of non-local collective-consciousness influence ('field' effects, √N coherent phase addition, topological realignment). The node itself carries no primary data, no study citations, no control description, and declares its test route as DATA_REQUIRED; its math core is a single σ figure, not an equation with a state space or observable.",
+  "story_rendering": "TM/group prayer studies: 5.7σ reduction in social violence.",
+  "formal_statement": "Report a claimed high-significance statistical effect (5.7σ reduction in social violence under TM/group prayer) as framework evidence, with a DATA_REQUIRED test route and an unnamed mechanism.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "NONE",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "EV15.4 asserts a striking statistical claim and a theological reading of it, but supplies neither the data nor the equation that would make the claim native physics, native psychology, or native sociology — it is currently a labeled, testable, unverified assertion.",
+  "kill_condition": "Replicate with pre-registered protocol and null result. Show confounding variables. Demonstrate selection bias in study design.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "The node names physics-sounding processes ('Coherent Phase Addition', 'Bose-Einstein Condensate', 'phase transition', 'topological realigning', 'field effect') but supplies no state space, no Hamiltonian or order parameter, no observable operator, no scale, no measurement protocol, and no test specification. A σ value is a statistical significance, not a physical transformation. Rule 8 therefore blocks a native mapping, and rule 3 blocks even structural correspondence because no explicit term-by-term mapping with a named invariant is given (√N is asserted, not derived).",
+      "operations_count": 0
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The only genuine mathematics here is a significance statistic and an asserted scaling law. Both are legitimate formal objects, but neither is executed: no derivation, dataset, or fit appears in the node. Rule 7 forbids treating the symbol as evidence, so this is a model-shaped claim, not a demonstrated model.",
+      "operations_count": 2
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The node's own text performs a verbal transfer from scriptural imagery to a statistical result. That is a legitimate interpretive move but it is carried by unstated theological premises (rule 4), and the phrase 'empirical record of the Logos' converts a metaphor into an evidentiary claim without a lexical or operational bridge.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The claim is conditional ('if consciousness is a field'), so it is a bridge hung on an unargued antecedent. No psychological or neural operation is specified, and rule 9 forbids collapsing persons into a field or scalar. The neighboring A17.1 (Φ threshold) is where this would need to be operationalized.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "The node treats social violence as a population aggregate and never addresses affect, motivation, or the interior state of participants. 'Peace' is defined only as 'a Stable Low-Energy State of the social field' — a thermodynamic redescription, not an emotion. Filling this lens would be manufacturing an operation (rule 2).",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node's internal logic is sound in shape: it names upstream dependencies (A3.2, E3.2), a test route (DATA_REQUIRED), and a kill condition. But the argumentative move from 'a σ value exists' to 'the Logos orders chaos' is an enthymeme — the missing premise is not stated, and the closed-loop warning against using downstream conclusions to prove upstream premises is flagged by the node itself. Logic here validates implication structure only, not the truth of premises (rule 10). It also correctly states the dependency is one-directional.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "68b5236a6c66b361d30af6d43a2a92408b10691d48b4c4c26012b317598c23c6",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-113-social-coherence-5-7-sigma.pill.yaml",
+    "source_pill_sha256": "sha256:5099358b5c68079022c5a4d661b036723477a47dec228aaea45073ca4e32ec73",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.334983+00:00"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/3dee3c3564265ef15b34",
+  "node_id": "tp:axioms/01/AX-157",
+  "claim_id": "tp:AXIOMS/F6",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Goodness = constructive intent and output; alignment with coherence increase.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show goodness without net coherence increase. Demonstrate net coherence increase without goodness.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Goodness = constructive intent and output; alignment with coherence increase.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-157",
+    "claim_id": "tp:AXIOMS/F6",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-157-goodness.pill.yaml",
+    "source_pill_sha256": "sha256:54d36779bba2d28e68632e5988aad2ac5194f55711cd2362144d07fb8a775d90",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-157-goodness.jsonld",
+      "sha256": "sha256:67ea478f62b62be81d2035636858a387ff55e93bb7f4a53dfb39d2673c976b71"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-157-goodness.pill.yaml",
+      "sha256": "sha256:54d36779bba2d28e68632e5988aad2ac5194f55711cd2362144d07fb8a775d90"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-157-goodness.jsonld",
+      "sha256": "sha256:67ea478f62b62be81d2035636858a387ff55e93bb7f4a53dfb39d2673c976b71"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "empirical_anchor",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

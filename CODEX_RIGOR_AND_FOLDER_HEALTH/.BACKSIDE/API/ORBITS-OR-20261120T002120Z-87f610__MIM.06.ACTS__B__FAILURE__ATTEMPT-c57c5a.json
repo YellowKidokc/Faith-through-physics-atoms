@@ -1,0 +1,6 @@
+{
+  "status": "HTTP_ERROR",
+  "code": 404,
+  "body": "{\"error\":{\"message\":\"No endpoints found for deepseek/deepseek-v3.2. Every candidate endpoint was removed during routing: Filter by Allowed Providers removed gmicloud/fp8, siliconflow/fp8, deepinfra/fp4, baidu/fp8, digitalocean (not in your account's allowed-providers setting); Filter by Fallback removed atlas-cloud/fp8.\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":6},{\"step\":\"Filter by Allowed Providers\",\"endpoint_count\":1,\"reason\":\"not in your account's allowed-providers setting\"},{\"step\":\"Filter by Fallback\",\"endpoint_count\":0}],\"failed_routing_step\":\"Filter by Fallback\"}},\"user_id\":\"user_2ZY1YcIVmVjJhx6JojdHV5BaKjS\"}",
+  "request_sha256": "898c3624086854d217404622531265f8cd7e49acd518204612003b7e34569cba"
+}

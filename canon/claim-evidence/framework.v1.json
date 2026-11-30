@@ -1,0 +1,66 @@
+{
+  "schema_version": "claim-evidence-lanes/1.0",
+  "status": "DESIGN_CONTRACT_NOT_CANON_ADMISSION",
+  "slots": {
+    "claim": "Exact assertion being evaluated; not proof.",
+    "evidence": "Support matched to the exact assertion and its lane.",
+    "story": "Human-readable rendering; never counted as proof.",
+    "beacon": "Permanent identity and receipt trail; never counted as proof.",
+    "defense_class": "Classifies argumentative burden; does not discharge it.",
+    "kill_condition": "What would break the exact claim."
+  },
+  "framework_lanes": {
+    "physics": "Directly about physical theory, measurement, or accepted science.",
+    "master_equation": "Routes through chi, product form, variables, or equation mechanics.",
+    "ten_laws": "Routes through one or more law rails.",
+    "trinity": "Routes through Father, Son, Spirit, perichoresis, or triadic grounding.",
+    "axioms": "Routes through floor commitments, definitions, or axiom spine.",
+    "consciousness": "Concerns observer, witness, recursion, self-reference, Phi, or mind.",
+    "morality": "Concerns good, evil, obligation, guilt, repair, justice, or mercy.",
+    "crown": "Concerns truth, fracture, grace, cost, or Cross resolution.",
+    "story": "Primarily a public or narrative rendering.",
+    "meta": "About method, canon, ledger, or proof discipline.",
+    "other": "Temporary catch-all requiring later review."
+  },
+  "physics_claim_types": {
+    "established_physics": ["textbook_or_peer_reviewed_physics", "standard_equation", "recognized_result"],
+    "physics_model": ["defined_assumptions", "equations", "scope_limits", "comparison_to_known_physics"],
+    "mathematical_formalism": ["derivation_or_proof", "typed_definitions", "lean_receipt_if_claimed"],
+    "simulation_runtime": ["code", "inputs", "outputs", "reproducible_run_receipt"],
+    "empirical_prediction": ["dataset", "method", "date", "metric", "expected_result", "kill_condition"],
+    "bridge_mapping": ["bridge_grade", "mapping_table", "boundary", "non_propagation_rule_if_weak"],
+    "theological_interpretation": ["theology_or_scripture_or_tradition", "explicit_bridge_boundary"],
+    "story_rendering": ["story_rail_review"],
+    "not_physics": []
+  },
+  "evidence_lanes": {
+    "lean_formal": "Formalized theorem or model claims.",
+    "math_derivation": "Hand derivation or symbolic proof.",
+    "python_runtime": "Simulations, scoring, or data processing.",
+    "empirical_dataset": "Measurements, surveys, historical data, or cosmology releases.",
+    "historical_source": "Historical or tradition claims.",
+    "scripture_theology": "Christian theological claims.",
+    "philosophical_argument": "Grounding, self-reference, or metaphysical arguments.",
+    "adversarial_review": "Objections, steelman, or model critique.",
+    "story_quality": "Narrative clarity and audience fit; not proof.",
+    "none_needed": "Declared root or story line not offered as proof.",
+    "mixed": "Temporary; split before canon admission."
+  },
+  "defense_classes": {
+    "ROOT": "Declared starting premise, not derived.",
+    "AXIOM": "Rule or floor assumption inside the system.",
+    "CLOSURE": "Denial entangles itself or collapses the claim.",
+    "DERIVATION": "Follows from named premises, receipts, or earlier nodes.",
+    "ADMISSION": "Open problem, limit, concession, kill condition, or owed work.",
+    "RHETORIC": "Story, analogy, image, or speech line; not proof.",
+    "UNCLASSIFIED": "Temporary; requires review."
+  },
+  "required_pill_slots": ["claim_text", "framework_lane", "physics_claim_type", "defense_class", "evidence_needed", "evidence_present", "evidence_gap", "kill_condition", "story_rendering", "beacon", "log_receipts"],
+  "rules": [
+    "Each claim has exactly one primary framework lane when reviewed.",
+    "A text mention or shared tag is a navigation edge, not evidential support.",
+    "Evidence must match the assertion and the permitted burden for its physics claim type.",
+    "A Lean proof is conditional on its assumptions; build and dependency receipts are separate from empirical or theological claims.",
+    "A story, beacon, defense class, and folder position never prove a claim."
+  ]
+}

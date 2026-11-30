@@ -1,0 +1,28 @@
+--- previous/cls.html
++++ revised/cls.html
+@@ -20,8 +20,8 @@
+ missing information 
+ CLS fields 
+ claim id 
+-plain restatement (≤ 30 words) 
+-exact quote (≤ 25 words) 
++plain restatement 
++exact quote, in full — never cut a quantifier, a condition or a negation to fit a length 
+ route (one of the eleven) 
+ role 
+ domain 
+@@ -32,7 +32,7 @@
+ ROUTE_MISMATCH (label stronger than the sentence supports) 
+ Output file <DOCID>~~<YY>CHAPEL<MMDD>.CLS-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. 
+ The claim record — click to expand 
+-This is the record one Claims call produces per independently assessable assertion (Codex, consolidated Nov 22, 2026 from 4,726 matching files; working proposal, not yet installed in the live station). Everyone sees the common block. Underneath are nineteen specialist profiles — every kind of burden a claim in the world could carry. We use the top nine almost every day. 
++This is the record one Claims call produces per independently assessable assertion (Codex, consolidated Nov 22, 2026 from 4,726 matching files; working proposal, not yet installed in the live station). Everyone sees the common block. Underneath are nineteen burden profiles — the kinds of burden we have met so far, with an open slot for one that fits none of them. It is not a list of every possible claim. We use the top nine almost every day. 
+ Common block — every claim 
+ local_id: C001
+ existing_claim_ref: null
+@@ -102,4 +102,4 @@
+ source claim, rendering, preserved meaning, added imagery, audience, equivalence review 
+ other_open extension 
+ proposed profile, why existing profiles fail, needed fields, burden, review hold — do not force a fit Two classifications on one card — ruling needed. The kernel gives a claim a route (how it is supported: definition, admitted root, formal consequence, … open question). Codex's package gives it a profile (what burden it carries: bridge, formal, theological, …). These are compatible if we say so: route answers "what kind of support is claimed," primary_profile answers "what would have to be true and what would defeat it." Both go on the card; neither replaces the other. If that is wrong, say which one wins. 
+-Source: D:\GitHub\Faith-through-physics-atoms\_proposals\CLAIMS_MASTER_CONTRACT_20261122 — 05_FULL_CLAIMS_REFERENCE_TEMPLATE.yaml , 07_SINGLE_CLAIMS_API_PROMPT.md , validator 10_VALIDATE_CLAIMS.py (19 records, 8 rejection checks, 4 request-builder checks passed). Evidence is the next consolidation, not done. hub ORB Orbits → 
++Source (current home, used by versioned reference): D:\GitHub\Faith-through-physics-atoms\FINAL_VERIFICATION_CONTRACTS\01_CLAIMS — 05_FULL_CLAIMS_REFERENCE_TEMPLATE.yaml , 07_SINGLE_CLAIMS_API_PROMPT.md , validator 10_VALIDATE_CLAIMS.py (19 records, 8 rejection checks, 4 request-builder checks passed). Evidence is the next consolidation, not done. hub ORB Orbits → close ✕ 

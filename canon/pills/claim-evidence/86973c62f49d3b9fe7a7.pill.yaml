@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/86973c62f49d3b9fe7a7
+node_id: https://faiththruphysics.com/claims/A042/L9/C1
+claim_id: tp:A042/L9/C1
+source_role: example
+review_status: REVIEW_REQUIRED
+claim_text: 'Time-translation symmetry preserved in the moral domain implies, via Noether''s theorem, a conserved current: ∇βTαβ = 0, derived independently of GR Bianchi identities.'
+framework_lane:
+  value: other
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Exhibit a moral-domain transformation that preserves the Lagrangian but yields no conserved current, or show the two derivation paths diverge under the same axiom set.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: If the moral laws don't change over time, then something moral is conserved — it cannot be created or destroyed. This follows from the same theorem physicists use to prove energy conservation, reached by a second, independent route.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: https://faiththruphysics.com/claims/A042/L9/C1
+  claim_id: tp:A042/L9/C1
+  source_pill: mothership/pills/_information_object_standard/06_EXAMPLES/claim-atom-standard-1.0/tp-standard/claims/A042/L9/C1.pill.yaml
+  source_pill_sha256: sha256:c692619361550d7cceed67e0e18b7a30560d832a96714f068a03660949d05dcb
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: _information_object_standard/06_EXAMPLES/claim-atom-standard-1.0/tp-standard/claims/A042/L9/C1.jsonld
+    sha256: sha256:5f56ed7caa975a48af791e78aa0cf0b6d0711f76a9c1c6084dec8bb2a59f7411
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/_information_object_standard/06_EXAMPLES/claim-atom-standard-1.0/tp-standard/claims/A042/L9/C1.pill.yaml
+  sha256: sha256:c692619361550d7cceed67e0e18b7a30560d832a96714f068a03660949d05dcb
+- kind: original_atom_hash
+  path: _information_object_standard/06_EXAMPLES/claim-atom-standard-1.0/tp-standard/claims/A042/L9/C1.jsonld
+  sha256: sha256:5f56ed7caa975a48af791e78aa0cf0b6d0711f76a9c1c6084dec8bb2a59f7411
+paper_ids: []
+source_claim_class: theorem
+source_verification_status: machine-verified
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

@@ -1,0 +1,17 @@
+{
+  "status": "PREPARED_NOT_SENT",
+  "source_id": "source-001",
+  "source_path": "D:\\GitHub\\Faith-through-physics-atoms\\_proposals\\CLAIMS_MASTER_CONTRACT_20261122\\08_ILLUSTRATIVE_INPUT.txt",
+  "source_sha256": "db2b64bcac8d312032c48e88bc83b483f3bc9bae83c3fa80e0e68f035968209c",
+  "source_characters": 1493,
+  "text_encoding": "utf-8-sig",
+  "offset_unit": "Unicode code points in decoded text",
+  "contract_sha256": {
+    "07_SINGLE_CLAIMS_API_PROMPT.md": "019889604c218f51c902ac4a1622909e855e435e107d6651b8fef028a2224ecc",
+    "06_SINGLE_CALL_OUTPUT.schema.json": "57d686eaa1b33a2391cbdeda485bf4c6e8d221e653383068f00c13f21f0bc36c",
+    "04_PROFILE_CATALOG.json": "3c74df6d5170794ad8ff2c64f3209e03b2de9b5cf668d324dfdc70142457a2eb"
+  },
+  "model": "SELECT_IN_EXISTING_RUNNER",
+  "provider_calls": 0,
+  "credential_access": false
+}

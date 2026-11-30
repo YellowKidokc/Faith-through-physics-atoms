@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/6052abd41e68c1cf7fb0
+node_id: tp:demo-v12/01/001
+claim_id: tp:DEMO/L0/C1
+source_role: example
+review_status: REVIEW_REQUIRED
+claim_text: This atom exists to demonstrate the v12 folder contract and icon state system. It asserts nothing about the world.
+framework_lane:
+  value: other
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Not applicable - this node makes no world-claim. Delete when the demo domain is retired.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: This is a demo file showing how the folders work. It does not claim anything is true.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:demo-v12/01/001
+  claim_id: tp:DEMO/L0/C1
+  source_pill: mothership/pills/_information_object_standard/06_EXAMPLES/demo-v12/02_claim_atoms/demo-claim.pill.yaml
+  source_pill_sha256: sha256:80c72d926331c675ea919b965c9aeb0a071f4a5a0db5caeb5ee458b42d645cec
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: _information_object_standard/06_EXAMPLES/demo-v12/02_claim_atoms/demo-claim.jsonld
+    sha256: sha256:c1d8c8df2fa23ce36e47b06d2687fa7cca30295de9d1d1939c043efffad70b9f
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/_information_object_standard/06_EXAMPLES/demo-v12/02_claim_atoms/demo-claim.pill.yaml
+  sha256: sha256:80c72d926331c675ea919b965c9aeb0a071f4a5a0db5caeb5ee458b42d645cec
+- kind: original_atom_hash
+  path: _information_object_standard/06_EXAMPLES/demo-v12/02_claim_atoms/demo-claim.jsonld
+  sha256: sha256:c1d8c8df2fa23ce36e47b06d2687fa7cca30295de9d1d1939c043efffad70b9f
+paper_ids: []
+source_claim_class: definition
+source_verification_status: informal
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

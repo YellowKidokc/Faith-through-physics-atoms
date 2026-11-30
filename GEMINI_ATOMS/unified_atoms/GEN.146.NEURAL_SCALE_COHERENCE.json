@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.146.NEURAL_SCALE_COHERENCE",
+  "node_id": "SC-NEURAL",
+  "legacy_id": "tp:claim-evidence/fbf5f60a5810048a8fd1",
+  "title": "Neural Scale Coherence",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A scale-definition node asserting that at the neural scale coherence means synchronized neural activity and binding, formalized as chi(neural) = neural_integration = Phi. It aggregates IIT Phi, graph-theoretic small-world measures, Kuramoto-style phase synchrony, transfer entropy and Granger causality, criticality/metastability, and Tononi-Sporns-Edelman neural complexity, then asserts a binding-requires-coherence argument and a Neural-to-Individual emergence formula. Status is FW_EXTENDED / scale_definition with test route DATA_REQUIRED; no bridge is admitted by the page itself.",
+  "story_rendering": "At neural scale (10⁻⁶ to 10⁻¹ m), coherence = synchronized neural activity, binding.",
+  "formal_statement": "Defines a scale-level term: neural coherence is stipulated to mean synchronized/integrated neural activity, operationalized provisionally as chi_N and identified provisionally with IIT Phi.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "SC-NEURAL defines what the framework will call neural coherence and lists candidate formalizations, but does not establish that chi_N, Phi, and phase synchrony are the same quantity, does not prove that coherence is either necessary or sufficient for binding, and does not admit any bridge to theology or to empirical fact.",
+  "kill_condition": "Show binding problem has non-coherence solution. Demonstrate neural synchrony without integrated information.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The equations (Kuramoto coupling, spectral coherence, transfer entropy) are legitimate dynamical-systems operators, but the note's identification of 'coherence' with chi_N and then with Phi is left as a naming equation rather than a measurement protocol. No state space, observable, constraints list, or falsifying experiment is specified against a specific brain system, so the mapping is formal analogue, not native.",
+      "operations_count": 4
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The mathematical objects are standard (IIT Phi, graph metrics, complexity measures). However the central equality chi(neural) = neural_integration = Phi is an assertion of identity between three independently defined quantities, and the note itself flags it as audited under EMPIRICAL_OR_PROTOCOL / DATA_REQUIRED. No derivation shows the three are the same functional.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "This is a definitional stipulation with an implicit philosophical premise (that experiential unity tracks neural unity). It is not a linguistic operation proper, but it is a real operation on the framework's vocabulary.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The note imports IIT without defense and slides from Phi measures integration to Phi is neural_integration = coherence, then to a theorem that unified conscious experience requires chi_N above a critical value. IIT identity claim is contested in philosophy of mind; that alone caps confidence at low and blocks a native mapping.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no operation on affective states. It discusses frequency bands, metabolic cost, and thermodynamic dissipation, but never refers to valence, arousal, or feeling; the words relaxed attention and consciousness for gamma are not an emotion operation.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The logical skeleton is valid as an implication only if the definitional equalities in steps 2-5 are accepted; the proof establishes a necessary-condition claim but nothing about sufficiency.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "26bd9378f81e304c6d4c2cb3986b37487602cadfdb96fb91f7d6b566a7bf938b",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-177-neural-scale-coherence.pill.yaml",
+    "source_pill_sha256": "sha256:c916d4bf728f7b87df235a90a3b7b4b3c34446a4af7a0ed3368b0c3b16e9b649",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.317630+00:00"
+  }
+}

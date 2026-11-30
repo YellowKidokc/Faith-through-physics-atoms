@@ -1,0 +1,12 @@
+{
+  "status": "PASSED",
+  "checks": [
+    "400-field-render",
+    "field-search",
+    "assessment-method-expansion",
+    "ten-health-panels-in-Eleventy",
+    "standalone-health-page",
+    "390px-health-layout"
+  ],
+  "page_errors": []
+}

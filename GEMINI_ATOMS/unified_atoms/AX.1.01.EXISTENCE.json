@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.1.01.EXISTENCE",
+  "node_id": "A1.1",
+  "legacy_id": "tp:claim-evidence/cacf11a294fe9e8c6d1a",
+  "title": "Existence",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "Primitive axiom that the domain of discourse is nonempty (∃x, Domain ≠ ∅), defended by a self-refutation form (¬E ⇒ ∃p ⇒ E). The note explicitly restricts the claim to a minimal formal existence floor: it does not identify what exists, why, or that the existent ground is God; 'God Is' is admitted as the framework's root, not derived from ∃x.",
+  "story_rendering": "Something exists rather than nothing.",
+  "formal_statement": "Assert a nonempty domain of discourse (∃x / Domain ≠ ∅) as a primitive, with a self-refutation guard against ¬E.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "NONE",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "∃x establishes only that the domain is nonempty; it does not identify what exists, why it exists, or that the existent ground is God.",
+  "kill_condition": "Show absolute nothingness is coherent and stable. Show that 'nothing' can be consistently conceived without implicit 'something.' Note: every attempt to describe nothing presupposes a describer.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node states only that the domain is nonempty and explicitly says it is not a physical ontology ('Not a specific ontology of what exists'; 'Not that existence is material by default'). Its scientific examples (Hilbert space, vacuum, cosmology, thermodynamics) are illustrations that science presupposes a domain, not operations this node performs. No state space, transformation, observable, or test is defined here.",
+      "operations_count": 0
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "∃x and Domain ≠ ∅ are legitimate formal-logical operations; the self-refutation form is a valid classical argument schema conditional on its stated assumption.",
+      "operations_count": 2
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is an explicit term-by-term mapping (sentence ⇄ existential presupposition) and a named invariant (performative presupposition), but it is an informal linguistic argument, not a formal semantic theory.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Requires the additional premise that denial/thought entails a conscious subject — a philosophical bridge, not native to the axiom and explicitly not performed here.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no affective operation, valence, arousal, or appraisal structure. Existence is a binary domain condition, not an emotional state. Scalar-to-person reduction is prohibited by the schema; here there is not even a scalar.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "This is a genuine logical operation (implication and consistency audit) native to logic; it proves consequences of premises and does not establish their physical or theological truth.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "9f666a3246a090a8e3ea211e59e142b37ebfc391d9ae9c833f4b4638645e90d9",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-001-existence.pill.yaml",
+    "source_pill_sha256": "sha256:3cb68724f8bd16e1afd530a9c67678f3b1086b77013cecbd61c0dee457e55669",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.201027+00:00"
+  }
+}

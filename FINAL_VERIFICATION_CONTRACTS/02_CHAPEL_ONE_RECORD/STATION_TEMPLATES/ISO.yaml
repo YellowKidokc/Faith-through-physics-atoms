@@ -1,0 +1,35 @@
+station_code: ISO
+name: Cross-domain mapping review
+common_sense_question: Which structure is preserved, and what is lost?
+model_grade_ceiling: DRAFT
+plain_line: Not assessed yet.
+state: not_assessed
+records:
+- local_record_id: ISO-001
+  claim_refs: []
+  plain_line: Not assessed yet.
+  value: null
+  applicability: unknown
+  reason: null
+  epistemic_status: open-question
+  source_refs: []
+  missing_information:
+  - Source-specific analysis not performed.
+  technical_payload:
+    bridge_claim_refs: []
+    source_structure_refs: []
+    target_structure_refs: []
+    explicit_mapping: []
+    preserved_relations_operations: []
+    lost_structure: []
+    domain_codomain: null
+    inverse_or_reflection_requirements: null
+    commutation_conditions: []
+    rival_maps: []
+    prediction_differences: []
+    test_refs: []
+    proposed_bridge_grade: null
+    open_bridge_premises: []
+  proposed_flags: []
+missing_information:
+- This is a blank field-complete skeleton, not a completed run.

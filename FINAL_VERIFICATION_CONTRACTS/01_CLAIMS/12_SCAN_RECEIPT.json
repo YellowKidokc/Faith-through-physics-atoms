@@ -1,0 +1,36 @@
+{
+  "timestamp_utc": "2026-11-22T17:49:43.661493+00:00",
+  "root": "D:\\GitHub\\Faith-through-physics-atoms",
+  "scope": "Every accessible file with declared text extensions, after declared directory exclusions; whole-byte keyword search. This is repository search coverage, not full semantic review of every match.",
+  "excluded_directories": [
+    ".git",
+    ".lake",
+    ".pytest_cache",
+    ".venv",
+    "__pycache__",
+    "linkml-main",
+    "node_modules"
+  ],
+  "text_extensions": [
+    ".html",
+    ".json",
+    ".jsonl",
+    ".jsonld",
+    ".jsx",
+    ".md",
+    ".py",
+    ".sql",
+    ".tsx",
+    ".txt",
+    ".yaml",
+    ".yml"
+  ],
+  "inventory_files": 7360,
+  "claim_matching_files": 4726,
+  "observed_field_paths": 11212,
+  "vocabulary_observations": 11790,
+  "parse_or_read_exceptions": 8,
+  "burden_profiles": 19,
+  "provider_calls": 0,
+  "originals_changed": false
+}

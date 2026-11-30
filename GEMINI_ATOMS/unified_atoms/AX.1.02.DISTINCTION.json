@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.1.02.DISTINCTION",
+  "node_id": "A1.2",
+  "legacy_id": "tp:claim-evidence/f5146cd83500cdae4edb",
+  "title": "Distinction",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "Primitive claim that non-identity entails distinguishability: anything describable, knowable, measurable, or communicable must be tellable apart from something else. The note carries a contrapositive identity-of-indiscernibles statement, a set-partition form, a self-refutation argument, and four formal representations (Shannon, Kolmogorov, quantum trace distance/orthogonality, Helstrom/Holevo bounds), with an explicit canon boundary that it does not derive consciousness, observer-collapse, the Trinity, or God from a neutral secular domain.",
+  "story_rendering": "For anything to be describable or knowable, it must be distinguishable from something else.",
+  "formal_statement": "Assert the identity-of-indiscernibles contrapositive: non-identical referents are distinguishable",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "A1.2 guarantees only the formal floor that non-identity permits distinguishable predication; it does not prove an observer, physical collapse, consciousness, or the Trinity, and it must not be cited as empirical physics.",
+  "kill_condition": "Show a property of reality that requires no distinction. Show that existence without distinguishability is coherent. Show something can be known without being distinguished from anything.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The quantum formulas are valid textbook results about state discrimination, but the node offers them as illustrations of a foundational claim; no state space, Hamiltonian, dynamics, or possible physical test is given that would make the axiom itself a physical operation. Serves as formal analogue only.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The mathematical content is native: first-order formula, partition definition, and a meta-level self-refutation argument are standard logical/mathematical operations with stated domains and constraints.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node asserts an explicit correspondence: meaning requires contrast between words. This is a structural claim with a named invariant (distinctness), but the node does not develop a formal linguistics operation.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node explicitly cautions that it does not derive consciousness or a conscious observer. The perceptual mapping is present only as an illustration, and the bridge to consciousness requires the additional premise that a subject must exist to register contrast.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node mentions love and relational theology, but nowhere gives an operation on affect, valence, arousal, or emotion. Any emotion mapping would have to be manufactured.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The operations are recognizably logical: self-refutation and contrapositive inference, with stated premises and constraints. Logic checks implication and consistency only.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "9e9236e49b5931d371c670a42f04301f88d62503a471d0f5ff6a317ed3507519",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-002-distinction.pill.yaml",
+    "source_pill_sha256": "sha256:c8fde46a903345f65b2f0c892b0d77626ec5c40340057df56d9f4d11a0279b11",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.201633+00:00"
+  }
+}

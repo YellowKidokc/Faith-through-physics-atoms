@@ -1,0 +1,11 @@
+schema_version: canon-science-pill/1.0
+id: tp:science/shannon-information
+type: scientific_concept
+title: Shannon information theory
+kind: theory
+scientific_standing: unreviewed
+review_status: needs_primary_sources
+status: CANDIDATE_CLASSIFICATION_NOT_ADMITTED
+source_registry: canon/science/registry.v1.json
+source_registry_sha256: sha256:1a0a102ce4bd4ef7cd9a971029d784b987dcb6d1ded315d314d396b76ac32bd8
+mention_rule: Lexical mentions are discovery leads, not support or proof.

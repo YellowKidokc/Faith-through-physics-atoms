@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.133.ORIGIN_STAGE",
+  "node_id": "P0",
+  "legacy_id": "tp:claim-evidence/74facd11cd00b64b7362",
+  "title": "Origin Stage",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "P0 asserts that there is something rather than nothing, framing existence itself as the first binary distinction (existence = 1 bit). It supplies formal, modal, set-theoretic, category-theoretic, information-theoretic, homotopy, and physical-vacuum scaffolds for that claim while explicitly labelling itself a framework-extended / stage node under an admitted theological root.",
+  "story_rendering": "There is Something rather than Nothing — existence is the first bit.",
+  "formal_statement": "Assert non-emptiness of the existential domain (formally: exists x, and H != {0}).",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "P0 establishes a formal non-emptiness constraint under stated semantics and an admitted theological root; it does not demonstrate physical existence, phenomenal existence, or that existence is information.",
+  "kill_condition": "Same as AX-001 — show absolute nothingness is coherent.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The node correctly recites standard facts that quantum formalism and thermodynamics presuppose some state space, and that the vacuum is not literal non-existence. Those are true statements about physical formalism, but the node does not specify a transformation rule, an observable distinguishing 'existence' from any physical configuration, or a test that would decide between 'something' and 'nothing'. Hence formal analogue, not native physics.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The displayed formulas (existential quantifier, initial-object law, one-bit Shannon bound, HoTT Sigma-type inhabitation) are legitimately operations/statements internal to their formal domains. Their validity is conditional and formal.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The 'first bit' phrase is a linguistic metaphor mapping a philosophical contrast onto an information-science term. No semantic transformation rule is stated to govern that recoding.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node itself says consciousness (P1) articulates the answer to P0's question but does not define any operation on experience or awareness; mapping is at most a claim about downstream dependency.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no emotional state, affect, valence, or affective operation; the summary 'order, intelligibility, and consistency maintained' is cognitive, not emotional.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "This is a formal modal argument, but several steps (the 'relational evaluation entails relata' premise; the assumption that the axiom is preserved across all frames) are not consequences of standard modal logic alone. Thus it is a formal analogue rather than a native logical theorem.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "b6c99ac673bded37b511bf0479aa862fd56cb209821950cd89a7748f347f6e9c",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-161-origin-stage.pill.yaml",
+    "source_pill_sha256": "sha256:6e5bb800f49b4110197c9ee29e73ca68647ed6006881cc587a7ff68389303a9c",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.307943+00:00"
+  }
+}

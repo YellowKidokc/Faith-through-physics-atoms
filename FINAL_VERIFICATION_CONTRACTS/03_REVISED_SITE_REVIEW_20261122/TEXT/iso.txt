@@ -1,0 +1,32 @@
+CHAPEL · ISO — Bridge grading CHAPEL › ISO 
+ISO Bridge grading 
+witness stand · judgment · feeds section 09 of the block · page id CHAPEL.ISO 
+The question 
+Is this the same structure, or does it just sound the same? 
+A plain answer looks like: "Grace↔error-correction: operators and states align, transitions commute, invariant (identity) preserved on both sides — structural." 
+What it reads, what it writes 
+Reads ORB tables for both domains of every bridge claim + the registry. 
+Writes Per bridge: operator↔operator, state↔state, invariant↔invariant alignment; do the transitions commute; what each side predicts for the other → structural / analogy / decoration. The two-isomorphism standard as a checklist. 
+Highest grade it can award DRAFT 
+What it cannot do Make an analogy structural by scoring it kindly. Nouns lining up is not a mapping. 
+Our format 
+One row per item. Every row carries the shared field envelope, then the station's own fields. 
+Shared envelope (every station) 
+value 
+applicability (applicable / not-applicable / unknown) 
+reason (if not applicable) 
+epistemic status (author-stated / reviewer-inferred / premise / derived / open-question) 
+source refs (id, hash, locator, quote only if verified) 
+missing information 
+ISO fields 
+bridge claim id 
+domain A ORB table 
+domain B ORB table 
+alignment (O / R / B / I / T / S) 
+transitions commute? 
+prediction each way 
+grade 
+Flags it can raise 
+MODEL_BRIDGE_OPEN 
+ROUTE_MISMATCH (correspondence labeled consequence) 
+Output file <DOCID>~~<YY>CHAPEL<MMDD>.ISO-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← DEF Definitions hub RIV Rivals → close ✕ 

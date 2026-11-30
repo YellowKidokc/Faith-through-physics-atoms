@@ -1,0 +1,296 @@
+document_kind: FULL_REFERENCE_TEMPLATE_NOT_A_FILLED_RESPONSE
+standing: WORKING_PROPOSAL_NOT_ADMITTED
+use: Use common_claim plus only the applicable profile blocks; preserve unknowns.
+  All profile blocks are available here, not mandatory on every claim.
+common_claim:
+  local_id: C001
+  existing_claim_ref: null
+  plain_line: Not extracted yet.
+  statement_technical: null
+  raw_statement: null
+  source_spans: []
+  logical_form:
+    quantifier: null
+    modality: null
+    scope: null
+    time_context: null
+    conditional_premises: []
+    exact_negation: null
+    negation_status: not_assessed
+  discovery:
+    referent: null
+    distinctions: []
+    relations: []
+    operations: []
+    constraints: []
+    invariants: []
+    consequences: []
+    open_questions: []
+  classification:
+    primary_profile: other_open
+    additional_profiles: []
+    species: []
+    framework_lanes: []
+    domains: []
+    source_labels: []
+    classification_basis: null
+    status: PROPOSED
+  terms: []
+  profile_details: {}
+  burden:
+    truth_conditions: null
+    defeat_conditions: null
+    defeat_kind: not_assessed
+    needed_support: []
+    source_reported_support: []
+    support_gaps: []
+    added_premises: []
+  links: []
+  review:
+    state: PENDING
+    source_reported_statuses: []
+    what_not_established: []
+    conflicts: []
+  extensions: {}
+profile_blocks_available:
+  bridge:
+    purpose: Two named structures, explicit map, preserved/lost relations, domain
+      restrictions, inverse/commutation requirements, rival maps. An analogy is not
+      identity.
+    display_priority: daily
+    fields:
+      source_structure: null
+      target_structure: null
+      mapping: null
+      preserved: null
+      lost: null
+      scope: null
+      reverse_map: null
+      commutation_test_refs: null
+      rival_maps: null
+      open_bridge_premises: null
+  formal:
+    purpose: Exact statement, definitions and assumptions; separate an asserted theorem
+      from a checked proof and intended application.
+    display_priority: daily
+    fields:
+      formal_statement: null
+      definitions: null
+      premises: null
+      inference_rules: null
+      lemma_refs: null
+      proof_refs: null
+      receipt_refs: null
+      interpretation_boundary: null
+  theological:
+    purpose: Declare the admitted root and context. State Scriptural, doctrinal, interpretive
+      and historical burdens separately.
+    display_priority: daily
+    fields:
+      root_premises: null
+      scripture_refs: null
+      translation_context: null
+      doctrinal_context: null
+      interpretive_premises: null
+      confession_scope: null
+      open_questions: null
+  definitional:
+    purpose: Preserve source usage, disciplinary definition and framework stipulation
+      as distinct senses; typing alone is not defining.
+    display_priority: daily
+    fields:
+      term: null
+      source_sense: null
+      reference_definition_refs: null
+      stipulation: null
+      type_context: null
+      scope: null
+      changed_sense: null
+      dependent_claim_refs: null
+  model:
+    purpose: Given specified model assumptions, what follows? Model behavior does
+      not establish applicability.
+    display_priority: daily
+    fields:
+      model_ref: null
+      assumptions: null
+      equations: null
+      parameters: null
+      initial_conditions: null
+      boundary_conditions: null
+      predicted_behavior: null
+      application_bridge_refs: null
+  empirical:
+    purpose: Specify population, measurement, denominator, uncertainty, provenance,
+      controls and generalization scope.
+    display_priority: daily
+    fields:
+      population: null
+      operational_quantity: null
+      units: null
+      measurement_refs: null
+      protocol_refs: null
+      sample_denominator: null
+      uncertainty: null
+      controls: null
+      replication_refs: null
+      scope_limits: null
+  normative:
+    purpose: State the moral standard, factual premises, affected agents and any descriptive-to-normative
+      bridge.
+    display_priority: daily
+    fields:
+      moral_standard: null
+      normative_premises: null
+      factual_premises: null
+      agents_context: null
+      knowledge_capacity: null
+      normative_bridge: null
+      countercases: null
+  metaphysical:
+    purpose: State the commitments and exact entailment; assess alternatives and countermodels
+      without inventing an empirical falsifier.
+    display_priority: daily
+    fields:
+      entities: null
+      grounding_relations: null
+      necessity_kind: null
+      premises: null
+      alternative_grounds: null
+      countermodels: null
+      assessment_limits: null
+  predictive:
+    purpose: Record a prospective expected outcome, protocol, metric, timeframe and
+      failure condition; label retrospective predictions.
+    display_priority: daily
+    fields:
+      derived_from: null
+      expected_outcome: null
+      metric: null
+      protocol_ref: null
+      timeframe: null
+      failure_threshold: null
+      preregistration_ref: null
+      retrospective: null
+  historical:
+    purpose: Event, witnesses, testimony, transmission, preservation, corroboration
+      and inference; documents are not automatic proof of events.
+    display_priority: extended
+    fields:
+      event: null
+      dates: null
+      witness_refs: null
+      testimony_refs: null
+      transmission: null
+      document_refs: null
+      preservation: null
+      independence: null
+      rivals: null
+  statistical:
+    purpose: Denominator, estimator, uncertainty, selection, dependence and model
+      assumptions.
+    display_priority: extended
+    fields:
+      population: null
+      sample_denominator: null
+      estimator: null
+      uncertainty: null
+      selection: null
+      dependence: null
+      multiplicity: null
+      model_assumptions: null
+  causal:
+    purpose: Separate association from causation; specify intervention, counterfactual,
+      confounders and identifiability.
+    display_priority: extended
+    fields:
+      cause: null
+      effect: null
+      causal_model: null
+      intervention: null
+      counterfactual: null
+      confounders: null
+      identifiability: null
+      causal_evidence_refs: null
+  interpretive:
+    purpose: Exact text and version, contextual sense, grammar, competing readings;
+      do not infer doctrine from a keyword.
+    display_priority: extended
+    fields:
+      text_ref: null
+      language: null
+      lemma_morphology: null
+      context: null
+      interpretive_rule: null
+      translation: null
+      rival_readings: null
+  first_person:
+    purpose: Separate reported experience, inference about its cause and general theory
+      of consciousness.
+    display_priority: extended
+    fields:
+      reporter: null
+      report_ref: null
+      experience_description: null
+      report_conditions: null
+      phenomenal_scope: null
+      causal_interpretation_refs: null
+      limits: null
+  informational:
+    purpose: Specify distinguishability, encoding, semantics, measure, substrate and
+      computational model; no silent conversion among senses.
+    display_priority: extended
+    fields:
+      information_sense: null
+      encoding: null
+      semantics: null
+      measure: null
+      substrate: null
+      algorithm_ref: null
+      complexity_assumptions: null
+      scope: null
+  policy:
+    purpose: Explicit objective, value premises, feasibility, costs, alternatives
+      and outcome measures.
+    display_priority: extended
+    fields:
+      objective: null
+      value_premises: null
+      constraints: null
+      feasibility: null
+      costs: null
+      alternatives: null
+      outcome_metrics: null
+  methodological:
+    purpose: A claim about a procedure differs from the procedure and from its execution;
+      link protocol and receipts.
+    display_priority: extended
+    fields:
+      process_ref: null
+      claimed_capability: null
+      input_class: null
+      evaluation_protocol_ref: null
+      baseline: null
+      failure_modes: null
+      execution_refs: null
+  translation:
+    purpose: Identify the source proposition and what the rendering preserves or adds.
+      A story is not evidence.
+    display_priority: extended
+    fields:
+      source_claim_ref: null
+      rendering: null
+      preserved_meaning: null
+      added_imagery: null
+      audience: null
+      equivalence_review_ref: null
+  other_open:
+    purpose: Do not force a fit. Propose a named extension and its burden; split independently
+      defeasible assertions.
+    display_priority: extension
+    fields:
+      proposed_profile: null
+      reason_existing_profiles_fail: null
+      needed_fields: null
+      burden: null
+      review_hold: null

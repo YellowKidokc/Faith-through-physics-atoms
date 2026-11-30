@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "BC.06.INFINITE_ENERGY_SOURCE",
+  "node_id": "BC6",
+  "legacy_id": "tp:claim-evidence/c5bea67b055c8487e487",
+  "title": "Infinite Energy Source",
+  "node_kind": "boundary",
+  "truth_predicate": "THEOLOGICAL",
+  "summary": "A boundary node asserting that the 'terminal observer' must have access to an infinite energy reservoir (identified with the Logos / God) to defeat entropy over infinite time; formal content is a set of provisional equations (E=∞, soul-energy integral, power-balance ODE, negentropy inequality) explicitly screened as LOGICAL_OR_MODAL_CLAIM and not as empirical physics.",
+  "story_rendering": "Energy source E = ∞ required for entropy defeat.",
+  "formal_statement": "Assert a boundary: sustained eternal coherence requires an unbounded external energy source, identified by bridge with the Logos/God, not derived.",
+  "rigor_vector": {
+    "predicate_weight": "AXIOMATIC_THEOLOGICAL",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "BC6 is a labelled boundary claim that eternal coherence needs an unbounded energy source, bridged to the Logos by theological premise; it is not a physical result, not an empirical discovery, and its 'E = ∞' is a slogan for a limit rather than a measurable quantity.",
+  "kill_condition": "Show entropy can be reversed with finite energy. Demonstrate perpetual motion of the second kind. Show coherence increase without energy input.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node repurposes genuine thermodynamics (Second Law, Landauer, Carnot, Schrödinger's negentropy) but the extension to an actual infinite reservoir, and the identification of that reservoir with God/Logos, is not an operation of physics. The physically valid part is the standard result that sustained local negentropy requires an external free-energy flux; the 'E = ∞' and 'P_Logos' terms are bridge premises, not observables. No state space, Hamiltonian, or coupling to any measured field is given.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The displayed manipulations are formally recognizable (improper integrals, universal quantifier, category-theoretic phrasing, a field functional) but several are used idiomatically rather than rigorously: ∞ is treated as a value, ε > 0 is asserted rather than derived, and the category is implicitly conflated between initial and terminal roles. So valid as a modelling scaffold, not as a proof.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is an explicit, term-by-term lexical mapping (entropy failure ↔ heat death ↔ nihilism; grace ↔ channel ↔ negentropy flux; Logos ↔ terminal object ↔ infinite source), and a named invariant — direction of energy/negentropy flow from outside into the system. That is a genuine correspondence of vocabulary and direction, not merely similar-sounding words. It is not a semantic theory of either domain.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The only genuine operation is the Landauer-based energy cost argument applied to 'information processing (including consciousness)'. That requires an additional premise — that consciousness is identical to or necessarily implemented by irreversible information erasure — which the node states parenthetically and does not defend. 'Terminal observer' is never defined. Nothing here is a native operation of consciousness science (no phenomenology, no report, no access/global-workspace criterion, no measurement).",
+      "operations_count": 2
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "Nothing in the node performs an operation on affect, valence, arousal, appraisal, or emotional state. 'Grace' and 'eternal life' appear, but they are not treated as emotions and are not mapped to any affective variable. Manufacturing an emotion operation here would violate the rule that no_mapping is a valid and often stronger result.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node contains genuinely well-formed logical moves (contraposition; a modus-ponens-style chain; a universally quantified capacity claim) and it correctly labels the test route as Z3_FRAGMENT_OR_COUNTERMODEL. But logical validity here transports asserted premises; it does not establish their truth. Rule 10 applies directly.",
+      "operations_count": 3
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "e653490538b5809a1b7ba709abea0b138010de7ba32e5e6ee5a5375c3ab82ce7",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-063-infinite-energy-source.pill.yaml",
+    "source_pill_sha256": "sha256:097379ea4547f95b7fa8bc03f29f16a2d0ff53646fc0360516e61afafad0eac5",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.205021+00:00"
+  }
+}

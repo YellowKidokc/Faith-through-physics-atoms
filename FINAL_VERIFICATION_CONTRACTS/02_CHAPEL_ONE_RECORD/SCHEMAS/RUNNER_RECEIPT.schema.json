@@ -1,0 +1,205 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "receipt_id",
+    "station_code",
+    "origin",
+    "claim_refs",
+    "source_sha256",
+    "code_sha256",
+    "protocol_sha256",
+    "data_hashes",
+    "started_at",
+    "finished_at",
+    "seconds",
+    "environment_ref",
+    "command",
+    "exit_code",
+    "outcome",
+    "execution_log_ref",
+    "execution_log_sha256",
+    "stdout_tail",
+    "stderr_tail",
+    "checks_expected",
+    "checks_completed",
+    "alignment_status",
+    "what_checked",
+    "what_not_proved",
+    "tool_details",
+    "independent_checks",
+    "reviewer"
+  ],
+  "properties": {
+    "receipt_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "station_code": {
+      "enum": [
+        "A-L4",
+        "A-Z3",
+        "A-PY",
+        "SOURCE_CHECK"
+      ]
+    },
+    "origin": {
+      "enum": [
+        "CURRENT_EXECUTION",
+        "INSPECTED_HISTORICAL",
+        "SYNTHETIC_TEST_FIXTURE"
+      ]
+    },
+    "claim_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "code_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "protocol_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "data_hashes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "started_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "finished_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "seconds": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "environment_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "command": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "exit_code": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "outcome": {
+      "enum": [
+        "NOT_RUN",
+        "REFUSED",
+        "TIMEOUT",
+        "FAILED",
+        "PASSED",
+        "INCOMPLETE",
+        "UNKNOWN"
+      ]
+    },
+    "execution_log_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "execution_log_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "stdout_tail": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "stderr_tail": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "checks_expected": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "checks_completed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "alignment_status": {
+      "enum": [
+        "NOT_ASSESSED",
+        "ALIGNED",
+        "MISMATCH",
+        "OPEN"
+      ]
+    },
+    "what_checked": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "what_not_proved": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tool_details": {
+      "type": "object"
+    },
+    "independent_checks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "reviewer": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

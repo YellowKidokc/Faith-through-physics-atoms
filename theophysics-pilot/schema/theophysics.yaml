@@ -1,0 +1,262 @@
+id: https://faiththruphysics.com/schemas/theophysics/pilot
+name: theophysics-pilot
+title: Theophysics Pilot Schema
+prefixes:
+  linkml: https://w3id.org/linkml/
+  tp: https://faiththruphysics.com/id/
+  tps: https://faiththruphysics.com/schemas/theophysics/pilot/
+  schema: https://schema.org/
+default_range: string
+
+description: >-
+  LinkML schema for the Theophysics categorization pilot.
+  Node types form the canon graph: the original six (work, claim, receipt,
+  testimony, crossing, block) plus category-level nodes (paper,
+  source_document, series, domain, topic, framework). Every node carries
+  the four axes (id, title, aliases, layer, grade, status, sources) plus
+  class-specific slots.
+
+classes:
+  Node:
+    abstract: true
+    description: Base class for all canon-graph nodes.
+    attributes:
+      id:
+        identifier: true
+        range: string
+        required: true
+        description: Canonical URI, e.g. https://faiththruphysics.com/id/<uuid>
+      title:
+        range: string
+        required: true
+      aliases:
+        range: string
+        multivalued: true
+        required: false
+      layer:
+        range: LayerEnum
+        required: true
+      grade:
+        range: GradeEnum
+        required: true
+      status:
+        range: StatusEnum
+        required: true
+      created:
+        range: date
+        required: true
+      last_updated:
+        range: date
+        required: true
+      sources:
+        range: string
+        multivalued: true
+        required: false
+      corpus_refs:
+        range: string
+        multivalued: true
+        required: false
+        description: Optional references to corpus entity IDs; never authoritative.
+
+  Work:
+    is_a: Node
+    attributes:
+      weave_slot:
+        range: integer
+        required: false
+      series:
+        range: string
+        required: false
+
+  Claim:
+    is_a: Node
+    attributes:
+      statement:
+        range: string
+        required: true
+        description: One sentence, atomic claim statement.
+
+  Receipt:
+    is_a: Node
+    attributes:
+      date_acquired:
+        range: date
+        required: true
+      location:
+        range: string
+        required: true
+      hash:
+        range: string
+        required: false
+
+  Testimony:
+    is_a: Node
+    attributes:
+      witness:
+        range: string
+        required: true
+      attested_date:
+        range: date
+        required: true
+
+  Crossing:
+    is_a: Node
+    attributes:
+      boundary:
+        range: string
+        required: true
+        description: The two layers/territories the crossing bridges.
+
+  Block:
+    is_a: Node
+    attributes:
+      overclaim:
+        range: string
+        required: true
+        description: Exact phrasing that is FORBIDDEN.
+
+  Paper:
+    is_a: Node
+    attributes:
+      abstract:
+        range: string
+        required: false
+      publication_date:
+        range: date
+        required: false
+      doi:
+        range: string
+        required: false
+      authors:
+        range: string
+        multivalued: true
+        required: false
+
+  SourceDocument:
+    is_a: Node
+    attributes:
+      document_type:
+        range: string
+        required: false
+      date_acquired:
+        range: date
+        required: false
+      location:
+        range: string
+        required: true
+      hash:
+        range: string
+        required: false
+
+  Series:
+    is_a: Node
+    attributes:
+      description:
+        range: string
+        required: false
+      scope:
+        range: string
+        required: false
+
+  Domain:
+    is_a: Node
+    attributes:
+      description:
+        range: string
+        required: false
+
+  Topic:
+    is_a: Node
+    attributes:
+      description:
+        range: string
+        required: false
+
+  Framework:
+    is_a: Node
+    attributes:
+      version:
+        range: string
+        required: false
+      description:
+        range: string
+        required: false
+
+  Edge:
+    description: Typed edge between canon-graph nodes.
+    attributes:
+      id:
+        identifier: true
+        range: string
+        required: true
+      edge_type:
+        range: EdgeTypeEnum
+        required: true
+      from_node:
+        range: string
+        required: true
+      to_node:
+        range: string
+        required: true
+      contract_ref:
+        range: string
+        required: false
+      confidence:
+        range: float
+        required: false
+        description: Required for analogies; tentative by definition.
+      open:
+        range: boolean
+        required: false
+        description: True if the contradicts edge represents an open adversarial thread.
+
+enums:
+  LayerEnum:
+    permissible_values:
+      physics:
+      information:
+      consciousness:
+      theology:
+
+  GradeEnum:
+    permissible_values:
+      C0:
+      C1:
+      C2:
+      C3:
+      C4:
+      C5:
+      C6:
+
+  StatusEnum:
+    permissible_values:
+      unread:
+      read:
+      canonized:
+      disputed:
+      blocked:
+      retired:
+      source_material:
+
+  EdgeTypeEnum:
+    permissible_values:
+      derives:
+      supports:
+      challenges:
+      assumes:
+      weaves_to:
+      crosses:
+      grades:
+      contradicts:
+      quotes:
+      formalizes:
+      analogous_to:
+      paper_has_claim:
+      paper_in_series:
+      paper_in_domain:
+      claim_in_domain:
+      series_contains:
+      domain_contains:
+      framework_governs:
+      topic_tagged:
+      source_for:

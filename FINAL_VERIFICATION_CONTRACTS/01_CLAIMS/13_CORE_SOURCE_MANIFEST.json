@@ -1,0 +1,67 @@
+[
+  {
+    "source": "_final_api_calls/03_THE_CLAIM_ATOM_EXPANSION_CANON_v1_1_FOUR_OBJECT_LAYERS_FULL.md",
+    "sha256": "72a0697983f44fff1840276cf7c12de4a256f9b5a5f6c9503b1ac376a1949285",
+    "review_scope": "Selected substantive sections/schema and prior-audit orientation; see search versus semantic-review limits."
+  },
+  {
+    "source": "_final_api_calls/00_THE_THREE_CALL_CLAIM_PIPELINE_IMPLEMENTATION_v1_0.md",
+    "sha256": "9012c628302fc2c58a9cb8baebb087d34b5c7254a3d6d0cc63c96b1d4cfe4afa",
+    "review_scope": "Selected substantive sections/schema and prior-audit orientation; see search versus semantic-review limits."
+  },
+  {
+    "source": "_docs/CLAIM_LAYER_TRUTH_CAPSULE_SPEC.md",
+    "sha256": "0e1902a3261f36eb7b42409b1e3ff41a2d44a96d958d3ce5f403608e8769646e",
+    "review_scope": "Selected substantive sections/schema and prior-audit orientation; see search versus semantic-review limits."
+  },
+  {
+    "source": "_docs/CLAIM_EVIDENCE_LANE_FRAMEWORK.md",
+    "sha256": "a5a5be1ad79ab278242ac0de706f4a15126eacf512644494150370efd989b062",
+    "review_scope": "Selected substantive sections/schema and prior-audit orientation; see search versus semantic-review limits."
+  },
+  {
+    "source": "_docs/CLAIM_ATOM_NODE_TYPES.md",
+    "sha256": "1d0a3898e488b50a1f9c1ff37af709fdeff5af621bf30b868219767ed95861b9",
+    "review_scope": "Selected substantive sections/schema and prior-audit orientation; see search versus semantic-review limits."
+  },
+  {
+    "source": "_template/CLAIM_ATOM_EXPANSION_AI_INTAKE_TEMPLATE_v1_1.md",
+    "sha256": "ac3581127b769fe392fdda76d82a9caf154f8f5caadaeceb3ecf742b05a46ee8",
+    "review_scope": "Selected substantive sections/schema and prior-audit orientation; see search versus semantic-review limits."
+  },
+  {
+    "source": "_schema/atom_envelope_v1_1.schema.json",
+    "sha256": "eb0542a078c11e36e6b8e8fd73621492c39e7ff5e6d2abc26063789c5f3a3d62",
+    "review_scope": "Selected substantive sections/schema and prior-audit orientation; see search versus semantic-review limits."
+  },
+  {
+    "source": "_schema/claim_classification_output_v1.schema.json",
+    "sha256": "e1fc19cfb909cc5dac8d4f01cfb04e963ed7c3d6af6e9264830b749145e3e58f",
+    "review_scope": "Selected substantive sections/schema and prior-audit orientation; see search versus semantic-review limits."
+  },
+  {
+    "source": "_schema/claim_discovery_output_v1.schema.json",
+    "sha256": "ad079722d247fd3aa58a8ff0c398441e632c8486ab65555d300b763411884fd6",
+    "review_scope": "Selected substantive sections/schema and prior-audit orientation; see search versus semantic-review limits."
+  },
+  {
+    "source": "_schema/claim_component_catalog_v1.schema.json",
+    "sha256": "e09ab45ee154b0edcc7a553f1c5ce82868ae3ded9449671fd28113e430f48528",
+    "review_scope": "Selected substantive sections/schema and prior-audit orientation; see search versus semantic-review limits."
+  },
+  {
+    "source": "_schema/truth_kernel_record_v1.schema.json",
+    "sha256": "f1d5944284a3f62d03e30583e2f04f5ee39d889c677e60aceea61eb41569fe2d",
+    "review_scope": "Selected substantive sections/schema and prior-audit orientation; see search versus semantic-review limits."
+  },
+  {
+    "source": "_template/schemas/examples/claim.json",
+    "sha256": "525c925f863e1d6754c3631810621c99865f988d33df4de9ea71fad45a4fdd7e",
+    "review_scope": "Selected substantive sections/schema and prior-audit orientation; see search versus semantic-review limits."
+  },
+  {
+    "source": "ATOM_FOUNDATION_AUDIT_20261121/01_CLAIMS/00_README.md",
+    "sha256": "eb85f65bf50b98753ce0abe789db0d1eba89d242473a10d0311fa2b46d5ce902",
+    "review_scope": "Selected substantive sections/schema and prior-audit orientation; see search versus semantic-review limits."
+  }
+]

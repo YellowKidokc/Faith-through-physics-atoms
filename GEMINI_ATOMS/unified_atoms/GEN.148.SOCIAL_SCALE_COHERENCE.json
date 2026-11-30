@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.148.SOCIAL_SCALE_COHERENCE",
+  "node_id": "SC-SOCIAL",
+  "legacy_id": "tp:claim-evidence/0748b3057910db02eef9",
+  "title": "Social Scale Coherence",
+  "node_kind": "other",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Framework-extended scale-definition atom claiming that social coherence equals cultural unity/shared values/social capital, wrapped in an audited arithmetic definition (chi_social = social_capital) plus a large imported physics/math apparatus (Ising, Kuramoto, information theory, category theory, logistic growth with collapse/revival terms). The atom itself is a definitional scale label, not a tested physical or psychological operation; the imported models are candidates, not evidence.",
+  "story_rendering": "At social scale, coherence = cultural unity, shared values, social capital.",
+  "formal_statement": "Definitional identification of a scalar social-coherence variable by stipulation, wrapped in imported physical and information-theoretic models whose empirical instantiation is unfilled.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "SC-SOCIAL defines a name and a formal scaffold for social-scale coherence within this framework; it does not supply an empirical measurement, a tested dynamical law, or an identification of the Creator with a creaturely field.",
+  "kill_condition": "Show social coherence without informational substrate. Demonstrate social capital independent of shared information.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The equations are valid models in physics (Ising, Kuramoto, logistic) but the node explicitly labels the screening route DATA_REQUIRED with a warning that 'a theorem prover cannot establish the empirical premise from prose.' No state space, observable, or test is actually instantiated; social 'temperature' and 'coupling' are posited by analogy.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The mathematics is internally valid as formal structure, but the 'emergence theorem' is a restatement of the stipulated definition, and the statistical mechanics machinery is borrowed rather than derived. The node's own math ledger flags EMPIRICAL_OR_PROTOCOL/DATA_REQUIRED.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "There is a term-by-term labelling but no named invariant and no semantic theory explaining why 'social capital,' 'cultural unity,' and 'collective coherence' should be considered the same operational entity; the equalities are stipulated at the definition level, which is at best structural correspondence.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node treats persons only as 'individual coherences Φ_i' and 'spins/oscillators'; no conscious experience, phenomenology, or first-person structure is modeled. The atom is definitional at social scale and explicitly disclaims identity of the analogy.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "Emotion appears only implicitly as 'temperature = social freedom' and 'opinions/values/behaviors' as spins; no affective variable, valence, or arousal dynamics is defined. Rule 9 forbids reducing persons to a scalar even when the node uses one.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Logical validity is present for the conditional derivation and fixed-point count, but the premises themselves (that R_ij measures alignment, that D_internal and G_external are well-defined) are not established. Logic checks implication, not truth of premises or empirical instantiation.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "30ffc319c64c91ca95ac87ffd2ef805ba6b44b5120f2c0bb0236b2a9bd797f64",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-179-social-scale-coherence.pill.yaml",
+    "source_pill_sha256": "sha256:14b5da58df2cff32459ce809652e4baf005aa46e6a44989457544ac955191dd8",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.318931+00:00"
+  }
+}

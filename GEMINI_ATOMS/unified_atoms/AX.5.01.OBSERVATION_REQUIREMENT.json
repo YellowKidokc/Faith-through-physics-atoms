@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.5.01.OBSERVATION_REQUIREMENT",
+  "node_id": "A5.1",
+  "legacy_id": "tp:claim-evidence/c9faa5ce0cb5862f1205",
+  "title": "Observation Requirement",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Stance-level axiom asserting that nothing is actual without being observed and that observation is constitutive of actuality, encoded as ∀x: Actual(x) → ∃O: Observes(O, x). It cites quantum-measurement material (projection, decoherence, Gleason, Kochen-Specker, Wigner, Von Neumann, QBism) as interpretive support but supplies no native operator, state space, observable, scale, or test; the node itself records screening lane NO_EXPLICIT_MATH and test route NONE. The theological extension to a Terminal Observer and χ-field is a labeled bridge, not a derivation.",
+  "story_rendering": "Information requires observer to be actual (vs potential).",
+  "formal_statement": "Assertion (stance): 'Actual(x) implies a witnessing observer for x'",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "A5.1 is a stance-level ontological axiom asserting an observation requirement for actuality; its quantum references are interpretive bridges rather than native physics operations, because no observer state space, coupling, observable, scale, or test is specified — the node itself records test route NONE.",
+  "kill_condition": "Show a quantum system actualizing without any observer. Demonstrate information becomes definite without measurement. Show observation is eliminable from QM (many-worlds may claim this).",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node cites real quantum formalism but never assembles it into a physical operation with specified observer state space, coupling, observable, constraints, scale, and test. The node's own screening marks the test route NONE, and an 'Observer' is left undefined.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The formula is a valid schema, but Actual and Observes are uninterpreted predicates. No model, theorem, or invariant tied to a physical or psychological structure is fixed, and the cited theorems are used as interpretive support rather than instantiation.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "'No view from nowhere' is a Nagel-derived locution; there is a term-by-term mapping from grammatical deixis (speaker/context/utterance) to measurement context (apparatus/frame/record) with the shared invariant of re-anchoring. It is a correspondence, not native linguistic theory.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node reports Wigner's position rather than adopting it natively, then widens 'consciousness' to any Φ>0 system and finally to a divine Terminal Observer. No consciousness-native operation (report, attention, integration) is defined with input, output, or scale, so the mapping requires extra premises.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node describes no affect, valence, arousal, appraisal, or any emotion-native quantity. The words 'value' and 'intentional' appear in a theological/ontological register, not an emotional one, and forcing a mapping would violate the no-scalar-reduction rule.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The modal-collapse reading is intelligible, but the ◇→□ step is an interpretive rule, not a consequence of modal logic. The ∀/∃ schema is consistent but does not entail its premises, and the node itself notes the formal check is consistency only.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "2f13c56bf1a2f28515bbb04dc17877cc683db6bc1cd99980fcef8c3900368b3e",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-035-observation-requirement.pill.yaml",
+    "source_pill_sha256": "sha256:29782d36e8e8ebf3754dfb550bb1aede95c41d37212eee5adcf832543bd83c6e",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.203526+00:00"
+  }
+}

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GOD.01.ROOT — God as Root (CHAPEL shell)</title><style>
+:root{--ink:#e6e4dc;--mute:#9c9a92;--line:#2c2c2a;--bg:#0f0f0e;--card:#181817;--acc:#afa9ec;--acc2:#5dcaa5;--door:#f0997b;--orb:#85b7eb;--kern:#fac775}
+*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:960px;margin:0 auto;padding:36px 24px 80px}a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:30px;font-weight:600;margin:0 0 4px}h2{font-size:21px;font-weight:600;margin:40px 0 12px;padding-top:12px;border-top:1px solid var(--line)}
+p{margin:0 0 12px}.meta{color:var(--mute);font-size:14px;margin-bottom:24px}.small{font-size:14px;color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--mute);font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;background:#232322;padding:1px 5px;border-radius:4px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:6px}
+.t-station{background:#26215c;color:#cecbf6}.t-stand{background:#04342c;color:#9fe1cb}.t-door{background:#4a1b0c;color:#f5c4b3}.t-kernel{background:#412402;color:#fac775}
+.letters{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:16px 0}
+.letter{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 10px;text-align:center;color:var(--ink)}
+.letter:hover{border-color:var(--acc);text-decoration:none}.letter b{display:block;font-size:40px;color:var(--acc);line-height:1}.letter span{display:block;font-size:13px;color:var(--mute);margin-top:6px}
+.qrow{display:grid;grid-template-columns:48px 1fr 1fr 150px;gap:10px;align-items:start;padding:12px 10px;border-bottom:1px solid var(--line)}
+.qrow:hover{background:var(--card)}.qrow .n{color:var(--mute);font-size:14px}.qrow .q{font-weight:600}.qrow .a{color:var(--mute);font-size:14px}
+.rule{border-left:3px solid var(--acc2);padding:10px 14px;background:var(--card);margin:12px 0;border-radius:0 8px 8px 0}.door{border-left-color:var(--door)}.orb{border-left-color:var(--orb)}.kern{border-left-color:var(--kern)}
+.paper{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;margin:16px 0;overflow:hidden}
+.paper .ghost{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:96px;font-weight:700;letter-spacing:.3em;color:rgba(175,169,236,.12);pointer-events:none}
+.paper .ghost span{margin-left:.3em}
+.flow{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.flow .box{flex:1 1 110px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center;font-size:13px}.flow .box b{display:block;font-size:14px}.flow .arrow{align-self:center;color:var(--mute)}
+.strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:12px 0}.strip div{background:var(--card);border:1px solid var(--orb);border-radius:8px;padding:8px;font-size:12px;text-align:center}.strip b{display:block;color:var(--orb);font-size:14px}
+details{margin:10px 0}summary{cursor:pointer;padding:8px 0}pre{background:#0b0b0a;border:1px solid var(--line);border-radius:8px;padding:14px;font-size:13px;line-height:1.5;overflow-x:auto;white-space:pre-wrap}.prof{border-left:2px solid var(--line);padding-left:10px;margin:4px 0}.prof.daily{border-left-color:var(--acc)}.t-daily{background:#26215c;color:#cecbf6}.t-ext{background:#2c2c2a;color:#d3d1c7}
+.show{display:inline-block;margin:6px 0 2px;padding:7px 12px;border:1px solid var(--acc);border-radius:8px;font-size:14px}.show:hover{background:#1c1a2e;text-decoration:none}
+.codebtn{font:600 12px ui-monospace,Menlo,Consolas,monospace;padding:3px 8px;margin:0 3px 3px 0;border-radius:999px;border:1px solid var(--line);background:#232322;color:var(--ink);cursor:pointer}.codebtn:hover{border-color:var(--acc)}
+.yaml[hidden]{display:none}.qwrap{border-bottom:1px solid var(--line)}.qwrap .qrow{border-bottom:0}
+:target{outline:2px solid var(--acc);outline-offset:6px;border-radius:10px;animation:pulse 1.6s ease-out 1}@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(175,169,236,.6)}100%{box-shadow:0 0 0 18px rgba(175,169,236,0)}}
+.namer{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 14px}.namer .id{font:600 16px ui-monospace,Menlo,Consolas,monospace;color:var(--acc)}.namer .maplink{padding:6px 10px;border:1px solid var(--orb);border-radius:8px;font-size:13px;color:var(--orb)}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.pill{font-size:13px;padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;color:var(--ink)}.pill.on{border-color:var(--acc);background:#26215c}.pill b{color:var(--mute);font-weight:600;margin-right:4px}
+.panel{display:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:8px 0 16px}.panel.on{display:block}
+.xp{position:relative}.xp .xbtn{position:absolute;top:6px;right:6px;font-size:12px;padding:2px 8px;border-radius:6px;border:1px solid var(--line);background:#232322;color:var(--mute);cursor:pointer}.xp .xbtn:hover{color:var(--ink);border-color:var(--acc)}
+#overlay{position:fixed;inset:0;background:rgba(0,0,0,.86);display:none;z-index:50;padding:4vh 4vw}#overlay.on{display:block}#overlay .inner{background:var(--bg);border:1px solid var(--acc);border-radius:14px;height:92vh;overflow:auto;padding:28px;max-width:1400px;margin:0 auto;font-size:16px}#overlay .inner pre{font-size:15px}#overlay .close{position:fixed;top:5vh;right:5vw;z-index:51}
+nav.crumbs{font-size:14px;color:var(--mute);margin-bottom:16px}nav.pn{display:flex;justify-content:space-between;margin-top:40px;padding-top:12px;border-top:1px solid var(--line);font-size:14px}
+@media (max-width:720px){.letters{grid-template-columns:repeat(3,1fr)}.qrow{grid-template-columns:36px 1fr}.qrow .a,.qrow .s{display:none}.strip{grid-template-columns:repeat(3,1fr)}}
+</style></head>
+<body><main id="godroot">
+
+<nav class="crumbs" id="crumbs"><a href="index.html">CHAPEL</a> › God as Root (prototype shell)</nav>
+<div class="namer" id="namer"><span class="id" id="doc-id">GOD.01.ROOT</span><span class="small" id="doc-series">series GOD · position 01 · slug ROOT</span>
+<a class="maplink" id="map" href="file:///D:/17_KNOWLEDGE_GRAPHS/OUTPUT/MIM_WORKSPACE_MAP_20261122/index.html" title="opens the series map (local file; repoints to the God IS map when GPT's rebuild lands)">◉ map</a>
+<span class="small" id="doc-edition">display label · aliases <code>AX_GI_01</code> · <code>AX_GI_01_FL_01</code> (recorded, not equated, nothing renamed — edition choice unresolved) · this is the CHAPEL shell around the paper, not the paper text</span></div>
+<header id="sec-header"><h1 id="h-title">God as Root</h1>
+<p class="meta" id="h-meta">The first paper to carry the block (David, Nov 22, 2026 — God Is first, Math Is Moral later). Body text belongs to the crew's 066 page; this shell shows where the record sits on it. Record state: <code>UNDER_FINAL_REVIEW</code> · audience: <code>private_review</code> (public mode shows plain lines only; full YAML needs a reviewed allowlisted projection).</p></header>
+
+<div class="pills" id="pills"><button class="pill" id="pill-01" data-p="panel-01"><b>01</b>Claims</button><button class="pill" id="pill-02" data-p="panel-02"><b>02</b>Foundations</button><button class="pill" id="pill-03" data-p="panel-03"><b>03</b>Derivations</button><button class="pill" id="pill-04" data-p="panel-04"><b>04</b>Sources</button><button class="pill" id="pill-05" data-p="panel-05"><b>05</b>Formal checks</button><button class="pill" id="pill-06" data-p="panel-06"><b>06</b>Computational tests</button><button class="pill" id="pill-07" data-p="panel-07"><b>07</b>Alternatives</button><button class="pill" id="pill-08" data-p="panel-08"><b>08</b>Failure and boundaries</button><button class="pill" id="pill-09" data-p="panel-09"><b>09</b>Dependencies</button><button class="pill" id="pill-10" data-p="panel-10"><b>10</b>Contribution</button></div>
+<div id="panels"><div class="panel" id="panel-01"><p><strong>01 Claims</strong> — <em>What exactly are you saying?</em> · fed by <a id="plnk-01-CLS" href="cls.html">CLS</a></p><pre id="yaml-01-CLS">local_id: C001
+existing_claim_ref: null
+plain_line: Not extracted yet.
+statement_technical: null
+raw_statement: null
+source_spans: []
+logical_form:
+  quantifier · modality · scope · time_context
+  conditional_premises: []
+  exact_negation: null
+  negation_status: not_assessed
+discovery:
+  referent · distinctions · relations · operations · constraints · invariants · consequences · open_questions
+classification:
+  primary_profile: other_open
+  additional_profiles: []
+  species · framework_lanes · domains · source_labels
+  classification_basis: null
+  status: PROPOSED
+terms: []
+profile_details: {}
+burden:
+  truth_conditions · defeat_conditions · defeat_kind
+  needed_support · source_reported_support · support_gaps · added_premises
+links: []            # → EVD · PRF · A-L4 · A-Z3 · A-PY · ORB records, each with its own id and receipt
+review:
+  state: PENDING
+  source_reported_statuses · what_not_established · conflicts
+extensions: {}</pre></div><div class="panel" id="panel-02"><p><strong>02 Foundations</strong> — <em>What do your words mean?</em> · fed by <a id="plnk-02-DEF" href="def.html">DEF</a></p><pre id="yaml-02-DEF"># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+DEF:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the DEF page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre></div><div class="panel" id="panel-03"><p><strong>03 Derivations</strong> — <em>Show me your work.</em> · fed by <a id="plnk-03-PRF" href="prf.html">PRF</a></p><pre id="yaml-03-PRF"># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+PRF:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the PRF page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre></div><div class="panel" id="panel-04"><p><strong>04 Sources</strong> — <em>Who else says so, and where?</em> · fed by <a id="plnk-04-EVD" href="evd.html">EVD</a></p><pre id="yaml-04-EVD"># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+EVD:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the EVD page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre></div><div class="panel" id="panel-05"><p><strong>05 Formal checks</strong> — <em>Did a machine agree with you?</em> · fed by <a id="plnk-05-A-L4" href="al4.html">A-L4</a> · <a id="plnk-05-A-Z3" href="az3.html">A-Z3</a></p><pre id="yaml-05-A-L4"># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+A-L4:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the A-L4 page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre><pre id="yaml-05-A-Z3"># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+A-Z3:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the A-Z3 page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre></div><div class="panel" id="panel-06"><p><strong>06 Computational tests</strong> — <em>Did you run it, and what happened?</em> · fed by <a id="plnk-06-A-PY" href="apy.html">A-PY</a></p><pre id="yaml-06-A-PY"># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+A-PY:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the A-PY page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre></div><div class="panel" id="panel-07"><p><strong>07 Alternatives</strong> — <em>What's the best other explanation?</em> · fed by <a id="plnk-07-RIV" href="riv.html">RIV</a></p><pre id="yaml-07-RIV"># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+RIV:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the RIV page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre></div><div class="panel" id="panel-08"><p><strong>08 Failure and boundaries</strong> — <em>What would prove you wrong?</em> · fed by <a id="plnk-08-FAL" href="fal.html">FAL</a> · <a id="plnk-08-VER" href="ver.html">VER</a></p><pre id="yaml-08-FAL"># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+FAL:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the FAL page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre><pre id="yaml-08-VER"># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+VER:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the VER page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre></div><div class="panel" id="panel-09"><p><strong>09 Dependencies</strong> — <em>What does this rest on, and what rests on it?</em> · fed by <a id="plnk-09-LNK" href="lnk.html">LNK</a> · <a id="plnk-09-ISO" href="iso.html">ISO</a></p><pre id="yaml-09-LNK"># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+LNK:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the LNK page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre><pre id="yaml-09-ISO"># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+ISO:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the ISO page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre></div><div class="panel" id="panel-10"><p><strong>10 Contribution</strong> — <em>So what did you add, and how sure are you?</em> · fed by <a id="plnk-10-VER" href="ver.html">VER</a></p><pre id="yaml-10-VER"># ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+VER:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the VER page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution
+</pre></div></div>
+
+<section id="sec-orbits"><h2 id="h-orb">ORBITS</h2>
+<div class="strip" id="orbits"><div id="god-orb-O"><b>O</b>Operator</div><div id="god-orb-R"><b>R</b>Readout</div><div id="god-orb-B"><b>B</b>Boundary</div><div id="god-orb-I"><b>I</b>Invariant</div><div id="god-orb-T"><b>T</b>Transition</div><div id="god-orb-S"><b>S</b>State</div></div>
+<p class="small" id="p-orb">Filled by <a id="lnk-ORB" href="orb.html">ORB</a> from Codex's template §1–5. Until the ORB run exists on this paper, the six slots are empty on purpose — unknown is not zero.</p></section>
+
+<section id="sec-body"><h2 id="h-body">Body</h2>
+<div class="rule" id="body-placeholder"><strong>Paper body — crew's 066 shell.</strong> Not copied here. The prototype wires that page's claim drawers (formal statement, derivation chain, kill condition, proof box, status badge) to CLS / PRF / FAL / A output; this page is the wiring diagram, not a second copy. Authorship stays with the shell's author; changes go back as an edit list.</div></section>
+
+<section id="sec-verdict"><h2 id="h-v">Verdict</h2>
+<div class="rule" id="verdict"><strong>Witness stand — <a id="lnk-DEF" href="def.html">DEF</a> · <a id="lnk-ISO" href="iso.html">ISO</a> · <a id="lnk-RIV" href="riv.html">RIV</a> · <a id="lnk-VER" href="ver.html">VER</a>.</strong><br>
+DEF terms: not assessed · ISO bridges: not assessed · RIV rivals: not assessed · VER right / wrong / overstated per claim: not assessed (per-claim states stay visible; nothing is averaged) · <strong>canon:</strong> UNDECIDED (David rules).</div></section>
+
+<nav class="pn" id="pn"><span><a href="index.html">← hub</a></span><a href="paper.html">the paper</a><span><a href="cls.html">CLS Claims</a> →</span></nav>
+
+</main>
+<div id="overlay"><button class="codebtn close" id="ov-close">close ✕</button><div class="inner" id="ov-inner"></div></div>
+<script id="js">
+(function(){
+ // code buttons toggle a hidden yaml block
+ document.querySelectorAll('[data-t]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();var t=document.getElementById(b.dataset.t);if(t){t.hidden=!t.hidden;}});});
+ // pills toggle panels
+ document.querySelectorAll('.pill[data-p]').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById(b.dataset.p);var on=t.classList.contains('on');document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('on')});document.querySelectorAll('.pill').forEach(function(x){x.classList.remove('on')});if(!on){t.classList.add('on');b.classList.add('on');}});});
+ // every pre / details / rule box gets an expand button -> big overlay
+ var ov=document.getElementById('overlay'),inner=document.getElementById('ov-inner');
+ document.querySelectorAll('pre, details, .rule, .panel, .paper').forEach(function(el){
+   if(el.closest('#overlay'))return; el.classList.add('xp');
+   var b=document.createElement('button');b.className='xbtn';b.type='button';b.textContent='⤢ expand';b.title='open large';
+   b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var c=el.cloneNode(true);c.querySelectorAll('.xbtn').forEach(function(x){x.remove()});c.querySelectorAll('details').forEach(function(d){d.open=true});if(c.tagName==='DETAILS')c.open=true;c.classList.remove('panel');c.style.display='block';inner.innerHTML='';inner.appendChild(c);ov.classList.add('on');});
+   el.appendChild(b);
+ });
+ document.getElementById('ov-close').addEventListener('click',function(){ov.classList.remove('on')});
+ ov.addEventListener('click',function(e){if(e.target===ov)ov.classList.remove('on')});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')ov.classList.remove('on')});
+ // open the targeted panel if the URL hash names one
+ if(location.hash){var h=document.querySelector(location.hash);if(h&&h.classList.contains('panel')){h.classList.add('on');var pb=document.querySelector('.pill[data-p="'+h.id+'"]');if(pb)pb.classList.add('on');}}
+})();
+</script>
+</body></html>

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.42.GR_QM_BRIDGE_EQUATION",
+  "node_id": "E13.1",
+  "legacy_id": "tp:claim-evidence/0f00315cd251639eea81",
+  "title": "GR-QM Bridge Equation",
+  "node_kind": "equation",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Proposes a modified Einstein field equation G_μν + Λg_μν = (8πG/c⁴)T_μν + κχ_μν with a scalar χ-field source tensor, derived from a total Lagrangian that includes a non-minimal coupling −κχ²R. The node supplies well-posedness, conservation, GR-recovery, and linearization theorem sketches, plus interpretive claims that χ encodes quantum information/consciousness and mediates a 'bridge'. It is classified AX_SCAFFOLD/equation; the physics warrants are formal, not empirical, and the consciousness/QM identification is asserted rather than derived.",
+  "story_rendering": "G_μν + Λg_μν = (8πG/c⁴)T_μν + κχ_μν — the bridge equation.",
+  "formal_statement": "Metric variation of a Lagrangian with non-minimal χ²R coupling, yielding a modified Einstein equation with χ-source, a Bianchi conservation law, and a GR-recovery limit.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "E13.1 is a coherent formal-analogue modification of Einstein's equations with a scalar χ-field and a stated GR-recovery limit; it is not a tested physical theory, not a derivation of quantum mechanics, and not an identity between χ and consciousness or information.",
+  "kill_condition": "Show the χ_μν term violates energy-momentum conservation. Demonstrate the modified equation gives wrong predictions for known gravitational phenomena.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The construction is mathematically coherent as a scalar-tensor-type modification and reduces to GR in a stated limit, but no observable, no parameter fit, and no empirical warrant is supplied. The 'prediction' Δc/c ~ 10^-18 is an estimate, not a measurement; the χ = 'quantum information/consciousness' identification is asserted. Hence formal analogue, not native physics.",
+      "operations_count": 4
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The variational derivation, Bianchi conservation, and linearization are standard, checkable mathematics. Caveat: the node's own 'χ_μν' is not identical to the standard scalar-field stress tensor because of the non-minimal −κχ²R term; a careful audit shows an inconsistency — the self-consistent equation would normally be G_μν(1+2κχ²) = …, not G_μν = … + κχ_μν with a χ_μν that already contains (1+2κχ²)(G_μν). The node's 'Final Field Equation' matches this concern and should be checked with Lean/Z3, not assumed correct from symbol resemblance.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node explicitly narrates its own symbol-to-prose mapping, and the 'bridge' / 'meaning' / 'information' terms are used to map formal objects to interpretive ones. The mapping is well-labeled by the node's own bridge discipline, but the semantics of 'consciousness' and 'information' as referents of χ are not operationally pinned, so this is a structural correspondence, not a native semantics.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "No operational definition of consciousness, no measurement model, no substrate analysis. The node uses χ as a scalar with no conscious-specific degrees of freedom. The link from χ to consciousness is an interpretive bridge that leans on an unstated panpsychist or information-theoretic premise. Rule 9 applies: no scalar reduction of persons.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No emotion term, no affective operation, and no treatment of valence/arousal exists in the node. Invoking 'information phase' or 'attraction between similar consciousness states' does not constitute an emotion operation and would reduce persons to scalars. no_mapping is the honest result.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "high",
+      "why": "The implication structure and consistency claims are formal and can be checked, but the physical and theological bridges are not established by implication alone. Also, the node's own derivation chain has a potential algebraic mismatch between the intermediate χ_μν with (1+2κχ²) factor and the final equation; this is a logic/consistency issue that has not yet been demonstrated resolved.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "c3b2e93bf28e5f6f17c4cc90bf98c0fd2c2e0e813afa5afacc9571c029cbdaa8",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-103-gr-qm-bridge-equation.pill.yaml",
+    "source_pill_sha256": "sha256:be486e04e219a27a7e74f5dffa7f257f9360bb90a212542d0ac36a6c34ebdadc",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.232443+00:00"
+  }
+}

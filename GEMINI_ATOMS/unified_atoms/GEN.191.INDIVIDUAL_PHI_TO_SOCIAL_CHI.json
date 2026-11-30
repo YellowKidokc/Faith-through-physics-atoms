@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.191.INDIVIDUAL_PHI_TO_SOCIAL_CHI",
+  "node_id": "BRIDGE-PHI-CHI",
+  "legacy_id": "tp:claim-evidence/723d3f353a70fe5496cd",
+  "title": "Individual Phi To Social Chi",
+  "node_kind": "bridge",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Bridge node claiming a formal-analogue mapping from individual integrated information Φ (per IIT) to a social-scale coherence quantity χ, built out of aggregation, mean-field, graph-spectral, information-theoretic, statistical-mechanical, and dynamical-systems templates. The linkage is asserted via analogy tables and a superadditivity 'proof' whose interaction term is stipulated, not derived; no state space, observable, or measurement protocol is specified, and the node self-labels as HY_EVIDENCE/bridge with test route DATA_REQUIRED.",
+  "story_rendering": "The Scale Bridge: Social Coherence is not a metaphor; it is the integrated sum of individual consciousness vectors weighted by their alignment.",
+  "formal_statement": "Composite scale aggregation: map individual Φ states to a social χ via stipulated weighted-sum, integral, colimit, spectral, and mean-field formulas",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node licenses a formal-analogue mapping from individual Φ to a social coherence scalar χ under multiple imported templates; it does not establish that Φ or χ are measurable, that the superadditivity claim is a result, or that any society literally instantiates these dynamics.",
+  "kill_condition": "### DC-1: Methodological Individualism Victory. ### DC-2: No Downward Causation. ### DC-3: Non-Measurable Coherence. ### DC-4: Compositional Independence.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "Every physics-looking construction is a standard template imported wholesale (Ising/mean-field, Kuramoto, percolation, Laplacian spectra). None supplies the six required elements together: there is no declared state space for Φ_i, no observable for χ, no scale, no test, and H_social is never defined. The templates are internally valid as physics of a *model*, but physical instantiation on societies is unestablished — formal analogue, not native.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The identities and theorems invoked (Fiedler, colimits, sheaf axiom, IIT Φ) are real mathematics, and some stated operations are coherent as definitions. But the central argument — superadditivity — is circular: the interaction term is posited with g > 0 so that positivity follows. Several constructions (R_{jk}, A(x,y), morphisms, overlap maps) are named without definition. This is a formal model, not a derived result; classification as formal analogue matches the node's own HY_EVIDENCE/bridge self-label.",
+      "operations_count": 6
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is a genuine, checkable terminological structure: a fixed ↔ symbol, a repeated six-door register, and an explicit two-column lexicon. The invariant is one term-word per register cell. But the mapping is lexical overloading, not semantic derivation — 'temperature' becomes 'freedom' by table position, not by any defined correspondence.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "IIT is a native consciousness theory, but the node borrows its Φ for persons without defining it and then projects it upward to a social 'Φ_social'. Group-level consciousness is a live but unsettled hypothesis; nothing here supplies the causal substrate or a measurement. Additionally, the notation reuses Φ for the individual and for the social, and 'This is precisely χ_social' conflates IIT's Φ with the framework's χ without argument.",
+      "operations_count": 2
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node never invokes affect, valence, arousal, or any emotional observable. Its human-facing language is about order and intelligibility, not feeling. The closest item, 'collective effervescence', is cited as a synchronization effect, not analyzed as emotion. Manufacturing an affective operation would violate the standing rule. No mapping warranted.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node is logically explicit: it names dependency, kill condition, and a proof. The proof is deductively valid only relative to its stipulations, so validity is intact but soundness is not established. The document's own admission boundary ('Canon admission by this page: none') is logically correct and actually undercuts the downstream warrant claim. Multiple inequivalent χ definitions coexist without reconciliation.",
+      "operations_count": 3
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "397b93ca4dfa7d91daaf58198a9bf2b4e6d9a76e487fcdb88a773b41be2985f5",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-174-bridge-phi-chi-individual-phi-to-social-chi.pill.yaml",
+    "source_pill_sha256": "sha256:0d2ccab817c3bc381d2c0c036b4a4fb86687566e9c190c8fde91be35812128a7",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.359033+00:00"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "TH.8.01.SIGN_INVARIANCE_THEOREM",
+  "node_id": "T8.1",
+  "legacy_id": "tp:claim-evidence/3348453c1b98d46ca760",
+  "title": "Sign Invariance Theorem",
+  "node_kind": "theorem",
+  "truth_predicate": "FORMAL",
+  "summary": "States that a sign operator σ̂ commutes with every self-generated unitary Û (equivalently with the self-Hamiltonian H_self), so its eigenvalue — labeled 'moral orientation' — is preserved under internal dynamics. The mathematics (commutator/BCH argument) is valid as an operator-algebra claim; the physical and moral instantiations are interpretive. Explicit boundary: sign-flip therefore requires an external operator, which the note names 'grace', and the note itself concedes this whole chain is the 'mathematical firewall' against self-salvation.",
+  "story_rendering": "For any self-generated unitary Û: [σ̂, Û] = 0 — sign invariant under self-transformation.",
+  "formal_statement": "Conditional commutator invariance: [σ̂,H]=0 → [σ̂,Û]=0 → ⟨σ̂⟩ conserved",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "T8.1 proves only that a σ̂ commuting with H yields σ̂ conserved under e^{-iHt/ℏ}; it does not prove σ̂ exists as a moral observable, that H_self describes a soul, or that the downstream soteriology follows — those are bridges, and the note itself calls them un-admitted candidates.",
+  "kill_condition": "Construct a self-generated unitary that doesn't commute with σ̂. This would require an operation that mixes the +1 and -1 eigenspaces internally. Prove such mixing is possible.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The commutator algebra is correct as mathematics and the charge-conservation analogy is real physics, but no state space, no observable protocol for σ̂, no scale, and no falsification test for a 'soul' are supplied. The claim 'H describes the soul's internal dynamics' is an interpretive assignment, not a physical model. Hence formal analogue, not native.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "These are all standard operator-algebra theorems with valid proofs shown and a declared formal-test route. The mathematics does not by itself require any physical or moral reading; the operations are native to mathematics regardless of whether the labels 'sign', 'moral orientation', or 'soul' mean anything empirically.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "T8.1 contains no linguistic, semantic, or syntactic operation — 'sign' is used as an operator label (eigenvalue ±1), not a linguistic sign (signifier/signified). Any 'sign means signifier' reading would be a homonym confusion, which the boundary reminder warns against.",
+      "operations_count": 0
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The note speaks of 'the soul's internal dynamics' but supplies no operation on experience, awareness, or a subject of experience; it defines no state space for consciousness, no transformation of awareness, and no observable. The word 'soul' is analogous, not operational. Reducing consciousness to an eigenstate label would violate the anti-scalar-compression rule (rule 9).",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The note's only emotional register is a rhetorical analogy ('Moral analog: Souls maintain their sign eigenvalue'; 'grace' as external operator). No valence, affect trajectory, appraisal, or measurement of emotional state is defined. The bridge is performed by an extra theological/psychological premise — that moral orientation is an affect-laden, single scalar per soul — which the note does not supply.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The core derivation is a legitimate logical implication from stated premises, and the note explicitly demarcates its formal testing route. What is NOT established logically is the physical or moral truth of the antecedent [σ̂,H]=0, nor the asserted blow-up chain, which is argumentative.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "1f4847204ded68aa78f9d14dbf2a1f66bb009606108f2eec2a6f70da4b36e80e",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-070-sign-invariance-theorem.pill.yaml",
+    "source_pill_sha256": "sha256:8783a20d12593d2eae886f63d65ae430bbb4a2729ae2d3af7e5bb6f939f79c18",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.275006+00:00"
+  }
+}

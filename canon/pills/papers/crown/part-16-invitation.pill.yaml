@@ -1,0 +1,29 @@
+schema_version: canon-catalog/1.0
+id: tp:paper/crown/part-16-invitation
+paper_id: tp:paper/crown/part-16-invitation
+type: paper_component
+status: SOURCE_PENDING
+title: Part 16 Invitation
+sources:
+- role: claim_extraction
+  path: master-equation/07_paper/crown/part-16-invitation/claims.md
+  sha256: sha256:7032e1a692105b5e35efb2debd9ab7a4598fd236708545119c5d2e878846c0df
+- role: evidence_review
+  path: master-equation/07_paper/crown/part-16-invitation/evidence.md
+  sha256: sha256:195ef3fab9d2d9493d9477f29742189c7e5f009b642ea5b41299caaa61fc5531
+- role: objections
+  path: master-equation/07_paper/crown/part-16-invitation/breaks.md
+  sha256: sha256:be9896d384c9dbfad22735f9822f2e265e51aa3245dca78c08e102853fd8e1e1
+claim_ids: []
+evidence_ids: []
+formal_source_ids: []
+definition_ids: []
+argument_ids: []
+operator_ids: []
+truth_node_ids: []
+proof_obligation_ids: []
+link_rule: A usedByPaper edge requires an exact source span and a reviewed classification; catalog availability alone is not use.
+catalog_ref: canon/pills/index.v1.yaml
+graph_ref: canon/pills/graph.v1.yaml
+available_classifications: canon/pills/classification.v1.yaml
+classification_note: Crown source chapter was absent when these extraction scaffolds were made. No substantive claim or evidence link is inferred from a placeholder.

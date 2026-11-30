@@ -1,0 +1,20 @@
+
+(function(){
+ // code buttons toggle a hidden yaml block
+ document.querySelectorAll('[data-t]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();var t=document.getElementById(b.dataset.t);if(t){t.hidden=!t.hidden;}});});
+ // pills toggle panels
+ document.querySelectorAll('.pill[data-p]').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById(b.dataset.p);var on=t.classList.contains('on');document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('on')});document.querySelectorAll('.pill').forEach(function(x){x.classList.remove('on')});if(!on){t.classList.add('on');b.classList.add('on');}});});
+ // every pre / details / rule box gets an expand button -> big overlay
+ var ov=document.getElementById('overlay'),inner=document.getElementById('ov-inner');
+ document.querySelectorAll('pre, details, .rule, .panel, .paper').forEach(function(el){
+   if(el.closest('#overlay'))return; el.classList.add('xp');
+   var b=document.createElement('button');b.className='xbtn';b.type='button';b.textContent='⤢ expand';b.title='open large';
+   b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var c=el.cloneNode(true);c.querySelectorAll('.xbtn').forEach(function(x){x.remove()});c.querySelectorAll('details').forEach(function(d){d.open=true});if(c.tagName==='DETAILS')c.open=true;c.classList.remove('panel');c.style.display='block';inner.innerHTML='';inner.appendChild(c);ov.classList.add('on');});
+   el.appendChild(b);
+ });
+ document.getElementById('ov-close').addEventListener('click',function(){ov.classList.remove('on')});
+ ov.addEventListener('click',function(e){if(e.target===ov)ov.classList.remove('on')});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')ov.classList.remove('on')});
+ // open the targeted panel if the URL hash names one
+ if(location.hash){var h=document.querySelector(location.hash);if(h&&h.classList.contains('panel')){h.classList.add('on');var pb=document.querySelector('.pill[data-p="'+h.id+'"]');if(pb)pb.classList.add('on');}}
+})();

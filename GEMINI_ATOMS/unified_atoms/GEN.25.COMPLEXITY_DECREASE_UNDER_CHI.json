@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.25.COMPLEXITY_DECREASE_UNDER_CHI",
+  "node_id": "E4.1",
+  "legacy_id": "tp:claim-evidence/d365198e3f6336d6bb93",
+  "title": "Complexity Decrease Under Chi",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Scaffold node asserting a monotone-decreasing relation between an undefined complexity measure K and an undefined field/organization variable chi (dK/dchi < 0). The node supplies a single differential inequality, an admitted theological root (God), and explicit non-admission disclaimers; K, chi, units, state space, and measurement protocol are all left undefined, and the internal ledger itself classifies it as NO_EXPLICIT_MATH with test route NONE.",
+  "story_rendering": "dK/dt = -αχ(t) — complexity decreases under χ-field influence.",
+  "formal_statement": "Stipulated sign constraint on a monotone relation (dK/dχ < 0) with a metaphorical gloss",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "NONE",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node stipulates that complexity K decreases as an undefined χ increases; it defines neither term, supplies no state space, scale, or test, and its own ledger records NO_EXPLICIT_MATH with test route NONE — so it is a formal scaffold, not a physical, psychological, or theological result.",
+  "kill_condition": "Show K increasing despite strong χ-field. Demonstrate a system where χ-field fails to compress. Measure α and show it's zero.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "Physics operations require state space, allowed transformation, observable, constraints, scale, and a test. The node supplies only a bare inequality with no state space, no definition of K or chi, no units, no scale, and an explicit test route of NONE, so nothing here qualifies as a native physical operation.",
+      "operations_count": 0
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The inequality is a well-formed formal statement about a monotone relation, so it is usable as a modeling template. But K and chi are never defined, no domain or differentiability condition is given, and the node's own ledger records NO_EXPLICIT_MATH with test route NONE, so it cannot be treated as an established mathematical result — only as an analogue/template.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The only 'operation' is a verbal redescription: a symbol is glossed with causal-sounding prose. The em-dash gloss performs the bridge work, not a linguistic mechanism. Status is interpretive because 'χ' is never defined as a term in any lexicon.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node never mentions observers, experience, awareness, or any psychological state; the observer node is downstream (D5.1) and is not used here. Mapping chi or K onto consciousness would be a manufacturing of an operation.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affective terms, no valenced states, no person-level scalar. The node warns against reducing persons to scalars, and nothing in it maps to emotion.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node contains an explicit self-statement that a consistency check is possible on the displayed conditional, and the ledger records test route NONE. So a logic-side operation exists as a formal analogue (consistency of a conditional) but not as a performed proof of anything downstream.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "bd715dd6f706403ba00dcead4f3329c0adbfe34c8e69f71f6a454630fa39f752",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-031-complexity-decrease-under-chi.pill.yaml",
+    "source_pill_sha256": "sha256:51372b12a4213be61c45199af645a29de607472d51588be14f7dbb91db0e749a",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.217609+00:00"
+  }
+}

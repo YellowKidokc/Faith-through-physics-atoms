@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.6.02.COLLAPSE_GENERATES_HEAT",
+  "node_id": "P6.2",
+  "legacy_id": "tp:claim-evidence/c507a8df77da4b42c231",
+  "title": "Collapse Generates Heat",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "Property node asserting that wavefunction collapse produces heat, formalized as Q_collapse >= kT*ln2 per bit of information gained (a Landauer-style bound). The node itself is a bare claim plus a displayed inequality; its own warrant panel classifies it as NO_EXPLICIT_MATH with test route NONE, so the equation is a claim to audit, not an established derivation. Its only genuine structural commitments are (a) an information-to-dissipation bound and (b) a dependency hand-off to A5.1, A6.3 and downstream T6.1.",
+  "story_rendering": "Collapse generates heat: Q = kT ln N (Landauer principle applied to measurement).",
+  "formal_statement": "Asserted lower bound on heat per bit of information gained at wavefunction collapse, with insufficient model to count as physics",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "P6.2 asserts a Landauer-style heat floor for collapse but supplies no state space, measurement model, temperature, or test, so it is a formal analogue and a formal/logical stub, not established physics.",
+  "kill_condition": "Show collapse occurs without heat generation. Demonstrate measurement that doesn't increase entropy. Violate Landauer bound in measurement context.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "Landauer's bound is a real physics result for logically irreversible erasure; extending it to wavefunction collapse is a legitimate modeling move but the node supplies no state space, no measurement operator, no bath, no scale, and no test. It is therefore a formal analogue at best, and the node's own ledger marks it NO_EXPLICIT_MATH / test NONE.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The displayed object is a well-formed parametric inequality; as pure mathematics it is valid and checkable. Nothing more is claimed by this status - satisfiability of the inequality is not evidence for any physical or theological premise (Rules 2 and 7).",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node's prose is a single declarative sentence plus an em-dash gloss; no linguistic operation (parsing, translation, semantic composition) is performed. 'Collapse' and 'heat' are used in technical senses; the human-door gloss ('order, intelligibility, and consistency are maintained in thought and observation') is a rhetorical re-description, not a linguistic mapping.",
+      "operations_count": 0
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node concerns wavefunction collapse and heat; no observer model, no phenomenal report, no access/attention structure is specified. The Human Door paragraph gestures at 'thought and observation' but supplies no operation and no agent. Manufacturing a consciousness operation here would violate Rule 9.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affect, valence, arousal, appraisal, or motivational variable appears. 'Degradation' and 'decoherence' in the Dynamics Panel are physics/structural terms, not emotional ones.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "Logic can only audit the shape: dependency list, implication, and kill condition are stated and internally consistent. The node's own text disclaims deductive proof, so implication validity does not transfer to the physical or theological content.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "ec078c7fbf0f6cdb699d528d6abd2c92caf7cb6912e4d68a42d6056d639163b7",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-053-collapse-generates-heat.pill.yaml",
+    "source_pill_sha256": "sha256:07e731e45ed9dcbadac781e116b382aa77d2f82f34dafec71318c2c2add26447",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.263125+00:00"
+  }
+}

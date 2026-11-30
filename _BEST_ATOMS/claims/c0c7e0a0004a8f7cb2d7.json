@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/c0c7e0a0004a8f7cb2d7",
+  "node_id": "tp:axioms/01/AX-018",
+  "claim_id": "tp:AXIOMS/D3.1",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Coherence C[χ] = S_max - S[χ] (organized information density).",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show coherence cannot be defined as entropy deficit. Find a system where C[χ]=0 but meaningful organization exists. Demonstrate S_max is ill-defined for the universe.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Coherence C[χ] = S_max - S[χ] (organized information density).",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-018",
+    "claim_id": "tp:AXIOMS/D3.1",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-018-coherence-functional-definition.pill.yaml",
+    "source_pill_sha256": "sha256:f010a2c76ed555f9efd5eb4211e6fbbafd5a7d1e8d101e27212a28523331ddfd",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-018-coherence-functional-definition.jsonld",
+      "sha256": "sha256:576f5a71c19069192e5eb58d18f276024ec0ac4de22aa0d9ed75967b1feda25d"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-018-coherence-functional-definition.pill.yaml",
+      "sha256": "sha256:f010a2c76ed555f9efd5eb4211e6fbbafd5a7d1e8d101e27212a28523331ddfd"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-018-coherence-functional-definition.jsonld",
+      "sha256": "sha256:576f5a71c19069192e5eb58d18f276024ec0ac4de22aa0d9ed75967b1feda25d"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "definition",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

@@ -1,0 +1,57 @@
+{
+  "passed": 12,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "YAML block starts collapsed",
+      "passed": true
+    },
+    {
+      "check": "YAML block precedes paper",
+      "passed": true
+    },
+    {
+      "check": "Full field catalog expands",
+      "passed": true
+    },
+    {
+      "check": "Displayed YAML retains all template sections",
+      "passed": true
+    },
+    {
+      "check": "Displayed YAML retains all 19 claim profiles",
+      "passed": true
+    },
+    {
+      "check": "Copy control copies complete valid YAML",
+      "passed": true
+    },
+    {
+      "check": "Mobile block fits viewport",
+      "passed": true
+    },
+    {
+      "check": "Mobile page has no horizontal overflow",
+      "passed": true
+    },
+    {
+      "check": "Existing renderer places block before question 01",
+      "passed": true
+    },
+    {
+      "check": "Ten question sections retained",
+      "passed": true
+    },
+    {
+      "check": "Public renderer has expandable field catalog",
+      "passed": true
+    },
+    {
+      "check": "No browser script errors",
+      "passed": true
+    }
+  ],
+  "page_errors": [],
+  "provider_calls": 0,
+  "runtime": "Headless Microsoft Edge; local file; desktop 1400px/mobile 500px; clipboard handler tested with explicit browser stub"
+}

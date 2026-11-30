@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.132.GRACE_UNIVERSAL",
+  "node_id": "U3",
+  "legacy_id": "tp:claim-evidence/517c1fb1dcaa3462e09d",
+  "title": "Grace Universal",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "U3 defines 'Grace' as a universal external operator that reverses sign-state decoherence: a non-unitary linear operator G anticommuting with a sign operator sigma and mapping the sigma=-1 eigenspace to the sigma=+1 eigenspace. It is offered as a formal definition plus an existence/uniqueness theorem, with physical (Logos-field coupling), information-theoretic, category-theoretic, and theological bridge layers explicitly labeled as bridges rather than admitted identities.",
+  "story_rendering": "Grace is the universal external operator reversing sign-state decoherence.",
+  "formal_statement": "Define an anticommuting sign-flip operator and assert it models grace.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "U3 is a consistent, checkable linear-algebra definition of a sign-flipping operator plus a labeled theological bridge; it establishes no physical field, no measurable grace, and no canon admission.",
+  "kill_condition": "Show coherence restoration without external input. Demonstrate self-generated sign flip. Disprove Self-Flip Impossibility.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Equations are present but the state space, Hamiltonian, observable, and test are only sketched; the H_G coupling term is asserted, not derived, and the 'decoherence' target is not identified with any measured decoherence process.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The anticommutation construction and up-to-scaling uniqueness are ordinary, checkable linear algebra with a stated proof and explicit hypotheses; the information-theory quantities are formally defined but uninstantiated.",
+      "operations_count": 2
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The word 'Grace' is explicitly assigned to a formal object; the node repeatedly warns that the label does not confer identity, but the same token is used theologically in the same document.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node borrows an integrated-information measure and asserts monotonicity without a proof or a mapping from sign eigenspaces to integration levels; the person-level claim (therapy, relationships) is analogy only.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "The node names 'Fruits' and behavioral markers only as downstream references; it specifies no affective state, valence, or measurement model.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "Implication, consistency, and a stated existence/uniqueness proof are genuinely logical/mathematical operations and are the strongest part of the node; none of it establishes premise truth.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "1dad1895ec9a16fee0004fdc96221a85bb9fdc42b7133d69698975c0154cef96",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-150-grace-universal.pill.yaml",
+    "source_pill_sha256": "sha256:b498c4be5a63885ad806a25a3b752c1bd73884a3c3ac3cca57d96ff19940f622",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.307162+00:00"
+  }
+}

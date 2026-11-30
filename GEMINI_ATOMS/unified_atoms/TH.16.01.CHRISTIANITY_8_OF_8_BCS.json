@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "TH.16.01.CHRISTIANITY_8_OF_8_BCS",
+  "node_id": "T16.1",
+  "legacy_id": "tp:claim-evidence/ef33652abe2810f96296",
+  "title": "Christianity 8 of 8 BCs",
+  "node_kind": "theorem",
+  "truth_predicate": "DERIVED",
+  "summary": "A framework-extension theorem asserting that Christianity is the unique worldview satisfying eight boundary conditions (BC1–BC8), argued by elimination across world religions, by a category-theoretic preimage argument (|BC^-1(True^8)| = 1), by modal uniqueness, and by a Lean/Z3 consistency check that is explicitly conditional only. The node concedes God is the admitted root and that formal expressions do not prove theological truth or physical instantiation.",
+  "story_rendering": "Christianity is the unique solution to the 8-equation boundary condition system.",
+  "formal_statement": "A domain-restricted consistency/uniqueness filter: run eight boundary-condition predicates over a worldview set and assert a singleton survivor, with formal verification explicitly conditional and no native physics instantiation.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "The node establishes, within a framework that already admits God as root, that a stipulated eight-predicate system has Christianity as its sole satisfier; it does not establish the truth of the predicates, does not identify God from a neutral domain, and does not supply physical or empirical evidence.",
+  "kill_condition": "Show another religion satisfying all 8 BCs. Demonstrate one of Christianity's BC satisfactions is incorrect. Show the BCs are not independent (reducing effective constraints).",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The node supplies equation-shaped constraints (observer Φ, coherence rate, Born-rule term count, energy source, information conservation) that resemble quantum-mechanical and thermodynamic structures, but it supplies no state space, Hamiltonian, observable, units, or measurable output. Physics operations are therefore formal analogues only, not native.",
+      "operations_count": 4
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Genuine mathematical objects (constraint satisfaction, a functor, a preimage, modal operators) are invoked and the Z3/Lean route is explicitly conditional. The mathematics is a valid architecture for testing consistency, but its premises (predicate definitions, candidate enumeration) are asserted, so it is a formal analogue rather than a theorem about the world.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node renames theological terms (grace, faith, Logos) into formal symbols (G, θ_faith, χ_Logos) but does not supply a semantic theory connecting the words to the symbols beyond stipulation. That is an interpretive bridge built on the premise 'the BC symbol system is the right language for theology'.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "A quantum-state notation is applied to 'soul' and 'choice' without an operational definition of consciousness, so the mapping is an interpretive bridge that presumes a quantum-like formalism can represent volition. It is not a consciousness theory.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node names no affective state, no valence/arousal variable, and no emotional process; emotion is not an operation in this material. Inserting one would be manufactured.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The node does perform genuine logical operations: a conjunction-to-conclusion implication, elimination over a finite domain, and a solver check whose limits are explicitly stated. Logical validity, however, does not establish the premises — a distinction the node itself makes.",
+      "operations_count": 3
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "2cc2416d7fe0b12085be02719c7b31a27ef239521c316cbeca6a2147e5fb7638",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-114-christianity-8-of-8-bcs.pill.yaml",
+    "source_pill_sha256": "sha256:f2e57d3649adc46d98b0dd8b3e374f899449ce3bf426f417cbb2453c2f433bbf",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.296786+00:00"
+  }
+}

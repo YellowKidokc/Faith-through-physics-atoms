@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.12.02.FRAGMENTATION_ATTRACTOR",
+  "node_id": "D12.2",
+  "legacy_id": "tp:claim-evidence/208405f1bbe48db404f0",
+  "title": "Fragmentation Attractor",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "Defines a low-coherence fixed point (A^-) of a proposed 'coherence' dynamical system, with a logistic decay equation for sigma = -1, Lyapunov proof of global asymptotic stability, contractible basin topology, and interpretive analogies to entropy, quantum decoherence, and IIT integrated information; explicitly eschatological ('hell') and labeled AX_SCAFFOLD / definition with no canon admission.",
+  "story_rendering": "Decoherent terminus = eternal death — infinite decoherence. σ=-1 attractor.",
+  "formal_statement": "Define a low-coherence fixed point A^- = {x : Φ(x) = 0} and classify its stability under a logistic decay equation for σ = -1.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D12.2 is a mathematically valid scalar logistic-decay model with a bifurcation at σ = 0; its mapping to persons, hell, IIT-Φ, entropy, and decoherence is interpretive or analogical and remains a bridge, not an established physics or consciousness claim.",
+  "kill_condition": "Show the -1 attractor is not truly stable (trajectory reverses). Demonstrate eternal decoherence is not a stable state (eventually reaches equilibrium).",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The logistic decay equation and Lyapunov stability argument are valid mathematics and are physically *patterned* on dissipative relaxation, but the node supplies no physical state space, units, coupling to any physical field, or observable. Φ is a coherence variable of a proposed soul/eschatology model, not a physical order parameter.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The ODE, bifurcation, Lyapunov proof, and exact solution are standard, correctly stated mathematics. Note: the homology claim is about the attractor point; the basin contractibility theorem is asserted but not proved in the shown text.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node's work in the language lens is definitional/nominal: it fixes a term and maps it by parenthetical to a theological word. That is a term-binding operation (structural, explicit), not a linguistic theory operation.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "IIT's Φ is a formal (contested) measure of consciousness, but this node does not investigate whether the same Φ as the scalar in its logistic decay equation (which lacks any dimensional or partition structure) is the same object. The identity between the ODE's Φ and IIT's Φ is asserted by reusing the symbol, not established.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The note mentions 'agonizing asymptotic dissolution' and 'chosen trajectory' but provides no operation on an affective state; emotional language is rhetorical. Reducing a person to a scalar Φ would violate Rule 9.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The node reasons conditionally and consistently against its own premises; it does not establish premise truth. The Z3/LEAN route only tests the conditional, as the note itself says.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "c46e866dd18a3c2cac66657fa17e4992e975b9bdc6f12dafd4b83a6f852d275d",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-096-fragmentation-attractor.pill.yaml",
+    "source_pill_sha256": "sha256:2e94062b72776c2febce9c8b13a5bb6d53db4e636f56e0ff7c3da406e78ebbb2",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.230052+00:00"
+  }
+}

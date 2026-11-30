@@ -1,0 +1,19 @@
+schema_version: canon-catalog/1.0
+id: tp:lean/TotalizedNegationKernel
+type: formal_source
+status: SOURCE_INSPECTED_BUILD_UNVERIFIED
+source:
+  path: lean/Theophysics/TotalizedNegationKernel.lean
+  sha256: sha256:e71e5deb6813fa442e7e27d0bc3e180dcce72c284e703cb0ad6fab04bf9c39e0
+declarations:
+- totalized_negation_uninhabitable
+- regeneration_allows_effective_support
+- regenerated_operation_can_be_indefinitely_operational
+- selective_negation_can_remain_operational
+- no_requirement_world_is_vacuously_operational
+- totalized_collapse_world_not_operational
+assumption_structures:
+- NegationWorld
+- TotalizationBundle
+scope: Lean declarations are conditional on their typed premises and structures; this record is not a build receipt or empirical proof.
+paper_refs: []

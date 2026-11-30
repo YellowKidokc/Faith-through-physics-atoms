@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.94.SELF_FLIP_IMPOSSIBLE",
+  "node_id": "C8.1",
+  "legacy_id": "tp:claim-evidence/a929b88e6991fa2d3e2c",
+  "title": "Self-Flip Impossible",
+  "node_kind": "theorem",
+  "truth_predicate": "FORMAL",
+  "summary": "A framework-internal corollary claiming that no self-generated operation can change a moral sign quantum number from -1 to +1. Its load-bearing content is a commuting-operator/eigenspace argument (given [sigma_hat, U_self]=0, U_self preserves the -1 eigenspace). The moral reading ('sign' = moral polarity, 'self-operation' = unaided human agency) is an interpretive bridge, not established physics or psychology.",
+  "story_rendering": "Self-operations cannot flip sign from -1 to +1.",
+  "formal_statement": "Show that a unitary commuting with σ̂ is diagonal in the sign basis, hence preserves the −1 eigenspace and cannot produce |+⟩.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "C8.1 validly proves that a self-operation commuting with σ̂ cannot flip the sign eigenvalue; it does not establish that moral polarity is such a quantum number, that unaided human agency is such an operator, or that grace is an external symmetry-breaking coupling.",
+  "kill_condition": "Demonstrate a system flipping its own sign from -1 to +1 without external input. Show a person achieving moral transformation purely through internal effort with no external influence.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The algebra (commuting operator ⇒ invariant eigenspace) is a textbook result and is correctly applied to a 2-level system, but H_moral, the 'moral sign' eigenvalue, and 'self-generated unitary' have no physical state space, Hamiltonian, observable protocol, or scale. Charge-conservation and thermodynamic passages are analogies, not instantiations.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The displayed linear algebra is a correct, self-contained finite-dimensional result: a commuting 2×2 unitary is diagonal in the σ̂ eigenbasis, hence cannot connect the ± eigenspaces. This qualifies as native mathematics; it proves only the conditional, not its physical or moral reading.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The text performs a sustained metaphor transfer from quantum/thermodynamic vocabulary to soteriology. It is not claimed as literal physics, and no term-by-term meaning-preservation argument is offered; the bridge relies on an unstated theological premise (that moral polarity is a conserved superselection quantity under unaided human agency).",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "The node has no account of a subject, awareness, agency, or first-person state. 'Self-operation' is a formal operator, not a described conscious act, and 'soul' appears only in an analogy ('a σ = −1 soul cannot tunnel'). No consciousness operation is warranted.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "Emotion is not modeled, and the one scalar pair (p₊, p₋) is a probability population, not an affective measure. Per the rules, a scalar does not license an emotional mapping.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The proof is a valid deductive chain (commutator → preserved eigenvalue → state discrimination) and the blast-radius section is valid conditional reasoning, but validity is conditioned on T8.1's commutation premise, which the node imports rather than proves.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "821919c24e93e9fd0c7af20c71dc268a1978b68f2b9871d47a444988c873f9a3",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-071-self-flip-impossible.pill.yaml",
+    "source_pill_sha256": "sha256:0ba7480f728fa1daa2f921bdc7f6e86d34188bcaf12db802305bb98ed670da92",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.275944+00:00"
+  }
+}

@@ -78,5 +78,14 @@
     "requires": [],
     "outputs": ["stories"],
     "prompt": {"station": "stories", "prompt_id": "extract"}
+  },
+  {
+    "id": "bridge",
+    "name": "BRIDGE",
+    "script": "stations/bridge/run.py",
+    "category": "api_deep",
+    "requires": ["atoms"],
+    "outputs": ["bridge"],
+    "prompt": {"station": "bridge", "prompt_id": "extract"}
   }
 ]

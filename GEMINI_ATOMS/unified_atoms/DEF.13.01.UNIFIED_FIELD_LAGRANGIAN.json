@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.13.01.UNIFIED_FIELD_LAGRANGIAN",
+  "node_id": "D13.1",
+  "legacy_id": "tp:claim-evidence/1423021756a85fe4e679",
+  "title": "Unified Field Lagrangian",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "Defines a coupling constant κ and a candidate total Lagrangian density for a scalar 'Logos Field' χ non-minimally coupled to spacetime curvature R, within an explicitly scaffold-grade ('AX_SCAFFOLD', status definition) framework whose admitted root is God. The node supplies definitions, three purported theorems, and experimental-signature claims; it does not supply empirical warrant for the parameter values it asserts, and two internal derivations of κ are mutually inconsistent and partly self-corrected inside the note.",
+  "story_rendering": "Coupling constant κ between geometry and Logos Field defined.",
+  "formal_statement": "Define a scalar–tensor Lagrangian with a κ-scaled curvature coupling and assert κ ≈ 10⁻⁶⁹ J⁻¹m⁻²",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D13.1 defines a formal scalar–tensor Lagrangian class and a numerically asserted κ; it does not establish that any Logos Field exists, that κ is derivable from its stated axioms, or that any theological claim follows — it is a labelled scaffold definition under an admitted God-root.",
+  "kill_condition": "Measure κ and show it's zero (no coupling). Show κ leads to observable contradictions.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The Lagrangian has the grammatical form of a scalar-tensor theory, so the mathematics is valid as a model; but the node supplies no state-space calibration, no derived observable beyond asserted formulas, and two mutually inconsistent derivations of κ within the same text. Nothing here is empirically established physics, so 'formal_analogue' rather than 'native_operation'.",
+      "operations_count": 5
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Equations are well-formed algebraic expressions, but derivations contain internal contradictions (two κ routes, an R² vs A substitution, a self-corrected 'Wait …' moment), so engineering-grade confidence is impossible; nevertheless the mathematical objects referenced (scalar–tensor Lagrangians, Brans–Dicke, f(R), covariant derivatives, Bianchi identity) are standard, hence 'formal_analogue' with medium confidence in the modelling language rather than in the claimed numeric values.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The note's terminology (Logos Field, information current, meaning) carries theological and semantic load; a term-by-term mapping to the physics equations exists (χ↔Logos), but the invariant is only the label, so this is a rhetorical/labelling correspondence, not a linguistic operation in the technical sense.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node mentions 'consciousness-gravity coupling' only as a downstream consequence; it defines no phenomenal, cognitive, or access-consciousness quantities, no subject, no report, no integration measure. Filling this lens would require inventing operations not present in the text.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affective state, valence, arousal, or appraisal construct appears. The scalar nature of χ does not license any emotional scalar. Under rule 9, no reduction of persons to a scalar is permissible from this material.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The proof-grammar (theorem statements with premises and ∎ endings) is recognizable, but two of the four 'theorems' depend on unproven or free-form premises and one contains a self-corrected miscomputation; so logic is used formally but does not certify truth. Rule 10: implication here does not establish the physical or theological premises.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "0f0f8a3887c9fa5ea455ce7e9567ddc076a2e8e386581d5b25ecd9f513d42652",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-102-unified-field-lagrangian.pill.yaml",
+    "source_pill_sha256": "sha256:2d9cda4e440a91163908c40e3bce6b8da796f08e0c3be2b61be936a6230b950d",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.231425+00:00"
+  }
+}

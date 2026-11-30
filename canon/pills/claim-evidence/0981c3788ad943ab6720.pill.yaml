@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/0981c3788ad943ab6720
+node_id: tp:axioms/01/AX-011
+claim_id: tp:AXIOMS/D2.2
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: 'Chi is a real scalar field with informational content, carrying semantic potential and instantiating reality through its configuration space. (Note: Uses pre-geometric configuration space, not spacetime coordinates.)'
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Show χ must be non-scalar (vector, tensor, spinor). Show that a real field cannot carry semantic content. Detect a region of spacetime with zero χ-field value.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: 'Chi is a real scalar field with informational content, carrying semantic potential and instantiating reality through its configuration space. (Note: Uses pre-geometric configuration space, not spacetime coordinates.)'
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-011
+  claim_id: tp:AXIOMS/D2.2
+  source_pill: mothership/pills/axioms/01_canonical/AX-011-chi-field-properties.pill.yaml
+  source_pill_sha256: sha256:0556b26c9b01ece9653e47988fb283a82ebdfb1d17c154dea957904bf0d82877
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-011-chi-field-properties.jsonld
+    sha256: sha256:eede001723720dd016d8e071e391e4f38ad2b87910f3fcfc27fa43f13b03b49b
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-011-chi-field-properties.pill.yaml
+  sha256: sha256:0556b26c9b01ece9653e47988fb283a82ebdfb1d17c154dea957904bf0d82877
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-011-chi-field-properties.jsonld
+  sha256: sha256:eede001723720dd016d8e071e391e4f38ad2b87910f3fcfc27fa43f13b03b49b
+paper_ids: []
+source_claim_class: definition
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

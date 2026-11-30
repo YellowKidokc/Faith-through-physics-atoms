@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/165d21ebb01ae8ab26ec",
+  "node_id": "tp:axioms/01/AX-183",
+  "claim_id": "tp:AXIOMS/META-3",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Axiom System Independence: The primitive axioms are mutually independent - no primitive can be derived from the others. The 188 axioms decompose into primitives and derivatives. The primitive set is minimal and irreducible.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "### DC-1: Primitive Derivability. ### DC-2: Missing Primitive. ### DC-3: Redundant Non-Primitive. ### DC-4: Over-Minimalizing.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Axiom System Independence: The primitive axioms are mutually independent - no primitive can be derived from the others. The 188 axioms decompose into primitives and derivatives. The primitive set is minimal and irreducible.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-183",
+    "claim_id": "tp:AXIOMS/META-3",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-183-meta-3-axiom-system-independence.pill.yaml",
+    "source_pill_sha256": "sha256:08dda2b35d06fd8500dc31b773500d625f6c1ddab7bef6a83459cae66817a7da",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-183-meta-3-axiom-system-independence.jsonld",
+      "sha256": "sha256:38f324575ee3867404974894d92b444689ba4620426408b1143039c6fec819a8"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-183-meta-3-axiom-system-independence.pill.yaml",
+      "sha256": "sha256:08dda2b35d06fd8500dc31b773500d625f6c1ddab7bef6a83459cae66817a7da"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-183-meta-3-axiom-system-independence.jsonld",
+      "sha256": "sha256:38f324575ee3867404974894d92b444689ba4620426408b1143039c6fec819a8"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "theorem",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "TH.16.03.JUDAISM_FAILS_BC_COMPLETION",
+  "node_id": "T16.3",
+  "legacy_id": "tp:claim-evidence/a4dd48363d4c0ee7b78f",
+  "title": "Judaism Fails BC Completion",
+  "node_kind": "theorem",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A framework-internal theorem asserting that Judaism, on its own defining commitments (Shema, covenant/mitzvot, historically ambiguous resurrection), satisfies only a strict subset of the eight boundary conditions BC1–BC8 (claimed 5.5/8), and therefore fails BC-completion; the 'gap' is defined to be exactly what Christian additions (Trinity, grace-alone, resurrection centrality, faith) supply. The formal apparatus (Bool^8 vectors, product-rule completion, incompatibility of simple monotheism with BC4) is internally consistent but depends entirely on the BC conditions being admitted and on theological premises being assigned formal values.",
+  "story_rendering": "Judaism fails BC-completion — partial solution, necessary but not sufficient.",
+  "formal_statement": "Evaluate a worldview against a fixed eight-predicate completion table and read the result as pass/fail on BC-completion.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This theorem validly shows that if BC1–BC8 are admitted and assigned the values the node stipulates, then Judaism as defined here is BC-incomplete — it does not show that BC1–BC8 are physically real, that Judaism is deficient in any evaluative sense, or that any Christian doctrine follows from logic alone.",
+  "kill_condition": "Show Judaism satisfies all 8 BCs. Demonstrate progressive revelation completes the BC system within Judaism.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Physics vocabulary (Born rule, superposition, information conservation, energy source) is invoked but the node supplies no state space, no allowed transformation law, no observable, and no possible measurement protocol. The equations are structural/theological assignments, not physical claims. A bridge premise ('BC conditions are physical boundary conditions for divine systems') is required and is not discharged by the note.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The Boolean completion rule, the vector assignment, and the ⊥ derivation are syntactically valid formal devices. But every numeric input (5.5/8, the T/P/F tuple, the gap vector) is stipulated rather than derived, and 'functor' is used without stating its preservation conditions. This makes the mathematics a formal analogue of the theological argument, not an independent derivation of it.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is a term-by-term reading (Echad → simple unity → N_obs=1 → BC4=0), but the invariant is the interpretive convention that 'echad' is cardinal. That is a philological claim the node asserts but does not source or defend, and the evaluative slip from 'BC-incomplete' to 'fails' is a distinct linguistic operation.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "The node uses 'observer' and 'self-knowledge' (I(YHWH;YHWH)) but these are divine-attribute placeholders in a theological table, not cognitive operations; there is no theory of consciousness, no subject of experience, and no first-person access condition specified.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "No affect, valence, arousal, or appraisal structure is stated. 'Mercy' (G_mercy) enters only as an additive term in a covenant-standing equation and as a theological attribute; it is not modeled as an emotion.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The inference forms are recognized logical moves. However, validity is confined to implication from stipulated premises; the premise set (BC definitions and their assignment values) is not established by logic, and the modal claims lack a specified accessibility relation. The Z3 route is explicitly conditional-only.",
+      "operations_count": 3
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "22724817253e3b57eaaee6ff5eddacd38aaf3f6970f7cbf16ec50f5c13d48ee5",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-116-judaism-fails-bc-completion.pill.yaml",
+    "source_pill_sha256": "sha256:7867e51fe3bea30040026009fd092d063664104e4b441916d68c6439e4ca3fef",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.298190+00:00"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.60.INFORMATION_ANCHOR_NECESSITY",
+  "node_id": "LN2.1",
+  "legacy_id": "tp:claim-evidence/7abed50346ef36c94566",
+  "title": "Information Anchor Necessity",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A framework-extended ontological claim that information cannot be free-floating and therefore requires an anchor or ground. The node supplies a formal conditional (∀I: ∃anchor(I)) plus a disjunctive grounding predicate, packaged with a theological boundary reminder that God is the admitted root and with a Z3/Lean consistency-test route. It does not supply a state space, observable, operational definition of information, or a tested physical model.",
+  "story_rendering": "Without self-grounding substrate, information has no anchor — it floats free of reality.",
+  "formal_statement": "Scope-flagged logical assertion: ∀I: ∃anchor(I) under FW_EXTENDED / logical_necessity, with a declared Z3 countermodel test route and no admitted physical, consciousness, or emotional bridge.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "NONE",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "LN2.1 asserts, inside a framework whose admitted root is God, that information cannot be free-floating and so requires an anchor; it supplies only a formal conditional and an uninterpreted grounding predicate, admits no physical, consciousness, or emotional operation, and its Z3 route can establish consistency of the conditional but never the truth of the anchoring premise.",
+  "kill_condition": "Show information can 'float' without substrate and still function. Demonstrate a pure Platonic realm that requires no instantiation. Show that anchoring is unnecessary — information just IS.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node names physics as a native domain and speaks of 'empirical correlations' and 'observables', but supplies no state space, no allowed transformation, no observable, no scale, and no possible discriminating test for the anchor claim. 'Scientific theories in the Ontological domain observe and formalize the empirical regularities' is a placeholder sentence, not a physical operation. Noether-style conservation or Landauer-style erasure are not invoked; no operator is defined.",
+      "operations_count": 0
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The formulas are syntactically valid schemas but are not tied to a specified domain, anchor relation, or axiom system. The node itself reports 'Screening Note: Formalizable only after predicates and modal scope are made explicit' and classifies the route as LOGICAL_OR_MODAL_CLAIM with Z3_FRAGMENT_OR_COUNTERMODEL. A valid model of a schema is a formal analogue of the intended claim, not a derivation of it.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is a real, term-by-term correspondence between the node's rhetorical devices (boundary blocks, register doors) and recognized moves in philosophical/framework-documentation language (scope-qualified assertion, register translation). But the correspondence is to a documentation genre, not to a specific linguistic theory; the invariant is 'same proposition, different register', which is nameable but not empirically tested.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The only consciousness-adjacent material is one sentence about human experience plus the claim's relevance to 'thought and observation'. Mapping this to consciousness requires the additional premise that introspective intelligibility tracks ontological grounding — a philosophical premise the node does not supply or defend.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "Nothing in the node describes affect, valence, arousal, appraisal, or any state that changes with emotional dynamics. The mathematical form is a grounding conditional, not a scalar; the node does not reduce persons to a scalar and there is no scalar here to reduce. The human-door sentence is about order and consistency, not feeling.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The node's own screening classification is LOGICAL_OR_MODAL_CLAIM and its test route is a satisfiability/countermodel route. Quantifier introduction, disjunction case-splitting, and countermodel search are recognized native logical operations. Note: this establishes only that the conditional is consistent or that the premises entail it — not that the premises are true.",
+      "operations_count": 3
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "b3d74e337c997d5468270f7fc844b214ed653c10ec806b09a12454aa463f806d",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-015-information-anchor-necessity.pill.yaml",
+    "source_pill_sha256": "sha256:daf2c0b698152385b0b6651f68b9d148679930477d3e29008df5c4df4852b4c8",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.245113+00:00"
+  }
+}

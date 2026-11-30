@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.2.02.CHI_FIELD_PROPERTIES",
+  "node_id": "D2.2",
+  "legacy_id": "tp:claim-evidence/0981c3788ad943ab6720",
+  "title": "Chi Field Properties",
+  "node_kind": "definition",
+  "truth_predicate": "STRUCTURAL",
+  "summary": "A scaffold definition declaring the χ-field to be a scalar, real-valued, non-negative, Lorentz-invariant quantity, formalized as χ: ℝ⁴ → [0,∞) in C²(M∖Σ) ∩ L¹(M). The note explicitly frames this as a definition whose interpretation is a separate bridge claim, not as established physics.",
+  "story_rendering": "Chi is a real scalar field with informational content, carrying semantic potential and instantiating reality through its configuration space. (Note: Uses pre-geometric configuration space, not spacetime coordinates.)",
+  "formal_statement": "Declare a type signature for a non-negative real Lorentz-scalar field, with an explicit boundary that interpretation is a separate bridge claim.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_CORRESPONDENCE",
+    "bridge_homomorphism_ratio": 0.85,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D2.2 fixes only the function class for χ — its four properties are a definition, not a derived result, not an empirical claim, and not a physical model with dynamics; any physics, theology, or consciousness use must supply its own bridge premise.",
+  "kill_condition": "Show χ must be non-scalar (vector, tensor, spinor). Show that a real field cannot carry semantic content. Detect a region of spacetime with zero χ-field value.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The vocabulary (scalar field, Lorentz invariance, C², L¹) is native physics/mathematics, but a definition of a field's type-signature is not itself a physical operation: no state space evolution, no observable, no test, no coupling. The piecewise C² plus L¹ integrability condition is a structural claim about the function class, not a dynamical law. Per rule 8, missing state space, allowed transformation, observable, and test force the status down from native_operation.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The equations are well-typed as a definition and the Lean specification can check internal consistency (the note itself says the screening note is 'Definition may type-check'). But type-checking a signature is not establishing a model; and 'L¹ over 𝕄' is a substantive constraint (decay at spatial infinity) that the node does not analyze. The mapping is formal analogue: mathematically valid as a stipulation, not a derived or proven object.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The only language operation is labeling. Reusing 'chi/qi' as a variable name performs a silent semantic bridge from a traditional Chinese cosmological term to a modern scalar field. The note itself does not argue for that bridge; it merely inherits the name. Any defense of the term requires an additional tradition-to-physics premise.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no operations on observers, experience, awareness, or first-person access. The 'human door' paragraph mentions 'order, intelligibility, and consistency... maintained in thought and observation' — but that is orientation rhetoric, not an operation on a consciousness state. Per rule 9, a scalar does not become a model of experience just by being present.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affective or motivational vocabulary appears in the node's definition, math, or dynamics. 'Reflects how order, intelligibility... are maintained' is cognitive/ontological, not affective. Nothing licenses a scalar-to-valence reduction.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node's declared verification route (LEAN_SPECIFICATION) targets syntactic consequence from premises, which is a logical operation. Per rule 10, this checks implication/consistency only and does not establish that premises are true. The node states this itself, so the logical status is honest but narrow.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "7dd5c03184dddbdd0727cda7e4f9a106ab69afba9648e2a78dc4410afe4f6216",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-011-chi-field-properties.pill.yaml",
+    "source_pill_sha256": "sha256:0556b26c9b01ece9653e47988fb283a82ebdfb1d17c154dea957904bf0d82877",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.211747+00:00"
+  }
+}

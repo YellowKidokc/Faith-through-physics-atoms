@@ -1,0 +1,235 @@
+{
+  "schema_version": "atom-universal/1.0",
+  "atom": {
+    "id": "ATOM.ME.L5.C1",
+    "uuid": "6f0849c8-a1b2-4c3d-8e9f-0123456789ab",
+    "type": "claim",
+    "status": "leanProven",
+    "role": "Canonical Claim",
+    "title": "The Master Equation",
+    "claim": "χ(W) = C_W[∏ᵢ₌₁⁹ Xᵢ] — nine factors, multiplied; any factor at zero collapses the whole.",
+    "commitment": "Canon",
+    "register": "canon",
+    "claim_block": {
+      "proposition_plain": "When any part of a system loses coherence, the whole system collapses.",
+      "quantifier": "all",
+      "modality": "necessary",
+      "claim_species": [
+        "mathematical",
+        "theorem"
+      ],
+      "claim_level": "formal",
+      "defense_class": "CLOSURE",
+      "framework_lane": "master_equation",
+      "physics_claim_type": "mathematical_formalism",
+      "falsification_condition": "Demonstration of a closed system sustaining coherence without external input.",
+      "verification_status": "machine-checked",
+      "dependencies": [
+        "atom-existence",
+        "atom-distinction"
+      ],
+      "negative_guards": [
+        "Do not apply to open systems with unbounded external input."
+      ]
+    },
+    "truth_status": {
+      "ontic": "true",
+      "epistemic": "formally_derived"
+    },
+    "inference": {
+      "inference_type": "deductive",
+      "strength": "demonstrative",
+      "description": "Derived from closure axioms and product-collapse theorem.",
+      "known_gaps": "Empirical anchor for χ_c proposed but not measured."
+    },
+    "evidence_contract": {
+      "contract": "Show that a zero factor collapses the product in every finite list.",
+      "observations": "listProd_eq_zero_iff and cannot_rescue_zero prove the finite case.",
+      "support_assessment": "Full — theorem-to-claim mapping verified."
+    }
+  },
+  "identity": {
+    "semantic_code": "ATOM.ME.L5.C1",
+    "human_label": "Closed-System Trilemma",
+    "publication_state": "canon",
+    "version": "1.2",
+    "source_hash": "sha256:a1b2...",
+    "last_computed": "2026-10-15T20:31:00Z"
+  },
+  "nabla": {
+    "address": "TECH/MASTER_EQUATION/F/AI_RESEARCH/T/R1",
+    "vector": {
+      "G": 3,
+      "M": 3,
+      "E": 0,
+      "S": 0,
+      "T": 3,
+      "K": 3,
+      "R": 3,
+      "Q": 0,
+      "F": 3,
+      "C": 3
+    },
+    "hash": "[C·Q][G·S][K·E][M·F][T·R]",
+    "confidence": 0.91
+  },
+  "epistemic": {
+    "class": "theorem",
+    "class_label": "Derived theorem",
+    "scope_class": {
+      "level": "G2",
+      "label": "cross-domain invariant",
+      "basis": "same abstract grammar survives 6 independent domains"
+    },
+    "derivation_status": "derived-from-foundations",
+    "external_independence": "high"
+  },
+  "markers": {
+    "home": "MAT",
+    "native": [
+      "MAT",
+      "PHY",
+      "INF"
+    ],
+    "bridged": [
+      "THE"
+    ]
+  },
+  "lens": {
+    "m05": "2 · ∃ Existence, D Distinction",
+    "m06": "closure assumption",
+    "m07": "open-system counterexample",
+    "m08": "Full · 3 anchored"
+  },
+  "source": {
+    "document_id": "master-equation-v5",
+    "spans": [
+      {
+        "span_id": "SPAN-001",
+        "text": "The closed-system trilemma...",
+        "lines": "142-158"
+      }
+    ]
+  },
+  "dependency_spine": {
+    "upstream": [
+      {
+        "id": "atom-existence",
+        "symbol": "∃",
+        "name": "Existence",
+        "grade": "B",
+        "type": "claim",
+        "hiero": "ℂ"
+      },
+      {
+        "id": "atom-distinction",
+        "symbol": "D",
+        "name": "Distinction",
+        "grade": "B",
+        "type": "claim",
+        "hiero": "ℂ"
+      }
+    ],
+    "center": {
+      "id": "atom-me",
+      "symbol": "∫χ",
+      "name": "Master Equation",
+      "grade": "B",
+      "type": "equation",
+      "hiero": "Σ"
+    },
+    "downstream": [
+      {
+        "id": "atom-negentropy",
+        "symbol": "G",
+        "name": "Negentropy",
+        "grade": "B",
+        "type": "variable",
+        "hiero": "χ"
+      },
+      {
+        "id": "atom-alignment",
+        "symbol": "M",
+        "name": "Alignment",
+        "grade": "B",
+        "type": "variable",
+        "hiero": "χ"
+      }
+    ]
+  },
+  "evidence_graph": {
+    "nodes": [
+      {
+        "id": "AX-ME-01",
+        "role": "claim",
+        "title": "The Master Equation"
+      },
+      {
+        "id": "listProd_eq_zero_iff",
+        "role": "lean",
+        "title": "Product collapse theorem",
+        "edge": "formalizes"
+      },
+      {
+        "id": "cannot_rescue_zero",
+        "role": "lean",
+        "title": "No rescue for a zero factor",
+        "edge": "sharpens"
+      },
+      {
+        "id": "SRC-ME-AUG1",
+        "role": "evidence",
+        "title": "Source span · master doc (Aug 1)",
+        "edge": "sources"
+      },
+      {
+        "id": "KILL-ZF-NZP",
+        "role": "audit",
+        "title": "Kill: zero factor, nonzero product",
+        "edge": "challenges"
+      },
+      {
+        "id": "chi_zero_if_any_factor_zero",
+        "role": "proof",
+        "title": "χ = 0 if any Xᵢ = 0",
+        "edge": "instantiates"
+      },
+      {
+        "id": "CI-2026-10-08",
+        "role": "receipt",
+        "title": "lake build · CI green",
+        "edge": "verifies"
+      }
+    ]
+  },
+  "kill_conditions": [
+    "Demonstration of perpetual motion machine sustaining coherence"
+  ],
+  "receipts": {
+    "human": {
+      "status": "COMPLETE",
+      "result": "Admitted",
+      "timestamp": "2026-08-05"
+    },
+    "python": {
+      "status": "COMPLETE",
+      "result": "Verified",
+      "timestamp": "2026-08-05"
+    },
+    "api": {
+      "status": "COMPLETE",
+      "result": "Admitted",
+      "timestamp": "2026-08-05"
+    },
+    "method_convergence": "3/3 EXACT"
+  },
+  "alerts": [],
+  "computed": {
+    "blast_radius": 8,
+    "articulation_point": true,
+    "dependency_depth": 3,
+    "reachability_up": 5,
+    "reachability_down": 12,
+    "runs": 47
+  }
+}

@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/c562fbb715c62d942952
+node_id: tp:axioms/01/AX-181
+claim_id: tp:AXIOMS/META-1
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: 'Axiom System Consistency: The 188-axiom Theophysics system is internally consistent - no axiom contradicts another, no derivation leads to both P and not-P, and the system admits at least one model.'
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: '### DC-1: Derived Contradiction. ### DC-2: No Model. ### DC-3: Circular Dependency Collapse. ### DC-4: Domain Conflict.'
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: 'Axiom System Consistency: The 188-axiom Theophysics system is internally consistent - no axiom contradicts another, no derivation leads to both P and not-P, and the system admits at least one model.'
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-181
+  claim_id: tp:AXIOMS/META-1
+  source_pill: mothership/pills/axioms/01_canonical/AX-181-meta-1-axiom-system-consistency.pill.yaml
+  source_pill_sha256: sha256:e0b70ef13aed3e4759dfad9ff8d9db59061a460e760ce8aa14cfe4175a18f774
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-181-meta-1-axiom-system-consistency.jsonld
+    sha256: sha256:4e4a8b44389cfeeb42c3ab77301841e2b536797625e0421f25effeabdb642cc9
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-181-meta-1-axiom-system-consistency.pill.yaml
+  sha256: sha256:e0b70ef13aed3e4759dfad9ff8d9db59061a460e760ce8aa14cfe4175a18f774
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-181-meta-1-axiom-system-consistency.jsonld
+  sha256: sha256:4e4a8b44389cfeeb42c3ab77301841e2b536797625e0421f25effeabdb642cc9
+paper_ids: []
+source_claim_class: theorem
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

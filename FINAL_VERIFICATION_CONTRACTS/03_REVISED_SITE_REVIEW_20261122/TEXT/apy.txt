@@ -1,0 +1,29 @@
+CHAPEL · A-PY — Analysis — Python CHAPEL › A-PY 
+A-PY Analysis — Python 
+CHAPEL · record · feeds section 06 of the block · page id CHAPEL.A-PY 
+The question 
+Did you run it, and what happened? 
+A plain answer looks like: "We generated 30 cases; the product rule was recovered 23 times and never mistaken for a sum." 
+What it reads, what it writes 
+Reads The paper + ORB (operators, states, readouts) + CLS. 
+Writes Pass 1 (model): a test plan table and one self-contained Python file — dimensional analysis of every equation, stated numbers reproduced, limiting cases, synthetic identifiability where a model is proposed, a negative control. The model can draft the code; it cannot stamp execution. Pass 2 (authorized execution, a separate input): runs it in a clean folder and attaches the receipt. 
+Highest grade it can award RECEIPTED 
+What it cannot do Say the model is true of the world. It says the math does what the paper says it does. 
+Our format 
+One row per item. Every row carries the shared field envelope, then the station's own fields. 
+Shared envelope (every station) 
+value 
+applicability (applicable / not-applicable / unknown) 
+reason (if not applicable) 
+epistemic status (author-stated / reviewer-inferred / premise / derived / open-question) 
+source refs (id, hash, locator, quote only if verified) 
+missing information 
+A-PY fields 
+source-to-equation alignment: which sentence each equation and symbol comes from 
+test plan: claim id · what is tested · expected 
+```python block (numpy / sympy only) 
+receipt (separate, from execution): code_sha256 · exit_code · seconds · stdout tail · grade 
+Flags it can raise 
+DERIVATION_VALID / FAILED 
+REFUSED (static scan: network, filesystem, subprocess) 
+Output file <DOCID>~~<YY>CHAPEL<MMDD>.A-PY-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← LNK Links hub A-Z3 Analysis — Z3 → close ✕ 

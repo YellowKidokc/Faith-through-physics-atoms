@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.19.09.LAW_IX_GRACE_NON_UNITARITY",
+  "node_id": "D19.9",
+  "legacy_id": "tp:claim-evidence/ac48dea48f4fa8d5b65c",
+  "title": "Law IX: Grace Non-Unitarity",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "Defines a 'grace operator' Ĝ as a non-unitary linear map on a soul Hilbert space that can lower entropy and flip the sign eigenstate (|−⟩→|+⟩), arguing via a unitary no-go proof that sign transformation requires non-unitary/semigroup operations. Frames this as an interpretive/structural scaffold for salvation-by-grace; physical and theological instantiations are explicitly not established by the node.",
+  "story_rendering": "Law IX: Grace adds information, enabling coherence increase and sign transformation.",
+  "formal_statement": "Define a non-unitary operator Ĝ on a soul Hilbert space that can lower entropy and flip |−⟩→|+⟩, and derive (via a contested no-go) that sign flip is unreachable by unitary dynamics.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D19.9 is a definitional scaffold asserting a formal-analogue identification of grace with a non-unitary sign-flipping operator; every physical and theological instantiation, and the central no-go proof's σ_x step, remain unestablished and require bounded formal and empirical work.",
+  "kill_condition": "Show grace is unitary. Demonstrate sign transformation without information addition. Show open-system dynamics don't apply to moral systems.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "Kraus/CPTP formalism is legitimate quantum-information mathematics, but no physical state space, observable, scale, apparatus, or testable prediction for a 'soul' or 'grace event' is given. The thermodynamics claim is secured only by stipulating an infinite-capacity divine reservoir.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The operator algebra, Kraus sums, and capacity formulas are recognized mathematical objects. However, the central no-go proof has an admitted gap (σ_x exchange), and several 'results' are definitional or conditional on a stipulated infinite source.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node renames a mathematical object with a theological word. There is no linguistic operation (no syntax/semantics rule, no translation rule, no pragmatics analysis) being performed; only a definitional stipulation.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "The node introduces a 'soul state' Hilbert space and 'consent projection' but provides no model of consciousness, awareness, subjective state, or experience. 'Soul' is a formal substrate, not a consciousness operation.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "No affect, valence, arousal, or emotional-state operation is defined. Sign flip |−⟩→|+⟩ is a state-space relation, not an emotional scalar, and no reduction of persons to a scalar is warranted or performed here.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The contrapositive form is logically valid IF the no-go premise holds; the no-go proof itself has a gap (see mathematics). The consent-gate is a clean conditional-definitional logical expression.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "eeff38c30208aa4029e4de2dadc4072a6069d0c71daf01fd59a6a66107e4215a",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-144-law-ix-grace-non-unitarity.pill.yaml",
+    "source_pill_sha256": "sha256:8eedee06c0a6ed2d82d393c720c509695c10646edb3c564db1e7776d0278d284",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.240001+00:00"
+  }
+}

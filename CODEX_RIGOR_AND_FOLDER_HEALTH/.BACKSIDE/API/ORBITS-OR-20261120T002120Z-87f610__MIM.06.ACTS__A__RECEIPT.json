@@ -1,0 +1,44 @@
+{
+  "run_id": "ORBITS-OR-20261120T002120Z-87f610",
+  "label": "MIM.06.ACTS__A",
+  "provider": "openrouter",
+  "model_requested": "deepseek/deepseek-v3.2",
+  "model_returned": "deepseek/deepseek-v3.2",
+  "generation_id": "gen-1795134075-a3yqzl6LyV4sd7i4jD9e",
+  "started_at": "2026-11-20T00:21:20.618494+00:00",
+  "latency_seconds": 81.44901700000082,
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4083,
+    "completion_tokens": 3081,
+    "total_tokens": 7164,
+    "cost": 0.0022100364,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00223236,
+      "upstream_inference_prompt_cost": 0.00106158,
+      "upstream_inference_completions_cost": 0.00117078
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1965,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "request_path": "D:\\GitHub\\Faith-through-physics-atoms\\CODEX_RIGOR_AND_FOLDER_HEALTH\\.BACKSIDE\\API\\ORBITS-OR-20261120T002120Z-87f610__MIM.06.ACTS__A__REQUEST.json",
+  "request_sha256": "316929b85515e5f97da75cd85267f020f2fa5ee2999f1b0b5a7c7a801c135c7e",
+  "raw_response_path": "D:\\GitHub\\Faith-through-physics-atoms\\CODEX_RIGOR_AND_FOLDER_HEALTH\\.BACKSIDE\\API\\ORBITS-OR-20261120T002120Z-87f610__MIM.06.ACTS__A__RAW_RESPONSE.json",
+  "raw_response_sha256": "6d538b71d171bb8ef00ff31373802dbe80c37df53bbaba45f42331698ca02af4",
+  "content_sha256": "31f8925dbd784d4db1c10e16ae713c97754b20ead5224c4898f828a7b887ac68",
+  "reserved_upper_estimate_usd": 0.00630322,
+  "signature": "NOT_SIGNED",
+  "blockchain_anchor": "NOT_ANCHORED",
+  "status": "COMPLETED_RESPONSE_NOT_VALIDATED_TRUTH",
+  "parsed_result_sha256": "265911c17dbafe4ec73da8252bd5e7e8c2beaf185108792c5369d640ae56e142"
+}

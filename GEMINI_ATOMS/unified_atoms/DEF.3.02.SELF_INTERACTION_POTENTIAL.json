@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.3.02.SELF_INTERACTION_POTENTIAL",
+  "node_id": "D3.2",
+  "legacy_id": "tp:claim-evidence/3fd5c32c2c48361d3685",
+  "title": "Self-Interaction Potential",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "A scaffold definition naming the χ-field self-interaction potential in spontaneous-symmetry-breaking form, given both as the Mexican-hat quartic V(χ)=λ(χ²−v²)² and as a Taylor-expanded polynomial with a path-integral partition function. The note explicitly admits no physical or theological bridge, marks its test route as Lean specification of a formal conditional, and repeatedly states that displayed math does not establish physical instantiation or theological identification.",
+  "story_rendering": "V(χ) = self-interaction potential of Logos Field.",
+  "formal_statement": "Define a self-interacting scalar χ-field via a quartic/sextic potential and a path integral, at scaffold status.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node defines the χ-field's self-interaction potential in formal quartic form; it does not establish that any physical or theological field corresponds to χ.",
+  "kill_condition": "Derive V(χ) from first principles and show it leads to contradictions. Show χ doesn't self-interact. Demonstrate V(χ) predicts wrong vacuum energy.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The three equations are genuine textbook scalar-field objects and together form a coherent formal model of a self-interacting field with symmetry breaking. But the node supplies no state space, units, scale, observable, or test; it explicitly disclaims physical instantiation. Therefore formal analogue, not native physics.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The displayed expressions are well-formed mathematical objects with well-defined transformations (polynomial evaluation, extremization, formal specification) that live in their own domain independent of any physical interpretation.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The node reuses scientific vocabulary inside an ontological claim without an explicit term-by-term mapping or named invariant; the fit is lexical rather than structural. Hence interpretive at best, and here only a weak structural correspondence in vocabulary.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node never mentions experience, awareness, first-person access, or any operation on consciousness; only a field and a potential are defined.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affective state, valence, or appraisal process appears in the note. The scalar λ/μ²/ν parameters are potential coefficients, not emotion measures.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The node explicitly frames itself as a definition entering a dependency chain with a stated kill condition and a Lean consistency route. Implications are checkable; truth of premises is not what logic delivers.",
+      "operations_count": 3
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "43fed3cd3132dd7dfeb4cd27086865435b98c011e99c68bc31d5379cff7eb5c9",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-019-self-interaction-potential.pill.yaml",
+    "source_pill_sha256": "sha256:c7022fc89b8ab85fff6ca2fc19ce541418659f5607288c641fc0be7bd6b4d163",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.213557+00:00"
+  }
+}

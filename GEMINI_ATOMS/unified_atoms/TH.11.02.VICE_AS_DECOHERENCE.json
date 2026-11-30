@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "TH.11.02.VICE_AS_DECOHERENCE",
+  "node_id": "T11.2",
+  "legacy_id": "tp:claim-evidence/6f474568aa67908e502f",
+  "title": "Vice As Decoherence",
+  "node_kind": "theorem",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A framework-extended theorem claiming vice acts as a decoherence operator on a stipulated 'soul' state, reducing purity and integrated information Φ. Standard open-quantum-system formalism is imported and applied via explicit interpretive bridges; the 'proof' is definitional rather than derivational.",
+  "story_rendering": "Vice → coherence decrease — measurable decoherence signature.",
+  "formal_statement": "Map moral deviation to a non-unitary decoherence channel that monotonically reduces a stipulated integrated-information functional Φ.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "T11.2 is a formal analogy plus an explicit Logos premise; nothing in the node establishes that a soul is a quantum system or that vice is physically decoherence.",
+  "kill_condition": "Show vice doesn't correlate with Φ decrease. Demonstrate moral degradation without measurable decoherence. Show decoherence occurs in morally neutral contexts.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Standard decoherence equations are applied to a 'soul' with no defined Hilbert space, bath, coupling strength, or measurable observable; the equations are real but the transfer is a bridge, not a native operation.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The equations are internally coherent (logistic decay, transcritical bifurcation, monotonicity) but Φ, the vice operator, and parameters γ, μ, d are stipulated rather than derived.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "A term-by-term mapping between linguistic vice-types and phase-mismatch coordinates is proposed with a named invariant C, but is suggested by analogy rather than derived from linguistics.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "IIT is a real formal theory, but this node predates a worked person-level model; Φ is attached to a 'soul state' with the Logos-as-maximal-coherence premise doing the bridge.",
+      "operations_count": 2
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node speaks of moral entropy and moral heat but offers no mechanism of valence, arousal, or appraisal; the bridge rests on thermodynamic metaphor plus the soul-fragmentation premise.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "high",
+      "why": "The shown 'proof' is logically valid but circular: an action is vicious because contrary to coherence; contrary to coherence because vicious. Validity is preserved; the substantive claim is stipulated.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "99aab8c95a174dd19c493433a6ed6a5bb7704c1d766bbfade61a1becbf90e9d0",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-092-vice-as-decoherence.pill.yaml",
+    "source_pill_sha256": "sha256:99eb2b8f6b3b760ced4e9a4d7a39368579e9b39851353d11c7a8b194eeaba1a7",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.288109+00:00"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "package": "cpe-lfh-unified/1.0",
+  "generated": [
+    {
+      "path": "vendor/chapel/FIELD_REGISTRY.json",
+      "sha256": "811ea72089c8552a0599f43e34baf5175295dff6218914c06025415cbc33747d",
+      "bytes": 14231
+    },
+    {
+      "path": "vendor/chapel/UPSTREAM_ONE_COMBINED_REVIEW_CALL.md",
+      "sha256": "ce6fa50bc14e7cc3d59682f2f49d34dc47ba6199529f989ed6042d20847e4698",
+      "bytes": 4812
+    },
+    {
+      "path": "vendor/demo_sources/W7.6-how-claims-live-and-die.canonical.md",
+      "sha256": "17b57e864be07b171520235e866596d4ef275b998103ff820a86bbe118b3b53e",
+      "bytes": 13576
+    },
+    {
+      "path": "vendor/demo_sources/CLAIM_BOUNDARIES.md",
+      "sha256": "51384c7eae85b7ca6d2d2fbfcebf1d5fcd9ce3df6d43d511abd62c6d8fe01910",
+      "bytes": 1626
+    },
+    {
+      "path": "vendor/demo_sources/lean4-lane4-plan.md",
+      "sha256": "cc544aa040c61897d407f71a8fa43d93acfb130f546ec3acd4f43f2411593997",
+      "bytes": 2784
+    }
+  ],
+  "outputs": [
+    {
+      "path": "docs\\DEFINITIVE_CONTRACT_AND_API_ARCHITECTURE.md",
+      "sha256": "29ee696d99dba8cf15195b1a93d65257b5c8dc95fe2ed36504101c2971db4265",
+      "bytes": 8190
+    },
+    {
+      "path": "examples\\article_01.html",
+      "sha256": "1ffec3622244df3ba80999b9893e5bbe4cc47da75935dda704d56223946ed99f",
+      "bytes": 188281
+    },
+    {
+      "path": "examples\\article_01.md",
+      "sha256": "cb8777081ffd9bc780aef667e98493349118ebe37d5978fed24ed053fba03ec4",
+      "bytes": 79628
+    },
+    {
+      "path": "examples\\article_01.record.json",
+      "sha256": "b1075826cde286b690dc48ee2d76bd056991c304f6fac4e1e3174946cf7b4f8b",
+      "bytes": 77918
+    },
+    {
+      "path": "examples\\article_02.html",
+      "sha256": "ed05882e2e4fa90a6873821abdc8d36166bbd4276a5581c3a774d38483653fd7",
+      "bytes": 188113
+    },
+    {
+      "path": "examples\\article_02.md",
+      "sha256": "444e490c3c827a141a443a40ec201ee0b0bc540f3b497df3b7e137e2f9e3b3b6",
+      "bytes": 79537
+    },
+    {
+      "path": "examples\\article_02.record.json",
+      "sha256": "7e090995f6c899b27fde9a4f96b3f31a6837815e8c677217634a1ea592a9fe71",
+      "bytes": 77851
+    },
+    {
+      "path": "examples\\article_03.html",
+      "sha256": "a7513c817b75aa04662dab58524c9e787fd73d4596a2b5480c4b5d02466074ff",
+      "bytes": 188099
+    },
+    {
+      "path": "examples\\article_03.md",
+      "sha256": "0f73b428ec8b73ac392b91726c7158b37aa1aa28ee5854c4b6ee7177401ade6a",
+      "bytes": 79523
+    },
+    {
+      "path": "examples\\article_03.record.json",
+      "sha256": "b33eab0ddb83c0f43768425c1485ae92dd319f657d05d4026d571fd15d0dd1cb",
+      "bytes": 77851
+    },
+    {
+      "path": "pill\\CPELFH_MASTER_PILL.html",
+      "sha256": "764378f8f45205191a0cc90e65f4dbb1c180421f22d9db12cf137498d5b36c1b",
+      "bytes": 5979
+    },
+    {
+      "path": "pill\\CPELFH_MASTER_PILL.json",
+      "sha256": "eaa9110c41979e3af7528baec665db09d40b4165b96c01735407d842238937fe",
+      "bytes": 2438
+    },
+    {
+      "path": "pill\\CPELFH_MASTER_PILL.md",
+      "sha256": "750068d3614a1e1c879469a2be14b2351732726febea34855472643a2e997077",
+      "bytes": 2699
+    },
+    {
+      "path": "prompts\\ONE_COMBINED_DRAFT_CALL.md",
+      "sha256": "88736f568c2d00308f110d5e43555d459a46e587e8b3f1d003557f8f6ff26ab9",
+      "bytes": 2430
+    },
+    {
+      "path": "README.md",
+      "sha256": "b8d15035693885c9d37c574064e6fe00f8597fbbfd4a8a0d7b5be304de748896",
+      "bytes": 2395
+    },
+    {
+      "path": "receipts\\DRY_RUN_REQUEST.json",
+      "sha256": "7f9fb0d131c41c4852096bd6058e73252cdbafaf663272bac6ef15387587bd16",
+      "bytes": 192254
+    },
+    {
+      "path": "registry\\category_registry.csv",
+      "sha256": "acc8e48b3b25a34a822cb0a45d7e28bfb13f9cd544fd79481d05cea70e149118",
+      "bytes": 103993
+    },
+    {
+      "path": "registry\\category_registry.json",
+      "sha256": "98e1f2e0f03b3425ad2859ab9d5af945bd9f6db607421f0e657cd45e5707002e",
+      "bytes": 148959
+    },
+    {
+      "path": "schemas\\unified_record.schema.json",
+      "sha256": "f08cb461f60a9ad3578173ec013fedc775eeb7a08a042db243ad277f2cf56fae",
+      "bytes": 20930
+    },
+    {
+      "path": "scripts\\build_package.py",
+      "sha256": "11645f7c35c1293a58b709be18480dc0b58891a5c9e17b65e44969a348086e93",
+      "bytes": 18409
+    },
+    {
+      "path": "scripts\\run_one_call.py",
+      "sha256": "a8f9405fa9dc403d2e6f4e3fe0de27bddb004d1ba1a6db2c3fb5f6b88752d871",
+      "bytes": 4533
+    },
+    {
+      "path": "scripts\\validate_record.py",
+      "sha256": "0cd901fc9cc85ec63466d3f83b53819cd15d6814529e449f78adc71a2ebd87cd",
+      "bytes": 3444
+    },
+    {
+      "path": "templates\\unified_record.template.json",
+      "sha256": "c89e81768494b53b3f145447601c1fda769e1b8f22c800fa976f723d81d196cc",
+      "bytes": 77520
+    },
+    {
+      "path": "templates\\unified_record.template.yaml",
+      "sha256": "36d3fc3d2e8735eeb930092f051b020e51941705672410f2f97793002ef3672f",
+      "bytes": 56475
+    },
+    {
+      "path": "tests\\test_contract.py",
+      "sha256": "ada77b2f0e944727934c8119b062245a55b66a56269244765585db129cb0eabc",
+      "bytes": 4949
+    },
+    {
+      "path": "vendor\\chapel\\FIELD_REGISTRY.json",
+      "sha256": "811ea72089c8552a0599f43e34baf5175295dff6218914c06025415cbc33747d",
+      "bytes": 14231
+    },
+    {
+      "path": "vendor\\chapel\\UPSTREAM_ONE_COMBINED_REVIEW_CALL.md",
+      "sha256": "ce6fa50bc14e7cc3d59682f2f49d34dc47ba6199529f989ed6042d20847e4698",
+      "bytes": 4812
+    },
+    {
+      "path": "vendor\\demo_sources\\CLAIM_BOUNDARIES.md",
+      "sha256": "51384c7eae85b7ca6d2d2fbfcebf1d5fcd9ce3df6d43d511abd62c6d8fe01910",
+      "bytes": 1626
+    },
+    {
+      "path": "vendor\\demo_sources\\lean4-lane4-plan.md",
+      "sha256": "cc544aa040c61897d407f71a8fa43d93acfb130f546ec3acd4f43f2411593997",
+      "bytes": 2784
+    },
+    {
+      "path": "vendor\\demo_sources\\SOURCE_PROVENANCE.json",
+      "sha256": "e814ebb7988518d4b9a8824580c810b44f7dc3e12c5fe42c4ee7acc0a512d790",
+      "bytes": 977
+    },
+    {
+      "path": "vendor\\demo_sources\\W7.6-how-claims-live-and-die.canonical.md",
+      "sha256": "17b57e864be07b171520235e866596d4ef275b998103ff820a86bbe118b3b53e",
+      "bytes": 13576
+    }
+  ]
+}

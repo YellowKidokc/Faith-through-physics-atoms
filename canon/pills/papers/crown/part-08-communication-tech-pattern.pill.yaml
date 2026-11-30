@@ -1,0 +1,29 @@
+schema_version: canon-catalog/1.0
+id: tp:paper/crown/part-08-communication-tech-pattern
+paper_id: tp:paper/crown/part-08-communication-tech-pattern
+type: paper_component
+status: SOURCE_PENDING
+title: Part 08 Communication Tech Pattern
+sources:
+- role: claim_extraction
+  path: master-equation/07_paper/crown/part-08-communication-tech-pattern/claims.md
+  sha256: sha256:1479c732c42146942c1effd0e6cfa035c1ebaddeb0fc9afeca281779c63a3226
+- role: evidence_review
+  path: master-equation/07_paper/crown/part-08-communication-tech-pattern/evidence.md
+  sha256: sha256:42b5a7209251db42ad7f5b89c644bf8b7240b5c9212189ca751727c3f4ac55be
+- role: objections
+  path: master-equation/07_paper/crown/part-08-communication-tech-pattern/breaks.md
+  sha256: sha256:f3b733979c7125ef7b6e6f8a6ad923d3f9fb04c036362aec496f89a57eb7694f
+claim_ids: []
+evidence_ids: []
+formal_source_ids: []
+definition_ids: []
+argument_ids: []
+operator_ids: []
+truth_node_ids: []
+proof_obligation_ids: []
+link_rule: A usedByPaper edge requires an exact source span and a reviewed classification; catalog availability alone is not use.
+catalog_ref: canon/pills/index.v1.yaml
+graph_ref: canon/pills/graph.v1.yaml
+available_classifications: canon/pills/classification.v1.yaml
+classification_note: Crown source chapter was absent when these extraction scaffolds were made. No substantive claim or evidence link is inferred from a placeholder.

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.5.03.WITNESS_FIELD_OPERATOR",
+  "node_id": "D5.3",
+  "legacy_id": "tp:claim-evidence/4b040c5a63f3bb7e70b8",
+  "title": "Witness Field Operator",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A scaffold-level definition introducing a symbol Ŵ for a 'witness field operator' and its expectation value W(x)=⟨Ŵ⟩, described loosely as a 'formal representation of observation.' The node supplies a symbol and a bracket notation but no state space, no inner product, no domain, no transformation rule, and no test; its theological and physical surface vocabulary is explicitly bridged, not derived. It is a naming act, not a physics operator or a mathematical theorem.",
+  "story_rendering": "Witness Field Φ̂ ≡ operator mapping potential → actual: H → H_actualized.",
+  "formal_statement": "Stipulative definition: binds glyph Ŵ to the label 'witness field operator' and asserts an expectation-form W(x)=⟨Ŵ⟩ without specifying operator, state, domain, or scale.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "NONE",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node defines a symbol and its expectation-style notation; it does not establish a physical field, a measurement, a consciousness mapping, or a theological identity.",
+  "kill_condition": "Show the witness field operator is mathematically ill-defined. Demonstrate it contradicts established QM operator algebra. Show collapse doesn't require a field.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No state space, no observable spectrum, no allowed transformation, no scale, no possible test is given. '⟨Ŵ⟩' borrows quantum expectation-value notation but the node never specifies a Hilbert space, a state, a basis, or a measurement rule; borrowing notation is not instantiating an operator. Rule 8 forbids calling this native; Rule 7 forbids treating the bracket symbol as evidence.",
+      "operations_count": 0
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The notation is a valid template that could be instantiated as a bounded operator on a Hilbert space or as a function into a scalar field, but the node provides only the template. Because no ambient structure is fixed, even 'expectation' is not well-defined; the object is a placeholder for a formal analogue, not a constructed one.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "This is the one genuinely native operation in the node: it performs an act of definition and introduces a term. That is a linguistic/semantic act performed competently (glyph, label, one-line gloss) and honestly scoped as a definition.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The word 'observation' is the only link to consciousness, and the node names no subject, no access, no reportability, no integration measure, and no phenomenal correlate. Bridging 'witness' to experience requires a premise (e.g., that observation entails a subject) that the node does not supply and explicitly refuses to grant.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no affect, valence, arousal, appraisal, regulation, or interpersonal-relational content of any kind. Rule 9 applies in spirit: a scalar W(x) is not a measure of feeling, and no amount of 'witness' vocabulary creates an affective operation.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Logic can do real work here — check that the definition plus A5.1 does not contradict downstream claims — and the node is candid that this does not certify bridges. But the operation verifies the wrapper, not the operator: a consistent stipulation of a symbol is nearly trivially satisfiable and is not evidence for anything. Correctly classed as formal analogue, not native proof of the claim's content.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "c439b06b03a7482fd76032021e2df6ea707765fe0f6c21d8bb1b441a108dfd4b",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-039-witness-field-operator.pill.yaml",
+    "source_pill_sha256": "sha256:1b1a87fae73744637c6f39ada289d59d48da286f79f2bdd91d0173d6a6b1e66d",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.219749+00:00"
+  }
+}

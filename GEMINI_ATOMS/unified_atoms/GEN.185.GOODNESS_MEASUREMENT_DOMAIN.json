@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.185.GOODNESS_MEASUREMENT_DOMAIN",
+  "node_id": "F6",
+  "legacy_id": "tp:claim-evidence/3dee3c3564265ef15b34",
+  "title": "Goodness Measurement Domain",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "Defines a scalar 'Goodness' metric as weighted net positive coherence change minus a penalized harm term across affected domains, with a claimed harm-aversion property (λ>1), an additive signed measure, a category-theoretic functor framing, an information/negentropy analogy, and a diffusion-reaction field equation. The note itself flags the interpretation as a bridge claim, not physical instantiation.",
+  "story_rendering": "Goodness = constructive intent and output; alignment with coherence increase.",
+  "formal_statement": "Signed weighted coherence-change metric with harm-averse penalty λ > 1",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "F6 defines a bookkeeping metric for net coherence contribution; it does not establish that this metric is physical, neural, or theologically identical to divine goodness.",
+  "kill_condition": "Show goodness without net coherence increase. Demonstrate net coherence increase without goodness.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The note presents a PDE and thermodynamic correspondence, but supplies no state space, units, empirical observable, or testable prediction; it explicitly calls itself a structural analogy. 'Physical Analogies' table is labeled analogy.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "Weights, signed measure, normalization, and the harm-aversion inequality are standard defined mathematical objects; the proof given is algebraically valid. Category-theoretic 'functor' framing is asserted without full functoriality proof, so it is best treated as a naming of a signed measure.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The '=' is a stipulated redefinition, not a linguistic or philological analysis of agathōsynē; the bridge from moral term to coherence metric is a philosophical premise supplied by the framework.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Φ substitution is an interpretive bridge: it inherits all the empirical difficulties of IIT measurement and is not tested here; neural signatures listed are correlations the note itself does not operationalize.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "medium",
+      "why": "Emotion appears only as a correlate ('low activation of harm/disgust centers') and as intent weight P_intent — neither is given an emotion-specific transformation, scale, or invariant. Reducing affect to a scalar score is exactly what the rules warn against.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The proof is a valid algebraic implication under stated premises; the note correctly scopes Lean/Z3 to 'consistency of the displayed formal conditional', not to physical or theological truth.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "082ccaf088975c665225690f30e0632d40f23335caadef11096d0e7da7ff58bf",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-157-goodness.pill.yaml",
+    "source_pill_sha256": "sha256:54d36779bba2d28e68632e5988aad2ac5194f55711cd2362144d07fb8a775d90",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.350364+00:00"
+  }
+}

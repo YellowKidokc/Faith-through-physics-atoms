@@ -1,0 +1,160 @@
+{
+  "archive": "\\\\192.168.2.50\\h_hp\\Desktop\\CHAPEL — Ten Questions, One Record.zip",
+  "archive_sha256": "c7624317da0c67cbac42a1b0c73f6eec412a62b3c669b06d8e985227ba0e5811",
+  "extracted": "\\\\192.168.2.50\\h_hp\\Desktop\\CHAPEL — Ten Questions, One Record — REVIEW 20261122",
+  "pages": [
+    {
+      "file": "al4.html",
+      "sha256": "028ecb17e3e8cbfb0397113769aa348aad80b4c58f9b3d81b7db129e1e0499b1",
+      "bytes": 12614,
+      "id_count": 47,
+      "script_count": 1
+    },
+    {
+      "file": "apy.html",
+      "sha256": "9b7cace119b0b4422ed3fa9e58c6bc6edb1631db3f40d09e2465cb66e933769a",
+      "bytes": 12402,
+      "id_count": 45,
+      "script_count": 1
+    },
+    {
+      "file": "az3.html",
+      "sha256": "952413bbda4ee5406e4eb5afe8a9225113558b5f9bbab3e88e836a2ae3e7ff29",
+      "bytes": 12345,
+      "id_count": 46,
+      "script_count": 1
+    },
+    {
+      "file": "cls.html",
+      "sha256": "22b6c360abab0aabb732de0800e22f0f22cd40c0c3b025f797a789ae2e6d2567",
+      "bytes": 20200,
+      "id_count": 77,
+      "script_count": 1
+    },
+    {
+      "file": "def.html",
+      "sha256": "eb624f595bb766af6bf2773351403f8c7a4a92b8ceba8d74137cc59c79514900",
+      "bytes": 12188,
+      "id_count": 48,
+      "script_count": 1
+    },
+    {
+      "file": "evd.html",
+      "sha256": "af3c7661fc6f5d6e1cc5f074fdcce08a206eb2411f6f1d338d81884b2a001b4d",
+      "bytes": 12346,
+      "id_count": 49,
+      "script_count": 1
+    },
+    {
+      "file": "fal.html",
+      "sha256": "12e21c0bd1c31f1bf0637c18e545d3b0e8c68e8027aa75c433f13f78e53ac287",
+      "bytes": 12300,
+      "id_count": 46,
+      "script_count": 1
+    },
+    {
+      "file": "godroot.html",
+      "sha256": "9f5ec3387ba789eb46ff9ccac50b0a836b63dad8634edfaf6f7387eaeabe95ab",
+      "bytes": 21333,
+      "id_count": 84,
+      "script_count": 1
+    },
+    {
+      "file": "index.html",
+      "sha256": "f9e4a9c77801359946439a7f4d3764e5a887118208bbf33fd0d3b7fe708da920",
+      "bytes": 28074,
+      "id_count": 125,
+      "script_count": 1
+    },
+    {
+      "file": "iso.html",
+      "sha256": "ab956acdbbb30fa3c5f18e91fe9f87ac375b7f7930a370992495f15a96fa6a87",
+      "bytes": 12222,
+      "id_count": 48,
+      "script_count": 1
+    },
+    {
+      "file": "kernel.html",
+      "sha256": "5384bfda035553c8fe2e4e5a98013f4ac6a6434265bf9d883fd732e1a0f4abba",
+      "bytes": 12465,
+      "id_count": 44,
+      "script_count": 1
+    },
+    {
+      "file": "lnk.html",
+      "sha256": "06594438765e03c4166fd36a9439b17efa6b0bd79075ca51b418a66b29bf3f82",
+      "bytes": 12087,
+      "id_count": 46,
+      "script_count": 1
+    },
+    {
+      "file": "orb.html",
+      "sha256": "7f830310f7072d28a4f8e9380dfc83b817a70e47d5c7a5e41a3af891587bc407",
+      "bytes": 12574,
+      "id_count": 48,
+      "script_count": 1
+    },
+    {
+      "file": "paper.html",
+      "sha256": "84827547fe1a18fc7c34529a6d8affa62af20d9e4265071b867cd41251493375",
+      "bytes": 15708,
+      "id_count": 35,
+      "script_count": 1
+    },
+    {
+      "file": "prf.html",
+      "sha256": "df187f450007c49d073dc626b4f1300e9d755169f1c6e6ec908cbf38f8b50d89",
+      "bytes": 12110,
+      "id_count": 48,
+      "script_count": 1
+    },
+    {
+      "file": "riv.html",
+      "sha256": "5e07e51807a7001c4fe19a3b8c4516cebe6b3f0d76277f9e6f8ea8dccc2f81cc",
+      "bytes": 12014,
+      "id_count": 45,
+      "script_count": 1
+    },
+    {
+      "file": "ver.html",
+      "sha256": "30b4b78e98e9feee5d8760beac56ecc21ab29eeff7829afab01b05a24fbf0653",
+      "bytes": 12374,
+      "id_count": 48,
+      "script_count": 1
+    }
+  ],
+  "previous_copy_preserved": "\\\\192.168.2.50\\h_hp\\Desktop\\CHAPEL — Ten Questions, One Record",
+  "diff_line_counts": {
+    "al4.html": 29,
+    "apy.html": 25,
+    "az3.html": 28,
+    "cls.html": 28,
+    "def.html": 17,
+    "evd.html": 26,
+    "fal.html": 25,
+    "godroot.html": "NEW_PAGE",
+    "index.html": 170,
+    "iso.html": 8,
+    "kernel.html": 8,
+    "lnk.html": 17,
+    "orb.html": 8,
+    "paper.html": 17,
+    "prf.html": 8,
+    "riv.html": 8,
+    "ver.html": 17
+  },
+  "static_link_issues": [],
+  "external_links": [
+    {
+      "page": "godroot.html",
+      "href": "file:///D:/17_KNOWLEDGE_GRAPHS/OUTPUT/MIM_WORKSPACE_MAP_20261122/index.html"
+    },
+    {
+      "page": "paper.html",
+      "href": "file:///D:/17_KNOWLEDGE_GRAPHS/OUTPUT/MIM_WORKSPACE_MAP_20261122/index.html"
+    }
+  ],
+  "resource_references": [],
+  "recovered_generators_executed": false,
+  "original_pages_edited": false
+}

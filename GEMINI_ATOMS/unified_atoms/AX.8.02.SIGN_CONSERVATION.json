@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.8.02.SIGN_CONSERVATION",
+  "node_id": "A8.2",
+  "legacy_id": "tp:claim-evidence/8b6887588ca17f4ff96a",
+  "title": "Sign Conservation",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "A framework-commitment axiom asserting that a binary 'moral sign' (σ ∈ {+1,−1}) is invariant under any self-generated unitary operation, so self-transformation cannot flip sign; only an external non-unitary intervention ('grace') can. The node is built by analogy from Z2 group theory, unitary eigenvalue preservation, Lindblad open-system dynamics, and a 'no-go theorem for self-salvation'. Lean/Z3 testing certifies only conditional formal consistency, not physical or theological instantiation.",
+  "story_rendering": "Self-generated operations cannot change sign: [σ̂, Û] = 0.",
+  "formal_statement": "Conserve a stipulated two-valued operator eigenvalue under a stipulated self-operation subgroup (algebraic invariance claim)",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "A8.2 proves only that a stipulated binary eigenvalue is invariant under a stipulated unitary self-operation class; it does not establish that any physical, psychological, or theological entity has such a sign, nor that grace exists.",
+  "kill_condition": "Show a self-generated operation that flips sign. Demonstrate σ: -1 → +1 through internal process alone. This would be the mathematical equivalent of works-based salvation.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The physics is textbook-correct for a generic two-level system, but the node supplies no state space (beyond an abstract |ψ⟩), no physical observable for 'moral sign', no scale, and no possible test connecting σ to any measurement. It is a mathematical model applied by analogy to 'moral sign', not an established physical process.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The Z2 arithmetic, the commutator/eigenvalue argument, and the unitary/Lindblad structure are legitimate, checkable mathematics at their stated level. The no-go theorem is a valid conditional but its 'closure' premise is stipulated by the framework, not proven by mathematics.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node performs explicit terminological transfers (sign → moral orientation, unitary → self-effort, Lindblad jump → grace), but these are tropes and named bridges, not linguistic operations in the technical sense. The bridge premise is theological, not linguistic.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "The node never discusses phenomenal experience, awareness, self-model, or access consciousness. 'Self-transformation' is used in the moral/agentive sense only; no consciousness theory is invoked or modeled.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "No affective state, valence, arousal, appraisal, or emotion regulation process is defined. 'Moral entropy' and 'distance from Logos' are abstract scalars, not emotional variables, and the node does not reduce persons to a scalar for emotional purposes.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The implication structure is valid as deduction; step 1 depends on a definitional equation between 'closed' and 'unitary' that is a framework stipulation. Logic here establishes consistency of the conditional, not the truth of any premise.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "a7f79d2d8e87cd71d5bae4f89bf7ecc20d123b5a0724ff5671a4adf183e783d8",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-068-sign-conservation.pill.yaml",
+    "source_pill_sha256": "sha256:bb3d2035170e414301c0b271f97ef103280b16fedbe3b4526dbeffc667086d81",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.274238+00:00"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.6.02.PROJECTION_OPERATOR",
+  "node_id": "D6.2",
+  "legacy_id": "tp:claim-evidence/1f94aead78ecd3eada53",
+  "title": "Projection Operator",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A scaffold definition that names the standard quantum projection operator P̂_n = |n⟩⟨n| as the formal articulation of 'Projection Operator' inside the Ontological domain, with a stated theological boundary that the admitted root is God. It admits no bridges, has no proof route, and its mathematical display is classified NO_EXPLICIT_MATH.",
+  "story_rendering": "Projection operator P̂ᵢ = |i⟩⟨i| — mathematical representation of collapse.",
+  "formal_statement": "Defining 'Projection Operator' by stipulation as the rank-one Hilbert-space projector P̂_n = |n⟩⟨n|, with no state space, observable, scale, or empirical protocol attached.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D6.2 defines a genuine mathematical projector and labels it a standard quantum measurement projection, but supplies no state space, observable, scale, or test, and explicitly shields its Ontological (God-as-root) framing from being derived by the physics it borrows.",
+  "kill_condition": "Standard mathematics — not falsifiable independently. Defeat: show projection operators don't describe measurement (would overturn all QM).",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The equation is a bona fide, textbook quantum-mechanical operator, so it is a valid formal artefact in physics. But the node supplies no state space, no allowed transformation protocol, no observable, no scale, and no possible test (test route NONE), and labels the math lane NO_EXPLICIT_MATH. It is therefore a formal analogue (valid model object) rather than a natively instantiated physical operation of the framework.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "P̂_n = |n⟩⟨n| is a native mathematical object with well-defined algebraic properties independent of any physical framework. Its gap is only that the general functional-analytic statement is specialised to 'eigenstate n', which presupposes an operator with eigenstate |n⟩ that the node never names.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "There is a real term–equation pairing (a stipulative definition), which is a structural link with a named invariant: stable label-to-notation. But the surrounding 'human', 'metaphysical', and 'scientific' doors are rhetorical framings, not operations. The invariant is only terminological stability, not semantic or empirical content.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node never mentions consciousness, experience, observer, or subject. The word 'observation' appears once in the rule 'Do not conflate analogy with ontological identity', and 'observables' appears as a measurement term, but nothing connects the projection operator to first-person experience. Manufacturing an operation here would violate rule 2 and rule 9.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affective, motivational, or emotional terms appear. The 'human door' sentence about 'order, intelligibility, and consistency' is a logical/intelligibility claim, not an emotion claim, and it carries no affective state or process. No reduction of personhood to a scalar is made — but neither is any affect addressed.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node contains a real implication structure (upstream→current→downstream) with a stated non-circularity constraint and a named kill condition. However, the implication is a warrant relation between texts, not a semantic entailment proved from axioms, and no formal derivation is given (test route NONE). Hence structural correspondence rather than native logical operation.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "2b0f375a227a23413472d890e8af93d13581f87c9ac40488c382242141ea5cc1",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-049-projection-operator.pill.yaml",
+    "source_pill_sha256": "sha256:166d456c8a68b5cbfd920162a73438915e24a279cb8920f17cef5a290ded03f8",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.221086+00:00"
+  }
+}

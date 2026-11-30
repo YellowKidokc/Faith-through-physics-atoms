@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/ed9a2fb2bac792522ef6",
+  "node_id": "tp:axioms/01/AX-005",
+  "claim_id": "tp:AXIOMS/D1.2",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Bit = minimal unit of distinction (binary choice).",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show an information unit more fundamental than binary distinction. Show a domain where binary decomposition fails completely.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Bit = minimal unit of distinction (binary choice).",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-005",
+    "claim_id": "tp:AXIOMS/D1.2",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-005-bit-definition.pill.yaml",
+    "source_pill_sha256": "sha256:5a865f06cf40f594a37ac4e4674fb37d30a6134016d3cc84f8d4354f61a6e49e",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-005-bit-definition.jsonld",
+      "sha256": "sha256:cf3fe363a66ca0ba2f67c4035e7a51d9e73acb6cfb4dce6d97a757ac9ecea803"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-005-bit-definition.pill.yaml",
+      "sha256": "sha256:5a865f06cf40f594a37ac4e4674fb37d30a6134016d3cc84f8d4354f61a6e49e"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-005-bit-definition.jsonld",
+      "sha256": "sha256:cf3fe363a66ca0ba2f67c4035e7a51d9e73acb6cfb4dce6d97a757ac9ecea803"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "definition",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

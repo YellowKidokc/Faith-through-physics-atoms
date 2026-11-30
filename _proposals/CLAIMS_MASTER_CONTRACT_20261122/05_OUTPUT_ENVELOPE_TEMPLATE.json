@@ -1,0 +1,15 @@
+{
+  "schema_version": "claims-master-output/proposal-1",
+  "station_code": "CLS",
+  "authority": "EXTRACTION_AND_PROPOSAL_ONLY",
+  "coverage": {
+    "source_ids": [],
+    "inspected_ranges": [],
+    "omitted_ranges": [],
+    "status": "not_assessed",
+    "counts_computed_by": "RUNNER"
+  },
+  "claims": [],
+  "nonclaim_candidates": [],
+  "unresolved": []
+}

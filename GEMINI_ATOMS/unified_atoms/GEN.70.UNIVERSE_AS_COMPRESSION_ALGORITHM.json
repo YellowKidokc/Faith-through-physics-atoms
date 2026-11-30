@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.70.UNIVERSE_AS_COMPRESSION_ALGORITHM",
+  "node_id": "LN4.1",
+  "legacy_id": "tp:claim-evidence/7dd73b94783997ee3c04",
+  "title": "Universe As Compression Algorithm",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A framework-extended ontological axiom claiming the universe is a compression algorithm that computes the simplest description of itself, formally written as Universe = min_K(self-description). The note itself is largely a scaffold: it asserts an ontological role, names upstream dependencies (A2.2, T4.1, T4.2), declares NO_EXPLICIT_MATH with test route NONE, and admits no bridges. It does not supply a state space, a compression scheme, a code, an observer, or an empirical observable.",
+  "story_rendering": "Universe is a compression algorithm; GR = compressed output, QM = compression process.",
+  "formal_statement": "assert_uninterpreted_minimum_description_identity",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "The note registers an ontological axiom equating 'the universe' with a minimal self-description under an unspecified complexity functional K, and it does not warrant any physics, biology, mental, or emotional operation until K, the functional, and the sense of self-description are defined and a testable observable is named.",
+  "kill_condition": "Show the universe performing non-compressive operations. Demonstrate QM and GR are not related as process and output. Show the universe is not algorithmic.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The note uses information-theoretic vocabulary ('compression algorithm', 'simplest description') but supplies no state space, no dynamics, no observable, and no scale; the math ledger itself classes it NO_EXPLICIT_MATH with test route NONE. A 'min_K' of self-description could at most be a formal analogue to variational/minimum-description principles, but nothing here instantiates a physical process.",
+      "operations_count": 0
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The equation has the surface shape of a well-posed optimization/minimum-description statement, but the note admits NO_EXPLICIT_MATH and pins no functional, no program class K, and no metric. As written it is a template, not a theorem; it cannot be checked for satisfiability or uniqueness.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The note contains no native linguistic operation (no syntax, semantics, or translation formalism). Its language work is only a gloss that expands a symbolic token string into an English claim; that gloss does real dialectical work because downstream readers treat 'compression' as if it named a mechanism.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node asserts nothing about observers, experience, or access; 'self-description' is structural, not phenomenal. Even where an observer is implied (a universe that describes itself), the note supplies no subject, no first-person access, and no operational criterion for experience. Manufacturing a consciousness operation here would require swapping in the note's own caution about not reducing the Creator to a creaturely field.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "Nothing in the node asserts affect, valence, motivation, or any scalar that tracks feeling. The human-door layer only says order and intelligibility 'are maintained' — a cognitive-informational framing, not an emotional one. Per the rules, a scalar cannot stand in for persons or feelings.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The note's logical content is a claim of necessity (status: logical_necessity) plus an uninterpreted minimization. Nothing shows that 'the universe must therefore be a compression algorithm'; the modal claim is asserted, not argued. Logic here can only check the implication's shape, not its soundness.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "ddd5604518f67d8561ca9f972332d612164c71ad8d4dda291fa9f26af64ce930",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-034-universe-as-compression-algorithm.pill.yaml",
+    "source_pill_sha256": "sha256:fd357474a21fa2448e212bd72b1caf62da2fee577003d8ee95b4a36b76c8f2db",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.252049+00:00"
+  }
+}

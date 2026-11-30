@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/fc1ac57ba6b5db61741f",
+  "node_id": "tp:axioms/01/AX-066",
+  "claim_id": "tp:AXIOMS/ID7.1",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "The entity satisfying all boundary conditions (BC1-BC8), when equipped with PERSONHOOD (agency, intentionality, relational capacity), is identical to the transcendent agent denominated \"God.\" [NOTE: Structural property-matching alone doesn't make something a person. A mathematical object could satisfy all boundary conditions without being God. Personhood properties are required — see new PERSONHOOD axiom.]",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show another entity satisfying all 8 BCs. Demonstrate BC1-BC8 don't require a single entity. Show the identification is category error (physics entities ≠ theological entities).",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "The entity satisfying all boundary conditions (BC1-BC8), when equipped with PERSONHOOD (agency, intentionality, relational capacity), is identical to the transcendent agent denominated \"God.\" [NOTE: Structural property-matching alone doesn't make something a person. A mathematical object could satisfy all boundary conditions without being God. Personhood properties are required — see new PERSONHOOD axiom.]",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-066",
+    "claim_id": "tp:AXIOMS/ID7.1",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-066-terminal-observer-is-god.pill.yaml",
+    "source_pill_sha256": "sha256:bb68726538d44c4125c4546a7bd2c0ce467ab3f7558842a139da1a6a183450a7",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-066-terminal-observer-is-god.jsonld",
+      "sha256": "sha256:da834c7015ff311858f6dc66b988f9d0fd3f0c16982dac1fc4068c80ea4a5d4c"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-066-terminal-observer-is-god.pill.yaml",
+      "sha256": "sha256:bb68726538d44c4125c4546a7bd2c0ce467ab3f7558842a139da1a6a183450a7"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-066-terminal-observer-is-god.jsonld",
+      "sha256": "sha256:da834c7015ff311858f6dc66b988f9d0fd3f0c16982dac1fc4068c80ea4a5d4c"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "theological_interpretation",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

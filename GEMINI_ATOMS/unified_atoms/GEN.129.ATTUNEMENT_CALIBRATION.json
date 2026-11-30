@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.129.ATTUNEMENT_CALIBRATION",
+  "node_id": "INV9",
+  "legacy_id": "tp:claim-evidence/f7826d64ab63f06c9d65",
+  "title": "Attunement Calibration",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Framework invariant asserting that a system self-calibrates via observer-grace coupling, operationalized as a dynamic gain/baseline update on a threshold function, supported by control-theoretic, RL, Bayesian, and information-theoretic analogues; it is a formal-conceptual boundary claim, not an empirical physics result or a proven theological derivation.",
+  "story_rendering": "A self-modeling agent in a changing environment must continuously update its model of affordances (context-sensitive adjustment). Static rulesets applied rigidly across all contexts produce brittleness and misalignment.",
+  "formal_statement": "Adaptive calibration of a dynamic threshold via an error-driven gain update",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "INV9 specifies a self-consistent formal recursion and a labeled theological boundary claim inside the framework; it does not establish physical instantiation, empirical support, or independent theological derivation.",
+  "kill_condition": "DC-1: Context Manipulation. DC-2: Calibration Drift. DC-3: Subjective Context Claims.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "Has the shape of a controlled dynamical-system threshold but lacks state space, units, observable, and a possible physical test, so native physics is not warranted.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The displayed equations are internally meaningful as formal recursions and expectations, though uninstantiated.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "There is a term-by-term mapping between lens headings and the same atom, but the only named invariant is ID preservation, which is weak.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Sensorimotor contingency and predictive processing are cited, but the node bridges them to ethics and 'consciousness preservation' via an unstated philosophical premise; persons are not reduced but neither is instantiation shown.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Emotion/affect only appears as a downstream failure mode; no emotional operation is defined. The bridge premise is that context-sensitive protection tracks affective need.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Reasoning is genuinely logical but the 'Theorem' is only conditionally valid and the Z3/Lean result is consistency of the encoded formula, not truth of premises.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "4dc86a8f27f24522df8f7062eff3ba4ebcd1a617dc0625badeff45c2fbb2fc9f",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-189-inv9-attunement-calibration-invariant-9.pill.yaml",
+    "source_pill_sha256": "sha256:693b67cd001008074720f64031eb943251e766518c353e4bf60424bc8aac2d88",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.304248+00:00"
+  }
+}

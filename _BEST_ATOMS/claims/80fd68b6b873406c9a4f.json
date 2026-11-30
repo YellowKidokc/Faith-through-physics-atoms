@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/80fd68b6b873406c9a4f",
+  "node_id": "tp:axioms/01/AX-078",
+  "claim_id": "tp:AXIOMS/P9.3",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Grace preserves information content of soul while transforming moral orientation.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show grace destroys personal information. Demonstrate identity discontinuity across grace event. Find information loss during moral transformation.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Grace preserves information content of soul while transforming moral orientation.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-078",
+    "claim_id": "tp:AXIOMS/P9.3",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-078-information-preserved-under-grace.pill.yaml",
+    "source_pill_sha256": "sha256:88b97423902bc7cdfab0520491aa6bdf5eddd529fc7c94f27c0073e7faf612e2",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-078-information-preserved-under-grace.jsonld",
+      "sha256": "sha256:a588b314226788403ebcea0df468140591d6fe0b7dba6e3a1b0ab999f973b99c"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-078-information-preserved-under-grace.pill.yaml",
+      "sha256": "sha256:88b97423902bc7cdfab0520491aa6bdf5eddd529fc7c94f27c0073e7faf612e2"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-078-information-preserved-under-grace.jsonld",
+      "sha256": "sha256:a588b314226788403ebcea0df468140591d6fe0b7dba6e3a1b0ab999f973b99c"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "theorem",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

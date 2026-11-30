@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.9.02.NON_UNITARITY_OF_GRACE",
+  "node_id": "A9.2",
+  "legacy_id": "tp:claim-evidence/ac5262bdcce87c4a2506",
+  "title": "Non-Unitarity Of Grace",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "A framework-commitment axiom asserting that grace is a non-unitary operator that adds information to a soul-system, modeled as an idempotent projection onto the +1 (saved/coherent) state, with Lindblad/Open-Quantum-System and category-theoretic analogies. Home domain listed as Moral; native domains claimed as Physics, Mathematics, Theology, Information Theory, but no empirical bridge is admitted.",
+  "story_rendering": "Grace operator Ĝ is non-unitary — information added, not just transformed.",
+  "formal_statement": "Framework-commitment assertion that grace acts as a non-unitary, idempotent projection onto a coherence-fixed-point, informed by (but not equivalent to) Lindblad open-system dynamics.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "A9.2 asserts non-unitarity of grace as a framework commitment; its algebra is checkable but its physical and theological instantiations are unestablished bridges.",
+  "kill_condition": "Show grace is unitary (just rearranges existing information). Demonstrate sign-flip without adding new information. Show Ĝ†Ĝ = I is consistent with sign-flip.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The Lindblad and projection math is standard open-quantum-systems formalism, but no state space, Hamiltonian, environment, observable, or measured spectrum is supplied, and Ĝ as written is not trace-preserving. It is a formal model, not an instantiated physical process.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The stated algebraic facts (non-unitarity, idempotence, unique fixed point) are correct finite-dimensional linear-algebra propositions on the given Ĝ and can be machine-checked. The 'theorem' is stated in a slightly over-general phrasing but reduces to the displayed case.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node uses physical vocabulary as a theological metaphor. This is an intentional lexical repurposing, not a linguistic operation native to the note.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The note borrows IIT's Φ as a receptivity parameter, but supplies no functional, no measurement, and no consciousness theory. It is a bridge candidate, not a native consciousness operation.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node has no treatment of affect, valence, arousal, appraisal, or emotional state. Moral sign states |±1⟩ are not emotions. Mapping emotion would reduce persons to a scalar.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The internal proofs and counterfactual implications are correct as logic; the truth of the framework premises remains a separate matter for physics or theology, not logic.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "b301dde9a4492b6ccfec05b5102582e19c73384345508459bd75f5162e6109a2",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-074-non-unitarity-of-grace.pill.yaml",
+    "source_pill_sha256": "sha256:2a5ef742b9fa3f86b131863274943999372fbf5809881d87a599e2a5f1b27e0d",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.278210+00:00"
+  }
+}

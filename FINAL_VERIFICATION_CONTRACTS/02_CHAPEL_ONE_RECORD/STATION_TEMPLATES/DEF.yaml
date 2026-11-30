@@ -1,0 +1,34 @@
+station_code: DEF
+name: Definitions and senses
+common_sense_question: What do the words mean here?
+model_grade_ceiling: DRAFT
+plain_line: Not assessed yet.
+state: not_assessed
+records:
+- local_record_id: DEF-001
+  claim_refs: []
+  plain_line: Not assessed yet.
+  value: null
+  applicability: unknown
+  reason: null
+  epistemic_status: open-question
+  source_refs: []
+  missing_information:
+  - Source-specific analysis not performed.
+  technical_payload:
+    term: null
+    kernel_type_candidate: null
+    source_sense: null
+    reference_definition_refs: []
+    lexicon_ref: null
+    source_language_lemma: null
+    morphology_context: null
+    framework_stipulation: null
+    scope_units: null
+    prior_sense_ref: null
+    meaning_change: null
+    dependent_claim_refs: []
+    ambiguities: []
+  proposed_flags: []
+missing_information:
+- This is a blank field-complete skeleton, not a completed run.

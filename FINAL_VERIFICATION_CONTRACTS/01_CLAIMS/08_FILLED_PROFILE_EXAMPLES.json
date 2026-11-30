@@ -1,0 +1,1510 @@
+{
+  "schema_version": "claims-master-output/proposal-1",
+  "station_code": "CLS",
+  "authority": "EXTRACTION_AND_PROPOSAL_ONLY",
+  "coverage": {
+    "source_ids": [
+      "fixture"
+    ],
+    "inspected_ranges": [
+      {
+        "source_id": "fixture",
+        "start": 0,
+        "end": 1473
+      }
+    ],
+    "omitted_ranges": [],
+    "status": "complete",
+    "counts_computed_by": "RUNNER"
+  },
+  "claims": [
+    {
+      "local_id": "C001",
+      "existing_claim_ref": null,
+      "plain_line": "For real x, x + 0 = x.",
+      "statement_technical": "For real x, x + 0 = x.",
+      "raw_statement": "For real x, x + 0 = x.",
+      "source_spans": [
+        {
+          "source_id": "fixture",
+          "start": 80,
+          "end": 102,
+          "quote": "For real x, x + 0 = x."
+        }
+      ],
+      "logical_form": {
+        "quantifier": null,
+        "modality": null,
+        "scope": null,
+        "time_context": null,
+        "conditional_premises": [],
+        "exact_negation": null,
+        "negation_status": "not_assessed"
+      },
+      "discovery": {
+        "referent": null,
+        "distinctions": [],
+        "relations": [],
+        "operations": [],
+        "constraints": [],
+        "invariants": [],
+        "consequences": [],
+        "open_questions": []
+      },
+      "classification": {
+        "primary_profile": "formal",
+        "additional_profiles": [],
+        "species": [],
+        "framework_lanes": [],
+        "domains": [],
+        "source_labels": [],
+        "classification_basis": "Explicitly illustrative fixture; proposed routing only.",
+        "status": "PROPOSED"
+      },
+      "terms": [],
+      "profile_details": {
+        "formal": {
+          "formal_statement": "For all x : Real, x + 0 = x",
+          "definitions": null,
+          "premises": [
+            "x is real"
+          ],
+          "inference_rules": null,
+          "lemma_refs": null,
+          "proof_refs": null,
+          "receipt_refs": null,
+          "interpretation_boundary": "An algebraic assertion only; no domain bridge claimed."
+        }
+      },
+      "burden": {
+        "truth_conditions": null,
+        "defeat_conditions": null,
+        "defeat_kind": "not_assessed",
+        "needed_support": [],
+        "source_reported_support": [],
+        "support_gaps": [
+          "Supporting artifacts not supplied; no result has been verified."
+        ],
+        "added_premises": []
+      },
+      "links": [],
+      "review": {
+        "state": "PENDING",
+        "source_reported_statuses": [],
+        "what_not_established": [
+          "Illustration only; no proof, empirical validation or canon ruling."
+        ],
+        "conflicts": []
+      },
+      "extensions": {}
+    },
+    {
+      "local_id": "C002",
+      "existing_claim_ref": null,
+      "plain_line": "We propose that the same dependency pattern models both physical repair and spiritual restoration.",
+      "statement_technical": "We propose that the same dependency pattern models both physical repair and spiritual restoration.",
+      "raw_statement": "We propose that the same dependency pattern models both physical repair and spiritual restoration.",
+      "source_spans": [
+        {
+          "source_id": "fixture",
+          "start": 103,
+          "end": 201,
+          "quote": "We propose that the same dependency pattern models both physical repair and spiritual restoration."
+        }
+      ],
+      "logical_form": {
+        "quantifier": null,
+        "modality": null,
+        "scope": null,
+        "time_context": null,
+        "conditional_premises": [],
+        "exact_negation": null,
+        "negation_status": "not_assessed"
+      },
+      "discovery": {
+        "referent": null,
+        "distinctions": [],
+        "relations": [],
+        "operations": [],
+        "constraints": [],
+        "invariants": [],
+        "consequences": [],
+        "open_questions": []
+      },
+      "classification": {
+        "primary_profile": "bridge",
+        "additional_profiles": [],
+        "species": [],
+        "framework_lanes": [],
+        "domains": [],
+        "source_labels": [],
+        "classification_basis": "Explicitly illustrative fixture; proposed routing only.",
+        "status": "PROPOSED"
+      },
+      "terms": [],
+      "profile_details": {
+        "bridge": {
+          "source_structure": "physical repair (unspecified)",
+          "target_structure": "spiritual restoration (unspecified)",
+          "mapping": null,
+          "preserved": null,
+          "lost": null,
+          "scope": null,
+          "reverse_map": null,
+          "commutation_test_refs": null,
+          "rival_maps": null,
+          "open_bridge_premises": [
+            "Explicit maps, domains and invariants are not supplied."
+          ]
+        }
+      },
+      "burden": {
+        "truth_conditions": null,
+        "defeat_conditions": null,
+        "defeat_kind": "not_assessed",
+        "needed_support": [],
+        "source_reported_support": [],
+        "support_gaps": [
+          "Supporting artifacts not supplied; no result has been verified."
+        ],
+        "added_premises": []
+      },
+      "links": [],
+      "review": {
+        "state": "PENDING",
+        "source_reported_statuses": [],
+        "what_not_established": [
+          "Illustration only; no proof, empirical validation or canon ruling."
+        ],
+        "conflicts": []
+      },
+      "extensions": {}
+    },
+    {
+      "local_id": "C003",
+      "existing_claim_ref": null,
+      "plain_line": "Within this framework, God is admitted as Creator rather than derived from a measurement.",
+      "statement_technical": "Within this framework, God is admitted as Creator rather than derived from a measurement.",
+      "raw_statement": "Within this framework, God is admitted as Creator rather than derived from a measurement.",
+      "source_spans": [
+        {
+          "source_id": "fixture",
+          "start": 202,
+          "end": 291,
+          "quote": "Within this framework, God is admitted as Creator rather than derived from a measurement."
+        }
+      ],
+      "logical_form": {
+        "quantifier": null,
+        "modality": null,
+        "scope": null,
+        "time_context": null,
+        "conditional_premises": [],
+        "exact_negation": null,
+        "negation_status": "not_assessed"
+      },
+      "discovery": {
+        "referent": null,
+        "distinctions": [],
+        "relations": [],
+        "operations": [],
+        "constraints": [],
+        "invariants": [],
+        "consequences": [],
+        "open_questions": []
+      },
+      "classification": {
+        "primary_profile": "theological",
+        "additional_profiles": [],
+        "species": [],
+        "framework_lanes": [],
+        "domains": [],
+        "source_labels": [],
+        "classification_basis": "Explicitly illustrative fixture; proposed routing only.",
+        "status": "PROPOSED"
+      },
+      "terms": [],
+      "profile_details": {
+        "theological": {
+          "root_premises": [
+            "God is Creator"
+          ],
+          "scripture_refs": null,
+          "translation_context": null,
+          "doctrinal_context": null,
+          "interpretive_premises": null,
+          "confession_scope": "Admitted starting premise within the framework.",
+          "open_questions": null
+        }
+      },
+      "burden": {
+        "truth_conditions": null,
+        "defeat_conditions": null,
+        "defeat_kind": "not_assessed",
+        "needed_support": [],
+        "source_reported_support": [],
+        "support_gaps": [
+          "Supporting artifacts not supplied; no result has been verified."
+        ],
+        "added_premises": []
+      },
+      "links": [],
+      "review": {
+        "state": "PENDING",
+        "source_reported_statuses": [],
+        "what_not_established": [
+          "Illustration only; no proof, empirical validation or canon ruling."
+        ],
+        "conflicts": []
+      },
+      "extensions": {}
+    },
+    {
+      "local_id": "C004",
+      "existing_claim_ref": null,
+      "plain_line": "In this model, coherence means that all required components work together.",
+      "statement_technical": "In this model, coherence means that all required components work together.",
+      "raw_statement": "In this model, coherence means that all required components work together.",
+      "source_spans": [
+        {
+          "source_id": "fixture",
+          "start": 292,
+          "end": 366,
+          "quote": "In this model, coherence means that all required components work together."
+        }
+      ],
+      "logical_form": {
+        "quantifier": null,
+        "modality": null,
+        "scope": null,
+        "time_context": null,
+        "conditional_premises": [],
+        "exact_negation": null,
+        "negation_status": "not_assessed"
+      },
+      "discovery": {
+        "referent": null,
+        "distinctions": [],
+        "relations": [],
+        "operations": [],
+        "constraints": [],
+        "invariants": [],
+        "consequences": [],
+        "open_questions": []
+      },
+      "classification": {
+        "primary_profile": "definitional",
+        "additional_profiles": [],
+        "species": [],
+        "framework_lanes": [],
+        "domains": [],
+        "source_labels": [],
+        "classification_basis": "Explicitly illustrative fixture; proposed routing only.",
+        "status": "PROPOSED"
+      },
+      "terms": [],
+      "profile_details": {
+        "definitional": {
+          "term": "coherence",
+          "source_sense": "all required components work together",
+          "reference_definition_refs": [],
+          "stipulation": "In this model only",
+          "type_context": null,
+          "scope": "specified model",
+          "changed_sense": null,
+          "dependent_claim_refs": null
+        }
+      },
+      "burden": {
+        "truth_conditions": null,
+        "defeat_conditions": null,
+        "defeat_kind": "not_assessed",
+        "needed_support": [],
+        "source_reported_support": [],
+        "support_gaps": [
+          "Supporting artifacts not supplied; no result has been verified."
+        ],
+        "added_premises": []
+      },
+      "links": [],
+      "review": {
+        "state": "PENDING",
+        "source_reported_statuses": [],
+        "what_not_established": [
+          "Illustration only; no proof, empirical validation or canon ruling."
+        ],
+        "conflicts": []
+      },
+      "extensions": {}
+    },
+    {
+      "local_id": "C005",
+      "existing_claim_ref": null,
+      "plain_line": "In a finite product of real factors, a zero factor makes the product zero.",
+      "statement_technical": "In a finite product of real factors, a zero factor makes the product zero.",
+      "raw_statement": "In a finite product of real factors, a zero factor makes the product zero.",
+      "source_spans": [
+        {
+          "source_id": "fixture",
+          "start": 367,
+          "end": 441,
+          "quote": "In a finite product of real factors, a zero factor makes the product zero."
+        }
+      ],
+      "logical_form": {
+        "quantifier": null,
+        "modality": null,
+        "scope": null,
+        "time_context": null,
+        "conditional_premises": [],
+        "exact_negation": null,
+        "negation_status": "not_assessed"
+      },
+      "discovery": {
+        "referent": null,
+        "distinctions": [],
+        "relations": [],
+        "operations": [],
+        "constraints": [],
+        "invariants": [],
+        "consequences": [],
+        "open_questions": []
+      },
+      "classification": {
+        "primary_profile": "model",
+        "additional_profiles": [],
+        "species": [],
+        "framework_lanes": [],
+        "domains": [],
+        "source_labels": [],
+        "classification_basis": "Explicitly illustrative fixture; proposed routing only.",
+        "status": "PROPOSED"
+      },
+      "terms": [],
+      "profile_details": {
+        "model": {
+          "model_ref": null,
+          "assumptions": [
+            "finite product",
+            "real factors"
+          ],
+          "equations": null,
+          "parameters": null,
+          "initial_conditions": null,
+          "boundary_conditions": null,
+          "predicted_behavior": "zero factor implies zero product",
+          "application_bridge_refs": []
+        }
+      },
+      "burden": {
+        "truth_conditions": null,
+        "defeat_conditions": null,
+        "defeat_kind": "not_assessed",
+        "needed_support": [],
+        "source_reported_support": [],
+        "support_gaps": [
+          "Supporting artifacts not supplied; no result has been verified."
+        ],
+        "added_premises": []
+      },
+      "links": [],
+      "review": {
+        "state": "PENDING",
+        "source_reported_statuses": [],
+        "what_not_established": [
+          "Illustration only; no proof, empirical validation or canon ruling."
+        ],
+        "conflicts": []
+      },
+      "extensions": {}
+    },
+    {
+      "local_id": "C006",
+      "existing_claim_ref": null,
+      "plain_line": "The report states that the product rule was recovered in 23 of 30 simulated cases.",
+      "statement_technical": "The report states that the product rule was recovered in 23 of 30 simulated cases.",
+      "raw_statement": "The report states that the product rule was recovered in 23 of 30 simulated cases.",
+      "source_spans": [
+        {
+          "source_id": "fixture",
+          "start": 442,
+          "end": 524,
+          "quote": "The report states that the product rule was recovered in 23 of 30 simulated cases."
+        }
+      ],
+      "logical_form": {
+        "quantifier": null,
+        "modality": null,
+        "scope": null,
+        "time_context": null,
+        "conditional_premises": [],
+        "exact_negation": null,
+        "negation_status": "not_assessed"
+      },
+      "discovery": {
+        "referent": null,
+        "distinctions": [],
+        "relations": [],
+        "operations": [],
+        "constraints": [],
+        "invariants": [],
+        "consequences": [],
+        "open_questions": []
+      },
+      "classification": {
+        "primary_profile": "empirical",
+        "additional_profiles": [],
+        "species": [],
+        "framework_lanes": [],
+        "domains": [],
+        "source_labels": [],
+        "classification_basis": "Explicitly illustrative fixture; proposed routing only.",
+        "status": "PROPOSED"
+      },
+      "terms": [],
+      "profile_details": {
+        "empirical": {
+          "population": null,
+          "operational_quantity": null,
+          "units": null,
+          "measurement_refs": [],
+          "protocol_refs": null,
+          "sample_denominator": "30 reported simulated cases",
+          "uncertainty": null,
+          "controls": null,
+          "replication_refs": null,
+          "scope_limits": "A report of simulation outcomes, not external empirical confirmation."
+        }
+      },
+      "burden": {
+        "truth_conditions": null,
+        "defeat_conditions": null,
+        "defeat_kind": "not_assessed",
+        "needed_support": [],
+        "source_reported_support": [],
+        "support_gaps": [
+          "Supporting artifacts not supplied; no result has been verified."
+        ],
+        "added_premises": []
+      },
+      "links": [],
+      "review": {
+        "state": "PENDING",
+        "source_reported_statuses": [],
+        "what_not_established": [
+          "Illustration only; no proof, empirical validation or canon ruling."
+        ],
+        "conflicts": []
+      },
+      "extensions": {}
+    },
+    {
+      "local_id": "C007",
+      "existing_claim_ref": null,
+      "plain_line": "A person ought not knowingly deceive another for personal advantage.",
+      "statement_technical": "A person ought not knowingly deceive another for personal advantage.",
+      "raw_statement": "A person ought not knowingly deceive another for personal advantage.",
+      "source_spans": [
+        {
+          "source_id": "fixture",
+          "start": 525,
+          "end": 593,
+          "quote": "A person ought not knowingly deceive another for personal advantage."
+        }
+      ],
+      "logical_form": {
+        "quantifier": null,
+        "modality": null,
+        "scope": null,
+        "time_context": null,
+        "conditional_premises": [],
+        "exact_negation": null,
+        "negation_status": "not_assessed"
+      },
+      "discovery": {
+        "referent": null,
+        "distinctions": [],
+        "relations": [],
+        "operations": [],
+        "constraints": [],
+        "invariants": [],
+        "consequences": [],
+        "open_questions": []
+      },
+      "classification": {
+        "primary_profile": "normative",
+        "additional_profiles": [],
+        "species": [],
+        "framework_lanes": [],
+        "domains": [],
+        "source_labels": [],
+        "classification_basis": "Explicitly illustrative fixture; proposed routing only.",
+        "status": "PROPOSED"
+      },
+      "terms": [],
+      "profile_details": {
+        "normative": {
+          "moral_standard": null,
+          "normative_premises": [
+            "Knowing deception for personal advantage is wrong"
+          ],
+          "factual_premises": null,
+          "agents_context": null,
+          "knowledge_capacity": "knowing act",
+          "normative_bridge": null,
+          "countercases": []
+        }
+      },
+      "burden": {
+        "truth_conditions": null,
+        "defeat_conditions": null,
+        "defeat_kind": "not_assessed",
+        "needed_support": [],
+        "source_reported_support": [],
+        "support_gaps": [
+          "Supporting artifacts not supplied; no result has been verified."
+        ],
+        "added_premises": []
+      },
+      "links": [],
+      "review": {
+        "state": "PENDING",
+        "source_reported_statuses": [],
+        "what_not_established": [
+          "Illustration only; no proof, empirical validation or canon ruling."
+        ],
+        "conflicts": []
+      },
+      "extensions": {}
+    },
+    {
+      "local_id": "C008",
+      "existing_claim_ref": null,
+      "plain_line": "We propose that contingent existence requires a ground.",
+      "statement_technical": "We propose that contingent existence requires a ground.",
+      "raw_statement": "We propose that contingent existence requires a ground.",
+      "source_spans": [
+        {
+          "source_id": "fixture",
+          "start": 594,
+          "end": 649,
+          "quote": "We propose that contingent existence requires a ground."
+        }
+      ],
+      "logical_form": {
+        "quantifier": null,
+        "modality": null,
+        "scope": null,
+        "time_context": null,
+        "conditional_premises": [],
+        "exact_negation": null,
+        "negation_status": "not_assessed"
+      },
+      "discovery": {
+        "referent": null,
+        "distinctions": [],
+        "relations": [],
+        "operations": [],
+        "constraints": [],
+        "invariants": [],
+        "consequences": [],
+        "open_questions": []
+      },
+      "classification": {
+        "primary_profile": "metaphysical",
+        "additional_profiles": [],
+        "species": [],
+        "framework_lanes": [],
+        "domains": [],
+        "source_labels": [],
+        "classification_basis": "Explicitly illustrative fixture; proposed routing only.",
+        "status": "PROPOSED"
+      },
+      "terms": [],
+      "profile_details": {
+        "metaphysical": {
+          "entities": "contingent existence",
+          "grounding_relations": "requires a ground",
+          "necessity_kind": null,
+          "premises": null,
+          "alternative_grounds": null,
+          "countermodels": null,
+          "assessment_limits": "Proposal; grounding necessity is not established by this sentence."
+        }
+      },
+      "burden": {
+        "truth_conditions": null,
+        "defeat_conditions": null,
+        "defeat_kind": "not_assessed",
+        "needed_support": [],
+        "source_reported_support": [],
+        "support_gaps": [
+          "Supporting artifacts not supplied; no result has been verified."
+        ],
+        "added_premises": []
+      },
+      "links": [],
+      "review": {
+        "state": "PENDING",
+        "source_reported_statuses": [],
+        "what_not_established": [
+          "Illustration only; no proof, empirical validation or canon ruling."
+        ],
+        "conflicts": []
+      },
+      "extensions": {}
+    },
+    {
+      "local_id": "C009",
+      "existing_claim_ref": null,
+      "plain_line": "We predict that the product model will outperform a weighted sum on the preregistered holdout metric.",
+      "statement_technical": "We predict that the product model will outperform a weighted sum on the preregistered holdout metric.",
+      "raw_statement": "We predict that the product model will outperform a weighted sum on the preregistered holdout metric.",
+      "source_spans": [
+        {
+          "source_id": "fixture",
+          "start": 650,
+          "end": 751,
+          "quote": "We predict that the product model will outperform a weighted sum on the preregistered holdout metric."
+        }
+      ],
+      "logical_form": {
+        "quantifier": null,
+        "modality": null,
+        "scope": null,
+        "time_context": null,
+        "conditional_premises": [],
+        "exact_negation": null,
+        "negation_status": "not_assessed"
+      },
+      "discovery": {
+        "referent": null,
+        "distinctions": [],
+        "relations": [],
+        "operations": [],
+        "constraints": [],
+        "invariants": [],
+        "consequences": [],
+        "open_questions": []
+      },
+      "classification": {
+        "primary_profile": "predictive",
+        "additional_profiles": [],
+        "species": [],
+        "framework_lanes": [],
+        "domains": [],
+        "source_labels": [],
+        "classification_basis": "Explicitly illustrative fixture; proposed routing only.",
+        "status": "PROPOSED"
+      },
+      "terms": [],
+      "profile_details": {
+        "predictive": {
+          "derived_from": null,
+          "expected_outcome": "product model outperforms weighted sum",
+          "metric": "named but unspecified holdout metric",
+          "protocol_ref": null,
+          "timeframe": null,
+          "failure_threshold": null,
+          "preregistration_ref": null,
+          "retrospective": null
+        }
+      },
+      "burden": {
+        "truth_conditions": null,
+        "defeat_conditions": null,
+        "defeat_kind": "not_assessed",
+        "needed_support": [],
+        "source_reported_support": [],
+        "support_gaps": [
+          "Supporting artifacts not supplied; no result has been verified."
+        ],
+        "added_premises": []
+      },
+      "links": [],
+      "review": {
+        "state": "PENDING",
+        "source_reported_statuses": [],
+        "what_not_established": [
+          "Illustration only; no proof, empirical validation or canon ruling."
+        ],
+        "conflicts": []
+      },
+      "extensions": {}
+    },
+    {
+      "local_id": "C010",
+      "existing_claim_ref": null,
+      "plain_line": "The manuscript attributes this argument to an earlier author.",
+      "statement_technical": "The manuscript attributes this argument to an earlier author.",
+      "raw_statement": "The manuscript attributes this argument to an earlier author.",
+      "source_spans": [
+        {
+          "source_id": "fixture",
+          "start": 752,
+          "end": 813,
+          "quote": "The manuscript attributes this argument to an earlier author."
+        }
+      ],
+      "logical_form": {
+        "quantifier": null,
+        "modality": null,
+        "scope": null,
+        "time_context": null,
+        "conditional_premises": [],
+        "exact_negation": null,
+        "negation_status": "not_assessed"
+      },
+      "discovery": {
+        "referent": null,
+        "distinctions": [],
+        "relations": [],
+        "operations": [],
+        "constraints": [],
+        "invariants": [],
+        "consequences": [],
+        "open_questions": []
+      },
+      "classification": {
+        "primary_profile": "historical",
+        "additional_profiles": [],
+        "species": [],
+        "framework_lanes": [],
+        "domains": [],
+        "source_labels": [],
+        "classification_basis": "Explicitly illustrative fixture; proposed routing only.",
+        "status": "PROPOSED"
+      },
+      "terms": [],
+      "profile_details": {
+        "historical": {
+          "event": null,
+          "dates": null,
+          "witness_refs": null,
+          "testimony_refs": null,
+          "transmission": null,
+          "document_refs": null,
+          "preservation": null,
+          "independence": null,
+          "rivals": null
+        }
+      },
+      "burden": {
+        "truth_conditions": null,
+        "defeat_conditions": null,
+        "defeat_kind": "not_assessed",
+        "needed_support": [],
+        "source_reported_support": [],
+        "support_gaps": [
+          "Supporting artifacts not supplied; no result has been verified."
+        ],
+        "added_premises": []
+      },
+      "links": [],
+      "review": {
+        "state": "PENDING",
+        "source_reported_statuses": [],
+        "what_not_established": [
+          "Illustration only; no proof, empirical validation or canon ruling."
+        ],
+        "conflicts": []
+      },
+      "extensions": {}
+    },
+    {
+      "local_id": "C011",
+      "existing_claim_ref": null,
+      "plain_line": "The reported sample proportion is 23 out of 30.",
+      "statement_technical": "The reported sample proportion is 23 out of 30.",
+      "raw_statement": "The reported sample proportion is 23 out of 30.",
+      "source_spans": [
+        {
+          "source_id": "fixture",
+          "start": 814,
+          "end": 861,
+          "quote": "The reported sample proportion is 23 out of 30."
+        }
+      ],
+      "logical_form": {
+        "quantifier": null,
+        "modality": null,
+        "scope": null,
+        "time_context": null,
+        "conditional_premises": [],
+        "exact_negation": null,
+        "negation_status": "not_assessed"
+      },
+      "discovery": {
+        "referent": null,
+        "distinctions": [],
+        "relations": [],
+        "operations": [],
+        "constraints": [],
+        "invariants": [],
+        "consequences": [],
+        "open_questions": []
+      },
+      "classification": {
+        "primary_profile": "statistical",
+        "additional_profiles": [],
+        "species": [],
+        "framework_lanes": [],
+        "domains": [],
+        "source_labels": [],
+        "classification_basis": "Explicitly illustrative fixture; proposed routing only.",
+        "status": "PROPOSED"
+      },
+      "terms": [],
+      "profile_details": {
+        "statistical": {
+          "population": null,
+          "sample_denominator": null,
+          "estimator": null,
+          "uncertainty": null,
+          "selection": null,
+          "dependence": null,
+          "multiplicity": null,
+          "model_assumptions": null
+        }
+      },
+      "burden": {
+        "truth_conditions": null,
+        "defeat_conditions": null,
+        "defeat_kind": "not_assessed",
+        "needed_support": [],
+        "source_reported_support": [],
+        "support_gaps": [
+          "Supporting artifacts not supplied; no result has been verified."
+        ],
+        "added_premises": []
+      },
+      "links": [],
+      "review": {
+        "state": "PENDING",
+        "source_reported_statuses": [],
+        "what_not_established": [
+          "Illustration only; no proof, empirical validation or canon ruling."
+        ],
+        "conflicts": []
+      },
+      "extensions": {}
+    },
+    {
+      "local_id": "C012",
+      "existing_claim_ref": null,
+      "plain_line": "We hypothesize that changing the input causes the observed change in the output.",
+      "statement_technical": "We hypothesize that changing the input causes the observed change in the output.",
+      "raw_statement": "We hypothesize that changing the input causes the observed change in the output.",
+      "source_spans": [
+        {
+          "source_id": "fixture",
+          "start": 862,
+          "end": 942,
+          "quote": "We hypothesize that changing the input causes the observed change in the output."
+        }
+      ],
+      "logical_form": {
+        "quantifier": null,
+        "modality": null,
+        "scope": null,
+        "time_context": null,
+        "conditional_premises": [],
+        "exact_negation": null,
+        "negation_status": "not_assessed"
+      },
+      "discovery": {
+        "referent": null,
+        "distinctions": [],
+        "relations": [],
+        "operations": [],
+        "constraints": [],
+        "invariants": [],
+        "consequences": [],
+        "open_questions": []
+      },
+      "classification": {
+        "primary_profile": "causal",
+        "additional_profiles": [],
+        "species": [],
+        "framework_lanes": [],
+        "domains": [],
+        "source_labels": [],
+        "classification_basis": "Explicitly illustrative fixture; proposed routing only.",
+        "status": "PROPOSED"
+      },
+      "terms": [],
+      "profile_details": {
+        "causal": {
+          "cause": null,
+          "effect": null,
+          "causal_model": null,
+          "intervention": null,
+          "counterfactual": null,
+          "confounders": null,
+          "identifiability": null,
+          "causal_evidence_refs": null
+        }
+      },
+      "burden": {
+        "truth_conditions": null,
+        "defeat_conditions": null,
+        "defeat_kind": "not_assessed",
+        "needed_support": [],
+        "source_reported_support": [],
+        "support_gaps": [
+          "Supporting artifacts not supplied; no result has been verified."
+        ],
+        "added_premises": []
+      },
+      "links": [],
+      "review": {
+        "state": "PENDING",
+        "source_reported_statuses": [],
+        "what_not_established": [
+          "Illustration only; no proof, empirical validation or canon ruling."
+        ],
+        "conflicts": []
+      },
+      "extensions": {}
+    },
+    {
+      "local_id": "C013",
+      "existing_claim_ref": null,
+      "plain_line": "The author interprets the passage as a promise of restoration.",
+      "statement_technical": "The author interprets the passage as a promise of restoration.",
+      "raw_statement": "The author interprets the passage as a promise of restoration.",
+      "source_spans": [
+        {
+          "source_id": "fixture",
+          "start": 943,
+          "end": 1005,
+          "quote": "The author interprets the passage as a promise of restoration."
+        }
+      ],
+      "logical_form": {
+        "quantifier": null,
+        "modality": null,
+        "scope": null,
+        "time_context": null,
+        "conditional_premises": [],
+        "exact_negation": null,
+        "negation_status": "not_assessed"
+      },
+      "discovery": {
+        "referent": null,
+        "distinctions": [],
+        "relations": [],
+        "operations": [],
+        "constraints": [],
+        "invariants": [],
+        "consequences": [],
+        "open_questions": []
+      },
+      "classification": {
+        "primary_profile": "interpretive",
+        "additional_profiles": [],
+        "species": [],
+        "framework_lanes": [],
+        "domains": [],
+        "source_labels": [],
+        "classification_basis": "Explicitly illustrative fixture; proposed routing only.",
+        "status": "PROPOSED"
+      },
+      "terms": [],
+      "profile_details": {
+        "interpretive": {
+          "text_ref": null,
+          "language": null,
+          "lemma_morphology": null,
+          "context": null,
+          "interpretive_rule": null,
+          "translation": null,
+          "rival_readings": null
+        }
+      },
+      "burden": {
+        "truth_conditions": null,
+        "defeat_conditions": null,
+        "defeat_kind": "not_assessed",
+        "needed_support": [],
+        "source_reported_support": [],
+        "support_gaps": [
+          "Supporting artifacts not supplied; no result has been verified."
+        ],
+        "added_premises": []
+      },
+      "links": [],
+      "review": {
+        "state": "PENDING",
+        "source_reported_statuses": [],
+        "what_not_established": [
+          "Illustration only; no proof, empirical validation or canon ruling."
+        ],
+        "conflicts": []
+      },
+      "extensions": {}
+    },
+    {
+      "local_id": "C014",
+      "existing_claim_ref": null,
+      "plain_line": "The speaker reports experiencing a sense of peace.",
+      "statement_technical": "The speaker reports experiencing a sense of peace.",
+      "raw_statement": "The speaker reports experiencing a sense of peace.",
+      "source_spans": [
+        {
+          "source_id": "fixture",
+          "start": 1006,
+          "end": 1056,
+          "quote": "The speaker reports experiencing a sense of peace."
+        }
+      ],
+      "logical_form": {
+        "quantifier": null,
+        "modality": null,
+        "scope": null,
+        "time_context": null,
+        "conditional_premises": [],
+        "exact_negation": null,
+        "negation_status": "not_assessed"
+      },
+      "discovery": {
+        "referent": null,
+        "distinctions": [],
+        "relations": [],
+        "operations": [],
+        "constraints": [],
+        "invariants": [],
+        "consequences": [],
+        "open_questions": []
+      },
+      "classification": {
+        "primary_profile": "first_person",
+        "additional_profiles": [],
+        "species": [],
+        "framework_lanes": [],
+        "domains": [],
+        "source_labels": [],
+        "classification_basis": "Explicitly illustrative fixture; proposed routing only.",
+        "status": "PROPOSED"
+      },
+      "terms": [],
+      "profile_details": {
+        "first_person": {
+          "reporter": null,
+          "report_ref": null,
+          "experience_description": null,
+          "report_conditions": null,
+          "phenomenal_scope": null,
+          "causal_interpretation_refs": null,
+          "limits": null
+        }
+      },
+      "burden": {
+        "truth_conditions": null,
+        "defeat_conditions": null,
+        "defeat_kind": "not_assessed",
+        "needed_support": [],
+        "source_reported_support": [],
+        "support_gaps": [
+          "Supporting artifacts not supplied; no result has been verified."
+        ],
+        "added_premises": []
+      },
+      "links": [],
+      "review": {
+        "state": "PENDING",
+        "source_reported_statuses": [],
+        "what_not_established": [
+          "Illustration only; no proof, empirical validation or canon ruling."
+        ],
+        "conflicts": []
+      },
+      "extensions": {}
+    },
+    {
+      "local_id": "C015",
+      "existing_claim_ref": null,
+      "plain_line": "This model counts information as distinguishable encoded alternatives.",
+      "statement_technical": "This model counts information as distinguishable encoded alternatives.",
+      "raw_statement": "This model counts information as distinguishable encoded alternatives.",
+      "source_spans": [
+        {
+          "source_id": "fixture",
+          "start": 1057,
+          "end": 1127,
+          "quote": "This model counts information as distinguishable encoded alternatives."
+        }
+      ],
+      "logical_form": {
+        "quantifier": null,
+        "modality": null,
+        "scope": null,
+        "time_context": null,
+        "conditional_premises": [],
+        "exact_negation": null,
+        "negation_status": "not_assessed"
+      },
+      "discovery": {
+        "referent": null,
+        "distinctions": [],
+        "relations": [],
+        "operations": [],
+        "constraints": [],
+        "invariants": [],
+        "consequences": [],
+        "open_questions": []
+      },
+      "classification": {
+        "primary_profile": "informational",
+        "additional_profiles": [],
+        "species": [],
+        "framework_lanes": [],
+        "domains": [],
+        "source_labels": [],
+        "classification_basis": "Explicitly illustrative fixture; proposed routing only.",
+        "status": "PROPOSED"
+      },
+      "terms": [],
+      "profile_details": {
+        "informational": {
+          "information_sense": null,
+          "encoding": null,
+          "semantics": null,
+          "measure": null,
+          "substrate": null,
+          "algorithm_ref": null,
+          "complexity_assumptions": null,
+          "scope": null
+        }
+      },
+      "burden": {
+        "truth_conditions": null,
+        "defeat_conditions": null,
+        "defeat_kind": "not_assessed",
+        "needed_support": [],
+        "source_reported_support": [],
+        "support_gaps": [
+          "Supporting artifacts not supplied; no result has been verified."
+        ],
+        "added_premises": []
+      },
+      "links": [],
+      "review": {
+        "state": "PENDING",
+        "source_reported_statuses": [],
+        "what_not_established": [
+          "Illustration only; no proof, empirical validation or canon ruling."
+        ],
+        "conflicts": []
+      },
+      "extensions": {}
+    },
+    {
+      "local_id": "C016",
+      "existing_claim_ref": null,
+      "plain_line": "The proposed policy should be adopted if it meets the stated objective within the budget.",
+      "statement_technical": "The proposed policy should be adopted if it meets the stated objective within the budget.",
+      "raw_statement": "The proposed policy should be adopted if it meets the stated objective within the budget.",
+      "source_spans": [
+        {
+          "source_id": "fixture",
+          "start": 1128,
+          "end": 1217,
+          "quote": "The proposed policy should be adopted if it meets the stated objective within the budget."
+        }
+      ],
+      "logical_form": {
+        "quantifier": null,
+        "modality": null,
+        "scope": null,
+        "time_context": null,
+        "conditional_premises": [],
+        "exact_negation": null,
+        "negation_status": "not_assessed"
+      },
+      "discovery": {
+        "referent": null,
+        "distinctions": [],
+        "relations": [],
+        "operations": [],
+        "constraints": [],
+        "invariants": [],
+        "consequences": [],
+        "open_questions": []
+      },
+      "classification": {
+        "primary_profile": "policy",
+        "additional_profiles": [],
+        "species": [],
+        "framework_lanes": [],
+        "domains": [],
+        "source_labels": [],
+        "classification_basis": "Explicitly illustrative fixture; proposed routing only.",
+        "status": "PROPOSED"
+      },
+      "terms": [],
+      "profile_details": {
+        "policy": {
+          "objective": null,
+          "value_premises": null,
+          "constraints": null,
+          "feasibility": null,
+          "costs": null,
+          "alternatives": null,
+          "outcome_metrics": null
+        }
+      },
+      "burden": {
+        "truth_conditions": null,
+        "defeat_conditions": null,
+        "defeat_kind": "not_assessed",
+        "needed_support": [],
+        "source_reported_support": [],
+        "support_gaps": [
+          "Supporting artifacts not supplied; no result has been verified."
+        ],
+        "added_premises": []
+      },
+      "links": [],
+      "review": {
+        "state": "PENDING",
+        "source_reported_statuses": [],
+        "what_not_established": [
+          "Illustration only; no proof, empirical validation or canon ruling."
+        ],
+        "conflicts": []
+      },
+      "extensions": {}
+    },
+    {
+      "local_id": "C017",
+      "existing_claim_ref": null,
+      "plain_line": "The proposed extraction method is intended to preserve every independently assessable assertion.",
+      "statement_technical": "The proposed extraction method is intended to preserve every independently assessable assertion.",
+      "raw_statement": "The proposed extraction method is intended to preserve every independently assessable assertion.",
+      "source_spans": [
+        {
+          "source_id": "fixture",
+          "start": 1218,
+          "end": 1314,
+          "quote": "The proposed extraction method is intended to preserve every independently assessable assertion."
+        }
+      ],
+      "logical_form": {
+        "quantifier": null,
+        "modality": null,
+        "scope": null,
+        "time_context": null,
+        "conditional_premises": [],
+        "exact_negation": null,
+        "negation_status": "not_assessed"
+      },
+      "discovery": {
+        "referent": null,
+        "distinctions": [],
+        "relations": [],
+        "operations": [],
+        "constraints": [],
+        "invariants": [],
+        "consequences": [],
+        "open_questions": []
+      },
+      "classification": {
+        "primary_profile": "methodological",
+        "additional_profiles": [],
+        "species": [],
+        "framework_lanes": [],
+        "domains": [],
+        "source_labels": [],
+        "classification_basis": "Explicitly illustrative fixture; proposed routing only.",
+        "status": "PROPOSED"
+      },
+      "terms": [],
+      "profile_details": {
+        "methodological": {
+          "process_ref": null,
+          "claimed_capability": null,
+          "input_class": null,
+          "evaluation_protocol_ref": null,
+          "baseline": null,
+          "failure_modes": null,
+          "execution_refs": null
+        }
+      },
+      "burden": {
+        "truth_conditions": null,
+        "defeat_conditions": null,
+        "defeat_kind": "not_assessed",
+        "needed_support": [],
+        "source_reported_support": [],
+        "support_gaps": [
+          "Supporting artifacts not supplied; no result has been verified."
+        ],
+        "added_premises": []
+      },
+      "links": [],
+      "review": {
+        "state": "PENDING",
+        "source_reported_statuses": [],
+        "what_not_established": [
+          "Illustration only; no proof, empirical validation or canon ruling."
+        ],
+        "conflicts": []
+      },
+      "extensions": {}
+    },
+    {
+      "local_id": "C018",
+      "existing_claim_ref": null,
+      "plain_line": "The phrase describes the same conditional claim in everyday words.",
+      "statement_technical": "The phrase describes the same conditional claim in everyday words.",
+      "raw_statement": "The phrase describes the same conditional claim in everyday words.",
+      "source_spans": [
+        {
+          "source_id": "fixture",
+          "start": 1315,
+          "end": 1381,
+          "quote": "The phrase describes the same conditional claim in everyday words."
+        }
+      ],
+      "logical_form": {
+        "quantifier": null,
+        "modality": null,
+        "scope": null,
+        "time_context": null,
+        "conditional_premises": [],
+        "exact_negation": null,
+        "negation_status": "not_assessed"
+      },
+      "discovery": {
+        "referent": null,
+        "distinctions": [],
+        "relations": [],
+        "operations": [],
+        "constraints": [],
+        "invariants": [],
+        "consequences": [],
+        "open_questions": []
+      },
+      "classification": {
+        "primary_profile": "translation",
+        "additional_profiles": [],
+        "species": [],
+        "framework_lanes": [],
+        "domains": [],
+        "source_labels": [],
+        "classification_basis": "Explicitly illustrative fixture; proposed routing only.",
+        "status": "PROPOSED"
+      },
+      "terms": [],
+      "profile_details": {
+        "translation": {
+          "source_claim_ref": null,
+          "rendering": null,
+          "preserved_meaning": null,
+          "added_imagery": null,
+          "audience": null,
+          "equivalence_review_ref": null
+        }
+      },
+      "burden": {
+        "truth_conditions": null,
+        "defeat_conditions": null,
+        "defeat_kind": "not_assessed",
+        "needed_support": [],
+        "source_reported_support": [],
+        "support_gaps": [
+          "Supporting artifacts not supplied; no result has been verified."
+        ],
+        "added_premises": []
+      },
+      "links": [],
+      "review": {
+        "state": "PENDING",
+        "source_reported_statuses": [],
+        "what_not_established": [
+          "Illustration only; no proof, empirical validation or canon ruling."
+        ],
+        "conflicts": []
+      },
+      "extensions": {}
+    },
+    {
+      "local_id": "C019",
+      "existing_claim_ref": null,
+      "plain_line": "This sentence requires an additional burden not specified in the current profile register.",
+      "statement_technical": "This sentence requires an additional burden not specified in the current profile register.",
+      "raw_statement": "This sentence requires an additional burden not specified in the current profile register.",
+      "source_spans": [
+        {
+          "source_id": "fixture",
+          "start": 1382,
+          "end": 1472,
+          "quote": "This sentence requires an additional burden not specified in the current profile register."
+        }
+      ],
+      "logical_form": {
+        "quantifier": null,
+        "modality": null,
+        "scope": null,
+        "time_context": null,
+        "conditional_premises": [],
+        "exact_negation": null,
+        "negation_status": "not_assessed"
+      },
+      "discovery": {
+        "referent": null,
+        "distinctions": [],
+        "relations": [],
+        "operations": [],
+        "constraints": [],
+        "invariants": [],
+        "consequences": [],
+        "open_questions": []
+      },
+      "classification": {
+        "primary_profile": "other_open",
+        "additional_profiles": [],
+        "species": [],
+        "framework_lanes": [],
+        "domains": [],
+        "source_labels": [],
+        "classification_basis": "Explicitly illustrative fixture; proposed routing only.",
+        "status": "PROPOSED"
+      },
+      "terms": [],
+      "profile_details": {
+        "other_open": {
+          "proposed_profile": null,
+          "reason_existing_profiles_fail": null,
+          "needed_fields": null,
+          "burden": null,
+          "review_hold": null
+        }
+      },
+      "burden": {
+        "truth_conditions": null,
+        "defeat_conditions": null,
+        "defeat_kind": "not_assessed",
+        "needed_support": [],
+        "source_reported_support": [],
+        "support_gaps": [
+          "Supporting artifacts not supplied; no result has been verified."
+        ],
+        "added_premises": []
+      },
+      "links": [],
+      "review": {
+        "state": "PENDING",
+        "source_reported_statuses": [],
+        "what_not_established": [
+          "Illustration only; no proof, empirical validation or canon ruling."
+        ],
+        "conflicts": []
+      },
+      "extensions": {}
+    }
+  ],
+  "nonclaim_candidates": [],
+  "unresolved": []
+}

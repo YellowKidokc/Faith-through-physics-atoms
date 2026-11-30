@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/c74a77bc5ecde0e7ad7b",
+  "node_id": "tp:axioms/01/AX-185",
+  "claim_id": "tp:AXIOMS/FINAL-2",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Coherence Optimality: The structure described by Theophysics is the optimal coherence structure for reality. Given the constraints, the Theophysics configuration maximizes global coherence.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "### DC-1: Superior Alternative. ### DC-2: Suboptimal Feature. ### DC-3: Constraint Violation. ### DC-4: Local Optima Trap.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Coherence Optimality: The structure described by Theophysics is the optimal coherence structure for reality. Given the constraints, the Theophysics configuration maximizes global coherence.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-185",
+    "claim_id": "tp:AXIOMS/FINAL-2",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-185-final-2-coherence-optimality.pill.yaml",
+    "source_pill_sha256": "sha256:bac907fc4377b481dcb21da6ff4692e3df9c217dd5d15912a9dc08c204b6c775",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-185-final-2-coherence-optimality.jsonld",
+      "sha256": "sha256:e702d86a2b09e77ec3125d1fcee10a27a36539e0ccd96aa464cfe145ae6a7f56"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-185-final-2-coherence-optimality.pill.yaml",
+      "sha256": "sha256:bac907fc4377b481dcb21da6ff4692e3df9c217dd5d15912a9dc08c204b6c775"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-185-final-2-coherence-optimality.jsonld",
+      "sha256": "sha256:e702d86a2b09e77ec3125d1fcee10a27a36539e0ccd96aa464cfe145ae6a7f56"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "theorem",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

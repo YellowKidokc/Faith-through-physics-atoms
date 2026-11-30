@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/8e5f0080b8666effa3ae",
+  "node_id": "tp:axioms/01/AX-017",
+  "claim_id": "tp:AXIOMS/A3.2",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "The Logos Field (χ) operates to continuously minimize the total Kolmogorov Complexity of the universe's description.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show the universe's description length INCREASING over time despite χ. Demonstrate Kolmogorov complexity is not computable (it isn't — this is a genuine issue). Show a domain where χ fails to compress.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "The Logos Field (χ) operates to continuously minimize the total Kolmogorov Complexity of the universe's description.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-017",
+    "claim_id": "tp:AXIOMS/A3.2",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-017-coherence-measure.pill.yaml",
+    "source_pill_sha256": "sha256:1c9d991ecbd2e075b1fb0c3cdc1feac260443b86a4bcd7372f4cbe0f1ad5a5ba",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-017-coherence-measure.jsonld",
+      "sha256": "sha256:4f63d6b02b234761c5207e0473cad88592833c3bb017b827f742fc69717cd24f"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-017-coherence-measure.pill.yaml",
+      "sha256": "sha256:1c9d991ecbd2e075b1fb0c3cdc1feac260443b86a4bcd7372f4cbe0f1ad5a5ba"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-017-coherence-measure.jsonld",
+      "sha256": "sha256:4f63d6b02b234761c5207e0473cad88592833c3bb017b827f742fc69717cd24f"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "floor_axiom",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

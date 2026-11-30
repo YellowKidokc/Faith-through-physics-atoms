@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.175.CHI_FIELD_FALSIFICATION",
+  "node_id": "FALS18.1",
+  "legacy_id": "tp:claim-evidence/be899838120635d18464",
+  "title": "Chi Field Falsification",
+  "node_kind": "prediction",
+  "truth_predicate": "FORMAL",
+  "summary": "This node asserts a bimodality necessary condition on a hypothetical chi-field distribution: if the observed P(χ) is continuous and unimodal, the framework is falsified. It supplies formal definitions (bimodality, separation Δ, falsification set), theorems relating double-well potentials to bimodal Boltzmann distributions, an information-theoretic bound, a statistical test protocol (Hartigan dip, bimodality coefficient), and categorical/information formulations. The χ-field, its observables, and its physical instantiations are not defined in the node.",
+  "story_rendering": "If χ-field distribution is continuous rather than bimodal, the framework fails.",
+  "formal_statement": "Necessary-condition falsification test: bimodal(χ) → framework supported; unimodal(χ) → framework falsified.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "FALS18.1 specifies what would count as empirical failure of a hypothetical bimodal χ-field, but it does not define χ, does not establish that any bimodal χ-field exists, and does not license the theological premise that sin/grace are the two modes.",
+  "kill_condition": "This IS the defeat condition. Measure and find unimodal distribution.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The mathematical physics of double-well Boltzmann distributions and phase coexistence is standard, but the node never defines a chi-field state space, an allowed transformation, a measurable observable, or a scale. The analogies to spin, orbitals, and QHE are illustrative; the measurement protocol proposes IIT Phi and neural integration as correlates without argument. No native physics operation is defined on χ.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The definitions (bimodality, Δ, F_chi), the dip test, BC, and the mutual-information bound are recognized statistical operations and are correctly framed. Theorem 5 (bimodal entropy < unimodal entropy at fixed variance) is true for the stated approximation but is stated loosely. The category-theoretic 'falsification functor' is a re-description rather than a verified functorial construction — Theorem 4's proof conflates Type II error with functoriality.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The only linguistic move in the node is the mapping of ego/grace onto distribution modes. The node itself warns 'Do not conflate analogy or mathematical isomorphism with ontological identity' (Bridges §7). The bridge requires the extra premise that sin/grace are literally two values of a continuous order parameter — which the theological layer in the node asserts but does not derive.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node borrows IIT Φ as a measurement proxy without argument. IIT is itself a contested theory; identifying Φ with χ, and requiring it to be bimodal, is an interpretive bridge resting on an unstated premise that Φ has two stable attractors corresponding to ego and grace.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node does not operate on emotional states. Mood, affect, and valence are not mentioned; ego/grace are theological categories, not emotions. Mapping emotion onto a scalar here would be precisely the reduction rule 9 forbids.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The conditional structure (bimodal is necessary; its failure implies falsification) is logically valid. The upstream dependency on D2.1 and downstream collapse radius are stated as logical consequences. Note that logic checks implication only — it does not establish that the χ-field or the sin/grace distinction is real.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "6807c6fdd82b303cbd09848022d5fd760b2c7bbd6669fded0bc54d00f42456a7",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-132-chi-field-falsification.pill.yaml",
+    "source_pill_sha256": "sha256:ca24d57107fda31ab884bad20d6912ec195f1e5e0be601856647b7e7cf814b2a",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.342579+00:00"
+  }
+}

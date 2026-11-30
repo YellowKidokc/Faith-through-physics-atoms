@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.3.01.ORDER_REQUIREMENT",
+  "node_id": "A3.1",
+  "legacy_id": "tp:claim-evidence/5b8bfc00f5ae075680d2",
+  "title": "Order Requirement",
+  "node_kind": "axiom",
+  "truth_predicate": "STRUCTURAL",
+  "summary": "Framework commitment that any self-grounding substrate must exhibit internal order. Stated as a modal/existential claim over a substrate (∃Order(S)); supported by a Kolmogorov-complexity-style compression inequality and an information-as-compression equation, both flagged by the node's own ledger as merely consistency-testable (Z3, LOGICAL_OR_MODAL_CLAIM). No admitted bridges; ontology-to-physics flow stated but not instantiated.",
+  "story_rendering": "Information must be organized to be meaningful.",
+  "formal_statement": "Existential modal assertion that any self-grounding substrate S satisfies Order(S), supported by a Kolmogorov compression inequality and a compression-gap 'information' equation, screened as a logical/modal consistency claim.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_CORRESPONDENCE",
+    "bridge_homomorphism_ratio": 0.85,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This atom asserts the formal existence of order in a self-grounding substrate and offers consistency-testable formalizations; it does not establish that the cosmos is physically ordered, semantically meaningful, or theologically authored.",
+  "kill_condition": "Show meaningful information that has zero organization. Demonstrate a random string that carries meaning without pattern. Find a case where disorder IS the message (note: this is different from 'noise carries information').",
+  "lenses": {
+    "physics": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The compression inequality is a legitimate information-theoretic/Kolmogorov formalization of 'ordered', and has recognizable physical analogues (entropy, algorithmic compressibility of states, coarse-graining). But the node supplies no state space, no allowed transformation law, no observable, and no test, so per rule 8 it cannot be called native physics. It is a formal analogue at best, and no bridge is admitted ('Admitted bridges: None admitted by this companion page').",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "K(x) is a standard, valid mathematical operation. ΔK is computable given fixed schemes but not shown invariant or canonical. The ledger's own screening note ('Formalizable only after predicates and modal scope are made explicit') confirms the mathematics is not yet a closed formal result, so this is a formal analogue rather than a proven mathematical theorem.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The Logos/text/code vocabulary is genuinely a linguistic framing, but the mapping requires the unstated premise that the universe is authored by a Rational Mind for the 'text' metaphor to be more than metaphor. There is no term-by-term invariant such as a grammar, a lexicon, or a decoding procedure. Hence interpretive bridge.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node makes no claim about phenomenal experience, awareness, or subjective state. 'Intelligible to our minds' and 'made in the image of the same Logic' presuppose minds as an audience for the argument but do not model cognition or consciousness as an operation. Manufacturing a mapping would dilute the audit.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affective, motivational, or valence terms appear as operations. The 'Human Door' layer says only that in human experience order is 'maintained in thought and observation', which is a cognitive/observational statement, not an emotion.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node explicitly labels itself a LOGICAL_OR_MODAL_CLAIM and offers a Z3 testing route. That is a genuine consistency-checking operation. The philosophical 'switch' argument is a valid implication pattern but operates on contested premises (that science claims Truth). Both are formal analogues of logical operations rather than proofs of any premise.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "8470e42839d6075fc73b41c3de686131069d3ba9eaad10cfb398fcbe9c6997b7",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-016-order-requirement.pill.yaml",
+    "source_pill_sha256": "sha256:eea7ffc6a8985b23888307444fd4a5076af2abc0cdcec2f19ae9bf158ca9905d",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.245770+00:00"
+  }
+}

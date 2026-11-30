@@ -1,0 +1,105 @@
+CHAPEL · CLS — Claims CHAPEL › CLS 
+CLS Claims 
+CHAPEL · record · feeds section 01 of the block · page id CHAPEL.CLS 
+The question 
+What exactly are you saying? 
+A plain answer looks like: "Grace can't be generated from inside the system that needs it." 
+What it reads, what it writes 
+Reads The paper. 
+Writes One row per independently assessable assertion, numbered C01…, with exact quote, kind (route), role (premise / conclusion / illustration), domain, scope, dependencies; bridge claims on three rails (native · bridge · identification); the main claim; the admitted root; unresolved referents; the count. 
+Highest grade it can award DRAFT 
+What it cannot do Decide whether a claim is true. It decides whether it is a claim. 
+Our format 
+One row per item. Every row carries the shared field envelope, then the station's own fields. 
+Shared envelope (every station) 
+value 
+applicability (applicable / not-applicable / unknown) 
+reason (if not applicable) 
+epistemic status (author-stated / reviewer-inferred / premise / derived / open-question) 
+source refs (id, hash, locator, quote only if verified) 
+missing information 
+CLS fields 
+claim id 
+plain restatement 
+exact quote, in full — never cut a quantifier, a condition or a negation to fit a length 
+route (one of the eleven) 
+role 
+domain 
+scope / quantifier 
+depends on 
+hypothesis form: testable statement → points at its FAL kill condition 
+Flags it can raise 
+ROUTE_MISMATCH (label stronger than the sentence supports) 
+Output file <DOCID>~~<YY>CHAPEL<MMDD>.CLS-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. 
+The claim record — click to expand 
+This is the record one Claims call produces per independently assessable assertion (Codex, consolidated Nov 22, 2026 from 4,726 matching files; working proposal, not yet installed in the live station). Everyone sees the common block. Underneath are nineteen burden profiles — the kinds of burden we have met so far, with an open slot for one that fits none of them. It is not a list of every possible claim. We use the top nine almost every day. 
+Common block — every claim 
+local_id: C001
+existing_claim_ref: null
+plain_line: Not extracted yet.
+statement_technical: null
+raw_statement: null
+source_spans: []
+logical_form:
+  quantifier · modality · scope · time_context
+  conditional_premises: []
+  exact_negation: null
+  negation_status: not_assessed
+discovery:
+  referent · distinctions · relations · operations · constraints · invariants · consequences · open_questions
+classification:
+  primary_profile: other_open
+  additional_profiles: []
+  species · framework_lanes · domains · source_labels
+  classification_basis: null
+  status: PROPOSED
+terms: []
+profile_details: {}
+burden:
+  truth_conditions · defeat_conditions · defeat_kind
+  needed_support · source_reported_support · support_gaps · added_premises
+links: []            # → EVD · PRF · A-L4 · A-Z3 · A-PY · ORB records, each with its own id and receipt
+review:
+  state: PENDING
+  source_reported_statuses · what_not_established · conflicts
+extensions: {} 
+Nineteen profiles — the burden a claim carries (nine daily, nine extended, one escape hatch) 
+bridge daily 
+two named structures, explicit map, what is preserved and lost, reverse map, commutation test, rival maps — an analogy is not identity 
+formal daily 
+exact statement, definitions, premises, inference rules, proof and receipt refs, interpretation boundary 
+theological daily 
+admitted root, Scripture refs, translation and doctrinal context, interpretive premises, confession scope 
+definitional daily 
+term, source sense, reference definition, stipulation, type context, changed sense, dependent claims 
+model daily 
+model ref, assumptions, equations, parameters, initial and boundary conditions, predicted behavior, application bridge 
+empirical daily 
+population, operational quantity, units, measurement, protocol, denominator, uncertainty, controls, replication, scope 
+normative daily 
+moral standard, normative and factual premises, agents, knowledge/capacity, descriptive→normative bridge, countercases 
+metaphysical daily 
+entities, grounding relations, necessity kind, premises, alternative grounds, countermodels, assessment limits 
+predictive daily 
+derived from, expected outcome, metric, protocol, timeframe, failure threshold, preregistration, retrospective? 
+historical extended 
+event, dates, witnesses, testimony, transmission, documents, preservation, independence, rivals 
+statistical extended 
+denominator, estimator, uncertainty, selection, dependence, multiplicity, model assumptions 
+causal extended 
+cause, effect, causal model, intervention, counterfactual, confounders, identifiability 
+interpretive extended 
+text and version, language, morphology, context, interpretive rule, translation, rival readings 
+first_person extended 
+reporter, report, experience description, conditions, phenomenal scope, causal interpretation, limits 
+informational extended 
+information sense, encoding, semantics, measure, substrate, algorithm, complexity assumptions, scope 
+policy extended 
+objective, value premises, constraints, feasibility, costs, alternatives, outcome metrics 
+methodological extended 
+process, claimed capability, input class, evaluation protocol, baseline, failure modes, execution refs 
+translation extended 
+source claim, rendering, preserved meaning, added imagery, audience, equivalence review 
+other_open extension 
+proposed profile, why existing profiles fail, needed fields, burden, review hold — do not force a fit Two classifications on one card — ruling needed. The kernel gives a claim a route (how it is supported: definition, admitted root, formal consequence, … open question). Codex's package gives it a profile (what burden it carries: bridge, formal, theological, …). These are compatible if we say so: route answers "what kind of support is claimed," primary_profile answers "what would have to be true and what would defeat it." Both go on the card; neither replaces the other. If that is wrong, say which one wins. 
+Source (current home, used by versioned reference): D:\GitHub\Faith-through-physics-atoms\FINAL_VERIFICATION_CONTRACTS\01_CLAIMS — 05_FULL_CLAIMS_REFERENCE_TEMPLATE.yaml , 07_SINGLE_CLAIMS_API_PROMPT.md , validator 10_VALIDATE_CLAIMS.py (19 records, 8 rejection checks, 4 request-builder checks passed). Evidence is the next consolidation, not done. hub ORB Orbits → close ✕ 

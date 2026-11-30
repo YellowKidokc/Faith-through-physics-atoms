@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/c8c36c9f0cfb5e04fff2",
+  "node_id": "tp:axioms/01/AX-105",
+  "claim_id": "tp:AXIOMS/A14.1",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Universe evolves via chi-modified Friedmann dynamics.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show dark energy is static (w = -1 exactly). Demonstrate Hubble tension resolves without dynamic dark energy. Show χ-modified Friedmann gives wrong expansion history.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Universe evolves via chi-modified Friedmann dynamics.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-105",
+    "claim_id": "tp:AXIOMS/A14.1",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-105-dynamic-dark-energy.pill.yaml",
+    "source_pill_sha256": "sha256:65c140b267619db5e23c636347de72a98399cc95b7299eecb26e59351180cb59",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-105-dynamic-dark-energy.jsonld",
+      "sha256": "sha256:3f13a63def87fe24ae21c40bce2c16306496fc93d9a29536248c6e23fbdaed07"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-105-dynamic-dark-energy.pill.yaml",
+      "sha256": "sha256:65c140b267619db5e23c636347de72a98399cc95b7299eecb26e59351180cb59"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-105-dynamic-dark-energy.jsonld",
+      "sha256": "sha256:3f13a63def87fe24ae21c40bce2c16306496fc93d9a29536248c6e23fbdaed07"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "floor_axiom",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

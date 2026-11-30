@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.2.01.SUBSTRATE_REQUIREMENT",
+  "node_id": "A2.1",
+  "legacy_id": "tp:claim-evidence/2813dc92d56f95ad213f",
+  "title": "Substrate Requirement",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "A2.1 asserts that information cannot exist as free-floating abstraction and requires a substrate. The node layers a Lean-style conditional (∃S: Grounds(S, Information)) with recovered formal structures (embedding/projection/dynamics, category-theoretic functor, dependent types, Jaynes maximum entropy, Landauer-Bennett), regress-avoidance argument toward a self-grounding S_ω (χ-field), and multiple interpretive lenses. It is the forcing premise that leads to A2.2 (Self-Grounding).",
+  "story_rendering": "Information requires a substrate for instantiation.",
+  "formal_statement": "Assert a modal-ontological conditional: whenever information exists, a substrate that instantiates and grounds it exists.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "LEAN4_VERIFIED",
+    "lean_reference": "OldAxiomSubstrateRequirement.lean",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "A2.1 warrants only the formal-conditional claim that information is instantiated in some substrate under stated premises; it does not establish physical universality, the χ-field, the Christian Logos, or any solution to the substrate regress on its own.",
+  "kill_condition": "Show information existing without any substrate whatsoever (pure Platonic information). Demonstrate functional information in a true vacuum with zero fields.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node cites genuine, textbook physics (Landauer, Wootters-Zurek, Hawking/holography, CMB) as *instances* where information has a carrier. Those are valid physical results. However, the general claim 'every information requires a substrate' is a metaphysical/ontological universal, not a physical law with an identified state space, observable, and falsifiable test; the operative node conditional is logical (∃S: Grounds(S, Information)), not a physics equation. Hence formal_analogue, not native.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Several well-formed mathematical objects appear (functors, dependent types, exponential family, embedding-projection pairs), but the operative core conditional `∃S: Grounds(S, Information)` is a modal/ontological statement, not a theorem in a specified formal system. The note itself labels this `LOGICAL_OR_MODAL_CLAIM` and only claims Z3 checks consistency of a 'displayed formal conditional under specified premises'. That is formal analogue for the framework's overall assertion.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node's core move is verbal: 'Information requires a substrate' is a linguistic-normative statement whose meaning shifts between 'is physically encoded in', 'is metaphysically grounded in', and 'logically presupposes'. The note repeatedly flags this ('cannot smuggle unstated premises'). Without a stipulated semantics of 'Grounds' and 'Information', the language operation is interpretive.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "The node is about information and substrate; it does not address experience, subjectivity, attention, or awareness. 'Consciousness' does not appear. Any claim about consciousness here would be manufactured.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "There is no affective content, valence, arousal, or emotional operation in the node. The rhetorical layer mentions 'human experience' but does not model affect. A scalar or a 'field' does not thereby become an emotion.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node is properly classed as LOGICAL_OR_MODAL_CLAIM and the Z3 route only checks consistency/satisfiability. Two operations are legitimately logical: the conditional implication and the regress argument. Neither is logically *valid* (i.e., entailed) without premises; they are conditional entailments under stated assumptions. Logic does not endorse the physical or theological truth of any premise. Hence formal_analogue.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "653981c4b7990ac7af90be7d5d6397a3c51239946a092c6faeb071db9005e931",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-008-substrate-requirement.pill.yaml",
+    "source_pill_sha256": "sha256:2e50c86b65609896baf26eca5281181d21de5fc9577804fa926d4368d404a180",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.202184+00:00"
+  }
+}

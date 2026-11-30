@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.14.01.DYNAMIC_DARK_ENERGY",
+  "node_id": "A14.1",
+  "legacy_id": "tp:claim-evidence/c8c36c9f0cfb5e04fff2",
+  "title": "Dynamic Dark Energy",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "A framework_commitment node asserting that the universe evolves via chi-modified Friedmann dynamics, where an added Logos-field term rho_chi(t) (or G(t)/3 in the garbled display form) supplements ordinary matter density. The node is explicitly a scaffolding boundary statement: it names the cosmological domain, quotes a Friedmann-type equation, offers interpretive bridges to quintessence and to 'global grace', and admits no empirical or theological bridge by itself.",
+  "story_rendering": "Universe evolves via chi-modified Friedmann dynamics.",
+  "formal_statement": "Assert a chi-modified Friedmann expansion law as a framework boundary, without claiming empirical confirmation.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "A14.1 defines how the framework will speak about dark energy using a chi-modified Friedmann form; it does not establish that such a field exists, that it is measurable, or that it is the Logos.",
+  "kill_condition": "Show dark energy is static (w = -1 exactly). Demonstrate Hubble tension resolves without dynamic dark energy. Show χ-modified Friedmann gives wrong expansion history.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The equation is a legitimate Friedmann-type relation, but the node supplies no state space for chi, no equation of state, no potential, no observable prediction, and no test; calling it native physics would require at least an evolution law for rho_chi(t) and a proposed observational discriminator from Lambda-CDM.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The displayed equations are formal analogues of standard cosmology; Lean/Z3 checks of such a conditional establish consistency only, not physical truth. The garbled character string in the Mathematical Core block cannot be audited as mathematics at all.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is an explicit term-by-term renaming (quintessence scalar -> Logos field; expansion -> breath/sustenance), which is a structural correspondence at the lexical level; but no named invariant is given that the renaming preserves, so it does not rise to formal analogue.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The consciousness link is asserted via a theological-teleological premise ('Logos', 'Harvest') rather than a measurable operation; no state space, no IIT measure, no test.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node mentions 'Grace' and 'Breath of the Spirit' as interpretive imagery, not as an account of affect; no emotion state, valence, or appraisal operation is defined. Treating 'Global Grace' as an emotion would reduce a theological term to a psychological scalar.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Logic appears only as the consistency-checking operation on the conditional; the node itself states this does not establish physical or theological truth, which is correct and should be preserved.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "3758685b66a123ad098a8a7fa07b97a54bfa5391acd0bea8ae965ec9e0b4fab7",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-105-dynamic-dark-energy.pill.yaml",
+    "source_pill_sha256": "sha256:65c140b267619db5e23c636347de72a98399cc95b7299eecb26e59351180cb59",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.295304+00:00"
+  }
+}

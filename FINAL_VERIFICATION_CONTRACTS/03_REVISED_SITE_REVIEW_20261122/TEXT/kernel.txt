@@ -1,0 +1,28 @@
+CHAPEL · KERNEL — The kernel — types, envelope, routes, flags CHAPEL › KERNEL 
+KERNEL The kernel — types, envelope, routes, flags 
+kernel · schema · feeds under of the block · page id CHAPEL.KERNEL 
+The question 
+What kinds of things can fill the slots at all? 
+A plain answer looks like: "Eight types, one sentence form, eleven routes, eight flags. Compiles ≠ follows ≠ true ≠ supported ≠ canon." 
+What it reads, what it writes 
+Reads Nothing; it is the schema. 
+Writes The eight semantic types (Entity, Proposition, Relation, State, Event, Value, Norm, Context); the claim envelope; the eleven routes; the compiler rulings every station uses when it says why something does not pass. Codex / GPT-6.2 spec, Nov 18, 2026. 
+Highest grade it can award — 
+What it cannot do Decide truth, scripture, which theology is best, whether an analogy illuminates, or canon. Those are not mechanically decidable, and it says so. 
+Our format 
+One row per item. Every row carries the shared field envelope, then the station's own fields. 
+Shared envelope (every station) 
+value 
+applicability (applicable / not-applicable / unknown) 
+reason (if not applicable) 
+epistemic status (author-stated / reviewer-inferred / premise / derived / open-question) 
+source refs (id, hash, locator, quote only if verified) 
+missing information 
+KERNEL fields 
+types: E P R S D V N K 
+envelope: CLAIM id IN K MODALITY M PROPOSITION P … SUPPORT … STATUS 
+routes: definition · admitted root · formal consequence · conditional consequence · theological interpretation · historical claim · empirical claim · structural correspondence · analogy · speculation · open question 
+flags: TYPE_VALID · DERIVATION_VALID · MODEL_BRIDGE_OPEN · EVIDENCE_OPEN · ROUTE_MISMATCH · EQUIVOCATION_RISK · COUNTERMODEL_SURVIVES · CANON_UNDECIDED 
+Flags it can raise 
+all 
+Output file <DOCID>~~<YY>CHAPEL<MMDD>.KERNEL-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← VER Verdict hub close ✕ 

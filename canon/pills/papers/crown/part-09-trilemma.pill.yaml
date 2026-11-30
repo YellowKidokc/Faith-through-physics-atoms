@@ -1,0 +1,32 @@
+schema_version: canon-catalog/1.0
+id: tp:paper/crown/part-09-trilemma
+paper_id: tp:paper/crown/part-09-trilemma
+type: paper_component
+status: SOURCE_PENDING
+title: Part 09 Trilemma
+sources:
+- role: claim_extraction
+  path: master-equation/07_paper/crown/part-09-trilemma/claims.md
+  sha256: sha256:69a3ede56f28d5dc86ffe897ff2406287a8fde9ee139746ae7a2a4e2bf0b0c66
+- role: evidence_review
+  path: master-equation/07_paper/crown/part-09-trilemma/evidence.md
+  sha256: sha256:bfd16616bd024ffc224153aa2760d1e8307bbd731bf62eae535d2a238e8bfe9c
+- role: objections
+  path: master-equation/07_paper/crown/part-09-trilemma/breaks.md
+  sha256: sha256:6d1c935c8033d6f26473f9f581f89f9789419808a4a65fdb4ec28129d2a8f95e
+- role: proof_scaffold
+  path: master-equation/07_paper/crown/part-09-trilemma/formal-proof.md
+  sha256: sha256:ff467247f2304f2c578acf712510b167c6e3fbeb03da1b89eca0cbcf62baf9c1
+claim_ids: []
+evidence_ids: []
+formal_source_ids: []
+definition_ids: []
+argument_ids: []
+operator_ids: []
+truth_node_ids: []
+proof_obligation_ids: []
+link_rule: A usedByPaper edge requires an exact source span and a reviewed classification; catalog availability alone is not use.
+catalog_ref: canon/pills/index.v1.yaml
+graph_ref: canon/pills/graph.v1.yaml
+available_classifications: canon/pills/classification.v1.yaml
+classification_note: Crown source chapter was absent when these extraction scaffolds were made. No substantive claim or evidence link is inferred from a placeholder.

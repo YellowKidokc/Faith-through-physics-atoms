@@ -1,0 +1,29 @@
+schema_version: canon-catalog/1.0
+id: tp:paper/crown/part-10-historical-data
+paper_id: tp:paper/crown/part-10-historical-data
+type: paper_component
+status: SOURCE_PENDING
+title: Part 10 Historical Data
+sources:
+- role: claim_extraction
+  path: master-equation/07_paper/crown/part-10-historical-data/claims.md
+  sha256: sha256:513f2b4d04fc1ac434ad5df9b341ce062e330b19bbdf7d117c4aeb6cf454c7de
+- role: evidence_review
+  path: master-equation/07_paper/crown/part-10-historical-data/evidence.md
+  sha256: sha256:98635791955486246014dd873fd9e491075fb3200ab1c82711c65b90f766d157
+- role: objections
+  path: master-equation/07_paper/crown/part-10-historical-data/breaks.md
+  sha256: sha256:a820ec6f78e1f77ca6749789fd32b1842ccccf5fc6c4b7c34a53147b6e4b2074
+claim_ids: []
+evidence_ids: []
+formal_source_ids: []
+definition_ids: []
+argument_ids: []
+operator_ids: []
+truth_node_ids: []
+proof_obligation_ids: []
+link_rule: A usedByPaper edge requires an exact source span and a reviewed classification; catalog availability alone is not use.
+catalog_ref: canon/pills/index.v1.yaml
+graph_ref: canon/pills/graph.v1.yaml
+available_classifications: canon/pills/classification.v1.yaml
+classification_note: Crown source chapter was absent when these extraction scaffolds were made. No substantive claim or evidence link is inferred from a placeholder.

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "TH.16.04.BUDDHISM_FAILS_BC1",
+  "node_id": "T16.4",
+  "legacy_id": "tp:claim-evidence/370d0bff322e10622848",
+  "title": "Buddhism Fails BC1",
+  "node_kind": "theorem",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A framework-internal negative-identification theorem: because Buddhism affirms anātman (no permanent self), it cannot supply the permanence/aseity/infinite-Φ observer that BC1 demands, so BC1(B)=0. The note's formal apparatus is a set of conditional encodings (Z3_CONDITIONAL_ONLY) over stipulative predicates (Permanent, Self, Phi=∞, Sunyata, Svabhava); it does not establish IIT, quantum measurement ontology, or the truth of either Buddhist or Christian metaphysics.",
+  "story_rendering": "Buddhism fails BC1 (Terminal Observer) — anātman/śūnyatā precludes Φ=∞.",
+  "formal_statement": "Cross-tradition negative identification: show that anātman (as formalized) is inconsistent with the BC1 requirement for a permanent, self-grounding, infinite-Φ observer.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node shows only that Buddhism-as-formalized (anātman ⇒ ¬Permanent∘Self) is incompatible with BC1-as-formalized (∃O_T with Permanent, Self, Φ=∞); it does not establish IIT, the measurement problem's metaphysical nature, the full scope of Buddhist doctrine, or that any non-Buddhist tradition satisfies BC1.",
+  "kill_condition": "Show Buddhist metaphysics is compatible with Terminal Observer. Demonstrate anātman allows for functional observer without permanent self.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node borrows quantum-measurement and IIT vocabulary but supplies no state space, dynamical law, observable, scale, or test; Φ=∞ is asserted, not derived, and infinite integrated information is not part of standard IIT. The physics is decorative framing for a theological argument.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The derivations are syntactically valid conditionals over stipulated predicates and would pass a consistency check, but nothing here is a mathematical discovery: the axioms are chosen so the conclusion follows, and no theorem about mathematics (as opposed to about the labeling scheme) is proved.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is a real term-by-term mapping (anātman↔no permanent self, śūnyatā↔no inherent existence, pratītyasamutpāda↔no aseity), and the invariant 'no permanent self-identical observer' is preserved across the mapping. That is structural correspondence at the level of doctrinal vocabulary, not a demonstration about Buddhist thought as practiced.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node maps Buddhist accounts of mind onto IIT-flavored terms, but the bridge depends on unstated premises: that Φ is the right measure of consciousness, that a terminal observer is required for consciousness, and that Buddhist momentariness reduces to finite Φ. None is argued; the philosophical premise doing the work is a prior commitment to BC1's observer requirement.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no operation on affect, feeling, valence, or emotion. Its only person-level content is soteriological (the Eightfold Path, self-effort vs. grace), which is not an emotion operation and is not to be reduced to one.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "Implication-checking is genuinely what logic does here, and the reductio is valid given its premises. But logic delivers only conditional results: the proof shows anātman as formalized is incompatible with BC1 as formalized; it does not show either is true.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "4f87c957d0a903d0da469f96271ca096cdee29ec3388aa6d7b05260c99284944",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-117-buddhism-fails-bc1.pill.yaml",
+    "source_pill_sha256": "sha256:23bb6b9aedd3300ab2fb1820dd419f45aa5df71ddfd95cb018e3aa9e061c58e6",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.298956+00:00"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.2.01.CHI_ONTOLOGICAL_PRIORITY",
+  "node_id": "P2.1",
+  "legacy_id": "tp:claim-evidence/5f52c469bf43751c6865",
+  "title": "Chi Ontological Priority",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A framework-extended (FW_EXTENDED) property node asserting that a scalar Chi field chi(r,t) has 'ontological priority' over physical fields g_mu_nu and A_mu. The node supplies notation (an effective action, a dimensional constraint, a critical-threshold inequality) but explicitly screens itself as FORMAL_NOTATION_OR_BRIDGE with test route MANUAL_NORMALIZATION; no native physical, mathematical, psychological, or logical operation is demonstrated. Its only load-bearing content is an ordering claim plus an explicit theological bridge candidate that the page itself refuses to admit.",
+  "story_rendering": "χ is ontologically prior to spacetime — spacetime emerges from χ, not vice versa.",
+  "formal_statement": "Asserts an ontological ordering 'χ > g_mu_nu, A_mu' and offers a scalar-tensor-shaped effective action as its formal notation; the node self-routes to FORMAL_NOTATION_OR_BRIDGE / MANUAL_NORMALIZATION and admits no native physical, mathematical, psychological, or logical operation beyond that ordering claim.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "P2.1 is a framework-extended *property* whose only renderable content is the ordering assertion 'χ > g_mu_nu, A_mu' plus a candidate scalar-tensor action; it does not establish physical instantiation, theological identification, formal proof, or canon admission, and must be read as a labeled bridge candidate.",
+  "kill_condition": "Show spacetime existing without any informational substrate. Demonstrate χ depending on pre-existing spacetime (circular). Find a spacetime property that cannot be derived from χ.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The action has the shape of a legitimate scalar-tensor (Brans-Dicke/Chameleon-like) functional, so it is a valid *formal model candidate*. But the node itself declares it 'Contains notation but lacks enough typed structure for direct testing' and routes it to MANUAL_NORMALIZATION, and it supplies no state space, no field equations, no observable, and no possible measurement. Under the physics rule (state space, transformation, observable, constraints, scale, possible test), this cannot be native.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "Two real mathematical forms appear: an action integral (well-typed enough to be a formal analogue of scalar-tensor theory) and a dimension formula (ill-typed). Neither carries a proof, a domain definition, or an invariant. The node's own math ledger calls this FORMAL_NOTATION_OR_BRIDGE with MANUAL_NORMALIZATION and admits 'contains notation but lacks enough typed structure for direct testing'. The '>' symbol is notation, not a defined order. Hence formal_analogue, not native.",
+      "operations_count": 2
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The only genuine textual operation is a predicate transfer from philosophical idiom ('ontological priority') onto a physical symbol (chi). This is a semantic bridge, not a linguistic operation natively defined by the node. The node does not provide a semantics or grammar for '>' or for 'priority'.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node does not mention consciousness, experience, awareness, or any first-person state. The 'Human Door' paragraph speaks only of 'how order, intelligibility, and consistency are maintained in thought and observation' — a claim about order, not about consciousness per se. No operation can be manufactured here.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No emotion, affect, valence, or arousal term appears. The 'Human Door' text is cognitive ('thought and observation'), not affective.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "Logic here is only the check that the assertion is consistent with its stated upstream dependency (A2.2) and its downstream (P2.2). The node itself notes that automated formal tests 'test consistency of the displayed formal conditional under specified premises' — none of which are printed. So this is a formal-analogue-level logic check at best, not a native logical operation.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "83f4053651051085777d5cad96aa407e5cbca76e3fa6e07c36b0b5b49475ae1b",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-013-chi-ontological-priority.pill.yaml",
+    "source_pill_sha256": "sha256:bdf294ff98353ced89d1691d5f796bc0b2abd6b01a00c0044932d4574b356b7c",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.243698+00:00"
+  }
+}

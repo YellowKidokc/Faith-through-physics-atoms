@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.164.PEAR_LAB_RESULTS",
+  "node_id": "EV15.3",
+  "legacy_id": "tp:claim-evidence/add43ea30c1e58b70e54",
+  "title": "PEAR Lab Results",
+  "node_kind": "evidence",
+  "truth_predicate": "STRUCTURAL",
+  "summary": "A contested evidence node citing 28 years of PEAR (Princeton Engineering Anomalies Research) human-machine interaction data with a reported effect size around 1e-4. The note itself does not supply the dataset, the operator protocol, the statistics, or a native observably-defined transformation; it functions as a bridge/interp node connecting upstream P5.2 to downstream theological claims about human agency and 'weak measurement'. It is explicitly flagged evidence_contested, DATA_REQUIRED, and no bridges are admitted by the companion page.",
+  "story_rendering": "PEAR laboratory: 28 years of human-machine interaction evidence.",
+  "formal_statement": "Claim-relabeling of a contested aggregate statistic into a proposed mind-matter influence (evidence node presented as an 'Axiom of Agency')",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "NOT_MACHINE_CHECKED",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node may be cited as a contested evidence record for a small, historically reported mind-machine statistical deviation; it may not be cited as a native physical operation, a proof of mind-matter influence, or a canon-admitted axiom.",
+  "kill_condition": "Replicate PEAR with null result in pre-registered protocol. Show effect is equipment artifact. Demonstrate selection or reporting bias.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Claims a physical effect and a coupling mechanism ('weak measurement', 'feedback loop to the substrate', 'Logos Field χ') but provides no state space for the operator, no defined observable beyond 'bit statistics', no coupling operator, no noise spectrum, and no independent replication protocol inside the note. The quoted effect-size is a summary statistic, not a physical law. Hence an interpretive bridge (with an implicit theological/premise: χ-field), not a native physical operation.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The only mathematical content is a scalar effect size. No equation defines the operation; the Lean/Z3 note only certifies consistency of a displayed conditional, not the empirical claim. Term-by-term mapping is partial: 'effect size' ↔ standardized deviation from chance baseline; 'consistent over 28 years' ↔ stationarity claim. The invariant (stationarity of the deviation) is named. Therefore structural correspondence at low confidence, not a native mathematical operation (no theorem, no proof, no formal operator here).",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is an explicit, traceable term-mapping chain from the original claim to increasingly weighted labels. The invariant is the underlying dataset, which is unchanged. The linguistic operation is real (relabeling + register-shifting) but the labels drift in epistemic weight ('evidence' → 'axiom' → 'proof'). This is a genuine structural correspondence of register-translation, not a native linguistic transformation (no grammar, no semantic-operator defined).",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Consciousness is invoked as a causal agent ('Free Will is … a physical Control Input'). Getting from a bit-statistic shift to a claim about consciousness requires the extra premise that the shift is caused by intention (not artifact, not selection). No operational definition or measurement of consciousness is offered. Therefore interpretive bridge with an explicit premise: 'intention is a control input coupled to χ'.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "Emotion is not operationalized or measured anywhere in the node. 'Faith' and 'Will' are mentioned in a theological register but are not decomposed into emotion variables, affect, valence, or arousal. Manufacturing an emotion operation would violate rule 9 (no scalar reduction) and rule of no-manufacture. no_mapping is the honest result.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node itself admits the Lean/Z3 run only checks internal consistency. That is a valid formal-logic analogue (satisfiability of premises), not evidence for the empirical claim or for any bridge. Logic does not establish that premises are physically or theologically true (rule 10). Hence formal_analogue.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "7bd6dfca8ad66774722279d449899c244c7af263da85160cca1e9725ac3d9199",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-112-pear-lab-results.pill.yaml",
+    "source_pill_sha256": "sha256:7191327c33223e6cb5eba1f3eff1ed83114f84f5caee76c2b35726a034f7d74f",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.334253+00:00"
+  }
+}

@@ -36,6 +36,7 @@ async def complete(
         "model": model,
         "messages": messages,
         "temperature": temperature,
+        "max_tokens": 16384,
     }
     if json_mode:
         body["response_format"] = {"type": "json_object"}

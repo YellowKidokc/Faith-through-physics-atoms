@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "BC.05.SUPERPOSITION_PRESERVED_UNTIL_COLLAPSE",
+  "node_id": "BC5",
+  "legacy_id": "tp:claim-evidence/cf92fa857b67c0832bb2",
+  "title": "Superposition Preserved Until Collapse",
+  "node_kind": "boundary",
+  "truth_predicate": "THEOLOGICAL",
+  "summary": "A framework boundary node asserting that quantum superposition survives unitary evolution until an observer's voluntary collapse; it bundles valid textbook results (unitarity, no-cloning, Lindblad decoherence, quantum Zeno) with unbridged theological claims (God as root, chi-field actualization, free-will participation in collapse). The node itself admits only an extended/boundary status, no explicit math lane, and no test route.",
+  "story_rendering": "Superposition preserved pre-collapse — vulnerability window exists.",
+  "formal_statement": "Preservation of superposition under unitary evolution until an observation event (labeled 'collapse')",
+  "rigor_vector": {
+    "predicate_weight": "AXIOMATIC_THEOLOGICAL",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "BC5 is a boundary node asserting framework-level persistence of superposition until a voluntary collapse; its physics content is standard unitary evolution and decoherence, but the distinctive claim (voluntary terminal-observer collapse, God-grounded actualization of the chi-field) is an interpretive bridge with no state space, no test route, and an undefined operator O_T.",
+  "kill_condition": "Show free will doesn't require a vulnerability window. Demonstrate pre-determination is compatible with BC5. Show the window doesn't map to free will.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The unitary-evolution, projection, Lindblad and no-cloning statements are standard physics, but the node's own headline claim is 'O_T preserves |ψ⟩ until voluntary collapse' — a symbol O_T that is never defined and a 'voluntary' collapse that no physics framework supplies. The physics content therefore stands as a valid model whose physical instantiation of the node's distinctive claim (voluntary observer collapse as the terminus) is not established; the node itself classifies the route as NONE.",
+      "operations_count": 4
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The unitary-preservation theorem, modal persistence claim, and category description are all valid mathematical statements of the forms displayed. What is NOT proven mathematically is that any physical observer performs them, or that O_T (undefined symbol) is a unitary operator. The ledger itself lists screening lane NO_EXPLICIT_MATH, so the mathematics is displayed but not formalized in Lean/Z3.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The node uses 'superposition' in at least three registers (quantum, modal-logical, theological chi-field) but supplies no term-by-term mapping or invariant; the human-experience line is a rhetorical translation, not a linguistic operation. There is no grammar, semantics, or translation algorithm operative in the node.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node claims human choice participates in collapse and God's observation continuously actualizes chi, but supplies no model of consciousness (no subject, no access, no global workspace) and no criterion for which observations collapse what. The bridge from 'observation' to 'conscious choice' is a philosophical/theological premise, not a result.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no emotional register: 'voluntary', 'human choice', and 'free will' are volitional/logical terms, not affective states, and no emotion vocabulary, affect dynamics, or scalar emotional quantities are present.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The modal □/◇ claim and the no-cloning reductio are valid logical forms. However the truth of the premises — especially 'observation is an event' and the undefined O_T — is not established logically, and the node conflates logical necessity with physical actualization.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "81be3a374cd558dfe9e710bf2bab7bc692010889af8a50d6f18aace3b464e6db",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-062-superposition-preserved-until-collapse.pill.yaml",
+    "source_pill_sha256": "sha256:c163d20d4bd7a1625d70543f6914023347da24da4c6fa5998153dd38902759b9",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.269497+00:00"
+  }
+}

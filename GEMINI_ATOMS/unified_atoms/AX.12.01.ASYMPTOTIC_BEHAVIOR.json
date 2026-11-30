@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.12.01.ASYMPTOTIC_BEHAVIOR",
+  "node_id": "A12.1",
+  "legacy_id": "tp:claim-evidence/39712dbac28980d694e5",
+  "title": "Asymptotic Behavior",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "Framework-commitment axiom asserting that all soul-state trajectories governed by the destiny equation converge asymptotically to one of two fixed points (Phi=0 or Phi=Phi_max), never wandering eternally; the note supplies a substantial 1-D dynamical-systems apparatus (Lyapunov functions, omega-limit sets, basin partition, Morse-Smale structure, measure-theoretic and category-theoretic glosses) as the formal core, with theological eschatology (Heaven/Hell as attractors, Omega Point as Christ) supplied by explicit but unadmitted bridge premises.",
+  "story_rendering": "All trajectories have limiting behavior as t → ∞.",
+  "formal_statement": "Attractor-limit convergence: the ODE dot(Phi) = sigma*gamma*Phi*(Phi_max-Phi) on [0,Phi_max] drives every trajectory to one of two fixed points 0 or Phi_max.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "Asymptotic convergence of a 1-D logistic ODE to one of two fixed points is mathematically native and auditable, but the identification of Phi with a soul variable, of the two fixed points with Heaven and Hell, and of the Terminal Observer with God are interpretive bridges requiring premises this node does not defend.",
+  "kill_condition": "Show trajectories without limiting behavior (chaotic with no attractor). Demonstrate moral trajectories that oscillate indefinitely without convergence.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The ODE, Lyapunov, omega-limit and compactness arguments are standard and valid mathematics, but the note supplies no physical state space (no unit, observable, or measurement protocol for Phi), no empirical test, and no derivation of the destiny equation from any physical law. Equations are audited as claims, not evidence.",
+      "operations_count": 4
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "Every displayed equation is a standard, checkable dynamical-systems result valid within its stated hypotheses (1-D autonomous flow, positivity of gamma, invariant interval). This is the one lens where the node's own content is a genuine native operation, not a bridge.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The note uses attractor, fixed point, basin, omega-limit, Morse-Smale as technical terms and simultaneously as theological labels. The mapping is term-by-term but the invariant (ODE convergence) is preserved only on the mathematical side, so this is a labeled structural correspondence, not identity.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "H_soul and psi(t) in H_soul are postulated but the note never specifies what Hilbert space, what operators, or what it means for a conscious state to be an element of it. The Zeno effect is a valid quantum result but its application to conscious souls requires a philosophical/theological premise (that souls are quantum-measurable, and that God's observation is a projective measurement) that the note does not defend.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no affective state, no valence/arousal structure, no appraisal dynamics, and no scalar that is claimed to represent emotion. Coherence is defined as a dynamical variable, not an emotion. Mapping emotion onto Phi would reduce persons to a scalar, which the rules forbid.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The implication structure is explicitly formal and auditable: the antecedent is the ODE plus its hypotheses, the consequent is the existence-and-uniqueness-of-limit claim, and the argument (monotone convergence for bounded trajectories on a compact invariant interval) is valid. What logic cannot establish here is the truth of the theological reading placed on the attractors.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "1a3310e703241cc0a3b8ef5087f685e0041d6a7b12a930a2718a60abe96c731b",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-093-asymptotic-behavior.pill.yaml",
+    "source_pill_sha256": "sha256:5819d359015b9428e5186d89d9f2cbd985a09147d56166d7080d7c7d3b925716",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.288856+00:00"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "run_id": "run_11db48ea-6af5-4caf-aebc-1fa49e9273e2",
+  "paper_uuid": "a5971573-b900-403d-9d21-d874b091ae88",
+  "stations": [
+    "atoms"
+  ],
+  "provider": "deepseek",
+  "started_at": "2026-09-23T21:23:30.131011+00:00"
+}

@@ -1,0 +1,11 @@
+schema_version: canon-science-pill/1.0
+id: tp:science/modified-schrodinger-collapse
+type: scientific_concept
+title: Modified Schrödinger equation with collapse
+kind: proposed_model
+scientific_standing: unreviewed
+review_status: framework_proposal_needs_test
+status: CANDIDATE_CLASSIFICATION_NOT_ADMITTED
+source_registry: canon/science/registry.v1.json
+source_registry_sha256: sha256:1a0a102ce4bd4ef7cd9a971029d784b987dcb6d1ded315d314d396b76ac32bd8
+mention_rule: Lexical mentions are discovery leads, not support or proof.

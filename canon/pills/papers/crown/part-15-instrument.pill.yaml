@@ -1,0 +1,29 @@
+schema_version: canon-catalog/1.0
+id: tp:paper/crown/part-15-instrument
+paper_id: tp:paper/crown/part-15-instrument
+type: paper_component
+status: SOURCE_PENDING
+title: Part 15 Instrument
+sources:
+- role: claim_extraction
+  path: master-equation/07_paper/crown/part-15-instrument/claims.md
+  sha256: sha256:8c09a1be35b780b7a99ee8a386de095ceef43eb947e98d60688b1bbbc9d6ae69
+- role: evidence_review
+  path: master-equation/07_paper/crown/part-15-instrument/evidence.md
+  sha256: sha256:af98dbd5c77e173a0fe210599e53c485b5b89163f385b7963bcff20119c81519
+- role: objections
+  path: master-equation/07_paper/crown/part-15-instrument/breaks.md
+  sha256: sha256:4c3ce45d46291642de0cf96a9c09ee9dc6addb3ca59f8406cd78f5bbfd833fec
+claim_ids: []
+evidence_ids: []
+formal_source_ids: []
+definition_ids: []
+argument_ids: []
+operator_ids: []
+truth_node_ids: []
+proof_obligation_ids: []
+link_rule: A usedByPaper edge requires an exact source span and a reviewed classification; catalog availability alone is not use.
+catalog_ref: canon/pills/index.v1.yaml
+graph_ref: canon/pills/graph.v1.yaml
+available_classifications: canon/pills/classification.v1.yaml
+classification_note: Crown source chapter was absent when these extraction scaffolds were made. No substantive claim or evidence link is inferred from a placeholder.

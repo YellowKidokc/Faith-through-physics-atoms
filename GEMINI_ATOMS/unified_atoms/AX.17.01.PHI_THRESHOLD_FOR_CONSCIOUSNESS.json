@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.17.01.PHI_THRESHOLD_FOR_CONSCIOUSNESS",
+  "node_id": "A17.1",
+  "legacy_id": "tp:claim-evidence/b5b936e41f6f30127b95",
+  "title": "Phi Threshold For Consciousness",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "A hypothesis-status axiom asserting that consciousness supervenes on information processing and that a Φ threshold separates non-observer from observer systems. The note supplies an IIT-style Φ definition, a supervenience conditional, a category-theoretic functor sketch, Hilbert-space and free-energy decorations, and a claimed but non-rigorous 'threshold existence' proof; the formal core is a definitional conditional, not an empirical result.",
+  "story_rendering": "Consciousness supervenes on information processing — Φ threshold exists.",
+  "formal_statement": "Φ-threshold gating: Φ > Φ_threshold → observer status, with Φ defined by minimum-partition KL divergence over a transition probability matrix.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "A17.1 defines a hypothesized formal threshold on integrated information that would mark observer status; it does not establish the threshold value, prove ensoulment or moral status, or supply an empirical measurement of 'observer status' outside the IIT/PCI proxies.",
+  "kill_condition": "Show consciousness doesn't have a threshold (either present or not). Demonstrate Φ doesn't predict consciousness.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The Φ formula is a genuine IIT-domain construct, but the note gives no dynamical law, state-space specification for any actual system, observable independent of Φ, or possible falsifying measurement of 'observer status.' The threshold is asserted, not derived; the 'proof' in Section 1 is a verbal chain, not a physical derivation. Equation presence is not empirical evidence.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The supervenience conditional and the functor sketch are internally coherent mathematical forms, and Z3/Lean can check consistency of the conditional. But the 'Theorem (Phi Threshold)' proof is not a proof: step 6 ('there exists minimum Φ for meaningful distinction') is asserted, and step 3 appeals to A10.1. No theorem about Φ_threshold is actually derived.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The note uses explicit register markers ('Canon Boundary', 'Warrant Control', 'Bridge Discipline', 'hypothesis'), giving a term-by-term mapping between labels and epistemic slots. But it is discourse structure, not a formal linguistic operation; 'consciousness', 'observer', 'witness' are used in overlapping senses across Section 1 and Section 2.2 without a fixed definition.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Φ-as-consciousness and PCI as proxy are genuine consciousness-science proposals, but the note admits the threshold value is empirical and unestablished, and the 'ensoulment' move requires an additional theological premise the note itself does not supply in canon. The bridge is allowed but must be labeled, and the note does not fully label the ensoulment step as requiring a premise.",
+      "operations_count": 2
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node never addresses affect, valence, arousal, appraisal, or any emotional variable. Φ is an information-integration scalar and is explicitly not a valence measure. Manufacturing an emotion operation would violate the no-fabrication rule; a scalar Φ does not become an emotion merely because it is a number.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The note itself defines logic as checking implication and consistency, and it correctly discloses that Z3/Lean does not certify the physical or theological bridges. That is a genuine logic operation with an explicit scope. Separately, the node's own threshold 'proof' fails as a logical derivation because 'meaningful distinction' is undefined and existence is assumed rather than derived.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "ce57c562e995de8fab65201ef2fecbce45200ce70a049e872248197db2b3b4e6",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-120-phi-threshold-for-consciousness.pill.yaml",
+    "source_pill_sha256": "sha256:ccde523d7a584c424189cfa75ef231e477843c243cb26b820257031827166d08",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.335705+00:00"
+  }
+}

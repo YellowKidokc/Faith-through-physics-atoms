@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/add43ea30c1e58b70e54
+node_id: tp:axioms/01/AX-112
+claim_id: tp:AXIOMS/EV15.3
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: 'PEAR laboratory: 28 years of human-machine interaction evidence.'
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Replicate PEAR with null result in pre-registered protocol. Show effect is equipment artifact. Demonstrate selection or reporting bias.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: 'PEAR laboratory: 28 years of human-machine interaction evidence.'
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-112
+  claim_id: tp:AXIOMS/EV15.3
+  source_pill: mothership/pills/axioms/01_canonical/AX-112-pear-lab-results.pill.yaml
+  source_pill_sha256: sha256:7191327c33223e6cb5eba1f3eff1ed83114f84f5caee76c2b35726a034f7d74f
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-112-pear-lab-results.jsonld
+    sha256: sha256:1d2fc1dad39d9e08c9651142d8a6a92f5d6dc58f49910e6c511e4fda95426519
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-112-pear-lab-results.pill.yaml
+  sha256: sha256:7191327c33223e6cb5eba1f3eff1ed83114f84f5caee76c2b35726a034f7d74f
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-112-pear-lab-results.jsonld
+  sha256: sha256:1d2fc1dad39d9e08c9651142d8a6a92f5d6dc58f49910e6c511e4fda95426519
+paper_ids: []
+source_claim_class: empirical_anchor
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/6e15be6a93298a2766ab",
+  "node_id": "tp:axioms/01/AX-141",
+  "claim_id": "tp:AXIOMS/D19.6",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Law VI: Closed systems cannot increase own coherence.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show closed system coherence increase. Identical to defeating AX-025.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Law VI: Closed systems cannot increase own coherence.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-141",
+    "claim_id": "tp:AXIOMS/D19.6",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-141-law-vi-coherence-non-increase.pill.yaml",
+    "source_pill_sha256": "sha256:31b5ebc7c80f24df9e6f750b722b18e06e50d9a80ba0403c560b394e3c43f4d5",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-141-law-vi-coherence-non-increase.jsonld",
+      "sha256": "sha256:b621f012cd5185cab1731eeff738c4dc72fde6dc7319904f9947478511e4b880"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-141-law-vi-coherence-non-increase.pill.yaml",
+      "sha256": "sha256:31b5ebc7c80f24df9e6f750b722b18e06e50d9a80ba0403c560b394e3c43f4d5"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-141-law-vi-coherence-non-increase.jsonld",
+      "sha256": "sha256:b621f012cd5185cab1731eeff738c4dc72fde6dc7319904f9947478511e4b880"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "definition",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

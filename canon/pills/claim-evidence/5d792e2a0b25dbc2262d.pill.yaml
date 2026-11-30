@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/5d792e2a0b25dbc2262d
+node_id: tp:axioms/01/AX-109
+claim_id: tp:AXIOMS/PRED14.1
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: H₀ tension resolves toward H₀ = 73.0 ± 1.0 km/s/Mpc via grace-modified Friedmann.
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Measure H₀ definitively and show it disagrees with prediction. Show tension resolves via systematic error rather than new physics.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: H₀ tension resolves toward H₀ = 73.0 ± 1.0 km/s/Mpc via grace-modified Friedmann.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-109
+  claim_id: tp:AXIOMS/PRED14.1
+  source_pill: mothership/pills/axioms/01_canonical/AX-109-h0-tension-resolution.pill.yaml
+  source_pill_sha256: sha256:9cb207261264109f9194b398d9a1788e7e004267385319610920062de2c218fd
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-109-h0-tension-resolution.jsonld
+    sha256: sha256:f7938d3f6d85fcb781ace2744402e73464b95a668e9bee36b4697b395f60dfb6
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-109-h0-tension-resolution.pill.yaml
+  sha256: sha256:9cb207261264109f9194b398d9a1788e7e004267385319610920062de2c218fd
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-109-h0-tension-resolution.jsonld
+  sha256: sha256:f7938d3f6d85fcb781ace2744402e73464b95a668e9bee36b4697b395f60dfb6
+paper_ids: []
+source_claim_class: prediction
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

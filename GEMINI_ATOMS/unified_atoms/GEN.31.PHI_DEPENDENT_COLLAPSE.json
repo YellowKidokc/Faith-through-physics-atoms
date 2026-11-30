@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.31.PHI_DEPENDENT_COLLAPSE",
+  "node_id": "E6.2",
+  "legacy_id": "tp:claim-evidence/80fd58787a30cd1b59aa",
+  "title": "Phi-Dependent Collapse",
+  "node_kind": "prediction",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A scaffold equation claiming that a collapse rate Γ scales as a power law of an integrated-information measure Φ: Γ(Φ) = Γ₀·(Φ/Φ_ref)^α. The node labels this 'Ontological', tags it AX_SCAFFOLD / equation, and audited it under NO_EXPLICIT_MATH with test route NONE. It is the upstream formal support for the downstream node 'Collapse-Rate-Proportional-To-Phi' (P6.1). No state space, no empirical Φ measurement, and no physical collapse model are specified in the note.",
+  "story_rendering": "iℏ d|ψ⟩/dt = (Ĥ - iγΦ)|ψ⟩ — Collapse rate depends on observer integration Φ.",
+  "formal_statement": "Declares a power-law ansatz linking an unspecified scalar Φ to an unspecified collapse rate Γ, functioning as a formal scaffold feeding downstream node P6.1.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "E6.2 asserts a functional form Γ = Γ₀(Φ/Φ_ref)^α under a self-declared scaffold label; it establishes no physical law, no consciousness identity, no empirical evidence, and no theological admission — its only defensible content is a conditional formal premise for downstream derivations.",
+  "kill_condition": "Show collapse rate is independent of Φ. Measure collapse rates for systems with known Φ and show no correlation. Demonstrate low-Φ and high-Φ observers produce identical collapse.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The equation is dimensionally undetermined and no Hilbert space, Lindblad/GRW/CSL structure, observable, or empirical target is named. The node itself is screened NO_EXPLICIT_MATH with test route NONE. It reads as a proposed physical scaling law, not an established one, so it is at best a formal analogue of a physical process.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The displayed expression is a well-formed parametric family (functional form is valid math). Its structural content is that Γ is a homogeneous function of degree α in Φ normalized at Φ_ref. That alone is math; that it describes a real rate is not established. The node's own ledger classed it NO_EXPLICIT_MATH, so the math here is thin — the displayed form is closest to a declared ansatz, not a derived identity.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is an explicit term-to-definition mapping (term → equation sentence), and the invariant is terminological stability. This is a definition, not a native linguistic operation on sentences (no entailment relation is stated here; that belongs to logic).",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The phrase 'integrated information' imports an IIT-adjacent consciousness term, but the node never identifies Φ with phenomenal consciousness, never cites IIT, and never addresses the hard problem. The bridge is philosophical: it requires the additional premise that Φ is the right measure of consciousness and that conscious degree physically modulates collapse.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no affect term, no valence, no arousal, and no phenomenology. The human-door gloss ('order, intelligibility, and consistency are maintained in thought and observation') is a rhetorical frame, not an emotional operation. Manufacturing one here would be a category error.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node functions as a conditional premise feeding P6.1. Logic can assess the shape of the implication and consistency of the premises; it cannot certify that Φ physically drives collapse or that God grounds it. So the logical role is real, but confined to derivational bookkeeping.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "806cbe9abcfcf3c31e3da832df1bb441171bbe6e2daf04d0d688a5f9b6ec1986",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-051-phi-dependent-collapse.pill.yaml",
+    "source_pill_sha256": "sha256:73046b43ecd28a8c4a92edb2e08c2b14a3310368c75a04f4cc8a18a4e84c2dff",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.221861+00:00"
+  }
+}

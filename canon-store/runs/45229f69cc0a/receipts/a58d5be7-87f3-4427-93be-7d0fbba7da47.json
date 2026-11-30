@@ -1,0 +1,14 @@
+{
+  "request_id": "a58d5be7-87f3-4427-93be-7d0fbba7da47",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "prompt_hash": "sha256:dc4659de6bcc8a97128b434baf6539749024c497a205550c738dc06218147ed8",
+  "response_hash": "sha256:d63bd4cc9df8cdbd05c2ec24e7927d8b956591b5416841701dd7d212a3f4b61c",
+  "input_tokens": 2288,
+  "output_tokens": 8192,
+  "cost_usd": 0.0026140800000000004,
+  "latency_seconds": 27.68390417098999,
+  "timestamp_utc": "2026-11-13T12:03:25.132702+00:00",
+  "status": "json_parse_error",
+  "parse_error": "Expecting property name enclosed in double quotes: line 798 column 1 (char 32551)"
+}

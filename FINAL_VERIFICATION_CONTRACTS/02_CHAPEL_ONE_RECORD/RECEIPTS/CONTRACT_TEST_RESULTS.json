@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "One paper with all station sections and source anchors",
+      "result": "PASS"
+    },
+    {
+      "name": "JSON Schema: MODEL_DRAFT.schema.json",
+      "result": "PASS"
+    },
+    {
+      "name": "JSON Schema: ONE_RECORD.schema.json",
+      "result": "PASS"
+    },
+    {
+      "name": "JSON Schema: RUNNER_RECEIPT.schema.json",
+      "result": "PASS"
+    },
+    {
+      "name": "Model cannot add execution receipts",
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "Model cannot grant proof status",
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "Unknown claim link",
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "Quote/source mismatch",
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "Incomplete CLS coverage",
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "Invalid hidden human ruling",
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "Nonapplicable station cannot invent a result",
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "Synthetic receipt shape only",
+      "result": "PASS"
+    },
+    {
+      "name": "Synthetic receipt cannot stand in for a run",
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "Old source hash",
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "Lean failed axiom query",
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "Lean missing target results",
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "Lean sorryAx",
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "Execution log hash missing",
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "Expected checks missing",
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "Z3 unknown cannot pass",
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "Python failed control cannot pass",
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "Ten question anchors",
+      "result": "PASS"
+    },
+    {
+      "name": "Expandable private YAML",
+      "result": "PASS"
+    },
+    {
+      "name": "Public field catalog excludes actual private record",
+      "result": "PASS"
+    }
+  ],
+  "count": 24,
+  "provider_calls": 0,
+  "Lean_Z3_scientific_Python_executed": false,
+  "scope": "Schema, literal anchors, coverage, links, receipt-consistency rejection and HTML projection tests. Synthetic receipts are not actual executions."
+}

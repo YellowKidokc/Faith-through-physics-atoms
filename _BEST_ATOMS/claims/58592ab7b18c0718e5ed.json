@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/58592ab7b18c0718e5ed",
+  "node_id": "tp:axioms/01/AX-115",
+  "claim_id": "tp:AXIOMS/T16.2",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Islam fails BC4 (Three Observers Required) — Tawhid precludes trinity.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show Islam satisfies BC4 through an alternative reading. Demonstrate Tawhid is compatible with internal observer plurality. Show BC4 doesn't require literal three.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Islam fails BC4 (Three Observers Required) — Tawhid precludes trinity.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-115",
+    "claim_id": "tp:AXIOMS/T16.2",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-115-islam-fails-bc4.pill.yaml",
+    "source_pill_sha256": "sha256:6cac288da7c12fa47f01b873713fc125358a21a77654d6e5065ef434e74f9a3c",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-115-islam-fails-bc4.jsonld",
+      "sha256": "sha256:c0ee99020cdbf5dc803c2335d9dcbe1b9b955482b97f04e68863b162add67e2f"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-115-islam-fails-bc4.pill.yaml",
+      "sha256": "sha256:6cac288da7c12fa47f01b873713fc125358a21a77654d6e5065ef434e74f9a3c"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-115-islam-fails-bc4.jsonld",
+      "sha256": "sha256:c0ee99020cdbf5dc803c2335d9dcbe1b9b955482b97f04e68863b162add67e2f"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "theorem",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.187.GENTLENESS_MEASUREMENT_DOMAIN",
+  "node_id": "F8",
+  "legacy_id": "tp:claim-evidence/47db442b8909972ae58c",
+  "title": "Gentleness Measurement Domain",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "F8 defines a candidate scalar 'Gentleness metric' F_Gentleness = F_req/F_app gated by sufficiency, plus variants: a ratio with an indicator, an operator product with a projection, and a diffusion-reaction field PDE. It also offers category-theoretic, information-theoretic, and control-theoretic framings, all classified DEFINITION_OR_MEASURE / LEAN_SPECIFICATION, with no admitted physical or theological bridge.",
+  "story_rendering": "Gentleness = calibration of force to necessity; minimal force for coherent outcome.",
+  "formal_statement": "Definition / measure construction: a bounded, gated ratio F_G = F_req/F_app in [0,1] with a sufficiency indicator, plus optional operator and field-PDE variants.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "F8 defines a candidate bounded, gated ratio measure of 'calibrated force' and a family of arithmetic/operator/PDE variants; it is formally consistent as a definition, but supplies no admitted physical, psychological, or theological bridge — every application beyond the arithmetic itself is a labeled analogy awaiting verification.",
+  "kill_condition": "Show gentleness without force optimization. Demonstrate optimal force without gentleness.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The node borrows physics conventions (force symbol, Laplacian, diffusion constant) and lists 'gentleness field dynamics' and physical analogies (thermostat, damping, impedance). But it supplies no state space, observable, units, or candidate physical system whose F_app/F_req can be measured. It reads as a mathematical template with a physics costume; 'Physics' is listed as a native domain in Bridges, but no bridge is admitted.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The elementary ratio, its boundedness, the maximum-at-calibration proof, and the indicator form are all valid mathematics under the stated hypotheses. The 'Optimal Gentleness Theorem' is a one-line derivative of a monotone decreasing function — true but trivial. The category and information-theory framings are assertions without functoriality or measure-theoretic proofs. The mathematical core 'min(force) s.t. outcome = coherent' does not type-match the ratio formula, which maximizes gentleness, not minimizes force directly.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node asserts 'Gentleness (prautēs) = coherence-based measurement domain' without any lexical, semantic, or translational argument. The Greek term ordinarily denotes meekness/mildness; mapping it to a ratio metric requires an interpretive premise (that gentleness is essentially calibration of force) that the note does not defend. This is a bridge, not a native linguistic operation.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node asserts a relationship to Integrated Information (Φ) via a ratio. It also lists neural correlates (motor cortex, cerebellum, prefrontal inhibition, amygdala). But Φ itself is contested and computationally hard for real systems, and 'intended Φ change' is not a standard IIT quantity — this requires an interpretive premise that agents have target Φ signatures. Therefore interpretive_bridge, not native_operation.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The note lists behavioral and neural 'markers' of gentleness, and includes de-escalation and emotional expression in a composite score. But it does not reduce a person to a scalar as a claim — it offers a scoring rubric. Mapping 'gentleness' as an affective/emotional category to this score requires an interpretive premise (that the construct space is one-dimensional and additive). No emotion measurement apparatus is specified.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The implication from the definition to the four properties is valid within the stated hypotheses (positivity of F_req, F_app). The Lean specification route (as quoted) formally checks consistency of the conditional but, as the note explicitly states, does not certify physical or theological bridges. This is genuine logical work — hence native_operation for logic only.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "71a5478160c3268f02ca1ac191a331d51d220ca83fc1f5ba74fa33580ea10f0e",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-159-gentleness.pill.yaml",
+    "source_pill_sha256": "sha256:8f62f5589c3915a2f946a3f42fab77b92cfcc054f4a4856375dfda20a4da8bbb",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.354414+00:00"
+  }
+}

@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/debfa242a99e190e8fad
+node_id: tp:axioms/01/AX-126
+claim_id: tp:AXIOMS/PROT18.2
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: 'Protocol: Measure gravitational deviation in high-coherence states.'
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Run the experiment and get null result.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: 'Protocol: Measure gravitational deviation in high-coherence states.'
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-126
+  claim_id: tp:AXIOMS/PROT18.2
+  source_pill: mothership/pills/axioms/01_canonical/AX-126-consciousness-collapse-test.pill.yaml
+  source_pill_sha256: sha256:20143cd658d66b3524adcc43b9b486e7f3d96a51644e13805ed81c29b5264eed
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-126-consciousness-collapse-test.jsonld
+    sha256: sha256:8f6e6bde622c7818e3b29d8cbabb2f95d2e40d6d08688112781bda5aad1d32e6
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-126-consciousness-collapse-test.pill.yaml
+  sha256: sha256:20143cd658d66b3524adcc43b9b486e7f3d96a51644e13805ed81c29b5264eed
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-126-consciousness-collapse-test.jsonld
+  sha256: sha256:8f6e6bde622c7818e3b29d8cbabb2f95d2e40d6d08688112781bda5aad1d32e6
+paper_ids: []
+source_claim_class: empirical
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

@@ -1,0 +1,2849 @@
+{
+  "registry_schema": "cpe-lfh-category-registry/1.0",
+  "standing": "PROPOSAL_FOR_REVIEW",
+  "categories": [
+    {
+      "id": "assertion.descriptive",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.causal",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.correlational",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.predictive",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.normative",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.definitional",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.mathematical",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.logical",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.metaphysical",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.theological",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.historical",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.methodological",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.identity",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.existence",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.universality",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.uniqueness",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.necessity",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.sufficiency",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.impossibility",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.completeness",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.equivalence",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.bridge",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.isomorphism",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.analogy",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.interpretation",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.model",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.measurement",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "assertion.publication",
+      "family": "claim",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.deductive",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.constructive",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.contradiction",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.induction",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.exhaustion",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.equivalence",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.uniqueness",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.impossibility",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.bound",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.convergence",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.invariance",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.symmetry",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.conservation",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.probabilistic",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.statistical",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.causal",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.abductive",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.transcendental",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.computational",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.formal_kernel",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.argumentative",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.source_synthesis",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "proof.none",
+      "family": "proof",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.primary_document",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.peer_reviewed",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.dataset",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.measurement",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.experiment",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.observation",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.simulation",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.testimony",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.historical",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.scripture",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.formal_receipt",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.computational_receipt",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.replication",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.meta_analysis",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.review",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.prior_art",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.negative",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.contrary",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.null",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.missing",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.dependent_source",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.independent_source",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.retracted",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "evidence.unverified_citation",
+      "family": "evidence",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "hypothesis.empirical",
+      "family": "hypothesis",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "hypothesis.formal",
+      "family": "hypothesis",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "hypothesis.model",
+      "family": "hypothesis",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "hypothesis.causal",
+      "family": "hypothesis",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "hypothesis.statistical",
+      "family": "hypothesis",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "hypothesis.comparative",
+      "family": "hypothesis",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "hypothesis.mechanistic",
+      "family": "hypothesis",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "hypothesis.boundary",
+      "family": "hypothesis",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "hypothesis.bridge",
+      "family": "hypothesis",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "hypothesis.interpretive",
+      "family": "hypothesis",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "hypothesis.root_conditioned",
+      "family": "hypothesis",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "hypothesis.exploratory",
+      "family": "hypothesis",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "hypothesis.confirmatory",
+      "family": "hypothesis",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "hypothesis.preregistered",
+      "family": "hypothesis",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "hypothesis.retrospective",
+      "family": "hypothesis",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "falsification.counterexample",
+      "family": "falsification",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "falsification.countermodel",
+      "family": "falsification",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "falsification.failed_prediction",
+      "family": "falsification",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "falsification.contrary_measurement",
+      "family": "falsification",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "falsification.nonreplication",
+      "family": "falsification",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "falsification.inconsistency",
+      "family": "falsification",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "falsification.unsatisfiable_premises",
+      "family": "falsification",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "falsification.vacuity",
+      "family": "falsification",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "falsification.definitional_triviality",
+      "family": "falsification",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "falsification.false_positive",
+      "family": "falsification",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "falsification.ablation",
+      "family": "falsification",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "falsification.role_permutation",
+      "family": "falsification",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "falsification.stronger_rival",
+      "family": "falsification",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "falsification.scope_failure",
+      "family": "falsification",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "falsification.source_failure",
+      "family": "falsification",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "falsification.bridge_failure",
+      "family": "falsification",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "falsification.alignment_failure",
+      "family": "falsification",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "falsification.none_by_type",
+      "family": "falsification",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "lean4.theorem",
+      "family": "lean4",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "lean4.definition",
+      "family": "lean4",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "lean4.model",
+      "family": "lean4",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "lean4.nonvacuity",
+      "family": "lean4",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "lean4.countermodel",
+      "family": "lean4",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "lean4.negative_control",
+      "family": "lean4",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "lean4.ablation",
+      "family": "lean4",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "lean4.axiom_audit",
+      "family": "lean4",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "lean4.sorry_audit",
+      "family": "lean4",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "lean4.source_alignment",
+      "family": "lean4",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "lean4.replay",
+      "family": "lean4",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "lean4.not_applicable",
+      "family": "lean4",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "z3.satisfiability",
+      "family": "z3",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "z3.unsatisfiability",
+      "family": "z3",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "z3.countermodel",
+      "family": "z3",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "z3.independence",
+      "family": "z3",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "z3.minimal_assumptions",
+      "family": "z3",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "z3.necessity",
+      "family": "z3",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "z3.sufficiency",
+      "family": "z3",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "z3.consistency",
+      "family": "z3",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "z3.control_sat",
+      "family": "z3",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "z3.control_unsat",
+      "family": "z3",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "z3.unknown_boundary",
+      "family": "z3",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "z3.not_applicable",
+      "family": "z3",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "domain.physics",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "domain.mathematics",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "domain.logic",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "domain.information",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "domain.consciousness",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "domain.morality",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "domain.theology",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "domain.philosophy",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "domain.history",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "domain.scripture",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "domain.computer_science",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "domain.biology",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "domain.psychology",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "domain.social_science",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "inference.deductive",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "inference.inductive",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "inference.abductive",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "inference.analogical",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "inference.statistical",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "inference.causal",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "inference.interpretive",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "inference.theological",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "bridge.identity",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "bridge.isomorphism",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "bridge.partial_isomorphism",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "bridge.analogy",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "bridge.metaphor",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "bridge.identification",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "status.unknown",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "status.open",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "status.conditional",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "status.supported",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "status.contested",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "status.refuted",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "status.formally_derived",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "status.empirically_supported",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "status.not_assessed",
+      "family": "cross_cutting",
+      "source": "unified-contract/1.0"
+    },
+    {
+      "id": "chapel.evd.claim_refs",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.existing_evidence_ref",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.source_id",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.source_kind",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.bibliographic_identifier",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.version_translation",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.locator",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.proposed_quote",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.raw_artifact_ref",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.custody_lineage",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.acquisition_protocol_ref",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.measurement_conditions",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.derived_artifact_refs",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.controls",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.independence_group",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.shared_source_dependencies",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.proposed_bearing",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.discrimination_rationale",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.what_it_supports",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.what_it_does_not_support",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.contrary_material_refs",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.retrieval_owed",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.evd.limitations",
+      "family": "chapel:EVD",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Who else says so, where, and what does it actually support?",
+      "boundary": "Source observation, data, testimony, Scripture, historical document, proof artifact or review is typed separately. A citation match establishes neither evidential bearing nor a claim's truth. Independent copies do not become independent witnesses."
+    },
+    {
+      "id": "chapel.hyp.parent_claim_refs",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.hypothesis_kind",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.conditional_statement",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.premises",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.prediction",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.observable_or_formal_property",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.units_or_type",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.population_domain",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.time_window",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.expected_direction_magnitude",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.baseline",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.rival_predictions",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.protocol_ref",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.decision_rule",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.failure_threshold",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.power_or_sensitivity_plan",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.control_refs",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.preregistration_ref",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.prospective_or_retrospective",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.falsifier_refs",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.next_test",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.hyp.nonempirical_assessment_limit",
+      "family": "chapel:HYP",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "If this claim is right, what follows, and how would we distinguish it?",
+      "boundary": "HYP is an attached claim view, not a fifth primary epistemic object. A declared root, definition or theological premise need not be recast as an experimental prediction; explain the applicable logical, interpretive or confessional burden."
+    },
+    {
+      "id": "chapel.fal.target_claim_refs",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.fal.target_version",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.fal.defeat_kind",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.fal.boundary",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.fal.predeclared_condition",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.fal.condition_origin",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.fal.protocol_ref",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.fal.metric",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.fal.threshold",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.fal.controls",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.fal.stopping_rule",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.fal.detecting_station",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.fal.hypothesis_refs",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.fal.preregistration_ref",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.fal.criterion_revision_refs",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.fal.historical_attempt_refs",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.fal.support_routes_affected",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.fal.surviving_routes",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.fal.proposed_narrower_claim",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.fal.assessment_limits",
+      "family": "chapel:FAL",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What would defeat or narrow this exact claim?",
+      "boundary": "Draft failure criteria before tests. Distinguish empirical falsification, formal counterexample, model mismatch and interpretive challenge. Model output cannot set tested/survived/killed. A failed support route does not by itself prove the conclusion false."
+    },
+    {
+      "id": "chapel.a-l4.claim_refs",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.proof_record_refs",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.formal_statement",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.theorem_targets",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.explicit_hypotheses",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.definition_refs",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.axiom_policy_ref",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.added_premises",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.nonemptiness_typeclass_assumptions",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.source_equation_ref",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.source_to_statement_alignment",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.substitutions_type_unit_changes",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.interpretation_boundary",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.toolchain_request",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.project_ref",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.dependency_lock_ref",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.generated_code",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.code_origin",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.expected_checks",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.ablation_plan",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.negative_controls",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.historical_receipt_refs",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-l4.work_remaining",
+      "family": "chapel:A-L4",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exact theorem should be checked, under which assumptions?",
+      "boundary": "Draft code is unexecuted. Require exact source/code hashes, successful compilation for every expected target and complete #print axioms output. Report all axioms, including permitted nonstandard assumptions. A compiled statement with sorry remains incomplete. Standard axioms alone do not make an encoded claim substantive or validate its domain bridge."
+    },
+    {
+      "id": "chapel.a-z3.claim_refs",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-z3.query_kind",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-z3.encoded_proposition",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-z3.sorts_theories",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-z3.domain_bounds",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-z3.assumptions",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-z3.encoding_of_negation",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-z3.source_to_encoding_alignment",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-z3.source_equation_ref",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-z3.substitutions_type_unit_changes",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-z3.generated_code",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-z3.code_origin",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-z3.solver_version_request",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-z3.timeout_request",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-z3.expected_result",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-z3.counterexample_interpretation",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-z3.control_cases",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-z3.vacuity_consistency_checks",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-z3.historical_receipt_refs",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-z3.scope_limits",
+      "family": "chapel:A-Z3",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Do the encoded constraints admit a counterexample?",
+      "boundary": "Record sat, unsat, unknown and timeout distinctly in the runner receipt. Unsat proves only the encoded query unsatisfiable. Domain and theory may include integers/reals; finite bounds are disclosed only when used. Control expectations depend on their purpose, not a universal rule that all controls must be sat."
+    },
+    {
+      "id": "chapel.a-py.claim_refs",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.test_kind",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.test_plan",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.expected_outcomes",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.data_refs",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.data_lineage",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.units_dimensions",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.source_equation_ref",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.source_to_code_alignment",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.substitutions_type_unit_changes",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.initial_boundary_conditions",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.parameters",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.random_seed_request",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.environment_lock_ref",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.generated_code",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.code_origin",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.control_cases",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.baseline_models",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.metrics",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.uncertainty_plan",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.holdout_leakage_plan",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.numerical_tolerance",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.expected_artifacts",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.historical_receipt_refs",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.a-py.what_not_tested",
+      "family": "chapel:A-PY",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What exactly would we run, and what would the result mean?",
+      "boundary": "Exit zero or self-reported PASS is insufficient without independently checked expected outputs and controls. Numerical cases do not prove an unrestricted theorem. Synthetic recovery does not establish empirical validity. This contract does not execute generated code."
+    },
+    {
+      "id": "chapel.prf.conclusion_claim_refs",
+      "family": "chapel:PRF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "How did the conclusion follow?",
+      "boundary": "Source reconstruction and proposed repair are separate. Expose every load-bearing gap, not only one weakest link. A source calling something proved is not a checked proof."
+    },
+    {
+      "id": "chapel.prf.premise_refs",
+      "family": "chapel:PRF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "How did the conclusion follow?",
+      "boundary": "Source reconstruction and proposed repair are separate. Expose every load-bearing gap, not only one weakest link. A source calling something proved is not a checked proof."
+    },
+    {
+      "id": "chapel.prf.source_steps",
+      "family": "chapel:PRF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "How did the conclusion follow?",
+      "boundary": "Source reconstruction and proposed repair are separate. Expose every load-bearing gap, not only one weakest link. A source calling something proved is not a checked proof."
+    },
+    {
+      "id": "chapel.prf.licensed_rules",
+      "family": "chapel:PRF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "How did the conclusion follow?",
+      "boundary": "Source reconstruction and proposed repair are separate. Expose every load-bearing gap, not only one weakest link. A source calling something proved is not a checked proof."
+    },
+    {
+      "id": "chapel.prf.proposed_missing_steps",
+      "family": "chapel:PRF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "How did the conclusion follow?",
+      "boundary": "Source reconstruction and proposed repair are separate. Expose every load-bearing gap, not only one weakest link. A source calling something proved is not a checked proof."
+    },
+    {
+      "id": "chapel.prf.added_premises",
+      "family": "chapel:PRF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "How did the conclusion follow?",
+      "boundary": "Source reconstruction and proposed repair are separate. Expose every load-bearing gap, not only one weakest link. A source calling something proved is not a checked proof."
+    },
+    {
+      "id": "chapel.prf.equation_refs",
+      "family": "chapel:PRF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "How did the conclusion follow?",
+      "boundary": "Source reconstruction and proposed repair are separate. Expose every load-bearing gap, not only one weakest link. A source calling something proved is not a checked proof."
+    },
+    {
+      "id": "chapel.prf.source_equation_alignment",
+      "family": "chapel:PRF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "How did the conclusion follow?",
+      "boundary": "Source reconstruction and proposed repair are separate. Expose every load-bearing gap, not only one weakest link. A source calling something proved is not a checked proof."
+    },
+    {
+      "id": "chapel.prf.term_type_unit_conditions",
+      "family": "chapel:PRF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "How did the conclusion follow?",
+      "boundary": "Source reconstruction and proposed repair are separate. Expose every load-bearing gap, not only one weakest link. A source calling something proved is not a checked proof."
+    },
+    {
+      "id": "chapel.prf.gaps",
+      "family": "chapel:PRF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "How did the conclusion follow?",
+      "boundary": "Source reconstruction and proposed repair are separate. Expose every load-bearing gap, not only one weakest link. A source calling something proved is not a checked proof."
+    },
+    {
+      "id": "chapel.prf.weakest_links",
+      "family": "chapel:PRF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "How did the conclusion follow?",
+      "boundary": "Source reconstruction and proposed repair are separate. Expose every load-bearing gap, not only one weakest link. A source calling something proved is not a checked proof."
+    },
+    {
+      "id": "chapel.prf.support_routes_affected",
+      "family": "chapel:PRF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "How did the conclusion follow?",
+      "boundary": "Source reconstruction and proposed repair are separate. Expose every load-bearing gap, not only one weakest link. A source calling something proved is not a checked proof."
+    },
+    {
+      "id": "chapel.prf.proposed_route",
+      "family": "chapel:PRF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "How did the conclusion follow?",
+      "boundary": "Source reconstruction and proposed repair are separate. Expose every load-bearing gap, not only one weakest link. A source calling something proved is not a checked proof."
+    },
+    {
+      "id": "chapel.prf.formal_target_refs",
+      "family": "chapel:PRF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "How did the conclusion follow?",
+      "boundary": "Source reconstruction and proposed repair are separate. Expose every load-bearing gap, not only one weakest link. A source calling something proved is not a checked proof."
+    },
+    {
+      "id": "chapel.def.term",
+      "family": "chapel:DEF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What do the words mean here?",
+      "boundary": "One record per supported term-sense. Typing is not a definition. Preserve source usage, discipline-specific reference senses and framework stipulations. A lexical keyword is not a doctrinal derivation."
+    },
+    {
+      "id": "chapel.def.kernel_type_candidate",
+      "family": "chapel:DEF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What do the words mean here?",
+      "boundary": "One record per supported term-sense. Typing is not a definition. Preserve source usage, discipline-specific reference senses and framework stipulations. A lexical keyword is not a doctrinal derivation."
+    },
+    {
+      "id": "chapel.def.source_sense",
+      "family": "chapel:DEF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What do the words mean here?",
+      "boundary": "One record per supported term-sense. Typing is not a definition. Preserve source usage, discipline-specific reference senses and framework stipulations. A lexical keyword is not a doctrinal derivation."
+    },
+    {
+      "id": "chapel.def.reference_definition_refs",
+      "family": "chapel:DEF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What do the words mean here?",
+      "boundary": "One record per supported term-sense. Typing is not a definition. Preserve source usage, discipline-specific reference senses and framework stipulations. A lexical keyword is not a doctrinal derivation."
+    },
+    {
+      "id": "chapel.def.lexicon_ref",
+      "family": "chapel:DEF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What do the words mean here?",
+      "boundary": "One record per supported term-sense. Typing is not a definition. Preserve source usage, discipline-specific reference senses and framework stipulations. A lexical keyword is not a doctrinal derivation."
+    },
+    {
+      "id": "chapel.def.source_language_lemma",
+      "family": "chapel:DEF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What do the words mean here?",
+      "boundary": "One record per supported term-sense. Typing is not a definition. Preserve source usage, discipline-specific reference senses and framework stipulations. A lexical keyword is not a doctrinal derivation."
+    },
+    {
+      "id": "chapel.def.morphology_context",
+      "family": "chapel:DEF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What do the words mean here?",
+      "boundary": "One record per supported term-sense. Typing is not a definition. Preserve source usage, discipline-specific reference senses and framework stipulations. A lexical keyword is not a doctrinal derivation."
+    },
+    {
+      "id": "chapel.def.framework_stipulation",
+      "family": "chapel:DEF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What do the words mean here?",
+      "boundary": "One record per supported term-sense. Typing is not a definition. Preserve source usage, discipline-specific reference senses and framework stipulations. A lexical keyword is not a doctrinal derivation."
+    },
+    {
+      "id": "chapel.def.scope_units",
+      "family": "chapel:DEF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What do the words mean here?",
+      "boundary": "One record per supported term-sense. Typing is not a definition. Preserve source usage, discipline-specific reference senses and framework stipulations. A lexical keyword is not a doctrinal derivation."
+    },
+    {
+      "id": "chapel.def.prior_sense_ref",
+      "family": "chapel:DEF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What do the words mean here?",
+      "boundary": "One record per supported term-sense. Typing is not a definition. Preserve source usage, discipline-specific reference senses and framework stipulations. A lexical keyword is not a doctrinal derivation."
+    },
+    {
+      "id": "chapel.def.meaning_change",
+      "family": "chapel:DEF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What do the words mean here?",
+      "boundary": "One record per supported term-sense. Typing is not a definition. Preserve source usage, discipline-specific reference senses and framework stipulations. A lexical keyword is not a doctrinal derivation."
+    },
+    {
+      "id": "chapel.def.dependent_claim_refs",
+      "family": "chapel:DEF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What do the words mean here?",
+      "boundary": "One record per supported term-sense. Typing is not a definition. Preserve source usage, discipline-specific reference senses and framework stipulations. A lexical keyword is not a doctrinal derivation."
+    },
+    {
+      "id": "chapel.def.ambiguities",
+      "family": "chapel:DEF",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What do the words mean here?",
+      "boundary": "One record per supported term-sense. Typing is not a definition. Preserve source usage, discipline-specific reference senses and framework stipulations. A lexical keyword is not a doctrinal derivation."
+    },
+    {
+      "id": "chapel.orb.claim_refs",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.operator",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.readout",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.boundary",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.invariant",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.transition",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.state",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.domain_context",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.scope_resolution",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.initial_state_preconditions",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.admissible_inputs",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.allowed_actions",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.knowledge_accountability",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.capacity_agency",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.receiver_source_limits",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.time_closure",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.required_invariants",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.postconditions",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.outside_scope",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.truth",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.love",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.grace",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.justice",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.mercy",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.free_will",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.personal_agency",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.accountability",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.relationship_restoration",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.external_help_cost_bearing",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.acting_subject",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.source_of_capacity",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.recipient",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.direction_instance",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.separate_response_event",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.bridge_premises",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.orb.unassessed_or_inapplicable_fields",
+      "family": "chapel:ORB",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What is doing what, to what, and what must remain unchanged?",
+      "boundary": "Retain all six slots, twelve model conditions and ten spiritual/moral dimensions. Compact presentation does not erase unassessed fields. God/Trinity and created receivers are not independent interchangeable subjects. Direction is not proof of a bridge."
+    },
+    {
+      "id": "chapel.lnk.claim_refs",
+      "family": "chapel:LNK",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What does this rest on, and what uses it?",
+      "boundary": "Model edges are proposals with propagation disabled. Runner index checks resolve identities/versions and detect freshness. A root may legitimately have no parent; absence of a parent alone is not a defect."
+    },
+    {
+      "id": "chapel.lnk.upstream_refs",
+      "family": "chapel:LNK",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What does this rest on, and what uses it?",
+      "boundary": "Model edges are proposals with propagation disabled. Runner index checks resolve identities/versions and detect freshness. A root may legitimately have no parent; absence of a parent alone is not a defect."
+    },
+    {
+      "id": "chapel.lnk.downstream_refs",
+      "family": "chapel:LNK",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What does this rest on, and what uses it?",
+      "boundary": "Model edges are proposals with propagation disabled. Runner index checks resolve identities/versions and detect freshness. A root may legitimately have no parent; absence of a parent alone is not a defect."
+    },
+    {
+      "id": "chapel.lnk.shared_structure_refs",
+      "family": "chapel:LNK",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What does this rest on, and what uses it?",
+      "boundary": "Model edges are proposals with propagation disabled. Runner index checks resolve identities/versions and detect freshness. A root may legitimately have no parent; absence of a parent alone is not a defect."
+    },
+    {
+      "id": "chapel.lnk.edge_kind",
+      "family": "chapel:LNK",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What does this rest on, and what uses it?",
+      "boundary": "Model edges are proposals with propagation disabled. Runner index checks resolve identities/versions and detect freshness. A root may legitimately have no parent; absence of a parent alone is not a defect."
+    },
+    {
+      "id": "chapel.lnk.edge_grade_proposed",
+      "family": "chapel:LNK",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What does this rest on, and what uses it?",
+      "boundary": "Model edges are proposals with propagation disabled. Runner index checks resolve identities/versions and detect freshness. A root may legitimately have no parent; absence of a parent alone is not a defect."
+    },
+    {
+      "id": "chapel.lnk.scope_of_dependency",
+      "family": "chapel:LNK",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What does this rest on, and what uses it?",
+      "boundary": "Model edges are proposals with propagation disabled. Runner index checks resolve identities/versions and detect freshness. A root may legitimately have no parent; absence of a parent alone is not a defect."
+    },
+    {
+      "id": "chapel.lnk.support_withdrawal_effect",
+      "family": "chapel:LNK",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What does this rest on, and what uses it?",
+      "boundary": "Model edges are proposals with propagation disabled. Runner index checks resolve identities/versions and detect freshness. A root may legitimately have no parent; absence of a parent alone is not a defect."
+    },
+    {
+      "id": "chapel.lnk.alternative_support_routes",
+      "family": "chapel:LNK",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What does this rest on, and what uses it?",
+      "boundary": "Model edges are proposals with propagation disabled. Runner index checks resolve identities/versions and detect freshness. A root may legitimately have no parent; absence of a parent alone is not a defect."
+    },
+    {
+      "id": "chapel.lnk.cycle_candidates",
+      "family": "chapel:LNK",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What does this rest on, and what uses it?",
+      "boundary": "Model edges are proposals with propagation disabled. Runner index checks resolve identities/versions and detect freshness. A root may legitimately have no parent; absence of a parent alone is not a defect."
+    },
+    {
+      "id": "chapel.lnk.missing_target_refs",
+      "family": "chapel:LNK",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What does this rest on, and what uses it?",
+      "boundary": "Model edges are proposals with propagation disabled. Runner index checks resolve identities/versions and detect freshness. A root may legitimately have no parent; absence of a parent alone is not a defect."
+    },
+    {
+      "id": "chapel.lnk.stale_input_refs",
+      "family": "chapel:LNK",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What does this rest on, and what uses it?",
+      "boundary": "Model edges are proposals with propagation disabled. Runner index checks resolve identities/versions and detect freshness. A root may legitimately have no parent; absence of a parent alone is not a defect."
+    },
+    {
+      "id": "chapel.lnk.blast_radius_proposed",
+      "family": "chapel:LNK",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What does this rest on, and what uses it?",
+      "boundary": "Model edges are proposals with propagation disabled. Runner index checks resolve identities/versions and detect freshness. A root may legitimately have no parent; absence of a parent alone is not a defect."
+    },
+    {
+      "id": "chapel.iso.bridge_claim_refs",
+      "family": "chapel:ISO",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Which structure is preserved, and what is lost?",
+      "boundary": "Aligned ORBITS tables are candidate material, not an isomorphism proof. Preserve native/bridge/identification rails. Distinct grade scales require an explicit reviewed crosswalk."
+    },
+    {
+      "id": "chapel.iso.source_structure_refs",
+      "family": "chapel:ISO",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Which structure is preserved, and what is lost?",
+      "boundary": "Aligned ORBITS tables are candidate material, not an isomorphism proof. Preserve native/bridge/identification rails. Distinct grade scales require an explicit reviewed crosswalk."
+    },
+    {
+      "id": "chapel.iso.target_structure_refs",
+      "family": "chapel:ISO",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Which structure is preserved, and what is lost?",
+      "boundary": "Aligned ORBITS tables are candidate material, not an isomorphism proof. Preserve native/bridge/identification rails. Distinct grade scales require an explicit reviewed crosswalk."
+    },
+    {
+      "id": "chapel.iso.explicit_mapping",
+      "family": "chapel:ISO",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Which structure is preserved, and what is lost?",
+      "boundary": "Aligned ORBITS tables are candidate material, not an isomorphism proof. Preserve native/bridge/identification rails. Distinct grade scales require an explicit reviewed crosswalk."
+    },
+    {
+      "id": "chapel.iso.preserved_relations_operations",
+      "family": "chapel:ISO",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Which structure is preserved, and what is lost?",
+      "boundary": "Aligned ORBITS tables are candidate material, not an isomorphism proof. Preserve native/bridge/identification rails. Distinct grade scales require an explicit reviewed crosswalk."
+    },
+    {
+      "id": "chapel.iso.lost_structure",
+      "family": "chapel:ISO",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Which structure is preserved, and what is lost?",
+      "boundary": "Aligned ORBITS tables are candidate material, not an isomorphism proof. Preserve native/bridge/identification rails. Distinct grade scales require an explicit reviewed crosswalk."
+    },
+    {
+      "id": "chapel.iso.domain_codomain",
+      "family": "chapel:ISO",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Which structure is preserved, and what is lost?",
+      "boundary": "Aligned ORBITS tables are candidate material, not an isomorphism proof. Preserve native/bridge/identification rails. Distinct grade scales require an explicit reviewed crosswalk."
+    },
+    {
+      "id": "chapel.iso.inverse_or_reflection_requirements",
+      "family": "chapel:ISO",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Which structure is preserved, and what is lost?",
+      "boundary": "Aligned ORBITS tables are candidate material, not an isomorphism proof. Preserve native/bridge/identification rails. Distinct grade scales require an explicit reviewed crosswalk."
+    },
+    {
+      "id": "chapel.iso.commutation_conditions",
+      "family": "chapel:ISO",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Which structure is preserved, and what is lost?",
+      "boundary": "Aligned ORBITS tables are candidate material, not an isomorphism proof. Preserve native/bridge/identification rails. Distinct grade scales require an explicit reviewed crosswalk."
+    },
+    {
+      "id": "chapel.iso.rival_maps",
+      "family": "chapel:ISO",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Which structure is preserved, and what is lost?",
+      "boundary": "Aligned ORBITS tables are candidate material, not an isomorphism proof. Preserve native/bridge/identification rails. Distinct grade scales require an explicit reviewed crosswalk."
+    },
+    {
+      "id": "chapel.iso.prediction_differences",
+      "family": "chapel:ISO",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Which structure is preserved, and what is lost?",
+      "boundary": "Aligned ORBITS tables are candidate material, not an isomorphism proof. Preserve native/bridge/identification rails. Distinct grade scales require an explicit reviewed crosswalk."
+    },
+    {
+      "id": "chapel.iso.test_refs",
+      "family": "chapel:ISO",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Which structure is preserved, and what is lost?",
+      "boundary": "Aligned ORBITS tables are candidate material, not an isomorphism proof. Preserve native/bridge/identification rails. Distinct grade scales require an explicit reviewed crosswalk."
+    },
+    {
+      "id": "chapel.iso.proposed_bridge_grade",
+      "family": "chapel:ISO",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "Which structure is preserved, and what is lost?",
+      "boundary": "Aligned ORBITS tables are candidate material, not an isomorphism proof. Preserve native/bridge/identification rails. Distinct grade scales require an explicit reviewed crosswalk."
+    },
+    {
+      "id": "chapel.iso.open_bridge_premises",
+      "family": "chapel:ISO",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "Which structure is preserved, and what is lost?",
+      "boundary": "Aligned ORBITS tables are candidate material, not an isomorphism proof. Preserve native/bridge/identification rails. Distinct grade scales require an explicit reviewed crosswalk."
+    },
+    {
+      "id": "chapel.riv.claim_refs",
+      "family": "chapel:RIV",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What is the strongest competing account?",
+      "boundary": "No invented advocate quotations or claims that a comparison was run. Distinguish an alternative explanation from a formal countermodel."
+    },
+    {
+      "id": "chapel.riv.rival_name",
+      "family": "chapel:RIV",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is the strongest competing account?",
+      "boundary": "No invented advocate quotations or claims that a comparison was run. Distinguish an alternative explanation from a formal countermodel."
+    },
+    {
+      "id": "chapel.riv.rival_source_refs",
+      "family": "chapel:RIV",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What is the strongest competing account?",
+      "boundary": "No invented advocate quotations or claims that a comparison was run. Distinguish an alternative explanation from a formal countermodel."
+    },
+    {
+      "id": "chapel.riv.strongest_formulation",
+      "family": "chapel:RIV",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is the strongest competing account?",
+      "boundary": "No invented advocate quotations or claims that a comparison was run. Distinguish an alternative explanation from a formal countermodel."
+    },
+    {
+      "id": "chapel.riv.shared_assumptions",
+      "family": "chapel:RIV",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What is the strongest competing account?",
+      "boundary": "No invented advocate quotations or claims that a comparison was run. Distinguish an alternative explanation from a formal countermodel."
+    },
+    {
+      "id": "chapel.riv.different_assumptions",
+      "family": "chapel:RIV",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What is the strongest competing account?",
+      "boundary": "No invented advocate quotations or claims that a comparison was run. Distinguish an alternative explanation from a formal countermodel."
+    },
+    {
+      "id": "chapel.riv.prediction_differences",
+      "family": "chapel:RIV",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What is the strongest competing account?",
+      "boundary": "No invented advocate quotations or claims that a comparison was run. Distinguish an alternative explanation from a formal countermodel."
+    },
+    {
+      "id": "chapel.riv.deciding_protocol_ref",
+      "family": "chapel:RIV",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is the strongest competing account?",
+      "boundary": "No invented advocate quotations or claims that a comparison was run. Distinguish an alternative explanation from a formal countermodel."
+    },
+    {
+      "id": "chapel.riv.evidence_fit_proposed",
+      "family": "chapel:RIV",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What is the strongest competing account?",
+      "boundary": "No invented advocate quotations or claims that a comparison was run. Distinguish an alternative explanation from a formal countermodel."
+    },
+    {
+      "id": "chapel.riv.countermodel_refs",
+      "family": "chapel:RIV",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What is the strongest competing account?",
+      "boundary": "No invented advocate quotations or claims that a comparison was run. Distinguish an alternative explanation from a formal countermodel."
+    },
+    {
+      "id": "chapel.riv.unresolved",
+      "family": "chapel:RIV",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What is the strongest competing account?",
+      "boundary": "No invented advocate quotations or claims that a comparison was run. Distinguish an alternative explanation from a formal countermodel."
+    },
+    {
+      "id": "chapel.ver.claim_refs",
+      "family": "chapel:VER",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What held, broke, was overstated, and remains defensible?",
+      "boundary": "Final in-prompt review is not independent review. With no actual tool receipts, it stays DRAFT and cannot say tested. After execution, refresh these final summaries from the real receipts. Canon remains human governed."
+    },
+    {
+      "id": "chapel.ver.held_proposed",
+      "family": "chapel:VER",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What held, broke, was overstated, and remains defensible?",
+      "boundary": "Final in-prompt review is not independent review. With no actual tool receipts, it stays DRAFT and cannot say tested. After execution, refresh these final summaries from the real receipts. Canon remains human governed."
+    },
+    {
+      "id": "chapel.ver.broke_proposed",
+      "family": "chapel:VER",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What held, broke, was overstated, and remains defensible?",
+      "boundary": "Final in-prompt review is not independent review. With no actual tool receipts, it stays DRAFT and cannot say tested. After execution, refresh these final summaries from the real receipts. Canon remains human governed."
+    },
+    {
+      "id": "chapel.ver.overstated_proposed",
+      "family": "chapel:VER",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What held, broke, was overstated, and remains defensible?",
+      "boundary": "Final in-prompt review is not independent review. With no actual tool receipts, it stays DRAFT and cannot say tested. After execution, refresh these final summaries from the real receipts. Canon remains human governed."
+    },
+    {
+      "id": "chapel.ver.defensible_version_proposed",
+      "family": "chapel:VER",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What held, broke, was overstated, and remains defensible?",
+      "boundary": "Final in-prompt review is not independent review. With no actual tool receipts, it stays DRAFT and cannot say tested. After execution, refresh these final summaries from the real receipts. Canon remains human governed."
+    },
+    {
+      "id": "chapel.ver.prior_art_refs",
+      "family": "chapel:VER",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What held, broke, was overstated, and remains defensible?",
+      "boundary": "Final in-prompt review is not independent review. With no actual tool receipts, it stays DRAFT and cannot say tested. After execution, refresh these final summaries from the real receipts. Canon remains human governed."
+    },
+    {
+      "id": "chapel.ver.strongest_open_objection",
+      "family": "chapel:VER",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What held, broke, was overstated, and remains defensible?",
+      "boundary": "Final in-prompt review is not independent review. With no actual tool receipts, it stays DRAFT and cannot say tested. After execution, refresh these final summaries from the real receipts. Canon remains human governed."
+    },
+    {
+      "id": "chapel.ver.receipt_refs_inspected",
+      "family": "chapel:VER",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What held, broke, was overstated, and remains defensible?",
+      "boundary": "Final in-prompt review is not independent review. With no actual tool receipts, it stays DRAFT and cannot say tested. After execution, refresh these final summaries from the real receipts. Canon remains human governed."
+    },
+    {
+      "id": "chapel.ver.stale_or_missing_checks",
+      "family": "chapel:VER",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What held, broke, was overstated, and remains defensible?",
+      "boundary": "Final in-prompt review is not independent review. With no actual tool receipts, it stays DRAFT and cannot say tested. After execution, refresh these final summaries from the real receipts. Canon remains human governed."
+    },
+    {
+      "id": "chapel.ver.route_before",
+      "family": "chapel:VER",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What held, broke, was overstated, and remains defensible?",
+      "boundary": "Final in-prompt review is not independent review. With no actual tool receipts, it stays DRAFT and cannot say tested. After execution, refresh these final summaries from the real receipts. Canon remains human governed."
+    },
+    {
+      "id": "chapel.ver.route_after_proposed",
+      "family": "chapel:VER",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What held, broke, was overstated, and remains defensible?",
+      "boundary": "Final in-prompt review is not independent review. With no actual tool receipts, it stays DRAFT and cannot say tested. After execution, refresh these final summaries from the real receipts. Canon remains human governed."
+    },
+    {
+      "id": "chapel.ver.route_change_justification",
+      "family": "chapel:VER",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What held, broke, was overstated, and remains defensible?",
+      "boundary": "Final in-prompt review is not independent review. With no actual tool receipts, it stays DRAFT and cannot say tested. After execution, refresh these final summaries from the real receipts. Canon remains human governed."
+    },
+    {
+      "id": "chapel.ver.confidence_dimensions_proposed",
+      "family": "chapel:VER",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "a",
+      "question": "What held, broke, was overstated, and remains defensible?",
+      "boundary": "Final in-prompt review is not independent review. With no actual tool receipts, it stays DRAFT and cannot say tested. After execution, refresh these final summaries from the real receipts. Canon remains human governed."
+    },
+    {
+      "id": "chapel.ver.final_section_08_plain_line",
+      "family": "chapel:VER",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What held, broke, was overstated, and remains defensible?",
+      "boundary": "Final in-prompt review is not independent review. With no actual tool receipts, it stays DRAFT and cannot say tested. After execution, refresh these final summaries from the real receipts. Canon remains human governed."
+    },
+    {
+      "id": "chapel.ver.final_section_10_plain_line",
+      "family": "chapel:VER",
+      "source": "vendor/chapel/FIELD_REGISTRY.json",
+      "value_shape": "s",
+      "question": "What held, broke, was overstated, and remains defensible?",
+      "boundary": "Final in-prompt review is not independent review. With no actual tool receipts, it stays DRAFT and cannot say tested. After execution, refresh these final summaries from the real receipts. Canon remains human governed."
+    }
+  ],
+  "counts": {
+    "total": 418,
+    "core": 169,
+    "imported_chapel_fields": 249,
+    "chapel_stations": 13
+  }
+}

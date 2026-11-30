@@ -1,0 +1,145 @@
+{
+  "schema_version": "atom-universal/1.0",
+  "atom": {
+    "id": "ATOM.ME.LEAN.PK01",
+    "uuid": "9c31a5e3-d7f6-6a4c-beaf-3456789012cd",
+    "type": "lean",
+    "status": "leanProven",
+    "role": "Lean Theorem",
+    "title": "listProd_eq_zero_iff",
+    "claim": "List.prod xs = 0 ↔ ∃ x ∈ xs, x = 0",
+    "commitment": "Canonical",
+    "register": "canon",
+    "lean_block": {
+      "theorem_name": "listProd_eq_zero_iff",
+      "file_path": "ProductionKernel.lean",
+      "line_range": "42-58",
+      "commit_hash": "abc123def456",
+      "zero_sorry": true,
+      "compile_status": "success",
+      "axioms_used": [
+        "List.nil",
+        "List.cons",
+        "Nat.mul_zero"
+      ],
+      "build_receipt": "CI 2026-10-08 · lake build green"
+    },
+    "truth_status": {
+      "ontic": "true",
+      "epistemic": "formally_derived"
+    },
+    "inference": {
+      "inference_type": "deductive",
+      "strength": "demonstrative",
+      "description": "Induction over list structure.",
+      "known_gaps": "none"
+    }
+  },
+  "identity": {
+    "semantic_code": "ATOM.ME.LEAN.PK01",
+    "human_label": "Product Collapse Theorem",
+    "publication_state": "canon",
+    "version": "1.0",
+    "source_hash": "sha256:lean...",
+    "last_computed": "2026-10-15T21:10:00Z"
+  },
+  "nabla": {
+    "address": "LEAN/PRODUCTION_KERNEL/T/LIST/R1",
+    "vector": {
+      "G": 3,
+      "M": 3,
+      "E": 0,
+      "S": 0,
+      "T": 0,
+      "K": 3,
+      "R": 0,
+      "Q": 0,
+      "F": 0,
+      "C": 3
+    },
+    "hash": "[G·M·K·C]",
+    "confidence": 1.0
+  },
+  "epistemic": {
+    "class": "theorem",
+    "class_label": "Machine-checked theorem",
+    "scope_class": {
+      "level": "G1",
+      "label": "kernel-verified",
+      "basis": "compiled by Lean 4 with zero sorry"
+    },
+    "derivation_status": "formally-derived",
+    "external_independence": "high"
+  },
+  "markers": {
+    "home": "MAT",
+    "native": [
+      "MAT",
+      "LEAN"
+    ],
+    "bridged": []
+  },
+  "lens": {
+    "m05": "AX-ME-01 · The Master Equation",
+    "m06": "ProductionKernel.lean · theorem listProd_eq_zero_iff",
+    "m07": "List.nil · List.cons · Nat.mul_zero",
+    "m08": "CI 2026-10-08 · lake build green"
+  },
+  "evidence_graph": {
+    "nodes": [
+      {
+        "id": "ProductionKernel.listProd_eq_zero_iff",
+        "role": "lean",
+        "title": "listProd_eq_zero_iff"
+      },
+      {
+        "id": "AX-ME-01",
+        "role": "claim",
+        "title": "The Master Equation",
+        "edge": "formalizes"
+      },
+      {
+        "id": "ProductionKernel.lean",
+        "role": "premise",
+        "title": "Module ProductionKernel",
+        "edge": "lives_in"
+      },
+      {
+        "id": "CI-2026-10-08",
+        "role": "receipt",
+        "title": "lake build · CI green",
+        "edge": "verifies"
+      }
+    ]
+  },
+  "kill_conditions": [
+    "Exhibit a list of nonzero naturals whose product is zero"
+  ],
+  "receipts": {
+    "human": {
+      "status": "COMPLETE",
+      "result": "Admitted",
+      "timestamp": "2026-10-08"
+    },
+    "python": {
+      "status": "COMPLETE",
+      "result": "Verified",
+      "timestamp": "2026-10-08"
+    },
+    "api": {
+      "status": "COMPLETE",
+      "result": "Admitted",
+      "timestamp": "2026-10-08"
+    },
+    "method_convergence": "3/3 EXACT"
+  },
+  "alerts": [],
+  "computed": {
+    "blast_radius": 3,
+    "articulation_point": true,
+    "dependency_depth": 2,
+    "reachability_up": 2,
+    "reachability_down": 5,
+    "runs": 99
+  }
+}

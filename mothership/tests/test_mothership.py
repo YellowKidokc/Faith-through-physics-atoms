@@ -147,6 +147,24 @@ class TestCanonEngine:
         assert receipt["overall"] is False
         assert receipt["results"]["source_cited"]["passed"] is False
 
+    def test_divergence_fails(self) -> None:
+        engine = CanonEngine()
+        store = IdentityStore()
+        body_a = "Alpha meaning."
+        body_b = "Beta meaning."
+        store.ingest("shared-term", _address(body_a), body_a)
+
+        with pytest.raises(Divergence):
+            store.ingest("shared-term", _address(body_b), body_b)
+
+        existing = store.get_identity_by_sha256(_sha256(body_a))
+        assert existing is not None
+        assert len(existing.divergences) == 1
+
+        receipt = engine.evaluate(existing, body_a)
+        assert receipt["overall"] is False
+        assert receipt["results"]["no_divergences"]["passed"] is False
+
 
 class TestDelta:
     def test_touches_address_in_changed_range(self) -> None:

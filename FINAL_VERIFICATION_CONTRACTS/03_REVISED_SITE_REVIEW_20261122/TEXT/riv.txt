@@ -1,0 +1,29 @@
+CHAPEL · RIV — Rivals CHAPEL › RIV 
+RIV Rivals 
+witness stand · judgment · feeds section 07 of the block · page id CHAPEL.RIV 
+The question 
+What's the best other explanation? 
+A plain answer looks like: "The rival is compensable goods — a weighted sum. It predicts strengths offset weaknesses; we predict one zero kills the whole. The pilot decides." 
+What it reads, what it writes 
+Reads CLS main claims + ORB + EVD. 
+Writes Per central claim: the strongest rival in its own best words (the /EAST pass), what it predicts differently, what observation would decide between them, and whether the rival fits the current evidence at least as well. 
+Highest grade it can award DRAFT 
+What it cannot do Strawman. If the rival is weaker than its best advocates would state it, the row is invalid. 
+Our format 
+One row per item. Every row carries the shared field envelope, then the station's own fields. 
+Shared envelope (every station) 
+value 
+applicability (applicable / not-applicable / unknown) 
+reason (if not applicable) 
+epistemic status (author-stated / reviewer-inferred / premise / derived / open-question) 
+source refs (id, hash, locator, quote only if verified) 
+missing information 
+RIV fields 
+claim id 
+rival (named position, own words) 
+differing prediction 
+deciding test 
+fits evidence as well? (yes / no / unknown) 
+Flags it can raise 
+COUNTERMODEL_SURVIVES 
+Output file <DOCID>~~<YY>CHAPEL<MMDD>.RIV-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← ISO Bridge grading hub VER Verdict → close ✕ 

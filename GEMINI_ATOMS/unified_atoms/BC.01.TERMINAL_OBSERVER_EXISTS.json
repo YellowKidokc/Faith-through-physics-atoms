@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "BC.01.TERMINAL_OBSERVER_EXISTS",
+  "node_id": "BC1",
+  "legacy_id": "tp:claim-evidence/0c55ea659aa6a4eb98ff",
+  "title": "Terminal Observer Exists",
+  "node_kind": "boundary",
+  "truth_predicate": "THEOLOGICAL",
+  "summary": "A framework boundary node asserting the existence of a terminal observer O_T that observes all things and is not itself observed, motivated by termination of the von Neumann measurement chain. It combines an existence claim, a Phi = infinity hierarchy claim, a fixed-point claim about a grounding relation G, and a modal claim tying QM to a necessary observer. Native physics and mathematics mappings are not established; the note itself declares FW_EXTENDED/boundary status and a DATA_REQUIRED test route.",
+  "story_rendering": "Terminal Observer exists with Φ = ∞.",
+  "formal_statement": "Asserting a terminal, non-observed observer to close the measurement chain and ground the God-identity bridge",
+  "rigor_vector": {
+    "predicate_weight": "AXIOMATIC_THEOLOGICAL",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "BC1 is a framework boundary that names the structure of a terminal observer; it does not derive that observer from physics, nor does it establish the identity O_infinity = God within this node.",
+  "kill_condition": "Show measurement chain terminates without infinite observer. Demonstrate Φ = ∞ is physically incoherent. Prove decoherence alone terminates the chain.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node uses real physics vocabulary but supplies no state space, Hamiltonian, decoherence model, or measurable output. The terminating observer is imported to close an interpretive gap, and the note itself concedes the chain never terminates within physics, so this is an interpretive bridge, not native physics.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "These are syntactically valid formal structures that could be model-checked, but they are analogues. The note's own screening note concedes a theorem prover cannot establish the empirical premise from prose.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The sentence functions as a definition-by-negation and is a verbal analogue of the formal sentence, but key terms such as observe, independently, and all lack lexical or formal disambiguation. Observe is used in at least three registers within the note.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node borrows IIT Phi, but extending Phi to infinity and calling the result omniscience is an interpretive bridge requiring the theological premise that an infinite integrator is God. No measurement or model of Phi = infinity is given.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The note contains no affective operation: no valence, arousal, appraisal, or emotion regulation content. Refusing to map is stronger than inventing one.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Implication structure is present and traceable, but logic checks the implication, not the truth of premises. The identity O_infinity = God is a stated bridge deferred to node ID7.1.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "3ea1b19669f0f5e262a6700e2914540e74a664c4998ed16a53f1f1769b3a1df2",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-058-terminal-observer-exists.pill.yaml",
+    "source_pill_sha256": "sha256:296d31672a2d81d3e498423310c58fa1fab752c4dfc9b1414949e22e493a49f9",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.267516+00:00"
+  }
+}

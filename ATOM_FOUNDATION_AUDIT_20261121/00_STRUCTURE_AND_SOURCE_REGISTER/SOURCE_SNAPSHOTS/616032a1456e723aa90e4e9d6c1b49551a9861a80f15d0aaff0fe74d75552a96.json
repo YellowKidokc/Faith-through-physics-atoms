@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/6f474568aa67908e502f",
+  "node_id": "tp:axioms/01/AX-092",
+  "claim_id": "tp:AXIOMS/T11.2",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Vice → coherence decrease — measurable decoherence signature.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show vice doesn't correlate with Φ decrease. Demonstrate moral degradation without measurable decoherence. Show decoherence occurs in morally neutral contexts.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Vice → coherence decrease — measurable decoherence signature.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-092",
+    "claim_id": "tp:AXIOMS/T11.2",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-092-vice-as-decoherence.pill.yaml",
+    "source_pill_sha256": "sha256:99eb2b8f6b3b760ced4e9a4d7a39368579e9b39851353d11c7a8b194eeaba1a7",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-092-vice-as-decoherence.jsonld",
+      "sha256": "sha256:51ef290a0b547eacd651947c8b15e5f0b0acf2890a314d82aeab6f9c2e058a41"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-092-vice-as-decoherence.pill.yaml",
+      "sha256": "sha256:99eb2b8f6b3b760ced4e9a4d7a39368579e9b39851353d11c7a8b194eeaba1a7"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-092-vice-as-decoherence.jsonld",
+      "sha256": "sha256:51ef290a0b547eacd651947c8b15e5f0b0acf2890a314d82aeab6f9c2e058a41"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "theorem",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

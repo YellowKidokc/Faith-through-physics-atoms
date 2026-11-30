@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.9.01.EXTERNAL_INTERVENTION_REQUIRED",
+  "node_id": "A9.1",
+  "legacy_id": "tp:claim-evidence/2d616025a6cb9378b384",
+  "title": "External Intervention Required",
+  "node_kind": "boundary",
+  "truth_predicate": "THEOLOGICAL",
+  "summary": "Framework-extended claim class (CANDIDATE_DRAFT, NOT ADMITTED) asserting that a change of moral sign σ from -1 to +1 cannot be produced by any self-generated (sign-preserving, unitary) operation of the system and therefore requires an external operator Ê/Ĝ. Its formal spine is a conditional lemma (sign-flip + sign-conservation ⇒ external operation) plus borrowed apparatus from quantum open systems (Lindblad) and category theory (End(S) vs Hom(External,S)). The theological identification 'Ê is grace' is an interpretive bridge, not a derived result.",
+  "story_rendering": "Sign-flip requires operator external to the system.",
+  "formal_statement": "Necessity lemma: sign-flip under sign-conserving self-operations implies a non-self-generated (external) operation.",
+  "rigor_vector": {
+    "predicate_weight": "AXIOMATIC_THEOLOGICAL",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "Valid only as a conditional within the framework's own assumptions (A8.2 sign-conservation + genuine observed sign-flip); it does not prove that grace exists, that the physical Lindblad analogy holds for an agent, or that any external operator has been observed — admission requires warrants for A8.2 and for 'sign-flip occurs'.",
+  "kill_condition": "Show internal sign-flip. Demonstrate self-generated non-unitary operation. Prove a system can transcend its own limitations without external input.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The Lindblad and unitary forms are real physics equations, but the node supplies no physical state space, no observable, no Hamiltonian, no scale, and no possible experiment; ρ and σ are used as moral placeholders. The physical apparatus is a borrowed formal scaffold, and equating Ĝ with grace is a theological premise doing the bridge work.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The conditional (sign-flip + sign-preservation ⇒ non-self-generated operation) is a valid piece of elementary algebra/contraposition, and the category and fixed-point statements are recognizable formal moves. But A8.2 (the sign-conservation premise) is imported as given, 'external' is defined by negation (g ∉ F), and no concrete model of S is supplied — so this is a formal analogue, not a proven structure. Z3/Lean check consistency of the conditional, not its premises.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The note's key moves at the language level are definitional (external by complement) and stipulative substitution (Ê = grace). These are legitimate linguistic operations but do not transfer any formal guarantee to the borrowed term.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node's empirical premise is 'we observe conversion', which is interpreted through a moral-sign vocabulary; no consciousness model, no measure, and no criterion separating conversion from ordinary belief change is supplied. Treating an inner reorientation as a binary sign change is a scalar reduction of a person, which the mapping rules flag.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "The node does not analyze affect, valence, arousal, or emotional dynamics. 'Conversion' is treated as a sign change in an abstract moral system, not as an emotional process. Manufacturing an emotion operator here would be unsupported.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The Deduction in the proof (steps 1-8) is valid conditional reasoning: the conclusion follows from the premises. Logic here checks implication, not truth — the argument is only as strong as A8.2 (sign conservation) and the empirical premise that sign-flip occurs. The transcendental form is a recognized inference shape but is an abductive move, not deductive proof of existence.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "d87850095368b68750221c4e11b0790eff65993a6728f02ddd3223bf939e6a9e",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-073-external-intervention-required.pill.yaml",
+    "source_pill_sha256": "sha256:9ef99213d8332bc38e46cda082df301c06e0713d6947f92f9a54c6026b336a87",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.277476+00:00"
+  }
+}

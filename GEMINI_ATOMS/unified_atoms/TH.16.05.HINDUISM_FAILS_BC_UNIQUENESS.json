@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "TH.16.05.HINDUISM_FAILS_BC_UNIQUENESS",
+  "node_id": "T16.5",
+  "legacy_id": "tp:claim-evidence/5509ddb5cfe0dc65e717",
+  "title": "Hinduism Fails BC Uniqueness",
+  "node_kind": "theorem",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A theological CSP/identification claim that Hinduism, because it is internally plural (Advaita, Dvaita, Vishishtadvaita, etc.), supplies multiple mutually divergent answers to the BC boundary-condition system, so it cannot yield a unique solution; the node's formal apparatus (wave equation, BC_i(W)=1, entropy, category terminal object, fixed point, modal operators, superposition) is used to encode non-uniqueness, not to derive it empirically.",
+  "story_rendering": "Hinduism fails BC-uniqueness — plurality of paths prevents unique solution.",
+  "formal_statement": "Solvability/uniqueness test of a Declared Constraint Table (Theorem-status, conditional only)",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "T16.5 shows that, given the framework's own BC predicates and its definition of Hindu pluralism, no unique solution can be selected; it does not show that the BC predicates are true of anything, and Z3 conditional consistency is not empirical or theological proof.",
+  "kill_condition": "Show Hindu Trimurti satisfies BC4. Demonstrate multiple paths yield unique solution. Show Advaita Vedanta provides unified BC satisfaction.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The wave equation appears as an analogy ('Deterministic Systems: Physical equations typically have unique solutions given boundary conditions'). No state space for a world-view W is defined, no observable is specified, no scale, and no test. Classical well-posedness is real physics but is not being applied to any physical system in the node.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Several mathematical operations (cardinality, entropy, fixed point, category terminal object, modals, contradiction derivation) are syntactically valid, but they are applied to a place-holder object 'BC(W)' that is never given a domain, signature, or interpretation. So they are formally valid analogues, not instantiations. Z3_CONDITIONAL_ONLY confirms only that the displayed conditional is internally consistent under premises.",
+      "operations_count": 6
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node operates on terms: 'Brahman exists (but which Brahman?)', 'moksha (but what is moksha?)'. The term-by-term comparison (same label, different referent) is explicit and has a stated invariant (same BC index). However, it relies on translational claims about Sanskrit, and 'Christianity has orthodoxy as terminal object' is itself a contested historical claim.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The word 'observer' appears, but the node is not doing consciousness science. It uses 'observer' as a theological role. To call this a native consciousness mapping would renametheological identification as cognitive science. Interpretive bridge: depends on the premise that BC1's 'observer' is the same referent across the schools it compares.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affective state, valence, appraisal, or emotion process appears anywhere in the node. 'Bhakti' is named as a soteriological mechanism, not as an emotion to be modeled. Scalar entropy is about solution-set uncertainty, not feeling.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The reductio is valid only under the stipulated identification Mechanism(Jnana) != Mechanism(Bhakti) and the assumption that multiple valid paths imply non-unique mechanism. Logic checks the implication from these premises; it does not establish that the premises are true of any actual tradition, nor that the comparison terms ('valid path' vs 'unique mechanism') are used univocally.",
+      "operations_count": 4
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "662b860826e0a86893e584627f871b240c37dddbd76eaed2c3c879d5a5252783",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-118-hinduism-fails-bc-uniqueness.pill.yaml",
+    "source_pill_sha256": "sha256:2ac8eee84d53b95cdcc683b673d4da79606fec2e0610710e2b5dc9cb8302cad0",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.299774+00:00"
+  }
+}

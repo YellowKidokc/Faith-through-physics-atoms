@@ -1,0 +1,121 @@
+{
+  "paper_id": "MIM.17.REVISE",
+  "condition": "A",
+  "orbits": {
+    "operator": {
+      "summary": "The act of 'honest revision' or repentance (*metanoia*), defined as a structural operation where a system opens itself to external correction to change the underlying cause of an error.",
+      "status": "EXPLICIT",
+      "source_lines": [
+        66,
+        68,
+        124
+      ],
+      "source_quote": "Repentance is a structural operation. It is what a system does when it encounters an error it cannot correct from within and chooses to open itself to correction from outside."
+    },
+    "readout": {
+      "summary": "The observable five-step process of repair: acknowledgment, diagnosis, structural change, making repair, and receiving external help.",
+      "status": "INFERRED",
+      "source_lines": [
+        54,
+        58,
+        100,
+        108
+      ],
+      "source_quote": "1. Acknowledge the error — honestly, specifically, without minimizing. ... 5. Accept help from outside — because the system cannot fix itself from within."
+    },
+    "boundary": {
+      "summary": "The limit of a system's internal capacity for self-correction. The system is structurally incomplete and cannot audit or repair itself.",
+      "status": "EXPLICIT",
+      "source_lines": [
+        24,
+        30,
+        108
+      ],
+      "source_quote": "The system is structurally incomplete — it cannot close its own loop... you cannot step outside your own biases to fix the biases."
+    },
+    "invariant": {
+      "summary": "The persistent reality of the moral system and the error (the 'break'). The error and the need for repair are constant facts that acknowledgment must confront.",
+      "status": "INFERRED",
+      "source_lines": [
+        98,
+        100
+      ],
+      "source_quote": "If the moral system is broken — and we have established that every person has broken it — then honest revision requires: 1. Acknowledging the break. Not minimizing it."
+    },
+    "transition": {
+      "summary": "The movement from a state of brokenness/error to a state of repair/restoration, mediated by the external operator and the five-step process.",
+      "status": "INFERRED",
+      "source_lines": [
+        90,
+        104,
+        106
+      ],
+      "source_quote": "That is repair. The error is acknowledged. The cause is understood. The correction is learned. And something is restored... Changing the structure. Not the behavior alone."
+    },
+    "state": {
+      "summary": "The condition of the moral agent/system: initially in a state of brokenness requiring repair, and potentially in a restored state where the structure is reoriented.",
+      "status": "INFERRED",
+      "source_lines": [
+        90,
+        122
+      ],
+      "source_quote": "But to a state where the window works again and the boy knows something he did not know before... That posture — honesty without defense, responsibility without despair, openness to correction..."
+    }
+  },
+  "ambiguities": [
+    {
+      "issue": "The paper uses 'external' in multiple senses: as an external standard, an external agent (e.g., a person), and external tools/capacity. It is ambiguous whether the necessary 'outside' is a principle, a person, or both.",
+      "source_lines": [
+        42,
+        48,
+        70,
+        108
+      ],
+      "source_quote": "The repair is a multi-party process, and the most important party is the one who can see what the author cannot... you need a counselor, a pastor, a friend, somebody outside... You need an external reference point.",
+      "why_it_matters": "The entire argument hinges on the necessity of the 'outside.' If the nature of this 'outside' is ambiguous, the proposed solution's coherence and applicability are unclear."
+    },
+    {
+      "issue": "'Structural change' versus 'behavioral change' is illustrated but not formally defined. The distinction is critical but relies on analogies (alcoholism, marriage) rather than a precise model-theoretic definition.",
+      "source_lines": [
+        78,
+        104
+      ],
+      "source_quote": "Partial revision addresses the symptom. It changes the behavior without changing the thing that drove the behavior... Changing the structure. Not the behavior alone. The thing underneath the behavior.",
+      "why_it_matters": "Without a clear definition of 'structure' within the moral system model, it is impossible to verify if a change is structural or merely behavioral, making the operator's success criterion vague."
+    }
+  ],
+  "missing_premises": [
+    {
+      "premise": "The paper assumes that for *every* moral error/break, the system's internal capacity for correction is *necessarily* insufficient. It generalizes from examples (science, marriage, medicine) to a universal rule.",
+      "source_lines": [
+        28,
+        30,
+        108
+      ],
+      "source_quote": "The total disorder is conserved... you cannot step outside your own biases to fix the biases... Because the system cannot revise itself toward a standard it does not have...",
+      "why_needed": "This is a foundational claim. The argument requires a proof or a stronger axiomatic basis that self-correction is *structurally impossible* for any moral fault, not just empirically difficult or overwhelmed in specific cases."
+    },
+    {
+      "premise": "There is an unstated premise that an 'external reference point' (a perfect moral standard) exists and is knowable. The paper argues it is needed but does not argue for its existence.",
+      "source_lines": [
+        70,
+        116
+      ],
+      "source_quote": "And the standard you are reorienting toward cannot be your own... The next paper names what 'outside' means. Not yet who. Just what. The structural requirement.",
+      "why_needed": "The entire repair process depends on reorienting toward this external standard. If such a standard does not exist or is not accessible, the operator 'honest revision' has no well-defined target and may be incoherent."
+    }
+  ],
+  "candidate_tests": [
+    {
+      "test": "Construct a formal model of a moral agent as a computational system with a defined internal correction algorithm. Test whether there exists any class of internal errors (e.g., errors in data vs. errors in the algorithm's reward function) that the system *can* correct without external input.",
+      "expected_discriminating_result": "If any class of moral error is found to be internally correctable, it would falsify the paper's universal claim of necessary external help, limiting its scope.",
+      "not_yet_run": true
+    },
+    {
+      "test": "Analyze historical or sociological case studies of moral reform (e.g., abolitionist movements, personal rehabilitation) to see if the five-step process, particularly step 5 (external help), is always present in successful repair, or if instances of apparent self-driven reform exist.",
+      "expected_discriminating_result": "Identifying clear cases of sustained moral reform without recourse to an external standard or agent (as defined by the author) would challenge the necessity of the proposed operator.",
+      "not_yet_run": true
+    }
+  ],
+  "overall": "The compact ORBITS form reveals the paper's core logical structure: it defines a repair operator (repentance) that acts on a bounded system in a broken state, using an external reference to transition to a restored state, with the process as a readout. It exposes the argument's dependence on the strong, assumed premises of universal internal incapacity and the existence of an external standard. This form cannot establish the truth of those theological/philosophical premises, nor can it validate the analogies (window, science, marriage) as rigorous proofs for the model of moral repair. It clarifies the argument's shape but not its soundness."
+}

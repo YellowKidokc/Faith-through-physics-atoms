@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.186.FAITHFULNESS_MEASUREMENT_DOMAIN",
+  "node_id": "F7",
+  "legacy_id": "tp:claim-evidence/6d745b5ff191b59ba3a6",
+  "title": "Faithfulness Measurement Domain",
+  "node_kind": "axiom",
+  "truth_predicate": "THEOLOGICAL",
+  "summary": "F7 proposes 'faithfulness' (pistis) as a coherence-based measurement domain, formalized via temporal autocorrelation of a behavior function B(t) against an initial commitment state B(0), with derived theorem claims (boundedness, exponential decay, phase portrait), an information-theoretic reading (mutual information), a 'Faithfulness Operator' and 'field equation' borrowed in form from physics, and a proposed coupling to Integrated Information Phi. The node itself flags HY_EVIDENCE / fruit status, EMPIRICAL_OR_PROTOCOL lane, and DATA_REQUIRED test route; no empirical instantiation, no admitted bridges, and no canon admission are claimed.",
+  "story_rendering": "Faithfulness = temporal consistency of commitments across time.",
+  "formal_statement": "Define faithfulness as time-averaged autocorrelation of a bounded behavior function against an initial commitment state, and claim it is a measurable coherence domain.",
+  "rigor_vector": {
+    "predicate_weight": "AXIOMATIC_THEOLOGICAL",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "F7 defines faithfulness as a bounded temporal-autocorrelation metric and proposes, but does not instantiate, physical, informational, and consciousness-layer extensions; it establishes no empirical measurement, admits no bridge, and does not derive God from a neutral domain.",
+  "kill_condition": "Show faithfulness without temporal coherence. Demonstrate temporal consistency without faithfulness.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The equations borrow the shape of diffusion-reaction PDEs and Kubo/Green-Kubo autocorrelation integrals, but the node supplies no state space, no observable, no units, no scale, no admissible Hilbert space for B̂, and no experiment distinguishing F_Faithfulness from any other autocorrelation. Under rule 8 this is at best a formal analogue — a physically flavored model without an instantiated physical system.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The core object — a time-averaged autocorrelation of a bounded behavior function — is a legitimate mathematical construction. Its claimed properties are mostly inherited from Pearson correlation and Ornstein–Uhlenbeck theory, both real. However the node itself reports two non-equivalent starting formulas (Corr-based vs. Kubo-type inner-product integral), a sign error on α, and no proof that the 'theorem' covers the ∫⟨B·B(0)⟩ form. Mathematics here is valid-for-the-Corr-version but not for everything the node prints.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node asserts an equation between an ordinary-language/theological term and a technical formal quantity without argument. That is a semantic stipulation, not a linguistic operation. It is a bridge because the additional premise 'πίστις in Scripture is best modeled as temporal autocorrelation of behavior' does the work and is unstated.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node proposes a consciousness link via Φ, but no operation is actually performed on a conscious system; Φ on a human subject over time is not an established measurement, and the neural list is a menu of plausible correlates without data. The bridge premise is 'coherence of behavior tracks coherence of experience' — a philosophical claim.",
+      "operations_count": 2
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "medium",
+      "why": "The node mentions 'temptations, distractions' and 'trust' but provides no affect model, no valence/arousal construct, and no operation on any emotional state. Faithfulness in this node is a behavioral-consistency metric, not an affective one. Under rule 9, no operation is warranted.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Genuine logical work is present — a claimed theorem list, a dependency implication, and an honest note that proof assistants cannot certify empirical premises. But logic here confirms internal consistency, not the truth of premises (rule 10). Classified as formal analogue rather than native because the 'theorems' as stated are not proved for all displayed definitions.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "10c75775fcbfd2a1a8c4e0273e288923f2fa0693971a976f258b398c5c108859",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-158-faithfulness.pill.yaml",
+    "source_pill_sha256": "sha256:5050d455a7f12b6891f66e9d86fe319ebd7a79ab88e26a4737338b1f1f9effe9",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.353450+00:00"
+  }
+}

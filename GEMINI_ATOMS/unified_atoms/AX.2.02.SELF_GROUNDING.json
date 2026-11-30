@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.2.02.SELF_GROUNDING",
+  "node_id": "A2.2",
+  "legacy_id": "tp:claim-evidence/df1d054ccf8377fb86e1",
+  "title": "Self-Grounding",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "A2.2 asserts that the ultimate substrate must ground itself rather than depend on anything external, formalized as ∃S: Grounds(S, S) and as a fixed point S = Ground(S). The node is a stance-level ontological axiom: it terminates the grounding regress by positing a self-grounding substrate (χ-field / Logos / God). It offers formal analogues (well-founded relations, modal necessity, fixed-point theorems, Gödel escape) and comparative metaphysical argument, but explicitly does not deductively prove God from neutral premises.",
+  "story_rendering": "The fundamental substrate must be self-instantiating (no infinite regress). NOTE: This is a FRAMEWORK COMMITMENT, not a logical necessity. We chose self-grounding over infinite regress and brute fact because it's the most coherent option, but we acknowledge a critic can still choose brute fact if willing to pay the cost.",
+  "formal_statement": "Terminate the grounding regress by positing a self-grounding substrate: ∃S: Grounds(S, S), formalized as a fixed point S = Ground(S) and a modal necessity claim □∃x(x=χ).",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "A2.2 is a stance-level ontological axiom that terminates the grounding regress within the framework; it does not prove God from neutral premises, and the load-bearing formal step (well-foundedness ⇒ self-loop) requires an explicitly non-standard formulation of the grounding relation.",
+  "kill_condition": "Show a viable infinite regress that doesn't collapse. Show a system that coherently grounds itself without circularity. Demonstrate self-grounding as logically impossible rather than necessary.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node discusses physics (SM free parameters, Big Bang singularity, quantum gravity, fine-tuning, Penrose low-entropy) but never builds a physical operation with a state space, allowed transformation, and testable observable. The self-grounding substrate is posited across a philosophical/theological bridge, not derived physically. Physical incompleteness arguments support the premise of a regress; they do not instantiate a self-grounding physical object.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The mathematical objects invoked (fixed-point theorems, well-founded relations, modal operators) are legitimate mathematics, but their application to 'grounding' is analogical: no topology, metric, or set-theoretic structure for G is constructed, and the well-foundedness step is non-standard. The audited ledger itself classifies this as FORMAL_NOTATION_OR_BRIDGE requiring MANUAL_NORMALIZATION.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The document uses 'grounding' in at least two discriminated senses (existential reason vs. an ordering relation G) and merges them at the argument from A2.1 to A2.2. This is a real, checkable term-by-term mapping via the shared word root, but there is no named semantic invariant beyond the lexical one, and the term import is not flagged.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Consciousness is invoked as a comparative explanatory cost/gain, not analyzed with any consciousness-specific operation. The bridge requires an explicit additional premise (that a Personal Ground would imprint itself on personhood). This is an interpretive bridge.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "A2.2 makes no emotional claim. It uses 'cost', 'gain', and 'yield' in an explanatory-economics sense, not an affective one. Reading emotion into the node would reduce persons or affect to a scale the node does not use.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The Leibnizian chain is a real logical argument form, and Gödel II is correctly stated as a result. But the interesting steps (premise 6 = A2.2 itself, and 'χ-field is not a formal system') are stipulations or bridges, not logical entailments. Also, the well-foundedness → self-loop step in §1 does not follow from standard order-theoretic definitions.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "5d8ea652975933326bca513b00d7a6e3a9752cf240a68cf1465b32b352260f2b",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-009-self-grounding.pill.yaml",
+    "source_pill_sha256": "sha256:4832244757faac545eeaa2df647c449b4376ea263ac18ac7c5bfbc9d98866ce8",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.202833+00:00"
+  }
+}

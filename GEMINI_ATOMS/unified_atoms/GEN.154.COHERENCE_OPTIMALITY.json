@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.154.COHERENCE_OPTIMALITY",
+  "node_id": "FINAL-2",
+  "legacy_id": "tp:claim-evidence/c74a77bc5ecde0e7ad7b",
+  "title": "Coherence Optimality",
+  "node_kind": "theorem",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Claims that the optimal state of any system is maximal coherence, formalized as Optimal(system) ↔ C = C_max, and argues via a prose 'proof' that Theophysics uniquely maximizes a global coherence functional subject to stated constraints (observers, agency, objective morality). Mathematical apparatus (KKT, Euler–Lagrange, adjunction, MDL, Nash, Brouwer) is imported as analogue material; no coherence functional, state space, or measurement procedure is defined, so the optimality claim is a conditional framework stance, not an established optimization result.",
+  "story_rendering": "Coherence Optimality: The structure described by Theophysics is the optimal coherence structure for reality. Given the constraints, the Theophysics configuration maximizes global coherence.",
+  "formal_statement": "Declare a global coherence functional and assert its argmax is the optimal system (Optimal(system) ↔ C = C_max).",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "LEAN4_VERIFIED",
+    "lean_reference": "Theophysics_Coherence.lean",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "FINAL-2 establishes, within the framework whose admitted root is God, a definitional and conditional claim that optimality equals maximal coherence; it does not derive that claim from neutral premises, does not define the coherence functional, and its Z3 route certifies only conditional consistency.",
+  "kill_condition": "### DC-1: Superior Alternative. ### DC-2: Suboptimal Feature. ### DC-3: Constraint Violation. ### DC-4: Local Optima Trap.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node borrows genuine physics operations (least action, Fermat, MEPP) but never defines a coherence field's state space, Lagrangian, observable, or units, and explicitly labels these as 'Physical Analogies'. No native physical operation with testable output is supplied.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The imported mathematics is internally valid as standard optimization, variational, and fixed-point theory, but the objective functional is never defined well enough to evaluate, and the uniqueness claim depends on unproved convexity. Mathematics functions as a modeling template rather than an applied derivation.",
+      "operations_count": 2
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node carries an explicit term-to-term biconditional with a named relational form, but the key predicate 'coherence' is never given a definition, so the mapping is structural in form and underspecified in content rather than semantic.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Observers appear inside the objective functional, so consciousness is load-bearing for the argument, but the bridge from any theory of consciousness (e.g., Φ as integrated information) to this term is asserted by notation alone; no premise is named, no measurement is offered.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node mentions 'moral' contributions in an integral and 'grace' as a coherence-recovery feature, but supplies no affective state, valence, arousal, or appraisal operation. Assigning an emotional operation would be manufacturing one.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Z3 route checks only conditional consistency, which the node itself limits; the prose 'proof' is a logic-level argument whose universal conclusion outruns its finite, unquantified case list — a validity gap, not a truth claim.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "291a44d82b4be9dc813c50d850171044e76d6d95d862f8b70c587b31c23449eb",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-185-final-2-coherence-optimality.pill.yaml",
+    "source_pill_sha256": "sha256:bac907fc4377b481dcb21da6ff4692e3df9c217dd5d15912a9dc08c204b6c775",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.323820+00:00"
+  }
+}

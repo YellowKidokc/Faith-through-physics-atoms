@@ -1,0 +1,44 @@
+face:
+  uuid: 87bf2291-d5af-5508-82a9-1f8e18c0c615
+  node_id: tp:cocoindex/the-arrow-of-time-and-grace
+  claim_id: tp:COCOINDEX/THE-ARROW-OF-TIME-AND-GRACE
+  name: The Arrow of Time and Grace
+  term: the-arrow-of-time-and-grace
+  plain: 'One of the deepest puzzles in physics is why time appears to flow in only
+    one direction while the fundamental laws of motion are reversible. The second
+    law of thermodynamics says that entropy in a closed system tends to increase,
+    giving time its arrow. In theological terms, this one-way flow mirrors the concept
+    of grace: an unearned gift that moves in a single direction, from giver to receiver,
+    without obligation of return. Just as entropy distinguishes past from future,
+    grace distinguishes the '
+  status: proposed
+  target_type: claim
+veins:
+  '@context':
+  - https://schema.org
+  - https://faiththruphysics.com/vocab/context.jsonld
+  author:
+  - '@type': Person
+    name: CocoIndex Pipeline
+  aiContributionDeclared: true
+  dateCreated: '2026-09-27'
+  dateModified: '2026-09-27'
+  version: 1.0.0
+  claimClass: analogy
+  stage: 02_claim_atoms
+  audienceLevel: college
+  evidenceType: conceptual_mapping
+  tags:
+  - cocoindex
+  - pipeline
+  - proposed
+  keywords:
+  - the-arrow-of-time-and-grace
+  verificationStatus: informal
+  kernelChecked: false
+  challengeStatus: unchallenged
+  edges: []
+_metadata:
+  source_path: cocoindex_inbox/sample-article.md
+  generated_at: '2026-09-27T18:41:17.689165+00:00'
+  sha256: d099ceaa74f14585f94810eb37320b15156e70a9bf9f61f0d6aa9530e8bffd95

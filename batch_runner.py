@@ -64,6 +64,18 @@ def update_paper_with_run(paper_uuid: str, station_id: str, run_uuid: str):
         data = json.loads(output_path.read_text())
         if station_id == "atoms":
             record["extracted"]["atoms"] = data.get("results", {}).get("atoms", [])
+        elif station_id == "bridge":
+            results = data.get("results", {})
+            if isinstance(results, list):
+                bridges = []
+                for r in results:
+                    if isinstance(r, dict):
+                        bridges.extend(r.get("bridges", []))
+                record["extracted"]["bridge"] = bridges
+            elif isinstance(results, dict):
+                record["extracted"]["bridge"] = results.get("bridges", [])
+            else:
+                record["extracted"]["bridge"] = []
         else:
             record["extracted"][station_id] = data.get("results", {})
     if run_uuid not in record["runs"]:

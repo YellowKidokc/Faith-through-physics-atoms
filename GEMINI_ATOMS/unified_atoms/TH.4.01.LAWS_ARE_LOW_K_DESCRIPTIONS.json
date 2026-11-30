@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "TH.4.01.LAWS_ARE_LOW_K_DESCRIPTIONS",
+  "node_id": "T4.1",
+  "legacy_id": "tp:claim-evidence/055377012f2794f8348b",
+  "title": "Laws Are Low-K Descriptions",
+  "node_kind": "theorem",
+  "truth_predicate": "DERIVED",
+  "summary": "A framework theorem asserting that physical laws are low-Kolmogorov-complexity descriptions of high-complexity data, formalized as K(Law) << K(Data). Within the sealed v2.3 chain it is a scaffold component (FW_EXTENDED) with stated dependencies A2.2 and D4.1; the note explicitly disclaims independent proof, canon admission, and neutral-domain discovery of God.",
+  "story_rendering": "Physical laws are low-K descriptions generating high complexity.",
+  "formal_statement": "Compression: low-K (law) summarizing high-K (data)",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "T4.1 states a formal and ontological constraint (laws compress data), not a proved physical or theological result; any bridge beyond the formal conditional requires an explicit, labeled premise.",
+  "kill_condition": "Find a fundamental law with high Kolmogorov complexity. Show that physical laws cannot be described as compression algorithms.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The note names Physics as a native domain in its bridge table and gives a compression relation, but supplies no state space, no allowed transformation on states, no observable, no scale, and no possible discriminating test; the K inequality is a complexity claim about descriptions, not a dynamical law. Hence formal analogue at best, not native physics.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The mathematical core is a genuine, if informal, statement in algorithmic information theory, but the note itself flags it as FORMAL_NOTATION_OR_BRIDGE tested by MANUAL_NORMALIZATION — valid as a model, not established as a physical or psychological instantiation.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The note mentions intelligibility and consistency in thought and observation, but supplies no linguistic operation (no grammar, no semantics, no syntax-to-meaning transform) and no term-by-term mapping with a named invariant. Claiming a language operation would require inventing one.",
+      "operations_count": 0
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "medium",
+      "why": "The node concerns law-description compression, not first-person experience; consciousness is not addressed and no operation is warranted. Forcing a mapping would reduce persons to a scalar or a description-length metric.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "medium",
+      "why": "No affective term or operation appears; 'order, intelligibility, consistency' are cognitive/ontological, not emotional. The node provides nothing to map.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The note explicitly contains a formal-consistency operation and its own scope caveat; this is a valid formal analogue, but the check does not establish the truth of premises or any bridge.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "58d62b11f65d530ac4a889bf94b9d6a931f4ea6d2a3dedfea7f8771eec5e96e3",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-032-laws-are-low-k-descriptions.pill.yaml",
+    "source_pill_sha256": "sha256:fede1350f7ce815de19d5123be933f0542c3ecc04590793e22526cf6ce1c933f",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.250581+00:00"
+  }
+}

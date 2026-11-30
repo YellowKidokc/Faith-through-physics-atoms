@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "TH.3.01.COHERENCE_CANNOT_SELF_INCREASE",
+  "node_id": "T3.1",
+  "legacy_id": "tp:claim-evidence/a9e482f08f6429a975f8",
+  "title": "Coherence Cannot Self-Increase",
+  "node_kind": "theorem",
+  "truth_predicate": "DERIVED",
+  "summary": "A derived theorem asserting an informational Second Law: for any self-generated operation f on a system S with coherence measure C, C[f(s)] ≤ C[s] + ε, with ε→0 as isolation increases. Coherence is defined as negentropy C[χ] = S_max − S[χ]. The node chains four borrowed arguments (data processing inequality, Liouville/phase-space conservation, algorithmic incompressibility, fixed-point attractor) to argue no closed system can raise its own coherence, and then bridges to theology via an explicit 'external source' term G(t)·C[χ_source]. The bridge from 'no internal increase' to 'the Logos/Grace is required' is theological, not derived.",
+  "story_rendering": "Macro-coherence (thermodynamic negentropy) C_macro cannot self-increase. Systems require external coherence input to evolve toward higher organization. [Macro-coherence is the coarse-grained measure of order; micro-coherence is conserved but redistributes.]",
+  "formal_statement": "Constrain closed-system coherence to non-increase and route any increase through an external source term.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "LEAN4_VERIFIED",
+    "lean_reference": "Theophysics_Coherence.lean",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "T3.1 establishes a defensible formal-conceptual constraint that internal processing cannot systematically increase an entropy-based coherence measure, and explicitly labels its step to an external Logos as a theological bridge rather than a derived physical or logical result.",
+  "kill_condition": "Show a closed system spontaneously increasing coherence. Demonstrate dC/dt > 0 without external input. This would be equivalent to violating the 2nd Law.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The thermodynamic and Liouville arguments are genuine physics with state spaces, laws, and testable boundaries — but the node's C is not a measured physical observable with an operational protocol. C[χ] = S_max − S[χ] is a definition, and the claim dC/dt ≤ 0 for 'closed systems' reduces to the Second Law only where S is a real thermodynamic entropy. The χ-field (Logos field) terms are not physical fields with a Lagrangian, so the composed claim is a formal analogue, not a native physical law.",
+      "operations_count": 4
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The DPI, AIT incompressibility, fixed-point/attractor, and monotone-functor statements are valid mathematical results in their home domains. But the composition of them into the theorem C[f(s)] ≤ C[s] + ε requires that C be a genuine information/entropy measure with the DPI-relevant channel structure — which the node asserts rather than derives. The 'terminal object (Logos)' is a category-theoretic label grafted onto a theological claim, not a derived terminal object, so the chain is a formal analogue.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is a real, explicit term-by-term mapping (six labeled doors carrying the same sentence) with a named invariant (the single claim restated). That meets structural correspondence. It is not a native linguistic operation in the technical sense (no grammatical/phonological transformation rule), so it is not marked native.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node touches consciousness only through a rhetorical 'Human Door' gloss. There is no cognitive architecture, no state space, no empirical measure, and no cognitive-science operation. A bridge is possible only via the added premise that 'coherence of thought' is the same commodity as negentropy — a philosophical claim not established here.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "low",
+      "why": "The node does not model affect, valence, arousal, or any emotional process. The closest is a parenthetical analogy ('Moral coherence may fluctuate up briefly, but sustained increase requires sustained grace'), which is a moral/theological claim, not an emotion operation. Rule 9 forbids scalarizing persons; no emotional operation is warranted.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node makes a genuine logical move (implication from four argument branches) and it is screened in a LOGICAL_OR_MODAL_CLAIM lane. But the argument has a suppressed premise — 'coherence requires external reference (the Logos standard)' — bridging to theology. The logic lens can validate the conditional's form, not the premises. Hence formal analogue.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "c52dde9b8186823c0e748e982b91a905b4af7ce1757293490ad1672310d73992",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-025-coherence-cannot-self-increase.pill.yaml",
+    "source_pill_sha256": "sha256:1438e6e8898048e946eb02bd0381e5bdce90d313139dc03e1b758d0745db8975",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.206493+00:00"
+  }
+}

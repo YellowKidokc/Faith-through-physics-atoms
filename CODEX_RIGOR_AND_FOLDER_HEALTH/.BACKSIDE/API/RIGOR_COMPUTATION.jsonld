@@ -1,0 +1,643 @@
+{
+  "@id": "urn:theophysics:codex:rigor-template:computation",
+  "nodeID": "CODEX-TEMPLATE-RIGOR-COMPUTATION",
+  "nodeType": "audit_template",
+  "name": "Computational experiments and numerical rigor",
+  "status": "draft",
+  "version": "0.1.0",
+  "stage": "review_template",
+  "provenance": {
+    "sourcePath": "D:\\GitHub\\Faith-through-physics-atoms\\CODEX_RIGOR_AND_FOLDER_HEALTH\\01_RIGOR_CARDS\\6_COMPUTATION.md",
+    "sha256": "00f56e49110d8298e388e39e27f0a4137e293368d5604dfdeac2994428df144f"
+  },
+  "edges": [],
+  "registry_status": "PACKAGE_LOCAL_TEMPLATE_NOT_CANON_ASSIGNED",
+  "canonical_admission": false,
+  "payload": {
+    "category": "COMPUTATION",
+    "guiding_question": "What did the computation test, against which alternatives, and could it fail?",
+    "fields": [
+      {
+        "field_id": "RIGOR.COMPUTATION.001",
+        "group": "Specification",
+        "label": "Experiment ID and hypothesis",
+        "question": "Experiment ID and hypothesis — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.002",
+        "group": "Specification",
+        "label": "Why this experiment discriminates",
+        "question": "Why this experiment discriminates — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.003",
+        "group": "Specification",
+        "label": "Predeclared expected outcomes",
+        "question": "Predeclared expected outcomes — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.004",
+        "group": "Specification",
+        "label": "Test family and full configuration matrix",
+        "question": "Test family and full configuration matrix — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.005",
+        "group": "Specification",
+        "label": "Candidate equations and baselines",
+        "question": "Candidate equations and baselines — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.006",
+        "group": "Specification",
+        "label": "Parameter domains and units",
+        "question": "Parameter domains and units — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.007",
+        "group": "Specification",
+        "label": "Initial and boundary conditions",
+        "question": "Initial and boundary conditions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.008",
+        "group": "Specification",
+        "label": "Open-system source and loss terms",
+        "question": "Open-system source and loss terms — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.009",
+        "group": "Specification",
+        "label": "Code dependency and input hashes",
+        "question": "Code dependency and input hashes — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.010",
+        "group": "Specification",
+        "label": "Executable environment and tool versions",
+        "question": "Executable environment and tool versions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.011",
+        "group": "Numerics",
+        "label": "Random seed and RNG implementation",
+        "question": "Random seed and RNG implementation — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.012",
+        "group": "Numerics",
+        "label": "Integrator or solver",
+        "question": "Integrator or solver — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.013",
+        "group": "Numerics",
+        "label": "Time step and step count",
+        "question": "Time step and step count — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.014",
+        "group": "Numerics",
+        "label": "Tolerance and precision",
+        "question": "Tolerance and precision — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.015",
+        "group": "Numerics",
+        "label": "Convergence under refinement",
+        "question": "Convergence under refinement — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.016",
+        "group": "Numerics",
+        "label": "Independent numerical method",
+        "question": "Independent numerical method — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.017",
+        "group": "Numerics",
+        "label": "Conservation residual definition",
+        "question": "Conservation residual definition — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.018",
+        "group": "Numerics",
+        "label": "Normalized error and scale",
+        "question": "Normalized error and scale — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.019",
+        "group": "Numerics",
+        "label": "Floating point overflow and underflow",
+        "question": "Floating point overflow and underflow — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.020",
+        "group": "Numerics",
+        "label": "Stiffness and numerical instability",
+        "question": "Stiffness and numerical instability — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.021",
+        "group": "Controls and outcomes",
+        "label": "Positive control",
+        "question": "Positive control — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.022",
+        "group": "Controls and outcomes",
+        "label": "Negative control",
+        "question": "Negative control — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.023",
+        "group": "Controls and outcomes",
+        "label": "Null model and matched comparator",
+        "question": "Null model and matched comparator — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.024",
+        "group": "Controls and outcomes",
+        "label": "Ablation one factor at a time",
+        "question": "Ablation one factor at a time — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.025",
+        "group": "Controls and outcomes",
+        "label": "Pairwise and higher-order interactions",
+        "question": "Pairwise and higher-order interactions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.026",
+        "group": "Controls and outcomes",
+        "label": "Symmetry imposed versus discovered",
+        "question": "Symmetry imposed versus discovered — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.027",
+        "group": "Controls and outcomes",
+        "label": "Noether action and transformation stated",
+        "question": "Noether action and transformation stated — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.028",
+        "group": "Controls and outcomes",
+        "label": "Gradient monotonicity conditions",
+        "question": "Gradient monotonicity conditions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.029",
+        "group": "Controls and outcomes",
+        "label": "Boundedness and finite-time blow-up",
+        "question": "Boundedness and finite-time blow-up — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.030",
+        "group": "Controls and outcomes",
+        "label": "Resting-state and bounded receiver alternatives",
+        "question": "Resting-state and bounded receiver alternatives — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.031",
+        "group": "Reporting",
+        "label": "Every planned run including failures",
+        "question": "Every planned run including failures — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.032",
+        "group": "Reporting",
+        "label": "Passed failed inconclusive not-run counts",
+        "question": "Passed failed inconclusive not-run counts — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.033",
+        "group": "Reporting",
+        "label": "Denominator and exclusion reasons",
+        "question": "Denominator and exclusion reasons — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.034",
+        "group": "Reporting",
+        "label": "Parameter sensitivity and robustness",
+        "question": "Parameter sensitivity and robustness — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.035",
+        "group": "Reporting",
+        "label": "Out-of-sample predictive checks",
+        "question": "Out-of-sample predictive checks — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.036",
+        "group": "Reporting",
+        "label": "Multiple comparisons correction where applicable",
+        "question": "Multiple comparisons correction where applicable — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.037",
+        "group": "Reporting",
+        "label": "Independent reproduction",
+        "question": "Independent reproduction — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.038",
+        "group": "Reporting",
+        "label": "Exact output and log hashes",
+        "question": "Exact output and log hashes — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.039",
+        "group": "Reporting",
+        "label": "Stochastic versus deterministic replay expectations",
+        "question": "Stochastic versus deterministic replay expectations — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.COMPUTATION.040",
+        "group": "Reporting",
+        "label": "Model behavior versus observation distinction",
+        "question": "Model behavior versus observation distinction — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      }
+    ],
+    "completion_policy": "No blanket completion. Applicability and evidence assessed per field. No universal truth score.",
+    "extensions": [],
+    "assessment_method": [
+      "Register the discrimination question, parameter ranges, baseline and expected failures before inspecting outcomes.",
+      "Run candidates and comparators in the same staged test matrix with matched tuning and input access.",
+      "Demonstrate convergence and sensitivity, not merely one successful step size or seed.",
+      "Separate a built-in mathematical invariant from an independently discovered property of the proposed Master Equation.",
+      "Test boundedness, possible blow-up, equilibrium and open-source/bounded-receiver behavior explicitly.",
+      "Retain all attempted runs and report failures, exclusions and inconclusive results with their denominators."
+    ],
+    "adversarial_checks": [
+      "Use negative controls whose conservation or monotonicity should break.",
+      "Compare more than one integrator or solver where numerical artifacts are plausible.",
+      "Test singular or near-zero factors and extreme source/receptivity limits.",
+      "Rerun on holdout inputs and confirm that fitted constants were not selected using the same outcome."
+    ],
+    "scoped_metrics": [
+      "Passed failed inconclusive not-run / all planned configurations",
+      "Configurations stable under refinement / configurations refined",
+      "Out-of-sample predictions evaluated / predictions registered"
+    ]
+  }
+}

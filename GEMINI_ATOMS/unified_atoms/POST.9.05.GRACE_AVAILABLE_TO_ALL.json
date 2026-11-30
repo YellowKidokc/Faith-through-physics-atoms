@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.9.05.GRACE_AVAILABLE_TO_ALL",
+  "node_id": "P9.5",
+  "legacy_id": "tp:claim-evidence/c805eeafb0750a096fd0",
+  "title": "Grace Available To All",
+  "node_kind": "theorem",
+  "truth_predicate": "FORMAL",
+  "summary": "A framework property asserting that the grace operator Ĝ acts non-trivially on every conscious soul state: if consciousness Φ(Ψ_S) > 0, then a nonzero grace coupling κ(Ψ_S) > 0 exists. It is derived in-prose from χ-field omnipresence (D2.2) plus the grace-operator definition (D9.1). The physics and information-theory material is explicitly analogical; the load-bearing claim is a theological universal-availability assertion mapped onto a Hilbert-space domain.",
+  "story_rendering": "Grace available to all — Ĝ is defined on the full Hilbert space, not a subset.",
+  "formal_statement": "Declare the universally quantified property: if a soul state is conscious (Φ>0), a strictly positive grace coupling κ exists so that Ĝ acts non-trivially on it — gated in actual reception by voluntary coupling (BC8).",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "P9.5 states a formal conditional: given χ-field omnipresence (D2.2) and the grace operator (D9.1), every conscious soul state has non-zero Ĝ action — it does not prove χ exists, that Ĝ = f(χ) has any particular form, or that universal grace is therefore true in reality; the bridge from structure to theological reality is admitted by this companion page as 'None admitted.'",
+  "kill_condition": "Show grace is restricted to a subset (election). Demonstrate Ĝ is not defined for some states. Show universal grace contradicts predestination.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "A Hilbert-space operator with eigenvalues and a claimed kernel can be written as a formal model, but the node supplies no physical state space, no measurement/observable procedure, no energy or scale, and no possible test distinguishing it from a stipulation. The 'physics' section is explicitly labelled analogy (EM coupling, Higgs, solar radiation). Per rules 1 and 8 this cannot be native.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The displayed statements are well-formed enough to be handed to a proof assistant or SMT solver and were ledgered as ALGEBRAIC_OR_FINITE_MODEL / Z3_AND_LEAN. The mathematics is a valid conditional structure; but per rule 7 compilation or satisfiability is not evidence, and several steps (measure-zero to empty, natural-transformation naturality, κ construction) are asserted rather than proved here.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "There is a genuine term-by-term transliteration from the scriptural 'whosoever' to the universal quantifier in the first-order statement, as the node itself performs in its Logical Formulation section. The invariant is universality of scope. But the mapping from natural-language soteriological 'whosoever' to formal ∀ is not purely linguistic — it requires a semantic premise.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The equivalence is asserted inside the framework as a premise, not derived from consciousness science. Bridging requires the additional theological/metaphysical premise that 'the person's receptivity is what the χ-coupling measures'; the node's own Boundary Reminder says the mathematical form does not by itself prove physical or theological instantiation. Per rule 9 the scalar treatment of Φ is flagged.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node nowhere addresses affect, valence, arousal, feeling, or emotional states. 'Voluntary coupling' (BC8) is described as willing/receiving, not as an emotion. Manufacturing an emotion operation would violate rule 9's spirit and rule 2 of the standing focus.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "Logic correctly checks consistency and implication but establishes nothing about premise truth. The derivation is locally sound in form; its force depends entirely on D2.2 and D9.1 as premises, and on the unspecified functional form of Ĝ = f(χ). Per rule 10, this lens does not confer physical or theological truth.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "8df7ccc82134905073d4780785b85cc07fedb790f21ba3e8c3031bbc338d85ca",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-080-grace-available-to-all.pill.yaml",
+    "source_pill_sha256": "sha256:6dc4480b296b38d2ed043292adfaaaec252bcf5db3e37f3f24958e00fa61af08",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.282202+00:00"
+  }
+}

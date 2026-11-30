@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.181.JOY_MEASUREMENT_DOMAIN",
+  "node_id": "F2",
+  "legacy_id": "tp:claim-evidence/4f9d6d1ffb359467c5e3",
+  "title": "Joy Measurement Domain",
+  "node_kind": "evidence",
+  "truth_predicate": "FORMAL",
+  "summary": "A candidate (not admitted) formalization in which 'joy' is defined as a scalar-valued operator over a coherence function C on a state space: F_Joy = α·dC/dt + β·C·Θ(C−C0), extended by a field equation, a Lindblad-type operator dynamics, an information-rate analogy, and a 'Joy Dynamics Theorem' about cycles. The mathematical scaffolding is real; the affective and theological semantics are claimed by naming and must be labeled as interpretive bridges, not native operations in emotion or physics.",
+  "story_rendering": "Joy = positive gradient of coherence or stable high coherence.",
+  "formal_statement": "Define an affective scalar as a thresholded linear functional of a coherence state variable and its time derivative",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "F2 defines a coherence-based scalar and its mathematical behavior; it does not show that any physical or psychological quantity of that name exists, is measurable, or is the biblical virtue chara.",
+  "kill_condition": "Show joy without coherence increase. Demonstrate coherence increase without subjective joy.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The node uses legitimate operator and field-equation syntax, but supplies no state space, no observable definition, no units, and no testable physical prediction. A Lindblad-form equation applied to an undefined 'coherence' operator is a formal analogue, not established physics.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The functional, the Heaviside threshold, the cycle-integral identity, and the phase-space partition are ordinary, checkable mathematical operations (calculus, ODE, partition). Property claims 1–4 are correct under stated hypotheses; the theorem's proof is valid. None of this is physics or psychology.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The node's central move is a definitional equivalence between a natural-language/scriptural term and a mathematical object. That is a linguistic stipulation plus an interpretive bridge, not a translation procedure.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "IIT's Φ is a contested theory; the node proposes a coupling without specifying f, without an independence test, and without a state space for the 'conscious' subject. It is a bridge invoking IIT as a premise.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node names real affective markers (Duchenne smile, HRV, cortisol/DHEA, dopamine/opioid systems) and real self-report measures, but does not yet define C empirically on a person or show that F_Joy recovers known affective distinctions. Collapsing a person's affective state to a single scalar is exactly what standing rule 9 warns against; the mapping is therefore a bridge, not a native emotion operation.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The node makes honest logical moves under explicit hypotheses and flags Lean/Z3 as consistency checks only. The logic is native; it does not establish the premises (that joy is coherence) are true.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "a16ac1c363c62c74649a4179ac5aec7c65f684d452e7ac07b90728b3640a1b58",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-153-joy-measurement-domain.pill.yaml",
+    "source_pill_sha256": "sha256:3e72bb10b92ef75c72e13bbc519d569b7de4fce27d4b3b0f34142572f66a28f1",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.347043+00:00"
+  }
+}

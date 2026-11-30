@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/1ce8cb7c25cb20b0957c",
+  "node_id": "https://faiththruphysics.com/claims/A042/L9/C2",
+  "claim_id": "tp:A042/L9/C2",
+  "source_role": "example",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "The Weak Force analogue breaks parity (sin is directional, CP-violating) while preserving time-translation; therefore moral debt is simultaneously irreversible and conserved: ψ_whole → ψ_broken + δ + ν_loss.",
+  "framework_lane": {
+    "value": "other",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Find one moral event whose ledger closes with no remainder — full behavioral restoration with no external source term and no ν_loss.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Wrongdoing has a direction — it can't be run backward — and yet its cost doesn't vanish. Both are true at once. You can't undo it, and it doesn't disappear.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "https://faiththruphysics.com/claims/A042/L9/C2",
+    "claim_id": "tp:A042/L9/C2",
+    "source_pill": "mothership/pills/_information_object_standard/06_EXAMPLES/claim-atom-standard-1.0/tp-standard/claims/A042/L9/C2.pill.yaml",
+    "source_pill_sha256": "sha256:3b64e5bc1b9193e4f708cfb584d7d96cfc34698f708f42b0b6eebbe74dec2f51",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "_information_object_standard/06_EXAMPLES/claim-atom-standard-1.0/tp-standard/claims/A042/L9/C2.jsonld",
+      "sha256": "sha256:27956f0240885548eba94b3ef5e0bf9a5988ff6e0bd303a02fbc088262b128cb"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/_information_object_standard/06_EXAMPLES/claim-atom-standard-1.0/tp-standard/claims/A042/L9/C2.pill.yaml",
+      "sha256": "sha256:3b64e5bc1b9193e4f708cfb584d7d96cfc34698f708f42b0b6eebbe74dec2f51"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "_information_object_standard/06_EXAMPLES/claim-atom-standard-1.0/tp-standard/claims/A042/L9/C2.jsonld",
+      "sha256": "sha256:27956f0240885548eba94b3ef5e0bf9a5988ff6e0bd303a02fbc088262b128cb"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "theorem",
+  "source_verification_status": "informal",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

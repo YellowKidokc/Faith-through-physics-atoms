@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.140.COHERENCE_PRIMITIVE",
+  "node_id": "O2",
+  "legacy_id": "tp:claim-evidence/964f4787a7f6d5ad765d",
+  "title": "Coherence Primitive",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "O2 declares coherence an ontological primitive — 'irreducible organizing principle' — then offers a heterogeneous kit of formalisms (Kolmogorov compressibility, category Coh, Fisher-information curvature, sheaf equalizers, lattice order, IIT Phi, persistent homology, quantum resource theory) as the mathematical articulation, with dS/dt>=0 offered as the physical reason coherence is 'precious.' The note explicitly disclaims independent proof and states God is the admitted root; every lens mapping below must therefore be classified by which discipline actually does the work, not by which vocabulary is present.",
+  "story_rendering": "Coherence is ontologically primitive — irreducible organizing principle.",
+  "formal_statement": "Declare coherence an ontological primitive while illustrating it with seven inequivalent formal measures",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "LEAN4_VERIFIED",
+    "lean_reference": "Theophysics_Coherence.lean",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "O2 may name coherence as a framework primitive and may quote standard formalisms as illustrations, but it does not establish a physical coherence quantity, does not unify its several measures, and does not cross from any of them to God — the theological link to Logos is an explicitly labeled bridge premise, not a derived result.",
+  "kill_condition": "Show coherence derived from more fundamental principle.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The quantum resource-theory and decoherence equations are genuine, standard physics operations with state space, allowed maps, and observables. However the node never fixes a physical system, coupling, basis, or scale for its own primitive, and the load-bearing claim ('coherence is ontologically primitive') gets no physical state space or test. So the component equations are native physics *imported as illustration*, while the node's own operation is only a formal analogue — a model sketch, not an established physical quantity.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "high",
+      "why": "Every equation shown is a real mathematical object, and several (Kolmogorov, sheaf, Betti, lattice) are standard. But they all compute *different* things — a string compressibility, a gluing verdict, a curvature, a partition-information minimum — and the node never gives a map between any two of them. So O2 supplies valid mathematics as a model family but no unified operation, no theorem linking C_K, C(ρ), and the sheaf condition. Status is formal analogue, confidence high for the individual pieces, not for the primitive.",
+      "operations_count": 7
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The proof uses a term-by-term chain: symbol ↔ reference ↔ distinguishability ↔ pattern ↔ coherence. That is a named structural chain with an invariant (non-zero pattern accompanies non-zero meaning), but only if 'distinguishable' is formalized — e.g. in a coding or automaton model. It is not a formal analogue, because no domain of symbol systems is defined here. The nearest formal counterpart, C. Shannon channel distinguishability, is absent.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Φ is a published mathematical model inside one specific theory of consciousness, but the note only uses it as a synonym for coherence, with no psychological instantiation, no measure on a person, and no experiment. The 'consciousness correlates with [gamma] coherence' sentence is an empirical bridge candidate the note does not support. To reach any claim about conscious experience requires an added premise: that Φ→experience (IIT's own bridging postulate). That premise is not in O2.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "O2 contains no affective term, no valence, no arousal, no appraisal, no first-person report. 'Consciousness has nothing coherent to be conscious OF' and 'order, intelligibility, and consistency are maintained in thought and observation' are cognitive/rhetorical, not emotional. Manufacturing an emotional operation from 'coherence feels stable' would be exactly the category error the rules forbid.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "There are genuine logical moves (contrapositive, one direction of a conditional), but the note's own audited screening says the notation 'lacks enough typed structure for direct testing.' Logic can check whether the conditional follows from the premises; it cannot certify that S and C exist as functions or that 'meaning' is a predicate. So logic is modeled, not natively instantiated.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "bc9a23f95b1115f84e5ac565b1b441eb0ff116e9bdca732743f29a623e2d8046",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-168-coherence-primitive.pill.yaml",
+    "source_pill_sha256": "sha256:b7f53467cf40101a41a2d0493d7122d451ddf576d20bba39b7f3857bed93d30b",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.312688+00:00"
+  }
+}

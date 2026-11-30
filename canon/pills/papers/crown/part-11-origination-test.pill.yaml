@@ -1,0 +1,29 @@
+schema_version: canon-catalog/1.0
+id: tp:paper/crown/part-11-origination-test
+paper_id: tp:paper/crown/part-11-origination-test
+type: paper_component
+status: SOURCE_PENDING
+title: Part 11 Origination Test
+sources:
+- role: claim_extraction
+  path: master-equation/07_paper/crown/part-11-origination-test/claims.md
+  sha256: sha256:2a4c2d60ea0b2038aaa5388505078ed3429e6f3045b0c38fc0dc694edb46b02d
+- role: evidence_review
+  path: master-equation/07_paper/crown/part-11-origination-test/evidence.md
+  sha256: sha256:446f04e43758162a43647c35810677c1a3662a315d0a21c79f6a9c9815257423
+- role: objections
+  path: master-equation/07_paper/crown/part-11-origination-test/breaks.md
+  sha256: sha256:26704864f57399ce40cee3a46780e4af275a6dd51a8963a20cd5a9aaadbce48c
+claim_ids: []
+evidence_ids: []
+formal_source_ids: []
+definition_ids: []
+argument_ids: []
+operator_ids: []
+truth_node_ids: []
+proof_obligation_ids: []
+link_rule: A usedByPaper edge requires an exact source span and a reviewed classification; catalog availability alone is not use.
+catalog_ref: canon/pills/index.v1.yaml
+graph_ref: canon/pills/graph.v1.yaml
+available_classifications: canon/pills/classification.v1.yaml
+classification_note: Crown source chapter was absent when these extraction scaffolds were made. No substantive claim or evidence link is inferred from a placeholder.

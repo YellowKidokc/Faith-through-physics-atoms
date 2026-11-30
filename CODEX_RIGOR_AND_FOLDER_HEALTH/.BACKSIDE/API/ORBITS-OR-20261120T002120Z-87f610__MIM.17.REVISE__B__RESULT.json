@@ -1,0 +1,256 @@
+{
+  "paper_id": "MIM.17.REVISE",
+  "condition": "B",
+  "orbits": {
+    "operator": {
+      "summary": "The act of 'honest revision' or repentance (*metanoia*), defined as a structural operation where a system opens itself to correction from an external standard and agent.",
+      "status": "EXPLICIT",
+      "source_lines": [
+        66,
+        68,
+        80
+      ],
+      "source_quote": "Repentance is a structural operation. It is what a system does when it encounters an error it cannot correct from within and chooses to open itself to correction from outside."
+    },
+    "readout": {
+      "summary": "The five-step repair structure: acknowledgment, understanding, structural change, making repair, and receiving external help.",
+      "status": "EXPLICIT",
+      "source_lines": [
+        54,
+        58,
+        100,
+        108
+      ],
+      "source_quote": "1. Acknowledge the error — honestly, specifically, without minimizing. ... 5. Accept help from outside — because the system cannot fix itself from within."
+    },
+    "boundary": {
+      "summary": "The limit of a system's capacity for self-correction. The boundary is defined by the system's own biases, standards, and tools, which are insufficient for complete repair.",
+      "status": "INFERRED",
+      "source_lines": [
+        30,
+        70,
+        108,
+        110
+      ],
+      "source_quote": "you cannot step outside your own biases to fix the biases. ... And the standard you are reorienting toward cannot be your own. Because your own standard is the one that produced the error."
+    },
+    "invariant": {
+      "summary": "The necessity of an external reference point (standard) and external agent for honest revision/repair. A system cannot close its own error-correction loop.",
+      "status": "INFERRED",
+      "source_lines": [
+        42,
+        48,
+        66,
+        108,
+        126
+      ],
+      "source_quote": "at every step, something from outside the author is involved. ... the system cannot revise itself toward a standard it does not have, using tools it does not possess, guided by eyes it does not own."
+    },
+    "transition": {
+      "summary": "The process of moving from a broken state to a repaired state via the five-step structure, enabled by the interaction between the faulty system and the external corrective agent.",
+      "status": "EXPLICIT",
+      "source_lines": [
+        86,
+        90,
+        92,
+        104,
+        106
+      ],
+      "source_quote": "Here is what I did do: I took him outside, we looked at the window together... That is repair. The error is acknowledged. The cause is understood. The correction is learned."
+    },
+    "state": {
+      "summary": "Two primary states: the state of brokenness/error (characterized by privation of good) and the state of repair/restoration (characterized by functional restoration and new knowledge).",
+      "status": "INFERRED",
+      "source_lines": [
+        90,
+        98,
+        122
+      ],
+      "source_quote": "something is restored — not to its original state, because the original glass is gone. But to a state where the window works again and the boy knows something he did not know before."
+    }
+  },
+  "ambiguities": [
+    {
+      "issue": "The nature and identity of the required 'external' standard and agent are left unspecified. It is described functionally ('can see what the system cannot') but not ontologically.",
+      "source_lines": [
+        70,
+        108,
+        116
+      ],
+      "source_quote": "the standard you are reorienting toward cannot be your own. ... guided by eyes it does not own. ... The next paper names what 'outside' means. Not yet who. Just what.",
+      "why_it_matters": "The entire repair mechanism hinges on this external element. Without a clear definition of its properties, the model's applicability and the validity of its necessity claim cannot be fully assessed."
+    },
+    {
+      "issue": "The paper conflates 'error' (a baseball through a window) with 'moral brokenness' (evil as privation). It's ambiguous if the same repair process applies identically to non-malicious mistakes and to morally culpable wrongs.",
+      "source_lines": [
+        86,
+        98
+      ],
+      "source_quote": "the error was not malicious — he was throwing a baseball. ... every person has broken it [the moral system]",
+      "why_it_matters": "The analogy may gloss over critical differences in intent, responsibility, and the nature of the 'structural change' required, potentially oversimplifying the model for moral repair."
+    }
+  ],
+  "missing_premises": [
+    {
+      "premise": "An external standard, by virtue of being external, is necessarily correct, good, or trustworthy. The paper assumes the external reference point is the correct one to orient toward.",
+      "source_lines": [
+        70,
+        80
+      ],
+      "source_quote": "the standard you are reorienting toward cannot be your own. ... It accepts that the correction requires... an external standard to revise toward",
+      "why_needed": "This is a foundational epistemological and moral premise. Without it, the move to seek an external standard is not logically compelled; one could just as validly seek a different, but still internal, standard."
+    },
+    {
+      "premise": "The capacity for 'honest acknowledgment' (Step 1) exists within the broken system. The paper assumes the system can recognize its own error sufficiently to initiate the repair process.",
+      "source_lines": [
+        18,
+        20,
+        100
+      ],
+      "source_quote": "He stood there, looked at me, and said, 'I broke the window.' ... Acknowledging the break. Not minimizing it.",
+      "why_needed": "If the system's brokenness includes self-deception (as suggested in MIM.16), then the ability to perform even Step 1 without external prompting is questionable. The model needs to address this bootstrapping problem."
+    }
+  ],
+  "candidate_tests": [
+    {
+      "test": "Analyze historical or social 'repair' processes (e.g., Truth and Reconciliation Commissions, corporate scandal responses) using the five-step structure. Check for the presence/absence of the 'external help' component and correlate the outcome with long-term stability or relapse.",
+      "expected_discriminating_result": "Processes that formally incorporated an external, recognized standard and agent (e.g., a constitution, international court, respected mediator) would show more durable repair than those relying solely on internal negotiation or power dynamics.",
+      "not_yet_run": true
+    },
+    {
+      "test": "Construct a computational or game-theoretic model of an agent with a flawed utility function. Compare the efficacy of: a) internal optimization, b) following an algorithm labeled 'external' but designed by the agent, c) following an algorithm from a truly separate system with different information.",
+      "expected_discriminating_result": "Only scenario (c) would allow the agent to achieve outcomes it could not conceive of or converge to on its own, providing a formal analogy for the paper's central claim about the necessity of true externality.",
+      "not_yet_run": true
+    }
+  ],
+  "overall": "The ORBITS form reveals the paper's core argument as a logical structure about system repair, clearly identifying the operator (repentance), the process (five steps), and the critical invariant (need for externality). It cannot establish the truth of the theological premise that such an external moral standard exists or is knowable. The form exposes the argument's dependence on an undefined external element and a potentially missing premise about the system's ability to self-initiate acknowledgment.",
+  "model_conditions": {
+    "domain_context": {
+      "value": "Moral philosophy/theology, specifically the repair of a broken moral system within a human agent or society. Analogies drawn from science, interpersonal relationships, and medicine.",
+      "assessment": "ADDS_PRECISION",
+      "source_lines": [
+        24,
+        38,
+        62
+      ],
+      "source_quote": "We have built a chain over the last six papers. The moral system is real... I want to look at how repair actually works in the systems we trust.",
+      "contribution_or_reason": "Clarifies that the model is not a general systems theory but is applied within a specific philosophical context built in prior papers."
+    },
+    "scope_resolution": {
+      "value": "The 'system' is an individual moral agent or a collective (e.g., marriage, scientific community). The 'error' is a violation of the moral good (privation).",
+      "assessment": "ADDS_PRECISION",
+      "source_lines": [
+        98,
+        44,
+        40
+      ],
+      "source_quote": "every person has broken it [the moral system] ... When a marriage breaks... When a scientific paper is wrong...",
+      "contribution_or_reason": "Specifies the entities to which the model applies, distinguishing individual from collective repair."
+    },
+    "initial_state_preconditions": {
+      "value": "The system is in a state of 'brokenness'—having committed an error or evil (a privation). The system retains some capacity for honest acknowledgment.",
+      "assessment": "ADDS_PRECISION",
+      "source_lines": [
+        18,
+        98,
+        122
+      ],
+      "source_quote": "He was not trying to hide it... every person has broken it... honesty without defense...",
+      "contribution_or_reason": "Makes explicit a key assumption about the starting state that is necessary for the model to initiate."
+    },
+    "admissible_inputs": {
+      "value": "The specific error or wrong committed. The presence of an injured party. The availability of an external corrective agent and standard.",
+      "assessment": "ADDS_PRECISION",
+      "source_lines": [
+        54,
+        92,
+        108
+      ],
+      "source_quote": "Acknowledge the error — honestly, specifically... The process needed his honesty and my capacity... receiving help from outside.",
+      "contribution_or_reason": "Enumerates the required inputs for the repair process to function, beyond just the internal state."
+    },
+    "allowed_actions": {
+      "value": "Acknowledgment, diagnosis, structural change, restorative action, and receptive acceptance of external help. Prohibited actions: minimization, excuse-making, purely behavioral change, and self-reliant closure.",
+      "assessment": "ADDS_PRECISION",
+      "source_lines": [
+        76,
+        78,
+        80
+      ],
+      "source_quote": "Dishonest revision covers the problem... Partial revision addresses the symptom... Honest revision goes all the way down.",
+      "contribution_or_reason": "Defines the space of valid operations within the model, sharpening the definition of 'honest revision' by contrast."
+    },
+    "knowledge_accountability": {
+      "value": "The system has imperfect and biased self-knowledge. Full accountability requires the perspective of the external agent and the injured party.",
+      "assessment": "REDUNDANT",
+      "source_lines": [
+        30,
+        48
+      ],
+      "source_quote": "you cannot step outside your own biases to fix the biases. ... neither of them can verify the process from inside — they need... somebody outside",
+      "contribution_or_reason": "This is essentially a restatement of the 'boundary' and 'invariant' from the ORBITS analysis."
+    },
+    "capacity_agency": {
+      "value": "The faulty system has the agency to choose to be open and receptive. The external agent has the capacity to provide correction, tools, and perspective.",
+      "assessment": "ADDS_PRECISION",
+      "source_lines": [
+        66,
+        92,
+        126
+      ],
+      "source_quote": "chooses to open itself to correction... The process needed his honesty and my capacity... let someone... do what you cannot do alone.",
+      "contribution_or_reason": "Clarifies the distribution of capabilities and free actions between the two key actors in the model."
+    },
+    "receiver_source_limits": {
+      "value": "The faulty system cannot generate the corrective standard or fully perceive its own error. The external agent is assumed to possess the necessary standard, perspective, and tools.",
+      "assessment": "REDUNDANT",
+      "source_lines": [
+        70,
+        108
+      ],
+      "source_quote": "the standard you are reorienting toward cannot be your own... using tools it does not possess, guided by eyes it does not own.",
+      "contribution_or_reason": "This is a direct corollary of the main 'invariant' and 'boundary'."
+    },
+    "time_closure": {
+      "value": "The repair process is not instantaneous; it involves a sequence of steps and 'rebuilding trust over time' (L46). The 'post-repair' state is not identical to the pre-error state.",
+      "assessment": "ADDS_PRECISION",
+      "source_lines": [
+        46,
+        90
+      ],
+      "source_quote": "rebuilding trust over time, through consistent action... not to its original state, because the original glass is gone. But to a state where the window works again...",
+      "contribution_or_reason": "Adds a temporal and non-cyclical dimension to the model, distinguishing it from a simple reset."
+    },
+    "required_invariants": {
+      "value": "The goodness of the external standard. The persistence of the error's consequences until addressed. The inability of the system to achieve full repair solipsistically.",
+      "assessment": "ADDS_PRECISION",
+      "source_lines": [
+        28,
+        70,
+        112
+      ],
+      "source_quote": "The total disorder is conserved. ... The standard... cannot be your own. ... The gap requires something from outside.",
+      "contribution_or_reason": "Explicitly lists the unchanging truths that must hold for the model's logic to remain valid."
+    },
+    "postconditions": {
+      "value": "A restored functional state, new knowledge/ability in the system, and a reconciled relationship where possible. The root cause is addressed.",
+      "assessment": "ADDS_PRECISION",
+      "source_lines": [
+        90,
+        104
+      ],
+      "source_quote": "a state where the window works again and the boy knows something he did not know before. ... Changing the structure. Not the behavior alone.",
+      "contribution_or_reason": "Specifies the goal state of the model, which is more than just error removal."
+    },
+    "outside_scope": {
+      "value": "The ontological origin or justification of the external standard/agent. The detailed mechanics of how the external agent imparts correction. The repair of errors where no external agent is available or willing.",
+      "assessment": "ADDS_PRECISION",
+      "source_lines": [
+        116,
+        118
+      ],
+      "source_quote": "The next paper names what 'outside' means. Not yet who. Just what. ... After that, the final two papers will ask: if the ground is outside, does it make itself known?",
+      "contribution_or_reason": "Crucially delineates what the model explicitly does *not* address, preventing over-interpretation of its claims."
+    }
+  }
+}

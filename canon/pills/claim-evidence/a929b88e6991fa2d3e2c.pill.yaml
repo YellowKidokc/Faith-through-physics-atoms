@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/a929b88e6991fa2d3e2c
+node_id: tp:axioms/01/AX-071
+claim_id: tp:AXIOMS/C8.1
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: Self-operations cannot flip sign from -1 to +1.
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Demonstrate a system flipping its own sign from -1 to +1 without external input. Show a person achieving moral transformation purely through internal effort with no external influence.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: Self-operations cannot flip sign from -1 to +1.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-071
+  claim_id: tp:AXIOMS/C8.1
+  source_pill: mothership/pills/axioms/01_canonical/AX-071-self-flip-impossible.pill.yaml
+  source_pill_sha256: sha256:0ba7480f728fa1daa2f921bdc7f6e86d34188bcaf12db802305bb98ed670da92
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-071-self-flip-impossible.jsonld
+    sha256: sha256:2bacf44e1607ecd04efb4ec716109986ab5bc5f33befaa4a92f97202a560480e
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-071-self-flip-impossible.pill.yaml
+  sha256: sha256:0ba7480f728fa1daa2f921bdc7f6e86d34188bcaf12db802305bb98ed670da92
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-071-self-flip-impossible.jsonld
+  sha256: sha256:2bacf44e1607ecd04efb4ec716109986ab5bc5f33befaa4a92f97202a560480e
+paper_ids: []
+source_claim_class: theorem
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

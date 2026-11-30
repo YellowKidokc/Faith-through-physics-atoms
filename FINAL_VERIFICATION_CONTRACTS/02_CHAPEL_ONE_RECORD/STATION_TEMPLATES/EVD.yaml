@@ -1,0 +1,44 @@
+station_code: EVD
+name: Evidence
+common_sense_question: Who else says so, where, and what does it actually support?
+model_grade_ceiling: DRAFT
+plain_line: Not assessed yet.
+state: not_assessed
+records:
+- local_record_id: EVD-001
+  claim_refs: []
+  plain_line: Not assessed yet.
+  value: null
+  applicability: unknown
+  reason: null
+  epistemic_status: open-question
+  source_refs: []
+  missing_information:
+  - Source-specific analysis not performed.
+  technical_payload:
+    claim_refs: []
+    existing_evidence_ref: null
+    source_id: null
+    source_kind: null
+    bibliographic_identifier: null
+    version_translation: null
+    locator: null
+    proposed_quote: null
+    raw_artifact_ref: null
+    custody_lineage: []
+    acquisition_protocol_ref: null
+    measurement_conditions: []
+    derived_artifact_refs: []
+    controls: []
+    independence_group: null
+    shared_source_dependencies: []
+    proposed_bearing: null
+    discrimination_rationale: null
+    what_it_supports: null
+    what_it_does_not_support: null
+    contrary_material_refs: []
+    retrieval_owed: []
+    limitations: []
+  proposed_flags: []
+missing_information:
+- This is a blank field-complete skeleton, not a completed run.

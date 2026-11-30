@@ -1,0 +1,29 @@
+--- previous/al4.html
++++ revised/al4.html
+@@ -6,9 +6,9 @@
+ A plain answer looks like: "Lean checked it: 7 declarations, standard axioms only, no sorry. Receipt attached." Or: "Not yet checked." 
+ What it reads, what it writes 
+ Reads PRF chains + ORB invariants and operators. 
+-Writes Pass 1: a Lean file — each formalizable claim as a theorem over ORB invariants, proved where the paper's argument suffices, else STATEMENT_ONLY with sorry marked; #print axioms per declaration; separate assumptions list. Pass 2: lake env lean from the canonical project; axiom lines parsed. 
++Writes Pass 1: a Lean file — each formalizable claim as a theorem over ORB invariants, proved where the paper's argument suffices, else STATEMENT_ONLY with sorry marked; #print axioms per declaration; separate assumptions list. Pass 2 (authorized execution): lake env lean from the canonical project; axiom lines parsed. A file that compiles with sorry is incomplete proof work — not a proved theorem and not a refutation of the claim. 
+ Highest grade it can award RECEIPTED 
+-What it cannot do Make a definitional theorem substantive. A valid step is not a true premise. 
++What it cannot do Make a definitional theorem substantive. A valid step is not a true premise. Its strongest label is not trusted until the Lean verifier is repaired and independently tested. 
+ Our format 
+ One row per item. Every row carries the shared field envelope, then the station's own fields. 
+ Shared envelope (every station) 
+@@ -19,6 +19,7 @@
+ source refs (id, hash, locator, quote only if verified) 
+ missing information 
+ A-L4 fields 
++source-to-equation alignment: which sentence each theorem formalizes 
+ theorem ↔ claim id 
+ assumptions list 
+ #print axioms per declaration 
+@@ -26,4 +27,5 @@
+ Flags it can raise 
+ DERIVATION_VALID 
+ MODEL_BRIDGE_OPEN (valid step, premise still interpretive) 
+-Output file <DOCID>~~<YY>CHAPEL<MMDD>.A-L4-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← A-Z3 Analysis — Z3 hub FAL Falsification — the door → 
++INCOMPLETE (compiles with sorry) 
++Output file <DOCID>~~<YY>CHAPEL<MMDD>.A-L4-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← A-Z3 Analysis — Z3 hub FAL Falsification — the door → close ✕ 

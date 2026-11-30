@@ -1,0 +1,72 @@
+{
+  "archive": "\\\\192.168.2.50\\h_hp\\Desktop\\CHAPEL — Ten Questions, One Record.zip",
+  "archive_sha256": "6bdd6463a06646d38203967e5514d0c5ada69988b3e94572429d81852683d298",
+  "extracted_folder": "\\\\192.168.2.50\\h_hp\\Desktop\\CHAPEL — Ten Questions, One Record",
+  "review_scope": "All 16 HTML pages read as document text; embedded instructions treated as source material, not execution authority.",
+  "files": [
+    {
+      "name": "al4.html",
+      "sha256": "9f47ef3a2c21e0eac18041b0ce3f7a717434b8597294029d0db01960d8757c83"
+    },
+    {
+      "name": "apy.html",
+      "sha256": "184ace729872f64149f7b300c33c8adea66692cc681144590c686bf95b595b1e"
+    },
+    {
+      "name": "az3.html",
+      "sha256": "5e674f375c1d46611ddf928c5aed4dd30f55032c369d12ee7aaa04def3f72ad8"
+    },
+    {
+      "name": "cls.html",
+      "sha256": "5e5d3e013f745e4e58cba07b6900a4d951f89c7b134bd5d82b61ac56ff01bb5e"
+    },
+    {
+      "name": "def.html",
+      "sha256": "10b3966a6f83f3790a8bfc9dd28b056bc89c9f815fe7ff543b80e208931156aa"
+    },
+    {
+      "name": "evd.html",
+      "sha256": "b81c1139d1830cc351c3bffe1250146079c039eacde4e756ab5b01b67e0c3fd2"
+    },
+    {
+      "name": "fal.html",
+      "sha256": "bb4975e083829c4a27bf5b1120efc9bade11add319257376b3b7528c01bdb23a"
+    },
+    {
+      "name": "index.html",
+      "sha256": "3a2fb6d354583f96dad899186c121e6572cb69a51c7d284e23ee2b20478a6621"
+    },
+    {
+      "name": "iso.html",
+      "sha256": "fb34892b8ce3925984bb1de55e5cfa5c14c32654032bcb68ad4fb8462a04755c"
+    },
+    {
+      "name": "kernel.html",
+      "sha256": "350974d1f8ef55bb3161575845f4014b80fa9335404f6c10cfea864cc30e96a5"
+    },
+    {
+      "name": "lnk.html",
+      "sha256": "f11913d2b4e6fc28061365601629e80c5ca9526e20a7cca277a8343962a2dc8b"
+    },
+    {
+      "name": "orb.html",
+      "sha256": "07e745497bc462e43bcb49f23d6bc45bf6c437e4d278f6c6e6b9b74f7e438140"
+    },
+    {
+      "name": "paper.html",
+      "sha256": "fe79aa6b7f05d7741fdac14bd8df505e24c6fbfe5d2a55015791fe79a08a50bb"
+    },
+    {
+      "name": "prf.html",
+      "sha256": "2a059f0ab0b5957cf91174b5ad4bc0513157f0e89eced81ac524f9c654ed015e"
+    },
+    {
+      "name": "riv.html",
+      "sha256": "d746e6c7408b122a5db674ffc6d293a7bc4a45d5179cb6d829e0569ef9cb7fa8"
+    },
+    {
+      "name": "ver.html",
+      "sha256": "5c2e42ecafc269946dfe46f6b59ee61cb2b78c0dfd5af5b5cc021278bfefbf9a"
+    }
+  ]
+}

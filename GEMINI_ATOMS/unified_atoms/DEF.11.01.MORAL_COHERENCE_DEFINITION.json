@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.11.01.MORAL_COHERENCE_DEFINITION",
+  "node_id": "D11.1",
+  "legacy_id": "tp:claim-evidence/8c6afcea33e98254ff4a",
+  "title": "Moral Coherence Definition",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "A scaffold definition in the Moral domain asserting that moral coherence is a function of integrated information (Φ), a sign term (σ), and a behavior_vector. The node contains no explicit mathematics (screening lane NO_EXPLICIT_MATH, test route NONE), names BC6 as its only upstream dependency, and explicitly defers all physical, theological, and empirical bridges to later premises. It functions as a naming/slot-definition node for downstream claims such as T11.1 (Virtue-As-High-Phi), not as a derivation.",
+  "story_rendering": "Moral Coherence (χ_M): degree of non-contradiction within agent's informational structure.",
+  "formal_statement": "Stipulate a symbolic slot for moral coherence as a three-place function of integrated information, sign, and behavior",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "NONE",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D11.1 names a slot — it defines moral coherence as a function of three symbols but supplies neither the symbols' domains nor the function, so it licenses downstream reference but not derivation, measurement, or theological identification.",
+  "kill_condition": "Show moral coherence can't be defined formally. Demonstrate agents with high internal consistency but immoral behavior.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No state space, observable, unit, scale, or test is specified. Φ is drawn by name from integrated-information vocabulary but no dynamics, Hamiltonian, or measurable output is defined; 'behavior_vector' is untyped. The note itself classes the math lane as NO_EXPLICIT_MATH with test route NONE.",
+      "operations_count": 0
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The equation is a notation stub, not a defined functional: f, Φ, σ, and behavior_vector carry no domains, codomains, or type discipline. It is a valid placeholder for a functional but establishes no theorem, identity, or conservation.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node's actual work is a stipulative relabeling of an ordinary-language moral term into a three-place symbolic form. 'Sign' in moral usage (right/wrong valence) is not the mathematical sign function; this equivocation is bridged only by unstated premise.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Φ appears but is never defined as IIT integrated information (state space, cause-effect structure, partitions). No consciousness operation is performed; the bridge is the unstated premise that 'Φ' means what IIT means.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "Emotion is not mentioned or modeled. behavior_vector is untyped and does not constitute an affect model. No appraisal, valence, or arousal structure is defined.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The mapping here is term-by-term between dependency-graph declarations in the note and logical containment/derivation order, with the named invariant of non-circularity. It is a structural correspondence, not a proof: nothing is derived, and 'breaks downstream' is a warrant claim, not a theorem.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "51256ab2e47e52f37db68fe69c606fd2dc8bd0d5d89fa77ae47c65c7bf60075a",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-090-moral-coherence-definition.pill.yaml",
+    "source_pill_sha256": "sha256:d77e4a2a887bf7349eb28778b239f7dc745d6acf0f36441bcf20ddddd2e50a6d",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.228450+00:00"
+  }
+}

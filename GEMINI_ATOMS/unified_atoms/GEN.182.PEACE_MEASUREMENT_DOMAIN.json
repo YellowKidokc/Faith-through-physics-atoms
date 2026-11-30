@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.182.PEACE_MEASUREMENT_DOMAIN",
+  "node_id": "F3",
+  "legacy_id": "tp:claim-evidence/5519c14bd0d74a15ef83",
+  "title": "Peace Measurement Domain",
+  "node_kind": "evidence",
+  "truth_predicate": "FORMAL",
+  "summary": "F3 proposes 'peace' (eirēnē) as a coherence-based measurement domain, defined by a peace metric built from an internal conflict variance, a coherence-variance term, a diffusion-reaction 'peace field' equation, a resolution theorem, and a category/information-theoretic analogy. It is marked HY_EVIDENCE / fruit / CANDIDATE DRAFT — NOT ADMITTED, with no canon admission, no physical state space instantiated, and bridges only as bridge candidates. The core algebraic definition is formally testable; every physical, neural, and theological reading is explicit analogy or labeled bridge.",
+  "story_rendering": "Peace = absence of internal contradiction; coherence stability.",
+  "formal_statement": "Define a peace (eirēnē) score as a coherence/anti-conflict metric over an agent state space, with a diffusion-reaction field equation and a resolution claim",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "F3 states a formal, candidate coherence metric for peace whose algebraic consistency can be tested; it does not establish physical instantiation, psychological measurement, or any theological identification, all of which remain labeled bridge candidates.",
+  "kill_condition": "Show peace without coherence stability. Demonstrate stable coherence without peace.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The node supplies a diffusion-reaction PDE and conservation-style inequalities with no state space, units, spatial domain, boundary conditions, or observable definition of F_Peace as a physical field. Physical analogue (equilibrium uniformity, Lyapunov stability, ground state) is asserted by analogy, not instantiated. Therefore formal analogue at best, never native.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The algebraic definitions (peace ratio, reciprocal metric, sublevel basin) are recognizable mathematical operations with stated invariants (bounds, monotonicity). However several claims are over-stated or unproven: the second term diverges as Var -> 0 (contradicting the 'maximum at resolution' claim), convexity of the basin requires sigma^2 convexity not shown, and the 'proof' of the resolution theorem assumes its conclusion for suppressed sets. Native as mathematics-of-a-model, but the math should be audited, not trusted.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "There is no native linguistic operation. The node does rebind 'peace/Eirene' to a scalar metric, which is a definitional move, but it supplies no term-by-term mapping to the theological or ordinary-language concept and no stated invariant. Structural correspondence at best, with low confidence.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "Phi (IIT) is a formal construct; here the relation to peace is stipulated ('g is increasing in Phi') with no measurement of Phi on any system, and the 'Prediction' is unfalsifiable as stated. Formal analogue only.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Emotionally relevant terms (calm, HRV, cortisol) are listed, but the composite reduces a person to a weighted scalar with free weights and no validated psychometric instrument. Mapping requires the premise that internal conflict variance equals felt peace; that is a philosophical premise, not an established psychological operation. Interpretive bridge.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "Logic is genuinely present (conditional statements, an attempted proof, and a named verification route). But logic here establishes at most internal consistency and implication; it says nothing about whether peace-as-coherence obtains in reality. Treat as native-to-formal-logic but with a flagged proof gap.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "88d9e9179d1eb4c8fd8b04951041b1f1bb06311f4e3fe524f2a6386338f1cac7",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-154-peace-measurement-domain.pill.yaml",
+    "source_pill_sha256": "sha256:d2c4e3f9c4bc7c613e312d614a3bb74a52676025209fb7c663484082b3b0b0ef",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.347943+00:00"
+  }
+}

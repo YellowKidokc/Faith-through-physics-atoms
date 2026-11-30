@@ -1,0 +1,12 @@
+schema_version: canon-concept/1.0
+id: tp:operator/C_W
+type: operator
+status: CANDIDATE_CLASSIFICATION_NOT_ADMITTED
+label: C_W coherence wrapper
+description: The equation record names C_W as the wrapper and currently constrains it to be identity and zero-preserving.
+source:
+  path: canon/atoms/equations/master-equation.v3.json
+  sha256: sha256:a838e2b7bf7102d158de363f37400b16255b8b5bf67187e9d4269c09e12d4164
+  span: canonicalForm, wrapper, rules
+related_id: tp:eq/master-equation/v3
+review_required: true

@@ -1,0 +1,643 @@
+{
+  "@id": "urn:theophysics:codex:rigor-template:dependencies",
+  "nodeID": "CODEX-TEMPLATE-RIGOR-DEPENDENCIES",
+  "nodeType": "audit_template",
+  "name": "Dependencies identity and change propagation",
+  "status": "draft",
+  "version": "0.1.0",
+  "stage": "review_template",
+  "provenance": {
+    "sourcePath": "D:\\GitHub\\Faith-through-physics-atoms\\CODEX_RIGOR_AND_FOLDER_HEALTH\\01_RIGOR_CARDS\\9_DEPENDENCIES.md",
+    "sha256": "22e4af7a9f52e76f10d26748e8adb0425544f3976223ea18769a453a2d679a42"
+  },
+  "edges": [],
+  "registry_status": "PACKAGE_LOCAL_TEMPLATE_NOT_CANON_ASSIGNED",
+  "canonical_admission": false,
+  "payload": {
+    "category": "DEPENDENCIES",
+    "guiding_question": "What relies on what, and what survives a change?",
+    "fields": [
+      {
+        "field_id": "RIGOR.DEPENDENCIES.001",
+        "group": "Record identity",
+        "label": "Permanent object ID",
+        "question": "Permanent object ID — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.002",
+        "group": "Record identity",
+        "label": "Content version and hash",
+        "question": "Content version and hash — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.003",
+        "group": "Record identity",
+        "label": "Display alias separate from ID",
+        "question": "Display alias separate from ID — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.004",
+        "group": "Record identity",
+        "label": "Parent paper and series",
+        "question": "Parent paper and series — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.005",
+        "group": "Record identity",
+        "label": "Original path and current location",
+        "question": "Original path and current location — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.006",
+        "group": "Record identity",
+        "label": "Registry assignment authority",
+        "question": "Registry assignment authority — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.007",
+        "group": "Record identity",
+        "label": "Merge split and supersedes events",
+        "question": "Merge split and supersedes events — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.008",
+        "group": "Record identity",
+        "label": "Native IDs preserved",
+        "question": "Native IDs preserved — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.009",
+        "group": "Record identity",
+        "label": "Unassigned IDs visibly provisional",
+        "question": "Unassigned IDs visibly provisional — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.010",
+        "group": "Record identity",
+        "label": "Exact source-span anchors",
+        "question": "Exact source-span anchors — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.011",
+        "group": "Relation typing",
+        "label": "Requires edge",
+        "question": "Requires edge — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.012",
+        "group": "Relation typing",
+        "label": "Supports edge",
+        "question": "Supports edge — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.013",
+        "group": "Relation typing",
+        "label": "Challenges edge",
+        "question": "Challenges edge — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.014",
+        "group": "Relation typing",
+        "label": "Defines edge",
+        "question": "Defines edge — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.015",
+        "group": "Relation typing",
+        "label": "Derived-from edge",
+        "question": "Derived-from edge — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.016",
+        "group": "Relation typing",
+        "label": "References edge",
+        "question": "References edge — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.017",
+        "group": "Relation typing",
+        "label": "Belongs-to edge",
+        "question": "Belongs-to edge — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.018",
+        "group": "Relation typing",
+        "label": "Corresponds-to edge and mapping grade",
+        "question": "Corresponds-to edge and mapping grade — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.019",
+        "group": "Relation typing",
+        "label": "Relation provenance and reviewer",
+        "question": "Relation provenance and reviewer — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.020",
+        "group": "Relation typing",
+        "label": "Propagation policy per edge",
+        "question": "Propagation policy per edge — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.021",
+        "group": "Graph behavior",
+        "label": "Direct upstream records",
+        "question": "Direct upstream records — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.022",
+        "group": "Graph behavior",
+        "label": "Direct downstream records",
+        "question": "Direct downstream records — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.023",
+        "group": "Graph behavior",
+        "label": "Transitive ancestors and descendants",
+        "question": "Transitive ancestors and descendants — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.024",
+        "group": "Graph behavior",
+        "label": "Cycles and strongly connected components",
+        "question": "Cycles and strongly connected components — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.025",
+        "group": "Graph behavior",
+        "label": "Missing and dangling targets",
+        "question": "Missing and dangling targets — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.026",
+        "group": "Graph behavior",
+        "label": "Alternative support sets",
+        "question": "Alternative support sets — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.027",
+        "group": "Graph behavior",
+        "label": "All-of versus any-of dependencies",
+        "question": "All-of versus any-of dependencies — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.028",
+        "group": "Graph behavior",
+        "label": "Independent evidence versus duplicate citation",
+        "question": "Independent evidence versus duplicate citation — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.029",
+        "group": "Graph behavior",
+        "label": "Removal experiment and interpretation",
+        "question": "Removal experiment and interpretation — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.030",
+        "group": "Graph behavior",
+        "label": "Support interrupted versus claim false",
+        "question": "Support interrupted versus claim false — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.031",
+        "group": "Change and accounting",
+        "label": "Run input and output manifests",
+        "question": "Run input and output manifests — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.032",
+        "group": "Change and accounting",
+        "label": "Every produced claim ID accounted for",
+        "question": "Every produced claim ID accounted for — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.033",
+        "group": "Change and accounting",
+        "label": "Missing records and explicit dispositions",
+        "question": "Missing records and explicit dispositions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.034",
+        "group": "Change and accounting",
+        "label": "Stale receipts after source change",
+        "question": "Stale receipts after source change — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.035",
+        "group": "Change and accounting",
+        "label": "Code rule or prompt changes",
+        "question": "Code rule or prompt changes — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.036",
+        "group": "Change and accounting",
+        "label": "Graph metrics scope and algorithm",
+        "question": "Graph metrics scope and algorithm — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.037",
+        "group": "Change and accounting",
+        "label": "Private versus public visibility",
+        "question": "Private versus public visibility — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.038",
+        "group": "Change and accounting",
+        "label": "Snapshots retained for replay",
+        "question": "Snapshots retained for replay — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.039",
+        "group": "Change and accounting",
+        "label": "Recovery and rollback provenance",
+        "question": "Recovery and rollback provenance — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.DEPENDENCIES.040",
+        "group": "Change and accounting",
+        "label": "Human ruling before authority changes",
+        "question": "Human ruling before authority changes — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      }
+    ],
+    "completion_policy": "No blanket completion. Applicability and evidence assessed per field. No universal truth score.",
+    "extensions": [],
+    "assessment_method": [
+      "Separate identity from content hash, display order and mutable standing.",
+      "Type every relation and record its source, reviewer and propagation policy.",
+      "Represent alternative support sets explicitly; removing one support need not remove all support.",
+      "Validate targets, cycles and source freshness before computing graph metrics.",
+      "Account for every input and output claim ID at each processing handoff, including merge/split/reject/hold dispositions.",
+      "On a source or premise change, identify records requiring review without automatically declaring them false."
+    ],
+    "adversarial_checks": [
+      "Inject a dangling target and confirm that validation flags it.",
+      "Remove one of two independent support paths and check whether the other remains.",
+      "Change one source byte and confirm that dependent receipts become review candidates.",
+      "Compare graph counts against the declared scope and edge semantics."
+    ],
+    "scoped_metrics": [
+      "Resolved edge targets / declared edge targets",
+      "Output IDs with dispositions / output IDs produced",
+      "Fresh source-bound receipts / receipts reviewed"
+    ]
+  }
+}

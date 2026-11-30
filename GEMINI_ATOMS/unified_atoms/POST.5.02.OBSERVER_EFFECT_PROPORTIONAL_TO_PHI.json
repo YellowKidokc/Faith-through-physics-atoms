@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.5.02.OBSERVER_EFFECT_PROPORTIONAL_TO_PHI",
+  "node_id": "P5.2",
+  "legacy_id": "tp:claim-evidence/3108cc39928422cd62ec",
+  "title": "Observer Effect Proportional To Phi",
+  "node_kind": "prediction",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A framework-extended ontological property claim that an observer's effect on an observed system is proportional to the observer's Φ (phi). No explicit math, no test route, no admitted bridge. The claim is asserted as a structural articulation, with formal expression reduced to a proportionality (Effect ∝ Φ_observer).",
+  "story_rendering": "Observer effect magnitude ∝ Φ.",
+  "formal_statement": "proportionality assertion (placeholder, no operational content)",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "P5.2 asserts a proportionality between an undefined 'effect' and an undefined Φ_observer, and does not establish—by its own audit—any physical measurement, mathematical theorem, or theological identification.",
+  "kill_condition": "Show observer effect is independent of Φ. Demonstrate a low-Φ system with large observer effect. Show a high-Φ system with zero observer effect.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node uses quantum-measurement vocabulary ('observer effect', 'observed') but supplies no state space, no allowed transformation, no observable, no scale, and no test route (explicitly NONE). 'Effect' and 'Φ_observer' are undefined physical quantities. The proportionality is not a physical law; it is a formal placeholder requiring an interpretive premise that Φ is a physical field that couples to the observed system.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "A pure proportionality is trivially satisfiable by a family of linear models Effect = k·Φ_observer. The node's own audit classifies it as NO_EXPLICIT_MATH with test route NONE. Valid as a model placeholder; establishes nothing about instantiation.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "There is a term-by-term mapping between physics vocabulary (observer, observed, effect) and ontological vocabulary, and the invariant is that 'Φ' is left un-defined in both registers. But the mapping is not term-wise justified, only asserted; hence structural correspondence rather than native operation.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node uses 'Φ' which in wider literature (Integrated Information Theory) names an integrated-information measure of consciousness, but the note nowhere identifies Φ with Φ_IIT or with any first-person or third-person consciousness metric. No operation on experience, access, or report is specified. The bridge 'observer effect ∝ Φ' to consciousness requires the external premise that Φ encodes consciousness, which the note does not assert.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no operation on affect, valence, arousal, or emotion. The single sentence names no emotional state and no emotional transformation. Doctrine 9 forbids reducing persons to a scalar merely because the node uses one; even less is warranted here.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node is formally expressible as a conditional, but the actual test route is NONE, so what is available is only the consistency-shape of a proportionality, not a proof. Logic can verify the implication structure (A5.1 ∧ D5.2 → P5.2), not the truth of A5.1, D5.2, or the semantic bridge to Φ.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "9460c56ca309141286b068b86959c0d1c9adb9e42378206a5d0db4a02c1ef236",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-041-observer-effect-proportional-to-phi.pill.yaml",
+    "source_pill_sha256": "sha256:f4aa2b887859f8f2fc688319ec235b4c0b48d0bc10f7028f736386b59815d100",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.254213+00:00"
+  }
+}

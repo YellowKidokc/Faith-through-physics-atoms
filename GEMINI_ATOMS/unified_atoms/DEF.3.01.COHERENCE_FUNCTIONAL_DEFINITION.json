@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.3.01.COHERENCE_FUNCTIONAL_DEFINITION",
+  "node_id": "D3.1",
+  "legacy_id": "tp:claim-evidence/c0c7e0a0004a8f7cb2d7",
+  "title": "Coherence Functional Definition",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A scaffold definition introducing C[χ] as a normalized gradient measure of a field χ. The node's own formal expression is a Rayleigh-quotient style ratio; the audited ledger lists several incompatible alternate expressions (KL-divergence integral, Tononi Φ, power-law spectrum). No state space, observable, or empirical test is supplied, so no native physical operation is warranted. The definition functions as a formal placeholder whose downstream use is a separate bridge claim.",
+  "story_rendering": "Coherence C[χ] = S_max - S[χ] (organized information density).",
+  "formal_statement": "Define a normalized gradient functional C[χ] on a field over a volume, with an audited ledger containing three additional incompatible candidate formulas for the same symbol.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "LEAN4_VERIFIED",
+    "lean_reference": "Theophysics_Coherence.lean",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D3.1 is a well-typed mathematical definition of a normalized gradient functional (plus three audited alternates on different domains); it does not establish physical instantiation, particle identification, consciousness correspondence, or theological identity, and downstream nodes that presuppose 'the' coherence functional inherit an unresolved definiteness problem.",
+  "kill_condition": "Show coherence cannot be defined as entropy deficit. Find a system where C[χ]=0 but meaningful organization exists. Demonstrate S_max is ill-defined for the universe.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The expression is a legitimate mathematical object (Dirichlet-energy ratio, used in physics as a Rayleigh quotient for effective mass/gap estimation and in image processing as a smoothness measure). But no state space, Hamiltonian, observable, or experimental protocol is provided, so it is not a native physics operation. Rule 8 is not satisfied.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The primary expression is a well-defined functional in functional analysis (Rayleigh quotient / Dirichlet energy). Only that expression warrants native mathematical status. The three alternates listed in the audited ledger are different formulas on different domains with incompatible units and are not shown to be equivalent to the primary expression; they should be treated as competing definitions requiring reconciliation, not simultaneous definitions of the same object.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node defines a mathematical functional; it does not articulate any linguistic operation (syntax, semantics, translation, pragmatics). The phrase 'intelligibility' is used theologically, not linguistically.",
+      "operations_count": 0
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The audited ledger lists the Tononi Φ formula as one of several, which functions as an interpretive bridge from the gradient functional to a consciousness-theoretic quantity. No derivation, no substrate, and no identification of χ with neural states is given. Rule 9 also flags risk: reducing consciousness to a scalar is exactly what IIT's critics contest, and the node inherits that contested status.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no affective, motivational, or valence-bearing content. 'Coherence' here is a mathematical/ontological term, not an emotional one. Mapping to emotion would require an unstated bridge.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node's own screening note acknowledges that type-checking ≠ interpretation. Logic can confirm that the gradient formula is well-formed, but it cannot adjudicate which of the four formulas is 'the' definition, and it cannot establish that downstream uses track the intended one. The dependency chain (A2.2 → D3.1 → D3.2) is valid only if the definition is unique; that condition is unmet in the source.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "7d04d8fa047f851fc01bd927d8bb4d816619b3ab187aade6f9575fa635c8a024",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-018-coherence-functional-definition.pill.yaml",
+    "source_pill_sha256": "sha256:f010a2c76ed555f9efd5eb4211e6fbbafd5a7d1e8d101e27212a28523331ddfd",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.213000+00:00"
+  }
+}

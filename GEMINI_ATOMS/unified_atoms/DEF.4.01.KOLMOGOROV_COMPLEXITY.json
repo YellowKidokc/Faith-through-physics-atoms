@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.4.01.KOLMOGOROV_COMPLEXITY",
+  "node_id": "D4.1",
+  "legacy_id": "tp:claim-evidence/fcc507e6ee191a5d1d6e",
+  "title": "Kolmogorov Complexity",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A scaffold definition that introduces Kolmogorov complexity as the shortest program length producing a string x under a universal machine U, i.e. K(x) = min{|p| : U(p) = x}. The node itself only stipulates the definition; it supplies no physical state space, no empirical claim, no formal proof, and no admitted bridge. Its downstream function is to license compression-ratio reasoning (D4.2) within the framework.",
+  "story_rendering": "K(x) ≡ length of shortest program generating x.",
+  "formal_statement": "Definitional introduction of Kolmogorov complexity as minimum program length under a fixed universal machine.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "NONE",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D4.1 defines K(x) as a shortest-program length under a chosen universal machine; it makes no physical, psychological, or theological claim, admits no bridge, and should not be cited as evidence of any such instantiation.",
+  "kill_condition": "Kolmogorov complexity is mathematically rigorous. Defeat: show it doesn't apply to physical systems (only to strings). Show physical states don't have well-defined K.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node provides no state space, no allowed transformation, no observable, no scale, and no proposed measurement. K(x) is a well-defined function on finite strings under a fixed universal machine, not a physical dynamical law. The node's own scientific layer says only that 'Scientific theories in the Ontological domain observe and formalize the empirical regularities associated with Kolmogorov Complexity' — an assertion with no physical content.",
+      "operations_count": 0
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The minimum-over-programs construction is a standard, natively mathematical definition of algorithmic information content. It is well-formed as a definition, though the node supplies no proof, no invariance argument, and no computation. The node's own ledger classifies it under NO_EXPLICIT_MATH / test route NONE, which is consistent with treating the equation as a definition rather than a tested theorem.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The term 'shortest program' weakly corresponds to 'shortest description' in linguistic terms, and the framework's own lexicon ('compression', 'description') invites the analogy. But no term-by-term linguistic mapping or shared invariant (semantic meaning, grammar, pragmatics) is provided; the correspondence is lexical only, so this is a low-confidence structural correspondence and could equally be recorded as no_mapping.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node makes no claim about consciousness, subjective experience, or cognitive access. The 'Rhetorical / Human Layer' offering ('order, intelligibility, and consistency are maintained in thought and observation') is a rhetorical gesture, not an operation on a mental state. No first-person data, no model of awareness, no mapping of K(x) onto any mental process is provided.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no affective vocabulary tied to an operation. 'Order, intelligibility, and consistency' are epistemic terms, not emotion terms. No scalar is being proposed as an emotion measure; the only scalar in the node is program length, which is not a psychological scale. The rules explicitly forbid reducing persons to a scalar merely because the node uses one.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node functions logically as a definition, which is a legitimate logical move: it introduces a term and licenses substitution. The Lean/Z3 testing note explicitly states 'Automated formal verification tests consistency of the displayed formal conditional under specified premises. It does not certify unstated physical or theological bridges.' Consistency-by-definition, however, is not a proof of anything downstream. Hence weak formal analogue rather than native logical operation on the substantive claim.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "aad02e0ed75845c71c59025c705c999869608632da6e50d894dc42e885fe7409",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-029-kolmogorov-complexity.pill.yaml",
+    "source_pill_sha256": "sha256:52a5aacc5c56c2ea1aa830ad0a647efb46c7f50b8fcac5f386bab1b2a386726b",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.216158+00:00"
+  }
+}

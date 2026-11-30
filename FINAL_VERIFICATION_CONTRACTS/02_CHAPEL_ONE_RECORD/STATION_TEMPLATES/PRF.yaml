@@ -1,0 +1,35 @@
+station_code: PRF
+name: Proof and derivation reconstruction
+common_sense_question: How did the conclusion follow?
+model_grade_ceiling: DRAFT
+plain_line: Not assessed yet.
+state: not_assessed
+records:
+- local_record_id: PRF-001
+  claim_refs: []
+  plain_line: Not assessed yet.
+  value: null
+  applicability: unknown
+  reason: null
+  epistemic_status: open-question
+  source_refs: []
+  missing_information:
+  - Source-specific analysis not performed.
+  technical_payload:
+    conclusion_claim_refs: []
+    premise_refs: []
+    source_steps: []
+    licensed_rules: []
+    proposed_missing_steps: []
+    added_premises: []
+    equation_refs: []
+    source_equation_alignment: null
+    term_type_unit_conditions: []
+    gaps: []
+    weakest_links: []
+    support_routes_affected: []
+    proposed_route: null
+    formal_target_refs: []
+  proposed_flags: []
+missing_information:
+- This is a blank field-complete skeleton, not a completed run.

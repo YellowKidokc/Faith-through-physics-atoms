@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.3.02.COHERENCE_MEASURE",
+  "node_id": "A3.2",
+  "legacy_id": "tp:claim-evidence/8e5f0080b8666effa3ae",
+  "title": "Coherence Measure",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Framework commitment that order admits quantification via a coherence measure C = measure(Order), with audited formal notation positing a nonnegative chi-field and a decay/growth equation for K. The node supplies definitional scaffolding for downstream coherence nodes but does not establish physical instantiation, empirical measurability, or theological identification.",
+  "story_rendering": "The Logos Field (χ) operates to continuously minimize the total Kolmogorov Complexity of the universe's description.",
+  "formal_statement": "Assert existence of a coherence measure and supply an untyped relaxation equation as scaffolding.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "LEAN4_VERIFIED",
+    "lean_reference": "Theophysics_Coherence.lean",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "A3.2 posits that order is measurable and sketches a chi-modulated relaxation equation; it establishes neither a physical law, an empirical measurement, nor a theological identification, and its Lean/Z3 pass certifies only premise-conditional consistency.",
+  "kill_condition": "Show the universe's description length INCREASING over time despite χ. Demonstrate Kolmogorov complexity is not computable (it isn't — this is a genuine issue). Show a domain where χ fails to compress.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "A well-formed relaxation-type PDE skeleton is present, but no state space with units, no observable, no coupling identification, and no test protocol are given; the screening note itself says 'Contains notation but lacks enough typed structure for direct testing.'",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The symbols are syntactically valid and the ODE is well-posed in form, but 'measure', 'Order', K, χ, and ℰ are untyped. Meaningful mathematics requires at minimum a measurable space and a codomain.",
+      "operations_count": 2
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The node performs linguistic work (splitting 'coherence' into local/global and coining 'parasitic' vs 'fractal' coherence) but does not state a semantic mapping with truth conditions.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Uses IIT vocabulary but does not import IIT's formal apparatus or its axioms; the extension to a self-cosmos scale has no defined system.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node does not treat affect, valence, arousal, or any psychological state. The 'human door' passage speaks of 'order, intelligibility, and consistency … in thought and observation,' not emotion.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node contains checkable conditionals but explicitly disclaims that their consistency entails truth. The kill condition is stated ('Rigorous countermodels or empirical disproof'), which is a logical-empirical hybrid, not a logical entailment.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "9e70bf7b753abac605fe0a271f93f1cef19c68c25645b7b548cfa0c19708fc9f",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-017-coherence-measure.pill.yaml",
+    "source_pill_sha256": "sha256:1c9d991ecbd2e075b1fb0c3cdc1feac260443b86a4bcd7372f4cbe0f1ad5a5ba",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.246499+00:00"
+  }
+}

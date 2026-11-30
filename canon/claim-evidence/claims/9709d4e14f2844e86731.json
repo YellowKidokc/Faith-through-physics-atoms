@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/9709d4e14f2844e86731",
+  "node_id": "tp:master-equation/01/001",
+  "claim_id": "tp:ME/L5/C1",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "In a closed system with damage D > 0, Justice J = T_A/D and Mercy M = 1 - T_B/D under strong budget balance (T_A = T_B) yield J = 1 - M. Full Justice (J=1) and Full Mercy (M=1) are algebraically contradictory. Adding Free Will W = min(W_A, W_B) with individual rationality constraints, no mechanism exists satisfying J=M=W=1 simultaneously (Myerson-Satterthwaite). Resolution requires an external voluntary cost-bearer: T_A = D (justice satisfied), T_B = 0 (mercy satisfied), T_ext = D (external source absorbs cost), with W_ext = 1 (voluntary). This is the unique solution class.",
+  "framework_lane": {
+    "value": "master_equation",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Exhibit a closed-system mechanism that achieves J=1, M=1, W=1 simultaneously without an external transfer. Alternatively, show that Myerson-Satterthwaite does not apply to moral transfers.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "When someone gets hurt, somebody has to pay. If the offender pays fully, that is justice but not mercy. If the offender pays nothing, that is mercy but not justice. You cannot have both in a closed system — the math literally forbids it. The only way to get full justice AND full mercy is if someone from outside the system voluntarily steps in and pays the cost themselves. That is not theology. That is algebra. Identifying that solution class with a specific historical event is a separate claim: the algebra defines the solution class, but it does not establish the historical instantiation by itself. That component remains open in the Atlas (open item OI-0001).",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:master-equation/01/001",
+    "claim_id": "tp:ME/L5/C1",
+    "source_pill": "mothership/pills/master-equation/01_canonical/ME-01-001-trilemma-impossibility.pill.yaml",
+    "source_pill_sha256": "sha256:dfcfdf8bc3698cbab7a2e878266b3335820bac736a9df3ceb966fffa3e1c2b9b",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "master-equation/01_canonical/ME-01-001-trilemma-impossibility.jsonld",
+      "sha256": "sha256:fbda96d257f4db2b2bf8902936f2d8dc34b5f0364e701ce0bc5f96e2c454d859"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/master-equation/01_canonical/ME-01-001-trilemma-impossibility.pill.yaml",
+      "sha256": "sha256:dfcfdf8bc3698cbab7a2e878266b3335820bac736a9df3ceb966fffa3e1c2b9b"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "master-equation/01_canonical/ME-01-001-trilemma-impossibility.jsonld",
+      "sha256": "sha256:fbda96d257f4db2b2bf8902936f2d8dc34b5f0364e701ce0bc5f96e2c454d859"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "theorem",
+  "source_verification_status": "formal_derivation",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.9.01.GRACE_OPERATOR_DEFINITION",
+  "node_id": "D9.1",
+  "legacy_id": "tp:claim-evidence/59e4ac4173b57fab0171",
+  "title": "Grace Operator Definition",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "Defines Ĝ as a non-unitary, idempotent linear operator on a two-dimensional 'moral Hilbert space' span{|+⟩, |-⟩} that sends σ(-1)→σ(+1) and fixes σ(+1), with matrix form [[1,1],[0,0]], eigenvalues {0,1}, extended to a tensor 'soul' space H_identity ⊗ H_moral. The definition is a formal scaffolding device embedded in an admitted-theism framework; its status as 'physics' is asserted by the note but not established by it.",
+  "story_rendering": "Grace operator Ĝ ≡ external operator capable of σ: -1 → +1.",
+  "formal_statement": "Define a non-unitary idempotent sign-flip operator on a two-dimensional moral state space and extend it to a soul tensor factor.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D9.1 defines a mathematically consistent, non-unitary idempotent sign-flip operator on an abstract moral state space; it does not establish physical instantiation, an empirical χ-field, or any theological identification beyond the framework's admitted root.",
+  "kill_condition": "Show the operator definition is inconsistent. Demonstrate Ĝ leads to contradictions in the operator algebra. Show another operator achieves the same result.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "Equations are syntactically valid quantum-information objects (Lindblad, Kraus, non-unitary matrices), but no state space is identified with a physical system, no observable is defined, and no empirical test is proposed. Per rule 8, native mapping is not warranted. The note itself admits the mathematical form does not prove physical instantiation.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The operations are standard finite-dimensional linear algebra and quantum-information mathematics, correctly executed. The node itself is a definition; internal claims (idempotence, eigenvalues, non-commutativity, Kraus completeness) are mathematically checkable and check out. This does not extend the mathematics to a physical or theological truth claim.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The move from algebraic commutation to 'theological truth' is a semantic/interpretive bridge, not a linguistic operation in the technical sense. No formal grammar or semantics is analyzed; instead a term-reassignment performs the bridge.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node treats the 'soul' as a two-level moral state factor in a tensor product but makes no claims about phenomenal experience, awareness, or the structure of consciousness. The word 'identity' here denotes the N_S label, not subjectivity. Mapping it to consciousness would require an additional premise the node does not state.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "Sign states (+/-) are moral-orientation labels, not affects. No affective variable (valence, arousal, appraisal, mood) is defined; no subject is modeled. Reducing emotion to a sign-state would violate rule 9.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "The node contains real logical/mathematical implications (definition → properties) and a routed formal verification. But the theological bridge premises are not formalized, so the logical lens covers only the algebra, not the full claim.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "b886bcbfa1d90eb2a61ab42b99803c4e3ea34b228efd641a4961409c8d185ef3",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-075-grace-operator-definition.pill.yaml",
+    "source_pill_sha256": "sha256:4233208674b556cc9aaba67e5a26e8632823c250e7adcddd764ee429f280204f",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.223426+00:00"
+  }
+}

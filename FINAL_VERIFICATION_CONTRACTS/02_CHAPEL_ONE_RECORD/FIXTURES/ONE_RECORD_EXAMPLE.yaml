@@ -1,0 +1,586 @@
+record_schema_version: chapel-one-record/proposal-1
+record_state: UNDER_FINAL_REVIEW
+identity:
+  existing_paper_id: ILLUSTRATIVE.PAPER.NOT_A_REGISTERED_ID
+  paper_version: null
+  owner: null
+runner_metadata:
+  run_id: null
+  input_manifest:
+  - source_id: fixture
+    path: FIXTURES/source.txt
+    sha256: 7e2eee389e395c12ce030c49623022dd2e42ec08bc2aa1f14f39c6072062306f
+    text: 'Illustrative fixture only.
+
+      For real x, x + 0 = x.
+
+      '
+  prompt_sha256: null
+  schema_sha256: null
+  provider: null
+  model: null
+  finish_reason: null
+  usage: null
+  cost: null
+  validation_receipt_ref: null
+model_draft:
+  schema_version: chapel-one-record-draft/proposal-1
+  document_ref: ILLUSTRATIVE.PAPER.NOT_A_REGISTERED_ID
+  scope: Single synthetic arithmetic assertion; no proof executed.
+  claim_bundle:
+    schema_version: claims-master-output/proposal-1
+    station_code: CLS
+    authority: EXTRACTION_AND_PROPOSAL_ONLY
+    coverage:
+      source_ids:
+      - fixture
+      inspected_ranges:
+      - source_id: fixture
+        start: 0
+        end: 50
+      omitted_ranges: []
+      status: complete
+      counts_computed_by: RUNNER
+    claims:
+    - local_id: C001
+      existing_claim_ref: null
+      plain_line: For real x, x + 0 = x.
+      statement_technical: For real x, x + 0 = x.
+      raw_statement: For real x, x + 0 = x.
+      source_spans:
+      - source_id: fixture
+        start: 27
+        end: 49
+        quote: For real x, x + 0 = x.
+      logical_form:
+        quantifier: null
+        modality: null
+        scope: null
+        time_context: null
+        conditional_premises: []
+        exact_negation: null
+        negation_status: not_assessed
+      discovery:
+        referent: null
+        distinctions: []
+        relations: []
+        operations: []
+        constraints: []
+        invariants: []
+        consequences: []
+        open_questions: []
+      classification:
+        primary_profile: formal
+        additional_profiles: []
+        species: []
+        framework_lanes: []
+        domains: []
+        source_labels: []
+        classification_basis: Explicitly illustrative fixture; proposed routing only.
+        status: PROPOSED
+      terms: []
+      profile_details:
+        formal:
+          formal_statement: 'For all x : Real, x + 0 = x'
+          definitions: null
+          premises:
+          - x is real
+          inference_rules: null
+          lemma_refs: null
+          proof_refs: null
+          receipt_refs: null
+          interpretation_boundary: An algebraic assertion only; no domain bridge claimed.
+      burden:
+        truth_conditions: null
+        defeat_conditions: null
+        defeat_kind: not_assessed
+        needed_support: []
+        source_reported_support: []
+        support_gaps:
+        - Supporting artifacts not supplied; no result has been verified.
+        added_premises: []
+      links: []
+      review:
+        state: PENDING
+        source_reported_statuses: []
+        what_not_established:
+        - Illustration only; no proof, empirical validation or canon ruling.
+        conflicts: []
+      extensions: {}
+    nonclaim_candidates: []
+    unresolved: []
+  stations:
+    EVD:
+      plain_line: Draft only; applicable support and checks remain open.
+      state: draft
+      records:
+      - local_record_id: EVD-001
+        claim_refs:
+        - C001
+        plain_line: Not assessed yet.
+        value: null
+        applicability: applicable
+        reason: null
+        epistemic_status: open-question
+        source_refs:
+        - source_id: fixture
+          locator: line 2
+          quote: For real x, x + 0 = x.
+        missing_information:
+        - Source-specific analysis not performed.
+        technical_payload:
+          claim_refs:
+          - C001
+          existing_evidence_ref: null
+          source_id: fixture
+          source_kind: illustrative_framework_text
+          bibliographic_identifier: null
+          version_translation: null
+          locator: line 2
+          proposed_quote: For real x, x + 0 = x.
+          raw_artifact_ref: null
+          custody_lineage: []
+          acquisition_protocol_ref: null
+          measurement_conditions: []
+          derived_artifact_refs: []
+          controls: []
+          independence_group: null
+          shared_source_dependencies: []
+          proposed_bearing: null
+          discrimination_rationale: null
+          what_it_supports: The fixture states this arithmetic assertion.
+          what_it_does_not_support: Its presence is not an executed proof or empirical
+            result.
+          contrary_material_refs: []
+          retrieval_owed: []
+          limitations: []
+        proposed_flags: []
+      missing_information:
+      - No external evidence or executable results supplied.
+    HYP:
+      plain_line: Draft only; applicable support and checks remain open.
+      state: draft
+      records:
+      - local_record_id: HYP-001
+        claim_refs:
+        - C001
+        plain_line: Not assessed yet.
+        value: null
+        applicability: applicable
+        reason: null
+        epistemic_status: open-question
+        source_refs:
+        - source_id: fixture
+          locator: line 2
+          quote: For real x, x + 0 = x.
+        missing_information:
+        - Source-specific analysis not performed.
+        technical_payload:
+          parent_claim_refs:
+          - C001
+          hypothesis_kind: formal_consequence
+          conditional_statement: For real x, x + 0 = x.
+          premises: []
+          prediction: null
+          observable_or_formal_property: No real counterexample to the additive identity.
+          units_or_type: Real
+          population_domain: null
+          time_window: null
+          expected_direction_magnitude: null
+          baseline: null
+          rival_predictions: []
+          protocol_ref: null
+          decision_rule: null
+          failure_threshold: null
+          power_or_sensitivity_plan: null
+          control_refs: []
+          preregistration_ref: null
+          prospective_or_retrospective: null
+          falsifier_refs: []
+          next_test: null
+          nonempirical_assessment_limit: Formal arithmetic assertion; no laboratory
+            prediction required.
+        proposed_flags: []
+      missing_information:
+      - No external evidence or executable results supplied.
+    FAL:
+      plain_line: Draft only; applicable support and checks remain open.
+      state: draft
+      records:
+      - local_record_id: FAL-001
+        claim_refs:
+        - C001
+        plain_line: Not assessed yet.
+        value: null
+        applicability: applicable
+        reason: null
+        epistemic_status: open-question
+        source_refs:
+        - source_id: fixture
+          locator: line 2
+          quote: For real x, x + 0 = x.
+        missing_information:
+        - Source-specific analysis not performed.
+        technical_payload:
+          target_claim_refs:
+          - C001
+          target_version: null
+          defeat_kind: formal_counterexample
+          boundary: Real arithmetic with the stated addition.
+          predeclared_condition: A real x with x + 0 not equal to x under the same
+            definitions.
+          condition_origin: Proposed before any fixture checks.
+          protocol_ref: null
+          metric: null
+          threshold: null
+          controls: []
+          stopping_rule: null
+          detecting_station: A-L4 / A-Z3
+          hypothesis_refs: []
+          preregistration_ref: null
+          criterion_revision_refs: []
+          historical_attempt_refs: []
+          support_routes_affected: []
+          surviving_routes: []
+          proposed_narrower_claim: null
+          assessment_limits:
+          - No claim of an actual counterexample or test result.
+        proposed_flags: []
+      missing_information:
+      - No external evidence or executable results supplied.
+    A-L4:
+      plain_line: Draft only; applicable support and checks remain open.
+      state: draft
+      records:
+      - local_record_id: A-L4-001
+        claim_refs:
+        - C001
+        plain_line: Not assessed yet.
+        value: null
+        applicability: applicable
+        reason: null
+        epistemic_status: open-question
+        source_refs:
+        - source_id: fixture
+          locator: line 2
+          quote: For real x, x + 0 = x.
+        missing_information:
+        - Source-specific analysis not performed.
+        technical_payload:
+          claim_refs:
+          - C001
+          proof_record_refs: []
+          formal_statement: 'For all x : Real, x + 0 = x'
+          theorem_targets:
+          - add_zero_candidate
+          explicit_hypotheses:
+          - 'x : Real'
+          definition_refs: []
+          axiom_policy_ref: null
+          added_premises: []
+          nonemptiness_typeclass_assumptions: []
+          source_equation_ref: null
+          source_to_statement_alignment: null
+          substitutions_type_unit_changes: []
+          interpretation_boundary: Arithmetic only; no cross-domain conclusion.
+          toolchain_request: null
+          project_ref: null
+          dependency_lock_ref: null
+          generated_code: "import Mathlib\ntheorem add_zero_candidate (x : Real) :\
+            \ x + 0 = x := by\n  exact add_zero x\n#print axioms add_zero_candidate\n"
+          code_origin: illustrative model proposal; not compiled
+          expected_checks:
+          - Compile exact target
+          - Parse target-specific axioms
+          - Check no sorryAx
+          ablation_plan: []
+          negative_controls: []
+          historical_receipt_refs: []
+          work_remaining: []
+        proposed_flags: []
+      missing_information:
+      - No external evidence or executable results supplied.
+    A-Z3:
+      plain_line: Draft only; applicable support and checks remain open.
+      state: draft
+      records:
+      - local_record_id: A-Z3-001
+        claim_refs:
+        - C001
+        plain_line: Not assessed yet.
+        value: null
+        applicability: applicable
+        reason: null
+        epistemic_status: open-question
+        source_refs:
+        - source_id: fixture
+          locator: line 2
+          quote: For real x, x + 0 = x.
+        missing_information:
+        - Source-specific analysis not performed.
+        technical_payload:
+          claim_refs:
+          - C001
+          query_kind: counterexample_search
+          encoded_proposition: Exists real x with x + 0 != x
+          sorts_theories:
+          - Real arithmetic
+          domain_bounds: []
+          assumptions: []
+          encoding_of_negation: null
+          source_to_encoding_alignment: null
+          source_equation_ref: null
+          substitutions_type_unit_changes: []
+          generated_code: null
+          code_origin: null
+          solver_version_request: null
+          timeout_request: null
+          expected_result: unsat
+          counterexample_interpretation: null
+          control_cases:
+          - Assert a satisfiable equality to verify query setup.
+          vacuity_consistency_checks: []
+          historical_receipt_refs: []
+          scope_limits:
+          - No solver execution occurred.
+        proposed_flags: []
+      missing_information:
+      - No external evidence or executable results supplied.
+    A-PY:
+      plain_line: Draft only; applicable support and checks remain open.
+      state: draft
+      records:
+      - local_record_id: A-PY-001
+        claim_refs:
+        - C001
+        plain_line: Not assessed yet.
+        value: null
+        applicability: applicable
+        reason: null
+        epistemic_status: open-question
+        source_refs:
+        - source_id: fixture
+          locator: line 2
+          quote: For real x, x + 0 = x.
+        missing_information:
+        - Source-specific analysis not performed.
+        technical_payload:
+          claim_refs:
+          - C001
+          test_kind: finite_numeric_sanity
+          test_plan:
+          - Evaluate x + 0 == x for a specified finite list of integers.
+          expected_outcomes:
+          - Identity holds for every tested integer.
+          data_refs: []
+          data_lineage: []
+          units_dimensions: []
+          source_equation_ref: null
+          source_to_code_alignment: null
+          substitutions_type_unit_changes: []
+          initial_boundary_conditions: []
+          parameters: []
+          random_seed_request: null
+          environment_lock_ref: null
+          generated_code: null
+          code_origin: null
+          control_cases:
+          - An intentionally false equality must be detected.
+          baseline_models: []
+          metrics: []
+          uncertainty_plan: null
+          holdout_leakage_plan: null
+          numerical_tolerance: null
+          expected_artifacts: []
+          historical_receipt_refs: []
+          what_not_tested:
+          - An unrestricted theorem over all real values.
+        proposed_flags: []
+      missing_information:
+      - No external evidence or executable results supplied.
+    PRF:
+      plain_line: Draft only; applicable support and checks remain open.
+      state: draft
+      records:
+      - local_record_id: PRF-001
+        claim_refs:
+        - C001
+        plain_line: Not assessed yet.
+        value: null
+        applicability: applicable
+        reason: null
+        epistemic_status: open-question
+        source_refs:
+        - source_id: fixture
+          locator: line 2
+          quote: For real x, x + 0 = x.
+        missing_information:
+        - Source-specific analysis not performed.
+        technical_payload:
+          conclusion_claim_refs:
+          - C001
+          premise_refs: []
+          source_steps: []
+          licensed_rules: []
+          proposed_missing_steps:
+          - Invoke the additive identity law in the declared structure.
+          added_premises: []
+          equation_refs: []
+          source_equation_alignment: null
+          term_type_unit_conditions: []
+          gaps:
+          - Source supplies a statement, not a derivation.
+          weakest_links: []
+          support_routes_affected: []
+          proposed_route: null
+          formal_target_refs: []
+        proposed_flags: []
+      missing_information:
+      - No external evidence or executable results supplied.
+    DEF:
+      plain_line: Draft only; applicable support and checks remain open.
+      state: draft
+      records:
+      - local_record_id: DEF-001
+        claim_refs:
+        - C001
+        plain_line: Not assessed yet.
+        value: null
+        applicability: applicable
+        reason: null
+        epistemic_status: open-question
+        source_refs:
+        - source_id: fixture
+          locator: line 2
+          quote: For real x, x + 0 = x.
+        missing_information:
+        - Source-specific analysis not performed.
+        technical_payload:
+          term: real addition
+          kernel_type_candidate: null
+          source_sense: Standard arithmetic addition, intended but not defined in
+            fixture.
+          reference_definition_refs: []
+          lexicon_ref: null
+          source_language_lemma: null
+          morphology_context: null
+          framework_stipulation: null
+          scope_units: null
+          prior_sense_ref: null
+          meaning_change: null
+          dependent_claim_refs:
+          - C001
+          ambiguities:
+          - No source definition or library environment supplied.
+        proposed_flags: []
+      missing_information:
+      - No external evidence or executable results supplied.
+    ORB:
+      plain_line: Not applicable to this isolated arithmetic fixture.
+      state: not_applicable
+      records: []
+      missing_information:
+      - No process, cross-domain mapping or rival empirical explanation is asserted.
+    LNK:
+      plain_line: Draft only; applicable support and checks remain open.
+      state: draft
+      records:
+      - local_record_id: LNK-001
+        claim_refs:
+        - C001
+        plain_line: Not assessed yet.
+        value: null
+        applicability: applicable
+        reason: null
+        epistemic_status: open-question
+        source_refs:
+        - source_id: fixture
+          locator: line 2
+          quote: For real x, x + 0 = x.
+        missing_information:
+        - Source-specific analysis not performed.
+        technical_payload:
+          claim_refs:
+          - C001
+          upstream_refs: []
+          downstream_refs: []
+          shared_structure_refs: []
+          edge_kind: null
+          edge_grade_proposed: null
+          scope_of_dependency: null
+          support_withdrawal_effect: Assessment remains pending; the statement is
+            not declared false.
+          alternative_support_routes: []
+          cycle_candidates: []
+          missing_target_refs:
+          - Source definition of Real/addition and exact project receipt.
+          stale_input_refs: []
+          blast_radius_proposed: null
+        proposed_flags: []
+      missing_information:
+      - No external evidence or executable results supplied.
+    ISO:
+      plain_line: Not applicable to this isolated arithmetic fixture.
+      state: not_applicable
+      records: []
+      missing_information:
+      - No process, cross-domain mapping or rival empirical explanation is asserted.
+    RIV:
+      plain_line: Not applicable to this isolated arithmetic fixture.
+      state: not_applicable
+      records: []
+      missing_information:
+      - No process, cross-domain mapping or rival empirical explanation is asserted.
+    VER:
+      plain_line: Draft only; applicable support and checks remain open.
+      state: draft
+      records:
+      - local_record_id: VER-001
+        claim_refs:
+        - C001
+        plain_line: Not assessed yet.
+        value: null
+        applicability: applicable
+        reason: null
+        epistemic_status: open-question
+        source_refs:
+        - source_id: fixture
+          locator: line 2
+          quote: For real x, x + 0 = x.
+        missing_information:
+        - Source-specific analysis not performed.
+        technical_payload:
+          claim_refs:
+          - C001
+          held_proposed: []
+          broke_proposed: []
+          overstated_proposed: []
+          defensible_version_proposed: null
+          prior_art_refs: []
+          strongest_open_objection: No source-to-executable check has been performed
+            in this packet.
+          receipt_refs_inspected: []
+          stale_or_missing_checks:
+          - Lean run
+          - Z3 run
+          - Python run
+          route_before: null
+          route_after_proposed: null
+          route_change_justification: null
+          confidence_dimensions_proposed: []
+          final_section_08_plain_line: A counterexample must use the same real-arithmetic
+            definitions; none was tested here.
+          final_section_10_plain_line: This is an illustrative candidate record. No
+            verification result is claimed.
+        proposed_flags: []
+      missing_information:
+      - No external evidence or executable results supplied.
+  unresolved: []
+runner_receipts: []
+resolutions: []
+human_ruling: null
+publication:
+  audience: private_review
+  authorized_public_payload_refs: []
+  public_release_ref: null
+history: []

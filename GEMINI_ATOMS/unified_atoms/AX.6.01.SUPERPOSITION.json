@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.6.01.SUPERPOSITION",
+  "node_id": "A6.1",
+  "legacy_id": "tp:claim-evidence/e5f81264d6c061bd063a",
+  "title": "Superposition",
+  "node_kind": "axiom",
+  "truth_predicate": "EMPIRICAL",
+  "summary": "Framework-commitment axiom stating that unobserved systems exist in superpositions of possible states. Encodes the quantum superposition principle (|ψ⟩ = Σ c_n|n⟩ before measurement) and bundles interpretive material: density-matrix vs mixture distinction, no-cloning, Gleason, modal logic, category-theoretic reading, double-slit, Bell, delayed-choice, quantum eraser, and a theological bridge casting superposition as divine imagination / womb of possibility. The source is a companion page, not the mathematical or physical source; it mixes native QM formalism with framework-commitment theological bridges under a single label.",
+  "story_rendering": "Pre-observation, systems exist in superposition of all possible states.",
+  "formal_statement": "Encode the quantum superposition principle (|ψ⟩ = Σ c_n|n⟩ before measurement) as an ontological framework axiom, and attach an interpretive bridge from 'superposition of states' to 'divine imagination / womb of possibility' actualized by an observer.",
+  "rigor_vector": {
+    "predicate_weight": "OBSERVED_EMPIRICAL",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "NONE",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "A6.1 is a framework commitment that borrows the physics of quantum superposition as its formal carrier and asserts a theological bridge from possible states to divine possibility actualized by observation; the companion page establishes neither the physical truth of the collapse thesis nor any theological identification, and its metadata understates the mathematics it contains.",
+  "kill_condition": "Show superposition doesn't exist (hidden variables with no Bell violation). Demonstrate macroscopic superposition is impossible in principle.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The node's core content is standard textbook quantum mechanics: state space, superposition postulate, interference, density matrices, no-cloning, Gleason, Bell tests. These are recognized physics operations with named observables and possible tests. The decoherence-as-observation and collapse-as-measurement readings are interpretive and are flagged.",
+      "operations_count": 4
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The formal content — Hilbert spaces, linear combinations, density matrices, trace purity, Gleason, no-cloning — is legitimate mathematical structure tied to physical quantum theory. The category-theoretic and modal-logic readings are present but informal in the node.",
+      "operations_count": 4
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The node's verbal formula 'Unobserved systems exist in superposition of possible states' has a syntactic structure (subject / state-of-affairs / temporal qualifier) that could be mapped to the modal-logic gloss (◇ before, □ after), but the node does not itself develop a language-theoretic operation. Naming this 'structural correspondence' at low confidence would require a term-by-term mapping of grammatical modality to modal operators; the node does not supply that mapping.",
+      "operations_count": 0
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node's consciousness-adjacent claims ('observation projects χ', 'observer collapses') are interpretively bridged by an additional premise: the framework's identification of observation with a theological act and of the observer with a Φ-scored agent. No reduction of persons to a scalar is claimed in this node, but Φ is used without a definition here.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no emotional state, affect variable, valence/arousal scale, or affective process. Words like 'freedom' and 'choice' refer to modal possibility, not affect. No emotional operation is warranted.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The modal formulas are well-formed and provide a plausible formal analogue of the 'possibility before / necessity after' narrative, but the node does not define an accessibility frame or prove that the QM setting realizes these formulas. Logic here can check the implication structure but cannot establish the physical truth of the premises.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "74e66ed1a69061a9a51701e43c1b4c8d651846f2d992cb2f16368a3304dbb713",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-045-superposition.pill.yaml",
+    "source_pill_sha256": "sha256:ff28ad4c7f1a035edb037ceb7e1bb355a545820954fa0976aee9c9fbb9b5fa44",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.255876+00:00"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.14.01.COSMOLOGICAL_GRACE_FUNCTION",
+  "node_id": "D14.1",
+  "legacy_id": "tp:claim-evidence/aa325e6fad9da54178e5",
+  "title": "Cosmological Grace Function",
+  "node_kind": "definition",
+  "truth_predicate": "FORMAL",
+  "summary": "Defines a putative function G(t, Ψ_collective) that replaces the cosmological constant Λ in the Friedmann equations, factorizing into an intrinsic time modulation f(t) and a 'consciousness response' g(Ψ). Offers a canonical tanh form, several alternative forms, observational-constraint sketches, and 'theorems' about cosmic evolution, attractor structure, and information bounds. The node is explicitly an AX_SCAFFOLD definition within a God-as-root framework; it states structure, not physical instantiation.",
+  "story_rendering": "G(t, Ψ_collective) defined — replaces static Λ in Friedmann equations.",
+  "formal_statement": "Define a smooth, positive, m⁻²-dimensional modulation of Λ as a function of cosmic time and an undefined 'collective consciousness' scalar, and insert it into the Friedmann equations.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D14.1 defines a formal slot for a 'grace function' replacing Λ; it does not establish that such a function exists physically, that consciousness couples to dark energy, or that any theological claim about grace is thereby grounded.",
+  "kill_condition": "Show G(t,Ψ) gives wrong expansion history. Demonstrate Ψ_collective dependence is undetectable.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The Friedmann/ODE structure is recognizably standard, but Ψ_collective has no state-space definition, no energy-momentum tensor, no units, and no independent observable. Replacing Λ with an unspecified function of an unspecified field is a modelling template, not a physical mechanism. Observational 'constraints' are asserted, not derived or fitted here.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The formal objects (tanh saturation, coupled ODEs, attractor language, category claim, variational derivation) are recognizable mathematical moves, and some are legitimately formal. Several 'proofs' are sketches that skip the load-bearing steps, and at least one (variational) is not actually correct as written. Validity as a formal model is plausible; mathematical soundness of the displayed theorems is not established.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The word 'grace' does substantial rhetorical work: it imports a theological term into a symbol slot that is otherwise a cosmological constant. The node itself flags this as a 'bridge candidate'. There is no linguistic operation here beyond relabeling — an interpretive bridge requiring the theological premise that the sustaining divine action is what the symbol models.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node treats 'consciousness' as a scalar field on spacetime; that is a philosophical/interpretive choice requiring an explicit bridge premise. Nothing in the note defines the field, its measurement, or its dynamics beyond an asserted oscillator equation. It is not a native consciousness operation.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No emotion, affect, valence, or affective dynamic appears in the node. 'Grace' is used theologically, not as an affective state. Manufacturing an emotion operation would be an overclaim.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The Lean route genuinely tests the internal conditional (if the premises hold, does the conclusion follow) — that is a real logic operation. The dependency spine is a real argument-structure operation. But logic here does not establish the physical premises or the theological bridge; the note itself says so explicitly.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "1f2433b98f59074e781645c39ed7ee2aefdd41fac407c75a35886706e072394b",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-107-cosmological-grace-function.pill.yaml",
+    "source_pill_sha256": "sha256:e023944861ffff8d2ace60fa22c510415da858e01e486573c0d85b2f6c02b066",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.233013+00:00"
+  }
+}

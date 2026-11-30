@@ -1,0 +1,17 @@
+schema_version: math-notation-definition-pill/1.0
+id: tp:symbol/chi
+type: math_notation_definition
+status: SOURCE_RECORDED_REVIEW_REQUIRED
+symbol: chi
+aliases:
+- χ
+- \chi
+target_equation_id: tp:eq/master-equation/v3
+definition: null
+plain_background: null
+scope_note: The source registry identifies the symbol and target; its precise meaning
+  must be checked against the equation version and paper context.
+source:
+  path: canon/atoms/symbols/chi.json
+  sha256: sha256:a18459df282a343dbe8d39c87e8edef53a04d9d496ad81377b05066ef71f40a8
+translation_layer_id: tp:system/math-translation-layer

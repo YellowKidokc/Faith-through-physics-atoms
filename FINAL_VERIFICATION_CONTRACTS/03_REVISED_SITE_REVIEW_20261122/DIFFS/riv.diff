@@ -1,0 +1,8 @@
+--- previous/riv.html
++++ revised/riv.html
+@@ -26,4 +26,4 @@
+ fits evidence as well? (yes / no / unknown) 
+ Flags it can raise 
+ COUNTERMODEL_SURVIVES 
+-Output file <DOCID>~~<YY>CHAPEL<MMDD>.RIV-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← ISO Bridge grading hub VER Verdict → 
++Output file <DOCID>~~<YY>CHAPEL<MMDD>.RIV-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← ISO Bridge grading hub VER Verdict → close ✕ 

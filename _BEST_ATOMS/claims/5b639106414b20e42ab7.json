@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/5b639106414b20e42ab7",
+  "node_id": "tp:axioms/01/AX-085",
+  "claim_id": "tp:AXIOMS/P10.1",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Soul coupling g ~ 10⁻¹⁸ to 10⁻¹⁵ — weak but non-zero.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Measure soul coupling and show g = 0. Demonstrate consciousness has no field coupling at any strength. Show PEAR effects are not due to soul-field coupling.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Soul coupling g ~ 10⁻¹⁸ to 10⁻¹⁵ — weak but non-zero.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-085",
+    "claim_id": "tp:AXIOMS/P10.1",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-085-soul-continuity.pill.yaml",
+    "source_pill_sha256": "sha256:2807d9358138acd51d73fe2aa6b268f66e692144ce12dcfffe61cd74e166965e",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-085-soul-continuity.jsonld",
+      "sha256": "sha256:7625757883c1f728a64c9351d35d77d20f6dd2d301aa014576d6238d46432dff"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-085-soul-continuity.pill.yaml",
+      "sha256": "sha256:2807d9358138acd51d73fe2aa6b268f66e692144ce12dcfffe61cd74e166965e"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-085-soul-continuity.jsonld",
+      "sha256": "sha256:7625757883c1f728a64c9351d35d77d20f6dd2d301aa014576d6238d46432dff"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "theorem",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

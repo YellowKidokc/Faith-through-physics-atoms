@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.21.MASTER_COHERENCE_EQUATION",
+  "node_id": "E3.1",
+  "legacy_id": "tp:claim-evidence/91184e2cec527ca8c3d6",
+  "title": "Master Coherence Equation",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A scaffold node that defines 'master coherence' via an ODE with a decay term and a source term driven by J(χ). It asserts a dynamic for coherence under the framework's admitted root (God) but supplies no state space, units, observable, or test route; the source itself records NO_EXPLICIT_MATH and test route NONE.",
+  "story_rendering": "C[χ] = ∫√(-g)[kinetic - V(χ) + L_int]d⁴x.",
+  "formal_statement": "Posit a scalar coherence dynamics law with linear decay and a source term.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "LEAN4_VERIFIED",
+    "lean_reference": "MasterDerivation.lean",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "E3.1 defines a coherence dynamics equation inside a framework where God is the admitted root; it does not derive the equation, establish a physical system, admit any theological bridge, or grant canon status.",
+  "kill_condition": "Show the action principle fails for coherence. Demonstrate C[χ] functional is not stationary under variation. Show kinetic-potential decomposition doesn't apply to information.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The form matches a standard kinetics/relaxation equation (e.g., radioactive or chemical first-order decay with production, or a low-pass filter), so the mathematics is a valid model shape. But no physical state space, observable, units, or experiment is defined; the node itself records screening lane NO_EXPLICIT_MATH and test route NONE. Hence formal analogue only.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The displayed equation is mathematically well-formed as a scalar linear ODE and its solution is standard. The node labels its mathematical layer as governed by this equation, but the accompanying ledger records NO_EXPLICIT_MATH — meaning the surrounding scaffold claims no derivation. So the equation itself is legitimate mathematics, but as a definition of 'master coherence' it is stipulated, not derived.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node's rhetorical layer maps the formal C onto 'intelligibility and consistency in thought' — a semantic re-description, not a linguistic operation. The bridge premise (that formal coherence = epistemic coherence) is philosophical, not linguistic.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node does not describe a subject, an experience, a first-person state, or any awareness operation. Its only human-facing gloss ('thought and observation') is about intelligibility generally, not phenomenal consciousness. Applying the coherence scalar to consciousness would violate rule 9 (not reducing persons to a scalar).",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affective term, valence, arousal, or appraisal process appears in the node. Nothing distinguishes emotional coherence from any other coherence.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node carries a formal verification note that correctly scopes logic to consistency of the displayed conditional under premises. Logic here checks satisfiability, not the truth of premises. The sealed status AX_SCAFFOLD and test route NONE also mean no downstream entailments are formally proven by this node alone.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "f9e4dc3fdde709dd004edaea4b511f7697d4936397f868fe0ff002f9ff6c4c06",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-021-master-coherence-equation.pill.yaml",
+    "source_pill_sha256": "sha256:3e1fdd1dfdf7a2d71cf35cbb0ca28519f9dd077ca555a908d6a655304c250f43",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.214782+00:00"
+  }
+}

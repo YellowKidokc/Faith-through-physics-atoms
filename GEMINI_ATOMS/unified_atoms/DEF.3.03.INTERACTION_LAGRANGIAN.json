@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.3.03.INTERACTION_LAGRANGIAN",
+  "node_id": "D3.3",
+  "legacy_id": "tp:claim-evidence/e68fbbac136f54a78a69",
+  "title": "Interaction Lagrangian",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A formal definition/scaffold node stating that the field chi couples to other fields via a Yukawa-type interaction Lagrangian L_int = g*chi*psi-bar*psi, plus an audited ledger expansion and an unrelated L_LLC expression. It defines a coupling structure under AX_SCAFFOLD; it does not establish physical instantiation, a specific field identity for chi, or a theological claim.",
+  "story_rendering": "L_int(χ,ψ) ≡ interaction Lagrangian coupling χ to matter fields ψ.",
+  "formal_statement": "Definition: fix L_int as a Yukawa-type coupling g chi psibar psi.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D3.3 stipulates a Yukawa-type interaction structure for an unidentified scalar chi; it establishes sentence-level definitional form only, not physical instantiation, an observed coupling, or a theological identification.",
+  "kill_condition": "Show χ-matter coupling violates known physics. Demonstrate L_int leads to non-renormalizable divergences. Find experimental evidence against χ-matter interaction.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The displayed Yukawa term is a formally valid QFT interaction structure and is a recognized operation in physics, but the node supplies no state space for chi, no kinetic term, no symmetry or mass specification, no observable, and no test. So it is a formal model (analogue) rather than a native physical operation established by this node. The ledger's third expression (L_LLC) is not a recognizable physics Lagrangian and is scored under logic and mathematics instead.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "high",
+      "why": "The Yukawa structure is legitimate mathematics sitting inside a physics formalism. The L_LLC expression is syntactically valid (well-formed real-valued expression of functions of t) but the coefficient definitions and types of G..C are unstated - so at best a formal analogue, and the math ledger itself admits 'Requires typed domains, regularity assumptions'.",
+      "operations_count": 2
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node's single sentence defines the term via another term ('other fields') without naming those fields. The correspondence is that each technical term maps onto a physics concept, but the referents (chi, psi) are left open. This is structural (explicit term-for-term move) without a named invariant beyond 'physics vocabulary retained'.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node never mentions consciousness, awareness, experience, or a subject. Nothing in the definition, math, dynamics panel, or warrant panel describes a phenomenal or psychological operation. Manufacturing one would violate rule 9.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affect, valence, appraisal, or emotion vocabulary appears. The Metaphysical and Rhetorical panels speak of order, intelligibility, and consistency but do not name emotion. Rule 9 forbids scalar reduction of persons.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Logical work here is genuinely definitional and consistential (which is native logic), but the node offers no argument that the defined object exists or is instantiated, and multiple displayed equations (two Yukawa forms plus L_LLC) are not shown to be the same or related. Hence formal-analogue weight, not a validated implication claim.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "de2193d9545201f0005b2330de1aa007534c7a737f26d4e9926a9f6eb62b77ef",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-020-interaction-lagrangian.pill.yaml",
+    "source_pill_sha256": "sha256:4fb9e4c9c0db52053cba72593fd968585c628241c54e62bdf6763afc52ae6247",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.214122+00:00"
+  }
+}

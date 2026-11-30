@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.5.01.OBSERVER_DEFINITION",
+  "node_id": "D5.1",
+  "legacy_id": "tp:claim-evidence/1d8ef09a17dda52b4129",
+  "title": "Observer Definition",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Defines an observer as any system with integrated information Φ > 0 capable of making distinctions. The node is an AX_SCAFFOLD definitional atom in the Ontological domain, explicitly a boundary/definition rather than a derivation; it carries a single informal mathematical form, is audited as NO_EXPLICIT_MATH with test route NONE, and admits no bridges, no canon admission, and no empirical or theological identification.",
+  "story_rendering": "Observer = system capable of registering distinctions.",
+  "formal_statement": "stipulative_definition",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "D5.1 stipulates a framework-internal meaning of 'Observer' as any system with Φ > 0 capable of distinctions; it establishes no physical criterion, no consciousness identification, no theological claim, and admits no bridges.",
+  "kill_condition": "Show a system that registers distinctions but is clearly not an observer. Show an observer that doesn't register distinctions. Demonstrate the definition is circular.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Φ is drawn from IIT, which has physical pretensions, but the node supplies no state space, allowed transformation, observable, scale, or test. Φ is invoked as a definitional predicate, not a physical operation. Rule 8 forbids native mapping here.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The displayed form is a classification predicate, not an equation with proven properties. The node's own ledger classifies it as NO_EXPLICIT_MATH with test route NONE. Consistency checks (Lean/Z3) would only test the conditional's form, not its semantics. No named invariant beyond the predicate itself.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "Stipulative definition is a genuine linguistic operation recognized in the domain, and the node performs it with explicit scope hedges.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Φ is borrowed from IIT, a consciousness theory, but the node does not commit to consciousness — only 'observer'. The equation-as-consciousness-measure is an interpretive bridge resting on accepting IIT's premise.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no affect, valence, arousal, or appraisal claims. It uses a scalar (Φ) but that scalar is not an emotional quantity; Rule 9 forbids re-reading it as one.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "medium",
+      "why": "Logical drafting is native and visible: biconditional-shaped definition, explicit dependency edge, explicit anti-circularity constraint. The Lean/Z3 route only checks form, not the semantics of Φ or 'distinctions'.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "94403943bf840b39d518a65dc2f71e71c5f41ce47cc9227837f9626b3ed31533",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-037-observer-definition.pill.yaml",
+    "source_pill_sha256": "sha256:f7043762d6be614201799b5017605300d49a6564b9f1f6a3b085d861c595f64a",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.218342+00:00"
+  }
+}

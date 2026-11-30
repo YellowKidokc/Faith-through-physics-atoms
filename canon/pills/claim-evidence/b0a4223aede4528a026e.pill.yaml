@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/b0a4223aede4528a026e
+node_id: tp:axioms/01/AX-006
+claim_id: tp:AXIOMS/LN1.1
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: If information is primitive, matter/energy are derivative.
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Show matter/energy existing without any informational properties. Demonstrate a physical system with zero information content. Derive information FROM matter rather than vice versa.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: If information is primitive, matter/energy are derivative.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-006
+  claim_id: tp:AXIOMS/LN1.1
+  source_pill: mothership/pills/axioms/01_canonical/AX-006-matter-energy-derivative.pill.yaml
+  source_pill_sha256: sha256:9cae6868bcea7a4fbb3efa524d016c1a77b0c7432ba8ff7b0f90ae7965437950
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-006-matter-energy-derivative.jsonld
+    sha256: sha256:9fe07fb5aa81410fdafb8a6fb8aba868de04d661180fc3513052472a836e8a52
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-006-matter-energy-derivative.pill.yaml
+  sha256: sha256:9cae6868bcea7a4fbb3efa524d016c1a77b0c7432ba8ff7b0f90ae7965437950
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-006-matter-energy-derivative.jsonld
+  sha256: sha256:9fe07fb5aa81410fdafb8a6fb8aba868de04d661180fc3513052472a836e8a52
+paper_ids: []
+source_claim_class: theorem
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.11.02.COHERENCE_MORALITY_IDENTITY",
+  "node_id": "A11.2",
+  "legacy_id": "tp:claim-evidence/7e0327895bbcfc82304b",
+  "title": "Coherence-Morality Identity",
+  "node_kind": "identification",
+  "truth_predicate": "FORMAL",
+  "summary": "A stance-level identification claim asserting Good is Coherence-increasing and Evil is Coherence-decreasing, supported by paradigm-case correlation plus a Fregean identity criterion. The node layers heuristic formalisms (coherence functional C[chi], Kolmogorov moral complexity, game-theoretic equilibrium, category-theoretic ethics, fixed-point attractors) whose native operations are not established; most mappings are formal analogue, structural, or interpretive at best.",
+  "story_rendering": "Goodness = coherence maximization; evil = coherence destruction.",
+  "formal_statement": "identification",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "LEAN4_VERIFIED",
+    "lean_reference": "Theophysics_Coherence.lean",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "A11.2 is a stance-level identification (Good equals Coherence-increasing) with heuristic formal scaffolding in physics, mathematics, and philosophy, but with no established native physics operation, no defined identity operator, and no admitted cross-domain bridge; its strongest use is as a labeled framework axiom to be tested, never as an established identity or proof.",
+  "kill_condition": "Show high-coherence systems that are morally evil. Demonstrate moral goodness without coherence increase. Find a case where coherence maximization leads to evil outcomes.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The chi-field and C[chi] resemble a scalar-field action, and the entropy analogy resembles free-energy arguments, but there is no state space, no Lagrangian, no Hamiltonian, no conjugate observables, and no proposed measurement. f(grad chi) is unspecified. Calling this a native physical operation would violate Rule 8.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Static mathematical objects exist (subadditive functional, Kolmogorov complexity, categorical functor, fixed-point dynamics) and are recognizable, but their instantiation is neither proven nor here in scope. The headline operator is undefined, so the headline equation is not a formal claim yet. The Fregean identity inference is a philosophical move, not a theorem.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "There is no native linguistic operation here, only a rhetorical framing move ('measured differently') and an extended scientific-discovery analogy. The analogy's sufficiency for identity is a philosophical premise imported via the Fregean criterion.",
+      "operations_count": 2
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The note invokes IIT's Phi as a descriptor of a moral/relational maximum but provides no system, no causal graph, no computed Phi, and no argument that Love is a Phi-value. Rule 9 warns against reducing persons to a scalar; the note gestures at Phi without a substrate.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Emotion is treated as an internal registration of an external coherence quantity. That is an interpretive bridge requiring a premise: that affect tracks dCoherence. Nothing in the note provides that premise argument or measure. Rule 9 caution: not reduce persons to scalars.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "There is a recognizable logical structure (induction over paradigm cases plus Fregean identity criterion), but the identity-inference is under defect: identity requires showing the predicates cannot come apart (necessity), whereas correlation, even exceptionless, is only a contingent regularity unless the Fregean criterion is invoked and defended. The criterion is asserted, not argued. Z3 can test internal consistency but not the falsity or truth of premises.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "010669b4f65ea3b1b36084fad6c17265079d8dc62c170dd18e95f61bc3a78cc0",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-089-coherence-morality-identity.pill.yaml",
+    "source_pill_sha256": "sha256:107af9c36b60b77127a2620e5473c67325083bdc0b1cac30b49baae0f9d9b30e",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.286691+00:00"
+  }
+}

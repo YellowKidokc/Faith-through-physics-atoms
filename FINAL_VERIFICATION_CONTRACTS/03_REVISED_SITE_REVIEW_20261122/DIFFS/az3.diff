@@ -1,0 +1,28 @@
+--- previous/az3.html
++++ revised/az3.html
+@@ -6,7 +6,7 @@
+ A plain answer looks like: "Uniqueness holds: no other (α, judge) pair satisfies both constraints. The control case is sat, as it should be." 
+ What it reads, what it writes 
+ Reads ORB states and transitions + CLS uniqueness / consistency / reachability claims. 
+-Writes Pass 1: SMT constraints with expected sat/unsat and a negative control that must be sat. Pass 2: runs z3-solver and attaches the receipt. 
++Writes Pass 1: SMT constraints with expected result and a control case. Pass 2 (authorized execution): runs z3-solver and records what actually came back — sat, unsat or unknown — with the sort, theory and bounds used. A control need not be sat; it must be stated and its result recorded. 
+ Highest grade it can award RECEIPTED 
+ What it cannot do Prove anything about infinite or real-valued structure beyond what the encoding fixes. 
+ Our format 
+@@ -19,11 +19,12 @@
+ source refs (id, hash, locator, quote only if verified) 
+ missing information 
+ A-Z3 fields 
++source-to-equation alignment: which sentence each constraint comes from 
+ constraint id → claim id 
+-encoding (finite model stated) 
++encoding: sort · theory · bounds (finite model stated) 
+ expected result 
+-control 
+-receipt 
++control (stated, result recorded) 
++receipt: sat / unsat / unknown per constraint 
+ Flags it can raise 
+ COUNTERMODEL_SURVIVES (a rival model satisfies the constraints) 
+-Output file <DOCID>~~<YY>CHAPEL<MMDD>.A-Z3-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← A-PY Analysis — Python hub A-L4 Analysis — Lean 4 → 
++Output file <DOCID>~~<YY>CHAPEL<MMDD>.A-Z3-<NNN>.md — YAML on top (run id, document id, station, prompt version, hashes, grade), markdown body, ## Receipt appended by code where applicable. Two registers. The plain line is shown by default; the payload sits one click under it. The plain line may never claim more than the payload beneath it. "Unknown is not zero" — a field with no evidence says so. ← A-PY Analysis — Python hub A-L4 Analysis — Lean 4 → close ✕ 

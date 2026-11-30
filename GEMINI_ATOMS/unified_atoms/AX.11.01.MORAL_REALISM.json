@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.11.01.MORAL_REALISM",
+  "node_id": "A11.1",
+  "legacy_id": "tp:claim-evidence/fd5297b0bbf3f71a6b31",
+  "title": "Moral Realism",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "Moral facts are claimed to be real and objective, not cultural constructs. The node defines moral realism via proposition truth and mind-independence, offers Frege-Geach and companions-in-guilt arguments, then proposes theophysics-specific identifications: Good = coherence increase, Evil = decoherence, with C[χ] = ∫ |χ|²·f(∇χ) d⁴x and a χ-field moral gradient. Test route is Z3_FRAGMENT_OR_COUNTERMODEL on a logical/modal claim; status is FW_EXTENDED / stance. No admitted bridges.",
+  "story_rendering": "Moral facts exist objectively — not mere preference or convention.",
+  "formal_statement": "assertion_of_objective_moral_truth",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "A11.1 is a stance-level assertion that moral facts are objective, with a formal sketch (Objective(moral_facts)) and a Z3 consistency route; the further identifications Good=coherence and Evil=decoherence, and the field integral C[χ], are proposed interpretive bridges, not established physics or theology.",
+  "kill_condition": "Show all moral claims are reducible to preference (error theory). Demonstrate moral anti-realism is coherent and complete. Show coherence-morality identity (AX-089) fails.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node itself labels C[χ] as 'Theophysics move' and 'makes morality physical,' but supplies no state space, field equation, observable, units, or testable prediction; the one proposed test (GCP, ODCR) is external and not derived from this equation. Calling it native physics would overreach rule 8.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "√ƒ and Objective(...) are not standard notation; fixed-point and category-theory claims are stated but unproved and their objects/arrows never defined, so they are valid-shaped but uninstantiated models. The Z3 route only tests consistency of a fragment.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The Frege-Geach argument is a legitimate semantics/linguistics argument for truth-aptness, but it bears on moral language, not directly on theophysics coherence claims; a formal analogue within philosophy of language.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The chained conditional is only as strong as its weakest link (Φ→collapse), which is not established here and is cross-referenced to another node; therefore an interpretive bridge built on an additional premise.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node uses the felt force of moral experience ('binding authority,' 'core human experience') as a premise, then names it by a physical-coherence term; this requires a philosophical premise to bridge affect and field. No scalar reduction is made, which is correct, but no emotional operation is natively defined.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The Frege-Geach structure and the fixed-point conditional are genuine logical operations (embedding, modus ponens, existence under consistency) and the node's declared test route is Z3. Logic here checks implication/consistency, not truth of premises.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "a5cee2d8da4b7dc7032b52a8746c1c566aaee77649a88561ce6ccf2d7ee7f61c",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-088-moral-realism.pill.yaml",
+    "source_pill_sha256": "sha256:2011133682912fca6021c4449d121ce3a063622d3f8d5f48ba3391d374218d25",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.286013+00:00"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "passed": 32,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "Full YAML round trip",
+      "passed": true
+    },
+    {
+      "check": "Every field preserved: A-L4",
+      "passed": true
+    },
+    {
+      "check": "Every field preserved: A-PY",
+      "passed": true
+    },
+    {
+      "check": "Every field preserved: A-Z3",
+      "passed": true
+    },
+    {
+      "check": "Every field preserved: DEF",
+      "passed": true
+    },
+    {
+      "check": "Every field preserved: EVD",
+      "passed": true
+    },
+    {
+      "check": "Every field preserved: FAL",
+      "passed": true
+    },
+    {
+      "check": "Every field preserved: HYP",
+      "passed": true
+    },
+    {
+      "check": "Every field preserved: ISO",
+      "passed": true
+    },
+    {
+      "check": "Every field preserved: LNK",
+      "passed": true
+    },
+    {
+      "check": "Every field preserved: ORB",
+      "passed": true
+    },
+    {
+      "check": "Every field preserved: PRF",
+      "passed": true
+    },
+    {
+      "check": "Every field preserved: RIV",
+      "passed": true
+    },
+    {
+      "check": "Every field preserved: RUNNER_RECEIPT",
+      "passed": true
+    },
+    {
+      "check": "Every field preserved: VER",
+      "passed": true
+    },
+    {
+      "check": "Complete Claims reference preserved",
+      "passed": true
+    },
+    {
+      "check": "19 claim profiles preserved",
+      "passed": true
+    },
+    {
+      "check": "Full validation schema preserved",
+      "passed": true
+    },
+    {
+      "check": "Full schema valid",
+      "passed": true
+    },
+    {
+      "check": "249 payload fields present",
+      "passed": true
+    },
+    {
+      "check": "No fabricated analysis rows in paper shell",
+      "passed": true
+    },
+    {
+      "check": "No fake runner receipts",
+      "passed": true
+    },
+    {
+      "check": "Complete block precedes all ten questions",
+      "passed": true
+    },
+    {
+      "check": "One full-record block only",
+      "passed": true
+    },
+    {
+      "check": "Private record retained in review view",
+      "passed": true
+    },
+    {
+      "check": "Private record excluded from public catalog",
+      "passed": true
+    },
+    {
+      "check": "Public catalog includes all field names",
+      "passed": true
+    },
+    {
+      "check": "Stable ten question IDs retained",
+      "passed": true
+    },
+    {
+      "check": "Copy control present",
+      "passed": true
+    },
+    {
+      "check": "Standalone top placement",
+      "passed": true
+    },
+    {
+      "check": "Prepared request contains full expanded YAML",
+      "passed": true
+    },
+    {
+      "check": "Prepared request pins exact expanded YAML hash",
+      "passed": true
+    }
+  ],
+  "provider_calls": 0,
+  "formal_runs": 0
+}

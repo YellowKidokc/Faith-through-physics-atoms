@@ -1,0 +1,153 @@
+CHAPEL — Ten Questions, One Record 
+CHAPEL 
+We write papers → naming → the map → ten questions → CHAPEL → ORBITS → the witness stand → the set. Every step: a short statement, then see it on the paper · POF 2828 · Nov 22, 2026 
+1. We write papers 
+That is the whole activity. We write down what we think is true about the world — about physics, about God, about where the two meet — as carefully as we can, in papers a person can read from the first line. Some of what we write will turn out wrong. The point is to write it so that when it is wrong, you can see exactly where. 
+Here is one. Everything on this page is shown on it. See the paper — God as Root → 
+Longer version: what a paper is here, how it is addressed, what one paper's folder holds . 
+2. Naming 
+Every paper gets one permanent address and keeps it: SERIES.POSITION.SLUG . The series says what family it belongs to, the position says where in the family it sits, the slug says which one. Anything made from the paper hangs off that address with :: ; anything the chapel writes about it carries the address plus the date and the station. Nothing is ever renamed. See the naming on this paper → GOD.01.ROOT 
+Longer version: the naming table and the two code systems . 
+3. The map 
+Top-left of every paper, beside its address, is the map: one click opens the whole series — every paper, what each rests on, what rests on it, the FAQs, the stations. The map is built from one register, so when a paper is added the map is rebuilt, not redrawn. See the map link on this paper → 
+The God IS series map is being redone (GPT, Nov 22); the link repoints there when it lands. 
+4. Ten questions every paper has to answer 
+Each is a question a sharp twelve-year-old would ask about any claim. Each has one station that answers it, in plain words first and receipts underneath. Click a question for its page; click a code to open the record it writes. A question can have more than one feeder (05 has Lean and Z3; 08 has the door and the verdict; 09 has links and bridge grading). Question numbers are not station numbers and not page ids. H — hypothesis form — is a view carried on every claim, not a station. 01 What exactly are you saying? Claims CLS 
+local_id: C001
+existing_claim_ref: null
+plain_line: Not extracted yet.
+statement_technical: null
+raw_statement: null
+source_spans: []
+logical_form:
+  quantifier · modality · scope · time_context
+  conditional_premises: []
+  exact_negation: null
+  negation_status: not_assessed
+discovery:
+  referent · distinctions · relations · operations · constraints · invariants · consequences · open_questions
+classification:
+  primary_profile: other_open
+  additional_profiles: []
+  species · framework_lanes · domains · source_labels
+  classification_basis: null
+  status: PROPOSED
+terms: []
+profile_details: {}
+burden:
+  truth_conditions · defeat_conditions · defeat_kind
+  needed_support · source_reported_support · support_gaps · added_premises
+links: []            # → EVD · PRF · A-L4 · A-Z3 · A-PY · ORB records, each with its own id and receipt
+review:
+  state: PENDING
+  source_reported_statuses · what_not_established · conflicts
+extensions: {} 02 What do your words mean? Foundations DEF 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+DEF:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the DEF page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 03 Show me your work. Derivations PRF 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+PRF:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the PRF page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 04 Who else says so, and where? Sources EVD 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+EVD:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the EVD page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 05 Did a machine agree with you? Formal checks A-L4 A-Z3 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+A-L4:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the A-L4 page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+A-Z3:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the A-Z3 page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 06 Did you run it, and what happened? Computational tests A-PY 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+A-PY:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the A-PY page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 07 What's the best other explanation? Alternatives RIV 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+RIV:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the RIV page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 08 What would prove you wrong? Failure and boundaries FAL VER 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+FAL:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the FAL page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+VER:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the VER page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 09 What does this rest on, and what rests on it? Dependencies LNK ISO 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+LNK:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the LNK page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+ISO:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the ISO page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution 10 So what did you add, and how sure are you? Contribution VER 
+# ONE_RECORD station block (chapel-one-record/proposal-1) — shape only, no assessment yet
+VER:
+  plain_line: Not assessed yet.
+  state: not_assessed          # states are per claim and stay visible; nothing is averaged into one grade
+  records: []                  # fields listed on the VER page
+  missing_information:
+  - No paper-specific assessment.
+# run_id is allocated by the runner at execution, never typed here; a model draft cannot stamp execution See the ten sections on this paper — the pills under the header → 
+5. CHAPEL — the word laid over the paper C H A P E L 
+Every paper gets a chapel: a small room where its claims are brought, witnessed, and tested. Six letters, six things the record must hold. Click a letter. C Claims CLS H Hypothesis carried on each claim A Analysis A-PY P Proof PRF E Evidence EVD L Links LNK 
+H is not a room: every claim is carried in hypothesis form, pointing at its kill condition. A holds the three machine checks — A-PY · A-Z3 · A-L4 . The door — FAL . Falsification has no letter because every chapel has to pass through it. No block closes, nothing enters canon, until every claim has a written kill condition. See the claims on this paper — the YAML → 
+6. ORBITS — the strip on top ORB . Before anything can be formalized or graded, name what is doing what, to what, under what rules, and what is not allowed to change. O Operator R Readout B Boundary I Invariant T Transition S State See the strip on this paper → 
+7. The witness stand 
+CHAPEL is the record: what the paper says and what receipts it can produce. The stand is the judgment: DEF · ISO · RIV · VER . The record goes in, a verdict comes out, David rules on canon. CLS claims → ORB orbits → PRF · EVD · LNK → A PY · Z3 · L4 → FAL door → DEF · ISO · RIV · VER → block See the verdict box on this paper → 
+Underneath all of it: KERNEL — the eight types, the sentence form, the eleven routes, and the flags every station uses when it says why something does not pass. 
+8. Here is the set 
+Seventeen pages: this hub, the paper page, the God as Root shell, fourteen stations. Each station page gives its question, what a plain answer looks like, what it reads, what it writes, the record format, the highest grade it can award, and the flags it can raise. The short code on the page is the slug of the page, the station folder, and the station field in every run id — AXGI.01.GODROOT::26CHAPEL1122.CLS-001 . 
+Who edits what. One editor owns these pages and the shell integration (Fable). Codex maintains the Python generation and validation instruments ( FINAL_VERIFICATION_CONTRACTS/02_CHAPEL_ONE_RECORD : field registry, one-record template, schemas, validator, renderer) and the clickable mind map, and contributes records and checks by versioned reference. Nobody forks a second editable site, runs a mass migration, or replaces the Claims authority in 01_CLAIMS . 
+Two registers, one object. Every station returns a plain line and a technical payload. A plain line may never claim more than its payload. The plain lines for 08 and 10 are written last, by VER. 
+Grades. A model's output is always DRAFT. Only an authorized execution, recorded as a separate receipt, can raise it to RECEIPTED (or mark it FAILED / REFUSED / NOT_RUN); a fixture receipt is not a run. Per-claim states stay visible side by side; there is no averaged score. Canon is a human ruling. Nothing moves its own grade. 
+Next. Prototype the block on one paper — God as Root , GOD.01.ROOT — with every station's section filled, the ORBITS strip on top, the map top-left, ten pills under the header, dark, every element id'd. Then carry it to every paper. close ✕ 

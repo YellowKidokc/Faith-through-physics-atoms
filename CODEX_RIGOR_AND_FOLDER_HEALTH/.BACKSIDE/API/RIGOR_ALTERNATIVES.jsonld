@@ -1,0 +1,643 @@
+{
+  "@id": "urn:theophysics:codex:rigor-template:alternatives",
+  "nodeID": "CODEX-TEMPLATE-RIGOR-ALTERNATIVES",
+  "nodeType": "audit_template",
+  "name": "Alternatives and comparative fairness",
+  "status": "draft",
+  "version": "0.1.0",
+  "stage": "review_template",
+  "provenance": {
+    "sourcePath": "D:\\GitHub\\Faith-through-physics-atoms\\CODEX_RIGOR_AND_FOLDER_HEALTH\\01_RIGOR_CARDS\\7_ALTERNATIVES.md",
+    "sha256": "1aca55305a35bd218fac87e2d54962af1bc3c7d46c17c96699116f717b6c4665"
+  },
+  "edges": [],
+  "registry_status": "PACKAGE_LOCAL_TEMPLATE_NOT_CANON_ASSIGNED",
+  "canonical_admission": false,
+  "payload": {
+    "category": "ALTERNATIVES",
+    "guiding_question": "What else could explain the result under a comparable test?",
+    "fields": [
+      {
+        "field_id": "RIGOR.ALTERNATIVES.001",
+        "group": "Selection",
+        "label": "Comparison question and target phenomenon",
+        "question": "Comparison question and target phenomenon — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.002",
+        "group": "Selection",
+        "label": "Candidate model IDs and versions",
+        "question": "Candidate model IDs and versions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.003",
+        "group": "Selection",
+        "label": "Original formulation and primary sources",
+        "question": "Original formulation and primary sources — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.004",
+        "group": "Selection",
+        "label": "Representative selection rationale",
+        "question": "Representative selection rationale — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.005",
+        "group": "Selection",
+        "label": "Strongest credible rival",
+        "question": "Strongest credible rival — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.006",
+        "group": "Selection",
+        "label": "Simple baseline",
+        "question": "Simple baseline — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.007",
+        "group": "Selection",
+        "label": "Null model",
+        "question": "Null model — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.008",
+        "group": "Selection",
+        "label": "Agnostic or underdetermined alternative",
+        "question": "Agnostic or underdetermined alternative — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.009",
+        "group": "Selection",
+        "label": "Hybrid explanation",
+        "question": "Hybrid explanation — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.010",
+        "group": "Selection",
+        "label": "Excluded alternatives and reasons",
+        "question": "Excluded alternatives and reasons — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.011",
+        "group": "Common footing",
+        "label": "Shared evidence set",
+        "question": "Shared evidence set — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.012",
+        "group": "Common footing",
+        "label": "Common outcome definitions",
+        "question": "Common outcome definitions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.013",
+        "group": "Common footing",
+        "label": "Equal input availability",
+        "question": "Equal input availability — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.014",
+        "group": "Common footing",
+        "label": "Comparable parameter budget",
+        "question": "Comparable parameter budget — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.015",
+        "group": "Common footing",
+        "label": "Comparable tuning effort",
+        "question": "Comparable tuning effort — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.016",
+        "group": "Common footing",
+        "label": "Comparable computational budget",
+        "question": "Comparable computational budget — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.017",
+        "group": "Common footing",
+        "label": "Matched boundary conditions",
+        "question": "Matched boundary conditions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.018",
+        "group": "Common footing",
+        "label": "Each model allowed its native assumptions",
+        "question": "Each model allowed its native assumptions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.019",
+        "group": "Common footing",
+        "label": "Different prediction scopes disclosed",
+        "question": "Different prediction scopes disclosed — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.020",
+        "group": "Common footing",
+        "label": "Reviewer familiarity and potential bias",
+        "question": "Reviewer familiarity and potential bias — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.021",
+        "group": "Discrimination",
+        "label": "Distinctive predictions",
+        "question": "Distinctive predictions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.022",
+        "group": "Discrimination",
+        "label": "Observations shared by all models",
+        "question": "Observations shared by all models — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.023",
+        "group": "Discrimination",
+        "label": "Counterfactual predictions",
+        "question": "Counterfactual predictions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.024",
+        "group": "Discrimination",
+        "label": "Model-specific failure conditions",
+        "question": "Model-specific failure conditions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.025",
+        "group": "Discrimination",
+        "label": "Evidence each model struggles with",
+        "question": "Evidence each model struggles with — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.026",
+        "group": "Discrimination",
+        "label": "Identifiability",
+        "question": "Identifiability — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.027",
+        "group": "Discrimination",
+        "label": "Parameter degeneracy",
+        "question": "Parameter degeneracy — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.028",
+        "group": "Discrimination",
+        "label": "Complexity penalty where justified",
+        "question": "Complexity penalty where justified — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.029",
+        "group": "Discrimination",
+        "label": "Empirical fit versus metaphysical interpretation",
+        "question": "Empirical fit versus metaphysical interpretation — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.030",
+        "group": "Discrimination",
+        "label": "Explanatory scope and cost",
+        "question": "Explanatory scope and cost — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.031",
+        "group": "Adversarial review",
+        "label": "Steelman checked against sources",
+        "question": "Steelman checked against sources — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.032",
+        "group": "Adversarial review",
+        "label": "Independent defender review when available",
+        "question": "Independent defender review when available — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.033",
+        "group": "Adversarial review",
+        "label": "Blind labeling where useful",
+        "question": "Blind labeling where useful — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.034",
+        "group": "Adversarial review",
+        "label": "Same warrant rules for favored model",
+        "question": "Same warrant rules for favored model — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.035",
+        "group": "Adversarial review",
+        "label": "Sensitivity to comparator choice",
+        "question": "Sensitivity to comparator choice — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.036",
+        "group": "Adversarial review",
+        "label": "Out-of-sample comparison",
+        "question": "Out-of-sample comparison — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.037",
+        "group": "Adversarial review",
+        "label": "Defeat of one rival not proof of ours",
+        "question": "Defeat of one rival not proof of ours — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.038",
+        "group": "Adversarial review",
+        "label": "Surviving plural explanations",
+        "question": "Surviving plural explanations — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.039",
+        "group": "Adversarial review",
+        "label": "Unresolved head-to-head tests",
+        "question": "Unresolved head-to-head tests — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.ALTERNATIVES.040",
+        "group": "Adversarial review",
+        "label": "Proportionate comparative conclusion",
+        "question": "Proportionate comparative conclusion — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      }
+    ],
+    "completion_policy": "No blanket completion. Applicability and evidence assessed per field. No universal truth score.",
+    "extensions": [],
+    "assessment_method": [
+      "Select actual formulations from primary sources and record why they are representative.",
+      "Give each model the assumptions it genuinely uses rather than forcing it into the favored model’s ontology.",
+      "Define the common phenomenon and evidence before comparing fit or explanation.",
+      "Match tuning effort and disclose unequal parameter or computational budgets.",
+      "Seek observations that discriminate among survivors, not only observations they all accommodate.",
+      "Preserve underdetermination when multiple accounts remain viable; defeating a rival does not establish the favored account."
+    ],
+    "adversarial_checks": [
+      "Ask whether the rival’s strongest defender would recognize its reconstruction.",
+      "Swap model labels where practical and check whether grading changes.",
+      "Use a simple null baseline and test sensitivity to comparator choice.",
+      "Audit whether one model was penalized for an assumption allowed to another."
+    ],
+    "scoped_metrics": [
+      "Alternatives source-checked / alternatives compared",
+      "Matched comparison conditions / conditions required",
+      "Discriminating predictions tested / predictions proposed"
+    ]
+  }
+}

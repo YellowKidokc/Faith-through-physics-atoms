@@ -1,0 +1,36 @@
+station_code: VER
+name: Final review draft
+common_sense_question: What held, broke, was overstated, and remains defensible?
+model_grade_ceiling: DRAFT
+plain_line: Not assessed yet.
+state: not_assessed
+records:
+- local_record_id: VER-001
+  claim_refs: []
+  plain_line: Not assessed yet.
+  value: null
+  applicability: unknown
+  reason: null
+  epistemic_status: open-question
+  source_refs: []
+  missing_information:
+  - Source-specific analysis not performed.
+  technical_payload:
+    claim_refs: []
+    held_proposed: []
+    broke_proposed: []
+    overstated_proposed: []
+    defensible_version_proposed: null
+    prior_art_refs: []
+    strongest_open_objection: null
+    receipt_refs_inspected: []
+    stale_or_missing_checks: []
+    route_before: null
+    route_after_proposed: null
+    route_change_justification: null
+    confidence_dimensions_proposed: []
+    final_section_08_plain_line: null
+    final_section_10_plain_line: null
+  proposed_flags: []
+missing_information:
+- This is a blank field-complete skeleton, not a completed run.

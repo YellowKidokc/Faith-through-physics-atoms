@@ -1,0 +1,19 @@
+"@context":
+  - https://schema.org
+  - https://faiththruphysics.com/vocab/context.jsonld
+nodeID: tp:bridge/gravity-grace-001
+nodeType: bridge
+status: proposed
+sourceDomain: physics
+targetDomain: theology
+hubOntology: https://faiththruphysics.com/protocol/claim-beacon/v0.1/pivot-ontology
+mappingTable:
+  - source: Newtonian gravity
+    target: divine grace
+    kind: structural_analogy
+grade: structural_analogy
+propagatesFalsification: false
+validationReceipt:
+  ruleVersion: claim-beacon/0.1.0
+  timestamp: "2026-09-27T00:00:00Z"
+  result: PASS

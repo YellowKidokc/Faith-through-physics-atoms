@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/0583e52838f5258806d3
+node_id: tp:axioms/01/AX-156
+claim_id: tp:AXIOMS/F5
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: Kindness = rate of coherence transfer from self to others at personal cost.
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Show kindness without coherence transfer. Show coherence transfer that isn't kind.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: Kindness = rate of coherence transfer from self to others at personal cost.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-156
+  claim_id: tp:AXIOMS/F5
+  source_pill: mothership/pills/axioms/01_canonical/AX-156-kindness.pill.yaml
+  source_pill_sha256: sha256:75ae427126352e641e7c6bb0dcbe59c69b218d52cf7a07fc9688ee5c6410f0b1
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-156-kindness.jsonld
+    sha256: sha256:c425358a7423195567c035833f16ce8f2857fc1dc1d3cc596a5d73af45c18f89
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-156-kindness.pill.yaml
+  sha256: sha256:75ae427126352e641e7c6bb0dcbe59c69b218d52cf7a07fc9688ee5c6410f0b1
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-156-kindness.jsonld
+  sha256: sha256:c425358a7423195567c035833f16ce8f2857fc1dc1d3cc596a5d73af45c18f89
+paper_ids: []
+source_claim_class: empirical_anchor
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

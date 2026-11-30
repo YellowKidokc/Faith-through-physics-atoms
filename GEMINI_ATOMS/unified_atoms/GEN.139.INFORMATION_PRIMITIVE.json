@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.139.INFORMATION_PRIMITIVE",
+  "node_id": "O1",
+  "legacy_id": "tp:claim-evidence/846312877e6760b384ad",
+  "title": "Information Primitive",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "O1 claims Information is an ontologically primitive, irreducible entity, assembled by joining a modal boundary statement (Information ∈ Primitives; ¬∃ derivation), a Shannon/Kolmogorov/information-geometry catalog, and Landauer/Bekenstein/holographic physics claims. The framework status is FW_EXTENDED / ontological_primitive with Z3_FRAGMENT_OR_COUNTERMODEL screening; canon admission is explicitly withheld by the page itself.",
+  "story_rendering": "Information is ontologically primitive — irreducible.",
+  "formal_statement": "Asserting an ontological primitive: Information ∈ Primitives and no derivation of Information from non-Information — reinforced by an operationalist argument from measurement, a physical-cost argument from Landauer, and reconstructability claims from Shannon/Kolmogorov/category theory.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "O1 is a framework-internal ontological stance that Information is primitive — mathematically articulated via Shannon, Kolmogorov, Fisher, and Landauer/Bekenstein constructions, but not deriving the ontological claim from any of them; the page itself withholds canon admission and the SHA-256 and recovery fields are marked pending.",
+  "kill_condition": "Same as AX-003 — show information as emergent.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Landauer, Bekenstein-Hawking, and holographic bounds are genuine physics operations with state spaces, transformations, observables, and test conditions. But the node's stronger claim — that information is the physical primitive and physics 'is' information — is a philosophical/interpretive extension, not a native physical operation. Physical operations are present; the ontological claim is not a native physical derivation.",
+      "operations_count": 3
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "high",
+      "why": "The Shannon, Kolmogorov, Fisher, KL, and categorical constructions are genuine mathematical operations with well-defined inputs, transformations, outputs, and invariants. The modal 'Primitive' assertion is a formalized-style claim whose quantification is flagged on the page itself as 'formalizable only after predicates and modal scope are made explicit', so it is an in-framework formal assertion, not a theorem. The math is valid; ontological loading is not certified by the math.",
+      "operations_count": 5
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The node does not map to a linguistic operation proper. 'Information' in Shannon's sense is a channel / signal quantity, not linguistic meaning, reference, or syntax. The nearest named correspondence is the source-coding reading of H(X) as a length of encoded message, but the node does not perform any linguistic transformation (parse, reference, entailment between sentences of a natural language). The plain-English glosses on the page ('Information is ontologically primitive — irreducible') are expository, not a textually specified operation.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node does not define a conscious state, first-person access, or awareness operation. The framework's downstream demand ('O3 Consciousness-Primitive') depends on O1 but O1 itself supplies only an informational substrate. Any mapping to consciousness requires an added philosophical premise: that consciousness is (or supervenes on, or is grounded in) information, which the node asserts as framework stance ('The [chi-field] has no informational basis' argument) rather than derives. This is an interpretive bridge, not a native operation.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node discusses information measures, entropy bounds, and quantum channels. It does not characterize affect, valence, arousal, appraisal, or any emotion process. No scalar in this node is present as a psychological state. Mapping emotion onto H(X) or S_BH would be a category error.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node's logic layer is a modal assertion plus a reductio-style appeal to downstream damage. In formal terms it is a satisfiable fragment (Z3 can verify consistency given uninterpreted predicates), but the reductio argument's premises are not independent of the conclusion — the framework's own commitments do most of the work. Logic here shows internal consistency, not physical or theological truth.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "328854db435dc435fbc133141330100d54febc953faf4569c5fff96f8c41ab9a",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-167-information-primitive.pill.yaml",
+    "source_pill_sha256": "sha256:b939f3f77fb164b327e37c95828e5dc5ba3bc058d2183da2a8dce09f96ae8d7f",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.312046+00:00"
+  }
+}

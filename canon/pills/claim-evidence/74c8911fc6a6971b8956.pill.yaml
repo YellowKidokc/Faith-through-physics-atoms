@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/74c8911fc6a6971b8956
+node_id: tp:axioms/01/AX-066a
+claim_id: tp:AXIOMS/PERSONHOOD
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: 'For the boundary condition terminal observer to be identified as "God," it must possess PERSONHOOD: (1) Agency — capacity to cause effects, (2) Intentionality — directed toward ends, (3) Relational capacity — ability to relate to other agents. These properties are irreducible to structural attributes alone.'
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Show the Terminal Observer functions identically as an impersonal mathematical structure. Demonstrate personhood is unnecessary for BC satisfaction. Show agency/intentionality/relational capacity are reducible to structural properties.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: 'For the boundary condition terminal observer to be identified as "God," it must possess PERSONHOOD: (1) Agency — capacity to cause effects, (2) Intentionality — directed toward ends, (3) Relational capacity — ability to relate to other agents. These properties are irreducible to structural attributes alone.'
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-066a
+  claim_id: tp:AXIOMS/PERSONHOOD
+  source_pill: mothership/pills/axioms/01_canonical/AX-066a-personhood-agency-intentionality-relational-capacity.pill.yaml
+  source_pill_sha256: sha256:2170f88c0d4ee0515cc95e515ab92a326c7f47dea9c8d9e29e5c4d29f22155bc
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-066a-personhood-agency-intentionality-relational-capacity.jsonld
+    sha256: sha256:2e4009798ddd4d168ce640b7c2135c2e78c348b4fe3b8bbe4ce5d1aeefa121bf
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-066a-personhood-agency-intentionality-relational-capacity.pill.yaml
+  sha256: sha256:2170f88c0d4ee0515cc95e515ab92a326c7f47dea9c8d9e29e5c4d29f22155bc
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-066a-personhood-agency-intentionality-relational-capacity.jsonld
+  sha256: sha256:2e4009798ddd4d168ce640b7c2135c2e78c348b4fe3b8bbe4ce5d1aeefa121bf
+paper_ids: []
+source_claim_class: prediction
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

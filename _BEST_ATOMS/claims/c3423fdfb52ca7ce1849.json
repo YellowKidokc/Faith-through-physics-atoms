@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/c3423fdfb52ca7ce1849",
+  "node_id": "tp:axioms/01/AX-175",
+  "claim_id": "tp:AXIOMS/SC-QUANTUM",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "At quantum scale (10⁻³⁵ to 10⁻¹⁰ m), coherence = superposition, entanglement, interference.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Show quantum coherence doesn't map to χ-field. Demonstrate phase relationships independent of informational substrate.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "At quantum scale (10⁻³⁵ to 10⁻¹⁰ m), coherence = superposition, entanglement, interference.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-175",
+    "claim_id": "tp:AXIOMS/SC-QUANTUM",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-175-quantum-scale-coherence.pill.yaml",
+    "source_pill_sha256": "sha256:1583493951c5424aa097783de86917db685811348261c6a98d13f2168ef951e6",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-175-quantum-scale-coherence.jsonld",
+      "sha256": "sha256:7740d80110ba7110a08ebdc8ffc4d4814e42256175c391bb2b6a06bf87298535"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-175-quantum-scale-coherence.pill.yaml",
+      "sha256": "sha256:1583493951c5424aa097783de86917db685811348261c6a98d13f2168ef951e6"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-175-quantum-scale-coherence.jsonld",
+      "sha256": "sha256:7740d80110ba7110a08ebdc8ffc4d4814e42256175c391bb2b6a06bf87298535"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "definition",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.56.MATTER_ENERGY_DERIVATIVE",
+  "node_id": "LN1.1",
+  "legacy_id": "tp:claim-evidence/b0a4223aede4528a026e",
+  "title": "Matter-Energy Derivative",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A framework axiom asserting that matter and energy are derivative of (not fundamental relative to) information, supported by a formal predicate over m and E, a category-theoretic reduction functor Phys→Info, quantum-information reconstruction results, Bekenstein-Hawking entropy, and Noether conservation reinterpreted as information conservation. The note itself marks the claim FW_EXTENDED / logical_necessity and states that no bridge is admitted by the companion page.",
+  "story_rendering": "If information is primitive, matter/energy are derivative.",
+  "formal_statement": "Assert derivative-of-information status for matter and energy as an ontological framework axiom",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node asserts that matter and energy are derivative of information within the framework's admitted root; it does not establish that claim from a neutral secular domain, does not admit a bridge, and treats the cited physics (Bekenstein-Hawking, Noether, QM reconstruction) as structural illustration rather than as physical proof of information primacy.",
+  "kill_condition": "Show matter/energy existing without any informational properties. Demonstrate a physical system with zero information content. Derive information FROM matter rather than vice versa.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The physics content (Bekenstein-Hawking, QFT Lagrangian, Noether) is genuine physics, but the node's load-bearing claim — that matter/energy are *derivative of* information — is not a physics result. It is a metaphysical reading placed over valid physics. The note's own Screening Note and Canon Boundary acknowledge this.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The displayed predicate and the supervenience conditional are syntactically valid formal statements, but they are asserted, not derived. The category-theoretic 'claim' is presented without construction or proof, so it is a proposed formal analogue, not established mathematics.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The rhetorical move is a systematic term substitution (matter↔information) preserving grammatical form. It is a real structural correspondence at the level of sentences, but the invariant (conservation) is inherited, not shown to be shared by both terms.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node makes no claim about phenomenal experience, awareness, or first-person access. It is an ontological claim about matter/energy. Using it to model consciousness would import premises the node does not state.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "There are no affect, valence, evaluation, or arousal operations in the node. The only human-experience sentence ('order, intelligibility, and consistency are maintained in thought and observation') is generic and does not support an emotion operation.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The contrapositive is a valid logical transformation of the stated conditional. Lean/Z3 can verify consistency of the syntactic implication, but the note explicitly warns that such verification does not certify physical or theological truth of premises.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "ff21d831f1b056974f5eb7c8dc907c05e9c5c234871a8662915dcf782155dceb",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-006-matter-energy-derivative.pill.yaml",
+    "source_pill_sha256": "sha256:9cae6868bcea7a4fbb3efa524d016c1a77b0c7432ba8ff7b0f90ae7965437950",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.242116+00:00"
+  }
+}

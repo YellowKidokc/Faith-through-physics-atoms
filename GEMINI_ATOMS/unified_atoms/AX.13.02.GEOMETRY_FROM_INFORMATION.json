@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.13.02.GEOMETRY_FROM_INFORMATION",
+  "node_id": "A13.2",
+  "legacy_id": "tp:claim-evidence/325cec277f88ed0700db",
+  "title": "Geometry From Information",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "Framework-commitment axiom asserting that spacetime geometry (g_munu) is not fundamental but emerges from a chi-field information structure. The node bundles established results from information geometry (Fisher metric, Chentsov), holography (Bekenstein bound, Bousso covariant bound, RT/HRT/FLM, islands), emergent-gravity thermodynamics (Jacobson), tensor-network/MERA models, ER=EPR, quantum error correction, Tomita-Takesaki modular flow, and category-theoretic functor framing into one 'g_munu <- chi' claim. The established sub-results are real physics/mathematics for the cases in which they are standard; the unifying identification of chi with the pre-geometric information structure is a framework commitment, not established.",
+  "story_rendering": "Unification occurs through Logos Field as common substrate.",
+  "formal_statement": "Framework-commitment axiom asserting that spacetime geometry (g_munu) is not fundamental but emerges from a chi-field information structure. The node bundles established results from information geometry (Fisher metric, Chentsov), holography (Bekenstein bound, Bousso covariant bound, RT/HRT/FLM, islands), emergent-gravity thermodynamics (Jacobson), tensor-network/MERA models, ER=EPR, quantum error correction, Tomita-Takesaki modular flow, and category-theoretic functor framing into one 'g_munu <- chi' claim. The established sub-results are real physics/mathematics for the cases in which they are standard; the unifying identification of chi with the pre-geometric information structure is a framework commitment, not established.",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "Node A13.2 establishes only its defined scope; it does not claim unproved domain equivalence.",
+  "kill_condition": "Show geometry is fundamental (not emergent). Demonstrate spacetime exists without informational substrate.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Every quantitative operation cited (Bekenstein/Bousso bounds, RT/HRT/FLM, Jacobson, MERA, ER=EPR, QEC Knill-Laflamme) is genuine established physics or a well-posed formal model, but the governing claim 'g_munu <- chi' introduces a chi-field not specified here as a quantum state, Hamiltonian, parameter space, or state space. Without a specified chi state space, dynamics, and observable mapping to metric, the emergence cannot be called a native physical operation; it is a formal analogue.",
+      "operations_count": 5
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "All mathematical objects listed (Fisher metric, Fubini-Study, Christoffel/Riemann, Knill-Laflamme, Tomita-Takesaki, category-theoretic functor) are standard well-posed mathematics. However, the category formulation 'E: Info -> Geom' is only formal if objects and morphisms are pinned; the node names them in prose but does not specify faithful/full/essentially surjective properties, so adjunction is asserted rather than proven.",
+      "operations_count": 7
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The 'bit' as yes/no answer is a linguistic/propositional primitive, and the claim 'its derive from bits' has the form of a term-by-term correspondence (it <-> bit); however no explicit invariant mapping or measurement of bit-to-geometry correspondence is given, so this remains a structural correspondence at best, and mostly a metaphor outside the exact AdS/CFT contexts.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Wheeler's participatory universe is invoked, but the node specifies no observable, scale, or operational correlate of consciousness; the step from 'observer' to 'chi-field configuration' requires an additional philosophical/ontological premise.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node makes no claims about affect, valence, or emotional states; the word 'coherence' in the Dynamics Panel is a formal consistency term, not an affective one. Inserting emotion here would be manufacture.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Lean/Z3 runs establish only that the displayed conditional is consistent under stated premises. The node itself warns that 'Automated formal verification tests consistency of the displayed formal conditional under specified premises. It does not certify unstated physical or theological bridges.' The inference chain is formal, not substantive.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "ace7bdbbc804aab7f594710476fce5d31800df5b6826449353cec8eb0a7a4fe3",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-101-geometry-from-information.pill.yaml",
+    "source_pill_sha256": "sha256:5cb1ab26c8cddcf50d220c86378ce7624dc75c336aa25cf60473261ec5ad3495",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.293534+00:00"
+  }
+}

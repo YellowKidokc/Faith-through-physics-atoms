@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.3.02.COHERENCE_CONSERVATION",
+  "node_id": "P3.2",
+  "legacy_id": "tp:claim-evidence/f22e62d77c3a7f86ed05",
+  "title": "Coherence Conservation",
+  "node_kind": "theorem",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A framework-extended ontological property claiming total coherence is conserved in closed systems, expressed formally as d(C_total)/dt = 0. The node is explicitly labeled NO_EXPLICIT_MATH with test route NONE; its formal expression is an encoded structural claim, not verified physics or mathematics. The node itself admits no bridges and warns against conflating formal isomorphism with ontological identity.",
+  "story_rendering": "In closed systems, micro-coherence C_micro is conserved (dC_micro/dt = 0). Unitary evolution preserves the informational structure at the fundamental level.",
+  "formal_statement": "Assertion of a conservation law for total coherence in closed systems expressed as a first-order differential invariant",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "LEAN4_VERIFIED",
+    "lean_reference": "Theophysics_Coherence.lean",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "P3.2 states an encoded conservation structure for 'total coherence' within the framework but supplies no physical state space, units, test, or admitted bridge, so it must be handled as a framework-extended formal analogue and not as established physics or theology.",
+  "kill_condition": "Show coherence not conserved in a demonstrably closed system. Show χ temporal symmetry is broken.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The equation has the shape of a conservation law but the node supplies no physical state space, no definition of C as a physical observable, no units, no scale, and no possible empirical test; the warrant panel explicitly records test route NONE. Calling this native physics would violate rules 1, 2 and 8. The bridge to physics is performed by an unstated premise that 'coherence' is a conserved physical quantity analogous to energy.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "As a differential statement the equation is mathematically valid but nearly trivial: it defines C_total as a first integral. Nothing in the node specifies the governing dynamics, so the statement is an assumed invariant, not a derived theorem. This is a formal analogue, not a substantive mathematical result. Lean/Z3 checking would only test consistency of the conditional, not its content.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The node's own language shifts between 'coherence' as an ontological property, as an information-theoretic quantity, and as human/psychological order ('order, intelligibility, and consistency are maintained in thought and observation'). Similarity of words across these registers is not term-by-term identity, and no invariant is named across them. This is only a structural correspondence at the level of term-role.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The sentence about thought and observation is offered as a reflection, not an operation on mental states. No state space, no transformation rule, and no invariant for cognitive coherence are given. Rule 9 forbids scalarizing persons, so C_total must not be read as a scalar measure of mind. The bridge premise is an unstated analogy between systemic and mental coherence.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node nowhere addresses affect, valence, arousal, or emotional dynamics. Even the human-layer sentence speaks only of 'order, intelligibility, and consistency' in thought and observation — cognitive, not affective. Manufacturing an emotion operation would violate rule 3 and rule 9.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The reduction from conservation to a closed-system conditional is logically sound but tautological once closure is assumed. Under rule 10, the logic check confirms implication and consistency only; it does not establish that coherence exists, that systems are closed, or that any theological premise is true. The dependence on A2.2 and D3.1 makes downstream validity contingent on those unproven premises.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "6469b23f1af62b56d38d4893010b6c59c372b81172d6d27879e99058f4ca8747",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-024-coherence-conservation.pill.yaml",
+    "source_pill_sha256": "sha256:b7f18f35247fb2404667cb1b371f638bda3afe139cf09eef363de1b9042f41dd",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.247853+00:00"
+  }
+}

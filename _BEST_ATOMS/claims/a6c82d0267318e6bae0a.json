@@ -1,0 +1,58 @@
+{
+  "schema_version": "claim-evidence-record/1.0",
+  "id": "tp:claim-evidence/a6c82d0267318e6bae0a",
+  "node_id": "tp:axioms/01/AX-129",
+  "claim_id": "tp:AXIOMS/PROT18.5",
+  "source_role": "source_atom",
+  "review_status": "REVIEW_REQUIRED",
+  "claim_text": "Protocol: Correlate measured Phi with virtue indicators.",
+  "framework_lane": {
+    "value": "axioms",
+    "status": "PROPOSED_FROM_SOURCE_PATH"
+  },
+  "physics_claim_type": {
+    "value": null,
+    "status": "UNCLASSIFIED"
+  },
+  "defense_class": "UNCLASSIFIED",
+  "evidence_needed": [],
+  "evidence_present": [],
+  "candidate_evidence_refs": [],
+  "evidence_gap": "BURDEN_AND_SUPPORT_NOT_YET_REVIEWED",
+  "kill_condition": {
+    "text": "Run study and show no Φ-virtue correlation. Show virtuous people don't have higher neural integration.",
+    "status": "SOURCE_STATED_UNREVIEWED"
+  },
+  "story_rendering": {
+    "text": "Protocol: Correlate measured Phi with virtue indicators.",
+    "status": "SOURCE_PLAIN_STATEMENT_NOT_PROOF"
+  },
+  "beacon": {
+    "node_id": "tp:axioms/01/AX-129",
+    "claim_id": "tp:AXIOMS/PROT18.5",
+    "source_pill": "mothership/pills/axioms/01_canonical/AX-129-phi-virtue-correlation-study.pill.yaml",
+    "source_pill_sha256": "sha256:44038944e037d240e114a613794bd8eac009c14d37854a69785b39e6ed9c8380",
+    "original_atom": {
+      "state": "SOURCE_HASH_MATCHES_PILL",
+      "path": "axioms/01_canonical/AX-129-phi-virtue-correlation-study.jsonld",
+      "sha256": "sha256:2ab4952172fb38360321eb7b85e4f10cca7852141caf8cfa8847dbe15d6209fb"
+    }
+  },
+  "log_receipts": [
+    {
+      "kind": "source_pill_hash",
+      "path": "mothership/pills/axioms/01_canonical/AX-129-phi-virtue-correlation-study.pill.yaml",
+      "sha256": "sha256:44038944e037d240e114a613794bd8eac009c14d37854a69785b39e6ed9c8380"
+    },
+    {
+      "kind": "original_atom_hash",
+      "path": "axioms/01_canonical/AX-129-phi-virtue-correlation-study.jsonld",
+      "sha256": "sha256:2ab4952172fb38360321eb7b85e4f10cca7852141caf8cfa8847dbe15d6209fb"
+    }
+  ],
+  "paper_ids": [],
+  "source_claim_class": "empirical",
+  "source_verification_status": "registry-import",
+  "framework_ref": "canon/claim-evidence/framework.v1.json",
+  "framework_sha256": "sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8"
+}

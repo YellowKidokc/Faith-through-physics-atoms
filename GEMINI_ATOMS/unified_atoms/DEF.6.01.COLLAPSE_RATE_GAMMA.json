@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.6.01.COLLAPSE_RATE_GAMMA",
+  "node_id": "D6.1",
+  "legacy_id": "tp:claim-evidence/8c027bbc266d05e2795e",
+  "title": "Collapse Rate Gamma",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A scaffold-level definition asserting that a collapse rate Γ exists and varies as a function of an observer's integrated information Φ (Γ ∝ f(Φ)). It names an operation (rate of collapse as a function of Φ) without specifying units, state space, dynamics, or an empirical test; it sits downstream of A5.1 and D5.2 and upstream of D6.2 Projection Operator. The record itself marks the claim as AX_SCAFFOLD/definition and disclaims canon admission.",
+  "story_rendering": "Collapse rate γ ≡ rate of superposition → eigenstate transition.",
+  "formal_statement": "Definitional stipulation: introduce collapse rate Γ as a function of observer integrated information Φ (Γ ∝ f(Φ)).",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node only stipulates that a collapse rate Γ exists and is some function of an observer's integrated information Φ; it does not specify units, state space, dynamics, an empirical test, or a consciousness theory, and it is not canon admission.",
+  "kill_condition": "Measure γ and show it's independent of observer integration Φ. Demonstrate collapse rate is constant regardless of observer presence. Show GRW rate is correct and Φ-dependence is wrong.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node presents a quantum-flavored collapse story but supplies no state space, no allowed transformation, no observable, and no possible test; per rule 8, that disqualifies a native physics mapping. The bridge requires an additional premise (that Φ from integrated-information theory is the correct physical correlate of measurement collapse), which the node does not establish.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "A proportionality between two symbols is a formal relation, not a theorem; the Lean route 'LEAN_SPECIFICATION' can at most check that the displayed conditional is well-typed, not that it is true of any Φ or Γ. The expression is a genuine formal analogue only once f and Φ are given structure.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "medium",
+      "why": "The node is doing genuine definitional work in language ('Γ defined — depends on...') which is a native linguistic move; but the term 'observer' carries a loaded philosophical freight (measurement, consciousness) that is not disambiguated here, so it functions as a bridge relying on the framework's upstream definitions.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Naming Φ evokes integrated information theory, but the node does not adopt or test any specific consciousness theory; mapping Γ to conscious agency requires the extra premise 'Φ as defined by IIT is a measure of consciousness and consciousness drives collapse', which is precisely the disputed bridge. Without that premise the operation is not native.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no affective, valence, or emotional variables; 'integrated information' is cognitive-informational, not emotional. Forcing an emotion mapping would violate rule 9.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The logic content is a stipulative definition plus a stated consistency requirement against upstream nodes; the LEAN_SPECIFICATION route can test well-formedness and non-contradiction, but per rule 10 cannot show the premises are true. Because the node names an explicit invariant (consistency with A5.1, D5.2) and a kill condition, there is a term-by-term structure but no checkable prediction, so 'structural_correspondence' rather than 'native'.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "791d1adb42b78fdb105d6620c7ff56a7c5f04165bce7ab661c2230e2398643b2",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-048-collapse-rate-gamma.pill.yaml",
+    "source_pill_sha256": "sha256:b8be5288db4b1128cf6adbf7caa1ff909a62863f15987d9f09c13d337ee83be8",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.220324+00:00"
+  }
+}

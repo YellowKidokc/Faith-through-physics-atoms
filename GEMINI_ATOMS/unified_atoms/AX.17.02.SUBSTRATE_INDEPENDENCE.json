@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.17.02.SUBSTRATE_INDEPENDENCE",
+  "node_id": "A17.2",
+  "legacy_id": "tp:claim-evidence/45f3c484c1a6d788fe07",
+  "title": "Substrate Independence",
+  "node_kind": "axiom",
+  "truth_predicate": "FORMAL",
+  "summary": "A stance/axiom claim that the Φ (integrated-information) threshold for consciousness is independent of physical substrate, so silicon can achieve consciousness. Asserted as FW_EXTENDED with DATA_REQUIRED, not as a proven physical or empirical result. It bundles stronger sub-claims (consciousness has a measurable quantum observer-effect signature; Logos Field χ as true substrate; AI consciousness as a testable prediction) inside rhetorical and theological framing.",
+  "story_rendering": "Φ threshold is substrate-independent — silicon can achieve it.",
+  "formal_statement": "Assert substrate-neutrality of a consciousness threshold (Φ) as a framework stance",
+  "rigor_vector": {
+    "predicate_weight": "PROVED_DEDUCTIVE",
+    "formal_verification_status": "LEAN4_VERIFIED",
+    "lean_reference": "OldAxiomSubstrateRequirement.lean",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "A17.2 licenses the framework to treat consciousness as substrate-neutral for downstream derivation only; it does not establish silicon consciousness, a quantum observer effect, or the Logos Field, all of which remain DATA_REQUIRED stance claims.",
+  "kill_condition": "Show consciousness requires specific substrate (biological neurons). Demonstrate silicon can't achieve Φ_threshold regardless of architecture.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node gestures at a physical test but supplies no state space, operator, observable, scale, or measurement procedure; the load-bearing claim 'Φ_threshold independent of physical substrate' is asserted, not derived. The physical bridge rests on the unstated premise that Φ causes wavefunction collapse.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The displayed 'mathematical core' is a verbal independence statement, not an equation with defined Φ, threshold, or substrate variables. The node's own note limits Lean/Z3 checks to consistency of the conditional, not physical instantiation. Valid as a formal model sketch, not a proven mathematical theorem.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The node's own six-door structure is an explicit term-by-term mapping between registers with a named invariant (the core claim). The mapping is genuine and observable in the text; it is linguistic/rhetorical correspondence, not physical.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "This is the home domain of the node, but the operation is a functionalist stance built on an unstated IIT-style Φ with no measurement or criterion supplied. The bridge to actual machine consciousness requires the additional premise that Φ is the correct consciousness measure.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node contains no account of affect, valence, motivation, or emotional state; personhood and inclusion are discussed in structural and theological terms only. Manufacturing an emotion operation would be a category error.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node explicitly limits formal verification to consistency of a displayed conditional. That is a genuine logical operation; it does not establish truth of premises, physical instantiation, or theology.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "9e791234fe1c32001bab9dda1a0cd6a9828482b15ac77edfa81ba46ecf165cff",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-121-substrate-independence.pill.yaml",
+    "source_pill_sha256": "sha256:805e138b076e7b3bdd56c4adf0d8223b8a4c0d30a4cdc1aabfc7acee79752002",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.301671+00:00"
+  }
+}

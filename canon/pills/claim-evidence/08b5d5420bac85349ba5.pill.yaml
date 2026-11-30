@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/08b5d5420bac85349ba5
+node_id: tp:axioms/01/AX-036
+claim_id: tp:AXIOMS/A5.2
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: Observers participate in actualizing reality, not merely measuring it.
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: Show observers have zero causal effect on quantum outcomes. Replicate PEAR with null results. Show GCP correlations are statistical artifacts.
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: Observers participate in actualizing reality, not merely measuring it.
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-036
+  claim_id: tp:AXIOMS/A5.2
+  source_pill: mothership/pills/axioms/01_canonical/AX-036-participatory-universe.pill.yaml
+  source_pill_sha256: sha256:54cf41fb94c2132bd26da90119c8b4ee6a8e4ef2b4fef0a05a58b0d48e806960
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-036-participatory-universe.jsonld
+    sha256: sha256:b4fc0512d35cf6df012edf54715af3d078b02b383e40b387239220a35fda0fba
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-036-participatory-universe.pill.yaml
+  sha256: sha256:54cf41fb94c2132bd26da90119c8b4ee6a8e4ef2b4fef0a05a58b0d48e806960
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-036-participatory-universe.jsonld
+  sha256: sha256:b4fc0512d35cf6df012edf54715af3d078b02b383e40b387239220a35fda0fba
+paper_ids: []
+source_claim_class: floor_axiom
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

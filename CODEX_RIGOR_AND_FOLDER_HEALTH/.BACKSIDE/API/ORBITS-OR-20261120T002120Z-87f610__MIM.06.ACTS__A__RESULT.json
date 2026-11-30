@@ -1,0 +1,88 @@
+{
+  "paper_id": "MIM.06.ACTS",
+  "condition": "A",
+  "orbits": {
+    "operator": {
+      "summary": "The agent (person) who performs operations, such as executing a checklist or making a moral choice, emphasizing that acts require someone to carry them out.",
+      "status": "EXPLICIT",
+      "source_lines": [
+        48,
+        130,
+        154
+      ],
+      "source_quote": "The checklist could say what to do. It could not move a hand. (L48); Math does nothing until deployed. (L130); math does nothing until someone does it. (L154)"
+    },
+    "readout": {
+      "summary": "The observable outcomes, such as financial balances in a ledger, which record quantitative data but omit moral content like who acted and whether it was permitted.",
+      "status": "EXPLICIT",
+      "source_lines": [
+        98,
+        100,
+        140
+      ],
+      "source_quote": "The ledger keeps only two of them — who has how much. (L98); The ledger cannot tell them apart. (L100); That distinction — wallet versus pocket — does not appear in any ledger. (L140)"
+    },
+    "boundary": {
+      "summary": "The distinction between abstract description (e.g., mathematical axioms or plans) and concrete performance (e.g., human acts), with limits on what math can capture, indicating correspondence but not identity.",
+      "status": "EXPLICIT",
+      "source_lines": [
+        176
+      ],
+      "source_quote": "Describing an operation is not performing one. But an executed engineering procedure is not identical to an abstract mathematical operation. Category theory and Noether's theorem retain their own hypotheses; the story supplies no proof of agency from either. Correspondence, not isomorphism."
+    },
+    "invariant": {
+      "summary": "Conserved quantities like energy or momentum that remain constant under symmetries, as per Noether's theorem, representing abstract constraints on physical acts.",
+      "status": "EXPLICIT",
+      "source_lines": [
+        120
+      ],
+      "source_quote": "Every continuous symmetry of a physical system produces a conserved quantity."
+    },
+    "transition": {
+      "summary": "The act or operation that changes the state, such as transferring money or making a moral decision, where something happens and a state is altered.",
+      "status": "EXPLICIT",
+      "source_lines": [
+        114
+      ],
+      "source_quote": "Now hand someone two dollars and then three more. Something has happened. A state has changed."
+    },
+    "state": {
+      "summary": "The configuration of the system, such as financial balances or moral status, before and after an act, implied through changes but not explicitly defined.",
+      "status": "INFERRED",
+      "source_lines": [
+        98,
+        114
+      ],
+      "source_quote": "who has how much (L98); A state has changed (L114)"
+    }
+  },
+  "ambiguities": [
+    {
+      "issue": "The scope and nature of 'agency' required for operations is ambiguous; it is unclear if agency must be human, involve free will, or could include automated systems.",
+      "source_lines": [
+        150,
+        152
+      ],
+      "source_quote": "The argument proves that describing an operation is not performing one. It does not prove, by itself, that every operation requires a personal agent with free will.",
+      "why_it_matters": "This ambiguity affects the moral implications and universality of the claim that acts have moral weight, as it leaves open whether non-human or deterministic acts carry similar weight."
+    }
+  ],
+  "missing_premises": [
+    {
+      "premise": "That moral weight exclusively arises from acts performed by agents with the capacity to choose otherwise (free will), which is asserted but not argued from first principles.",
+      "source_lines": [
+        138
+      ],
+      "source_quote": "the man could have done otherwise.",
+      "why_needed": "This premise is necessary to bridge the gap between the observation that acts are performed and the claim that they have moral significance; without it, the moral argument might not logically follow."
+    }
+  ],
+  "candidate_tests": [
+    {
+      "test": "Examine a scenario where mathematical operations are performed entirely by automated systems (e.g., algorithmic trading in finance) without human direct intervention.",
+      "expected_discriminating_result": "If moral weight is perceived as absent or diminished in such acts, it supports the paper's emphasis on human agency; if moral considerations still apply, it challenges the necessity of personal choice for moral weight.",
+      "not_yet_run": true
+    }
+  ],
+  "overall": "The ORBITS form reveals the paper's core structure: it identifies operators as personal agents, readouts as incomplete quantitative records, boundaries between description and performance, invariants as conserved quantities, transitions as acts causing change, and states as system configurations. This highlights the argument that math is inert until enacted, and acts have moral weight. However, the form cannot establish the truth of the paper's theological or philosophical premises, such as the existence of free will or the exclusive moral significance of human choice; it only maps the claims based on the manuscript's explicit and inferred content."
+}

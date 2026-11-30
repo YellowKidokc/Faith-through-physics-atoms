@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "GEN.17.MASTER_EQUATION_FIRST_FORM",
+  "node_id": "E2.1",
+  "legacy_id": "tp:claim-evidence/c356874d7d598bc71403",
+  "title": "Master Equation First Form",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A scaffold/equation node in the Ontological domain asserting that the framework's 'Master Equation in first form' is the chi-field dynamics written as a Klein-Gordon equation with self-interaction and source, □χ + V'(χ) = J(χ). The note itself flags it as AX_SCAFFOLD, screened NO_EXPLICIT_MATH with test route NONE, and admits no bridges. It is a formal placeholder carrying dependency from A2.2 toward downstream coherence nodes, not an empirically verified physical law.",
+  "story_rendering": "χ = ∫(G·K)dΩ — the field integrates geometry G and complexity K over configuration space Ω.",
+  "formal_statement": "Assert a Klein-Gordon-type scalar field equation with self-interaction and source as the framework's 'first form' of a Master Equation, within an Ontological domain scaffold.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "LEAN4_VERIFIED",
+    "lean_reference": "MasterDerivation.lean",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "E2.1 states a recognized PDE form as a formal scaffold; it establishes neither physical instantiation, empirical testability, nor theological identification, and its own audit records no explicit math test.",
+  "kill_condition": "Show the master equation is dimensionally inconsistent. Show G·K integration yields divergences with no renormalization. Demonstrate that geometry and complexity cannot be multiplied in a meaningful way.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "low",
+      "why": "The displayed equation is a recognized PDE form in classical field theory, so the mathematical structure is a valid formal analogue. But the note supplies no state space specification, no observable, no units, no measurable prediction, and its own audit assigns NO_EXPLICIT_MATH and test route NONE; therefore physical instantiation is not established and it cannot be called a native physics operation.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The operator and equation form are legitimate mathematical objects with classical well-posedness theory, so this is a solid formal analogue. However, the node's own audit lane is NO_EXPLICIT_MATH and no theorem, lemma, or proof is attached; the mathematics is stated, not derived or tested.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The only language operation present is the act of naming/labeling a formula; this is real but requires an interpretive premise (that a name confers structural authority) which the note itself denies at the canon boundary.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The note makes no claim about consciousness, experience, or first-person states; the χ-field is explicitly a formal object in the Ontological domain. The 'Human Door' passage references 'order, intelligibility, and consistency ... in thought and observation' but does not articulate an operation on or of consciousness.",
+      "operations_count": 0
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No affect, valence, arousal, or emotional variable appears in the node; the human-door sentence mentions 'thought and observation,' not feeling. Mapping affect onto χ would be manufactured.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The note states an explicit directed dependency with an acyclicity constraint, which is a genuine logical structure (a DAG with a closed-loop prohibition). However, the node supplies no proof of consistency or implication beyond asserting the dependency, and KILL/test route is NONE, so verification of the logic is thin.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "379ea96857b7234332e712307d68c4f030fab0c90cac220fd7cd291ad762970e",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-012-master-equation-first-form.pill.yaml",
+    "source_pill_sha256": "sha256:78b310822c28249469b4f7d95a04177344617cdf93770c73662668f413760efb",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.212284+00:00"
+  }
+}

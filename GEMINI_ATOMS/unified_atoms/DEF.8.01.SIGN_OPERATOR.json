@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "DEF.8.01.SIGN_OPERATOR",
+  "node_id": "D8.1",
+  "legacy_id": "tp:claim-evidence/ce3ff5f07da13eb4e75a",
+  "title": "Sign Operator",
+  "node_kind": "definition",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Defines a Hermitian, involutory, traceless 2x2 operator σ̂ on a posited 'moral Hilbert space' H_moral as the binary moral-orientation eigenvalue operator with spectrum {+1, -1}. Structurally it is the Pauli-Z matrix; the node asserts an analogy to spin-½/Stern-Gerlach and to a χ-field measurement context, but admits no canonical bridges.",
+  "story_rendering": "Sign operator σ̂: Hermitian, eigenvalues ±1, σ̂² = I.",
+  "formal_statement": "Define a 2×2 Hermitian, involutory, traceless operator σ̂ (structurally Pauli-Z) on a posited moral Hilbert space, whose ±1 eigenvalues encode binary moral orientation.",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "STRUCTURAL_ANALOGY",
+    "bridge_homomorphism_ratio": 0.5,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "The node provides a correct, checkable algebraic definition modeled on Pauli-Z; it does not establish that a moral Hilbert space, a χ-field, or soul collapse exist, nor does it admit any bridge to physics, consciousness, or theology.",
+  "kill_condition": "Standard mathematics — defeat only if the mapping from physical to moral operator fails, not the math itself.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The algebraic structure (Pauli matrix) is genuine physics mathematics for spin-½, but the node offers no physical state space for 'morality' or for χ, no observable, no scale, and no test; this is a formal analogue to spin measurement, not a native physical operation on any identified system.",
+      "operations_count": 2
+    },
+    "mathematics": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "The mathematical objects (Pauli-Z matrix, its eigenvectors, spectral projectors, Z₂ action, exponential map) are standard, checkable linear algebra and are correctly stated in the node.",
+      "operations_count": 3
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "There is a named binary distinction encoded as +/− labels tied to 'aligned/opposed to Logos', but no term-by-term linguistic mapping or named invariant that would make this a native semantic operation. It is a labeling convention, not a linguistic transformation.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The bridge from a quantum superposition formalism to phenomenal consciousness requires an additional premise (e.g., that a person's moral status is fully captured by a pure/mixed state on ℂ²). The node does not supply such a premise, and the formalism does not describe experience.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node says nothing about affect, valence, arousal, or emotional state. A ±1 moral eigenvalue is not an emotion; reducing emotion to a scalar would violate rule 9. No operation warranted.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The node presents a conjunction of algebraic constraints whose consequence (spectrum) is derivable and machine-checkable. That is a formal-logic operation on the algebra. It does not establish that any premise is physically or theologically true, and does not by itself validate the downstream claims (T8.1, A8.2, C8.1).",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "82e42620ac2a96e2f51166f223c65240d28e5d04db9b509aeb0fb51ccbbb0e51",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-069-sign-operator.pill.yaml",
+    "source_pill_sha256": "sha256:39861233d3183bfd80e9f3b03df9598272ee8a58475cf22da9a527a880d84331",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.222512+00:00"
+  }
+}

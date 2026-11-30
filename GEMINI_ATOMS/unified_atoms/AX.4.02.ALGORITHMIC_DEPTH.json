@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "AX.4.02.ALGORITHMIC_DEPTH",
+  "node_id": "A4.2",
+  "legacy_id": "tp:claim-evidence/bb148db279f99fa83512",
+  "title": "Algorithmic Depth",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "Framework-commitment axiom asserting that reality compresses non-trivially, expressed as Depth(Universe) >> 0. The note explicitly straddles Bennett-style logical depth, an ontological claim about the universe, and a theological Logos narrative, while screening itself as NO_EXPLICIT_MATH with test route NONE. Most lens operations are formal analogues or interpretive bridges, not native physics or psychology.",
+  "story_rendering": "Output complexity relative to input measures structure (depth).",
+  "formal_statement": "Assertion of a depth inequality about the universe, scaffolded by a Bennett-depth citation and a semantic trichotomy",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "This node grounds the framework's use of 'algorithmic depth' but does not establish physics, psychology, or that the universe literally computes; the inequality rests on an undefined '>>' and an unformalized target object.",
+  "kill_condition": "Show the universe is shallow (simple input → simple output). Demonstrate depth is not well-defined for physical systems.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The note invokes a cosmological computing picture but supplies no state space, observable, or test route; depth is borrowed from Bennett and asserted of 'Universe' without a specified ensemble.",
+      "operations_count": 1
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Bennett depth is genuine mathematics and is correctly cited, but the node's own formal expression is a bare inequality with an undefined forall-domain and no formalization; the ledger classifies it NO_EXPLICIT_MATH.",
+      "operations_count": 2
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "The Random/Trivial/Deep trichotomy is a term-by-term partition with a named invariant (compressibility axes), but the mapping is conceptual, not a formal grammar.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The note gestures at cognition without any cognitive model; mapping requires a philosophical premise that informational depth corresponds to mental order.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Value is an axiological claim, not an emotion process; bridging depth to felt value requires an unstated premise that information-theoretic depth grounds normative or affective worth.",
+      "operations_count": 1
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The move is a legitimate consistency repair (disambiguating 'simple') but establishes only internal coherence, not the truth of A4.2 or of the theological premises.",
+      "operations_count": 1
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "5386cf32cf584cff365b0a095ce00ba198868423205aaf77947b04c8087b35a0",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-028-algorithmic-depth.pill.yaml",
+    "source_pill_sha256": "sha256:3445408f2ea78f94b8825be263abf907c6182a0aacf3467f0858cb314b9718a0",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.249886+00:00"
+  }
+}

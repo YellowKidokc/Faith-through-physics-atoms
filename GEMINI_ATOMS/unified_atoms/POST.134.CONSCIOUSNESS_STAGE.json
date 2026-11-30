@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.134.CONSCIOUSNESS_STAGE",
+  "node_id": "P1",
+  "legacy_id": "tp:claim-evidence/b5c8ff2c3bca9d961375",
+  "title": "Consciousness Stage",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A framework-stage axiom asserting that distinction requires a distinguisher, so consciousness co-arises with existence. It cites formal apparatus (quantum measurement, Spencer-Brown distinction, category of observers, topos contextuality, modal observation logic) as proposed structure, but admits no bridges and explicitly keeps God as the admitted root rather than a derived result.",
+  "story_rendering": "Distinction requires a Distinguisher — consciousness co-arises with existence.",
+  "formal_statement": "Assert a structural biconditional: distinction ⇒ distinguisher (consciousness co-arises with existence)",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "METAPHORICAL",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": true,
+    "negative_control_result": "PASSED: Yukawa/Love asymmetry verified, rejected false correspondence.",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "P1 asserts a structural constraint under the admitted root 'God' and cites quantum measurement, topos contextuality, and modal logic as supporting structure; it does not derive consciousness from physics, prove collapse by consciousness, or admit any bridge to canon.",
+  "kill_condition": "Show distinction without distinguisher. Demonstrate existence without observer.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The node cites real physics fragments (Born rule, CPTP channels, Holevo bound, Zeno effect) but no state space, apparatus, or observable is defined for 'consciousness'; the claim that observation-by-consciousness collapses the wavefunction rests on interpretive premises (Copenhagen/Von Neumann–Wigner/QBism/RQM), not on a native physical operation.",
+      "operations_count": 5
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "Most structures are valid mathematics (category theory, domain theory, modal logic, Spencer-Brown) usable as models, but no term-by-term invariant is supplied linking them to 'consciousness'; the distinction calculus and topos results are locally correct, the √ƒ notation and the Exist/𝒟 predicate are undefined, and the fixed-point/Logos claims are stipulations.",
+      "operations_count": 8
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "low",
+      "why": "The node offers a slogan whose terms ('distinction', 'distinguisher', 'consciousness', 'existence') are not defined operationally; there is no term-by-term invariant between language use and any other lens.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "Consciousness is invoked as the 'something' that collapses the wavefunction and as a fixed point in a reflexive domain, but the bridge from these formal structures to phenomenal consciousness (the 'Hard Problem') requires a philosophical premise the node itself does not supply. IIT and Penrose–Hameroff are cited, not derived.",
+      "operations_count": 2
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "No emotion term, state, appraisal, valence, or affect operation is defined anywhere in the note; the slogan mentions 'consciousness' but says nothing about affect. Mapping emotion here would be fabrication.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The verification route is a logic fragment and the modal axioms are syntactically standard, but the claimed 'Theorem' is a verbal argument whose key step ('actualized means determinate value means knowable') is an unspecified premise; as a logical claim it is a formal analogue, not a proved equivalence.",
+      "operations_count": 3
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "088898e169ddf890ff0b1abfeadff4aef020cd9151b9062efb4758329594d87c",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-162-consciousness-stage.pill.yaml",
+    "source_pill_sha256": "sha256:d8d5650705a44725bbee55a73aa083c58f363fe22443539ced70c399359ef714",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.308639+00:00"
+  }
+}

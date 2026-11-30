@@ -1,0 +1,29 @@
+schema_version: canon-catalog/1.0
+id: tp:paper/crown/part-06-two-classes
+paper_id: tp:paper/crown/part-06-two-classes
+type: paper_component
+status: SOURCE_PENDING
+title: Part 06 Two Classes
+sources:
+- role: claim_extraction
+  path: master-equation/07_paper/crown/part-06-two-classes/claims.md
+  sha256: sha256:0f6f95a8cc492f0b6c87c6ab93793f21c3a6ace5354e13e27196f38715ebad59
+- role: evidence_review
+  path: master-equation/07_paper/crown/part-06-two-classes/evidence.md
+  sha256: sha256:33f6463120b987a17a78515dee283fe397babb1c5bfa6dcc497b5193f581739e
+- role: objections
+  path: master-equation/07_paper/crown/part-06-two-classes/breaks.md
+  sha256: sha256:f4c497c5d9635286e29644a95960ea1195745212dd21064cd5c98ec35d6693b5
+claim_ids: []
+evidence_ids: []
+formal_source_ids: []
+definition_ids: []
+argument_ids: []
+operator_ids: []
+truth_node_ids: []
+proof_obligation_ids: []
+link_rule: A usedByPaper edge requires an exact source span and a reviewed classification; catalog availability alone is not use.
+catalog_ref: canon/pills/index.v1.yaml
+graph_ref: canon/pills/graph.v1.yaml
+available_classifications: canon/pills/classification.v1.yaml
+classification_note: Crown source chapter was absent when these extraction scaffolds were made. No substantive claim or evidence link is inferred from a placeholder.

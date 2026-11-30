@@ -1,0 +1,45 @@
+schema_version: claim-evidence-record/1.0
+id: tp:claim-evidence/5885fb227797d7c0f88c
+node_id: tp:axioms/01/AX-173
+claim_id: tp:AXIOMS/BRIDGE-INFO-MIND
+source_role: source_atom
+review_status: REVIEW_REQUIRED
+claim_text: 'The Information-Consciousness Bridge: Information and consciousness are not separate substances but two aspects of the same underlying reality. Information is the objective structure; consciousness is the subjective experience of that structure.'
+framework_lane:
+  value: axioms
+  status: PROPOSED_FROM_SOURCE_PATH
+physics_claim_type:
+  value: null
+  status: UNCLASSIFIED
+defense_class: UNCLASSIFIED
+evidence_needed: []
+evidence_present: []
+candidate_evidence_refs: []
+evidence_gap: BURDEN_AND_SUPPORT_NOT_YET_REVIEWED
+kill_condition:
+  text: '### DC-1: Functionalist Reduction Success If consciousness can be fully explained as information processing. ### DC-2: Dualist Demonstration If consciousness exists independently of information structures. ### DC-3: Epiphenomenal Information If information exists without any experiential aspect. ### DC-4: Incommensurable Descriptions.'
+  status: SOURCE_STATED_UNREVIEWED
+story_rendering:
+  text: 'The Information-Consciousness Bridge: Information and consciousness are not separate substances but two aspects of the same underlying reality. Information is the objective structure; consciousness is the subjective experience of that structure.'
+  status: SOURCE_PLAIN_STATEMENT_NOT_PROOF
+beacon:
+  node_id: tp:axioms/01/AX-173
+  claim_id: tp:AXIOMS/BRIDGE-INFO-MIND
+  source_pill: mothership/pills/axioms/01_canonical/AX-173-bridge-info-mind-information-consciousness-bridge.pill.yaml
+  source_pill_sha256: sha256:e34ed3dd785cf0b77fa9b425944f371fc906207c33cabdabb1012b473730a281
+  original_atom:
+    state: SOURCE_HASH_MATCHES_PILL
+    path: axioms/01_canonical/AX-173-bridge-info-mind-information-consciousness-bridge.jsonld
+    sha256: sha256:ff77ef906fca9bcc82c6bed1ca9067c080f2aa0a30f2dedee816f898c1d93656
+log_receipts:
+- kind: source_pill_hash
+  path: mothership/pills/axioms/01_canonical/AX-173-bridge-info-mind-information-consciousness-bridge.pill.yaml
+  sha256: sha256:e34ed3dd785cf0b77fa9b425944f371fc906207c33cabdabb1012b473730a281
+- kind: original_atom_hash
+  path: axioms/01_canonical/AX-173-bridge-info-mind-information-consciousness-bridge.jsonld
+  sha256: sha256:ff77ef906fca9bcc82c6bed1ca9067c080f2aa0a30f2dedee816f898c1d93656
+paper_ids: []
+source_claim_class: bridge
+source_verification_status: registry-import
+framework_ref: canon/claim-evidence/framework.v1.json
+framework_sha256: sha256:ef0bb7daf88711ebcf88ab998a8e078b6508956afc28995021d69eb4b1ff74b8

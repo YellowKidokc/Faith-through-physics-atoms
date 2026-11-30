@@ -1,0 +1,71 @@
+{
+  "schema_version": "gemini-unified-atom/1.0",
+  "canonical_slug": "POST.90.PERSONHOOD_AGENCY_INTENTIONALITY_RELATIONAL_CAPACITY",
+  "node_id": "PERSONHOOD",
+  "legacy_id": "tp:claim-evidence/74c8911fc6a6971b8956",
+  "title": "PERSONHOOD — Agency, Intentionality, Relational Capacity",
+  "node_kind": "axiom",
+  "truth_predicate": "INTERPRETIVE",
+  "summary": "A framework-extended axiomatic-gap node stating that the terminal observer O_T must satisfy a conjunction of three predicates: Agent, Intentional, and Relational. No operational mathematics exists (screening lane NO_EXPLICIT_MATH, test route NONE); the predicates are uninterpreted symbols. The node's function is structural placement downstream of BC6, not empirical or deductive content.",
+  "story_rendering": "For the boundary condition terminal observer to be identified as \"God,\" it must possess PERSONHOOD: (1) Agency — capacity to cause effects, (2) Intentionality — directed toward ends, (3) Relational capacity — ability to relate to other agents. These properties are irreducible to structural attributes alone.",
+  "formal_statement": "Assert a necessary conjunctive condition on the terminal observer",
+  "rigor_vector": {
+    "predicate_weight": "MODEL_INTERPRETIVE",
+    "formal_verification_status": "FORMAL_ANALOGUE",
+    "lean_reference": "None",
+    "bridge_grade": "NONE",
+    "bridge_homomorphism_ratio": null,
+    "negative_control_tested": false,
+    "negative_control_result": "N/A",
+    "epistemic_firewall_status": "MAINTAINED"
+  },
+  "boundary_statement": "The node states that any terminal observer must jointly satisfy three undefined predicates — agency, intentionality, relationality — as a structural precondition on downstream derivation; it does not define them, does not prove that observers require personhood, and provides no physics, mathematics, or empirical test.",
+  "kill_condition": "Show the Terminal Observer functions identically as an impersonal mathematical structure. Demonstrate personhood is unnecessary for BC satisfaction. Show agency/intentionality/relational capacity are reducible to structural properties.",
+  "lenses": {
+    "physics": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "The node supplies no state space, no time evolution, no observable, and no scale. 'Agent', 'Intentional', and 'Relational' are not physical predicates and are never connected to a Hamiltonian, an observable algebra, or a thermodynamic quantity. The Scientific Layer's claim that scientific theories 'observe and formalize the empirical regularities associated with [these terms]' is an unsupported assertion, not an operation.",
+      "operations_count": 0
+    },
+    "mathematics": {
+      "mapping_status": "formal_analogue",
+      "confidence": "medium",
+      "why": "The expression is syntactically well-formed first-order logic and therefore a valid formal object, but it is a schema, not a model: the three predicates have no definitions, so no non-trivial theorem or satisfiability claim about O_T can be derived. The ledger itself classifies it as NO_EXPLICIT_MATH with test route NONE.",
+      "operations_count": 1
+    },
+    "language": {
+      "mapping_status": "structural_correspondence",
+      "confidence": "medium",
+      "why": "A term-by-term mapping exists and a lexical invariant (one-to-one predicate labeling) can be named, but the node never defines the terms, so the correspondence is stipulated rather than secured. 'Personhood' is the umbrella and the three predicates are its decomposition — that structural claim is explicit, but the semantics are open.",
+      "operations_count": 1
+    },
+    "consciousness": {
+      "mapping_status": "interpretive_bridge",
+      "confidence": "low",
+      "why": "The link from 'terminal observer' to 'personhood' is a philosophical premise about what observation requires. Nothing in the node connects the predicates to any theory of consciousness, and the node explicitly flags itself as axiomatic_gap. The implicit bridging premise is that an observer must be a person, which the node asserts but does not defend.",
+      "operations_count": 1
+    },
+    "emotion": {
+      "mapping_status": "no_mapping",
+      "confidence": "high",
+      "why": "Affect is nowhere mentioned. 'Relational capacity' is a capacity for relation, not an affective state, and the node offers no valence, arousal, or appraisal structure. Reducing relational capacity to an emotional scalar would be a category error the node itself does not make.",
+      "operations_count": 0
+    },
+    "logic": {
+      "mapping_status": "native_operation",
+      "confidence": "high",
+      "why": "This is the only lens with genuine domain-native content: the node states a necessary condition, conjoins three predicates, and declares a kill condition. Logic here checks consistency and implication only — it does not establish that the premises are true in any domain, which the node's own boundary disclaimers acknowledge.",
+      "operations_count": 2
+    }
+  },
+  "provenance": {
+    "source_operator_map": "069_AXIOM_OPERATOR_MAP",
+    "source_file_sha256": "089fee072b49714705e53dc2f821a7a984fb8aef3710c3e34dcfcd661f4381fa",
+    "source_pill_path": "mothership/pills/axioms/01_canonical/AX-066a-personhood-agency-intentionality-relational-capacity.pill.yaml",
+    "source_pill_sha256": "sha256:2170f88c0d4ee0515cc95e515ab92a326c7f47dea9c8d9e29e5c4d29f22155bc",
+    "author": "David Lowe (Framework Author) + AI Crew Multi-Agent Verification",
+    "ai_collaboration_declared": true,
+    "unification_timestamp": "2026-11-07T02:32:38.272023+00:00"
+  }
+}

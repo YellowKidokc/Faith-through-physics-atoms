@@ -25,7 +25,8 @@
     "lean4": {},
     "master_equation": {},
     "paper_grader": {},
-    "stories": {}
+    "stories": {},
+    "bridge": []
   },
   "classification": {
     "type": ["argument"],

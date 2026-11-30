@@ -1,0 +1,643 @@
+{
+  "@id": "urn:theophysics:codex:rigor-template:foundations",
+  "nodeID": "CODEX-TEMPLATE-RIGOR-FOUNDATIONS",
+  "nodeType": "audit_template",
+  "name": "Foundations and explicit commitments",
+  "status": "draft",
+  "version": "0.1.0",
+  "stage": "review_template",
+  "provenance": {
+    "sourcePath": "D:\\GitHub\\Faith-through-physics-atoms\\CODEX_RIGOR_AND_FOLDER_HEALTH\\01_RIGOR_CARDS\\2_FOUNDATIONS.md",
+    "sha256": "3bfce9447b754c1ea2777895df6a4d76b3e04041b09d629141a43e7a12123fc0"
+  },
+  "edges": [],
+  "registry_status": "PACKAGE_LOCAL_TEMPLATE_NOT_CANON_ASSIGNED",
+  "canonical_admission": false,
+  "payload": {
+    "category": "FOUNDATIONS",
+    "guiding_question": "What must already be granted, defined or supplied for this argument?",
+    "fields": [
+      {
+        "field_id": "RIGOR.FOUNDATIONS.001",
+        "group": "Premise inventory",
+        "label": "Primitive commitments",
+        "question": "Primitive commitments — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.002",
+        "group": "Premise inventory",
+        "label": "Explicit definitions",
+        "question": "Explicit definitions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.003",
+        "group": "Premise inventory",
+        "label": "Logical system",
+        "question": "Logical system — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.004",
+        "group": "Premise inventory",
+        "label": "Background mathematical assumptions",
+        "question": "Background mathematical assumptions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.005",
+        "group": "Premise inventory",
+        "label": "Theological starting commitments",
+        "question": "Theological starting commitments — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.006",
+        "group": "Premise inventory",
+        "label": "Empirical assumptions",
+        "question": "Empirical assumptions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.007",
+        "group": "Premise inventory",
+        "label": "Methodological conventions",
+        "question": "Methodological conventions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.008",
+        "group": "Premise inventory",
+        "label": "Existence assumptions",
+        "question": "Existence assumptions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.009",
+        "group": "Premise inventory",
+        "label": "Uniqueness assumptions",
+        "question": "Uniqueness assumptions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.010",
+        "group": "Premise inventory",
+        "label": "Domain and type assumptions",
+        "question": "Domain and type assumptions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.011",
+        "group": "Load bearing structure",
+        "label": "Premise IDs and versions",
+        "question": "Premise IDs and versions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.012",
+        "group": "Load bearing structure",
+        "label": "Premise origin and justification",
+        "question": "Premise origin and justification — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.013",
+        "group": "Load bearing structure",
+        "label": "Independent support versus stipulated role",
+        "question": "Independent support versus stipulated role — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.014",
+        "group": "Load bearing structure",
+        "label": "Premise-to-conclusion dependency",
+        "question": "Premise-to-conclusion dependency — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.015",
+        "group": "Load bearing structure",
+        "label": "Unused premise detection",
+        "question": "Unused premise detection — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.016",
+        "group": "Load bearing structure",
+        "label": "Premise ablation result",
+        "question": "Premise ablation result — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.017",
+        "group": "Load bearing structure",
+        "label": "Minimal sufficient premise sets",
+        "question": "Minimal sufficient premise sets — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.018",
+        "group": "Load bearing structure",
+        "label": "Hidden premise search",
+        "question": "Hidden premise search — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.019",
+        "group": "Load bearing structure",
+        "label": "Circular grounding test",
+        "question": "Circular grounding test — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.020",
+        "group": "Load bearing structure",
+        "label": "Regress termination commitment",
+        "question": "Regress termination commitment — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.021",
+        "group": "Freedom of interpretation",
+        "label": "Alternative definitions",
+        "question": "Alternative definitions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.022",
+        "group": "Freedom of interpretation",
+        "label": "Consequences of definition changes",
+        "question": "Consequences of definition changes — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.023",
+        "group": "Freedom of interpretation",
+        "label": "Finite versus infinite assumptions",
+        "question": "Finite versus infinite assumptions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.024",
+        "group": "Freedom of interpretation",
+        "label": "Settled versus unsettled agent assumption",
+        "question": "Settled versus unsettled agent assumption — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.025",
+        "group": "Freedom of interpretation",
+        "label": "Choice and agency assumptions",
+        "question": "Choice and agency assumptions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.026",
+        "group": "Freedom of interpretation",
+        "label": "Truth love grace distinct contributions",
+        "question": "Truth love grace distinct contributions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.027",
+        "group": "Freedom of interpretation",
+        "label": "Trinity and generativity explicit roles when relevant",
+        "question": "Trinity and generativity explicit roles when relevant — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.028",
+        "group": "Freedom of interpretation",
+        "label": "Semantic versus formal assumptions",
+        "question": "Semantic versus formal assumptions — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.029",
+        "group": "Freedom of interpretation",
+        "label": "Assumed regularity or stationarity",
+        "question": "Assumed regularity or stationarity — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.030",
+        "group": "Freedom of interpretation",
+        "label": "Closed versus open system assumption",
+        "question": "Closed versus open system assumption — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.031",
+        "group": "Consistency and limits",
+        "label": "Joint satisfiability witness",
+        "question": "Joint satisfiability witness — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.032",
+        "group": "Consistency and limits",
+        "label": "Contradictory premise pairs",
+        "question": "Contradictory premise pairs — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.033",
+        "group": "Consistency and limits",
+        "label": "Countermodel to necessity",
+        "question": "Countermodel to necessity — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.034",
+        "group": "Consistency and limits",
+        "label": "Model of roots without claimed consequence",
+        "question": "Model of roots without claimed consequence — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.035",
+        "group": "Consistency and limits",
+        "label": "Bridge premises explicitly added",
+        "question": "Bridge premises explicitly added — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.036",
+        "group": "Consistency and limits",
+        "label": "Independence proof or unresolved independence",
+        "question": "Independence proof or unresolved independence — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.037",
+        "group": "Consistency and limits",
+        "label": "Known mathematical constraints",
+        "question": "Known mathematical constraints — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.038",
+        "group": "Consistency and limits",
+        "label": "Authority and prior ruling references",
+        "question": "Authority and prior ruling references — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.039",
+        "group": "Consistency and limits",
+        "label": "What remains assumed after tests",
+        "question": "What remains assumed after tests — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      },
+      {
+        "field_id": "RIGOR.FOUNDATIONS.040",
+        "group": "Consistency and limits",
+        "label": "Narrowest premise statement that survives",
+        "question": "Narrowest premise statement that survives — what is recorded, where is the evidence, and what remains unknown?",
+        "status": "NOT_ASSESSED",
+        "value": null,
+        "evidence_refs": [],
+        "applicability": {
+          "status": "UNDETERMINED",
+          "reason": null
+        },
+        "reviewer": null,
+        "checked_at": null
+      }
+    ],
+    "completion_policy": "No blanket completion. Applicability and evidence assessed per field. No universal truth score.",
+    "extensions": [],
+    "assessment_method": [
+      "List every declared commitment and distinguish a premise’s role from its external justification.",
+      "Define the logical and semantic setting before calling a premise independent or irreducible.",
+      "Construct a model satisfying the premise set; without satisfiability, implication may be vacuous.",
+      "Ablate one premise at a time while preserving the others; search for a countermodel to the conclusion.",
+      "Try alternative minimal sufficient sets rather than forcing the primitive count to match a preferred number.",
+      "Report which conclusions depend on theological roots and which follow from a narrower non-theological subset."
+    ],
+    "adversarial_checks": [
+      "A root that never occurs in the dependency proof is not established as indispensable.",
+      "A definition cannot independently prove that its referent exists.",
+      "Failure to find a derivation is not a proof of independence.",
+      "A new bridge introduced during repair must be logged as an added premise."
+    ],
+    "scoped_metrics": [
+      "Premises with stated origin / premises inventoried",
+      "Premise ablations completed / ablations planned",
+      "Unused assumptions found / assumptions analyzed"
+    ]
+  }
+}
